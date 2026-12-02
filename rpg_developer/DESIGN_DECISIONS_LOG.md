@@ -1,0 +1,89 @@
+# Clockwork Cities Pathfinder — Design Decisions Log
+
+> **Purpose:** Record *why* important mechanical, structural, and setting decisions were made—and which tempting alternatives were rejected—so you don't accidentally undo hard-won fixes or re-debate settled problems after a multi-month break.
+
+---
+
+## How to Add an Entry
+Whenever you settle a non-obvious rule debate, add a short row or section below noting:
+1. **Decision** (what the canon rule is)
+2. **Why** (the table/balance/setting problem it solves)
+3. **Rejected Alternative** (what sounded appealing but broke play)
+4. **Canonical Files** (where the rule lives)
+
+---
+
+## Core System & Philosophy Decisions
+
+### DD-01: Non-Combat Is Descriptive; Combat Is Prescriptive
+- **Decision:** Social status, ward transit, institutional hierarchies, and downtime interactions are **descriptive narrative tools**, whereas combat (action economy, DCs, AC, wound thresholds, ranges) is **exact mechanical math**.
+- **Why:** Prevents Spire society and law from turning into a bureaucratic tax code that stalls roleplay, while keeping life-or-death combat fair, transparent, and predictable.
+- **Rejected Alternative:** Writing rigid DC tables and bookkeeping rules for every ward toll, salon conversation, and legal interaction.
+- **Canonical Files:** `AISummary/00_RulesFoundation.md`, `World/02_WorldAndLaw.md`, `World/03_SocialClasses.md`
+
+### DD-02: Zero Mid-Combat Wound Math (Post-Combat Trauma Application)
+- **Decision:** During active combat, players track only two running numbers—**Lethal Damage** and **Nonlethal Damage**. Critical and Mortal wound penalties apply **after combat** (reflecting adrenaline), and `Total HP ≤ 16` uses flat `3 Mortal / 3 Critical` bands instead of `⌊Max HP / 4⌋`.
+- **Why:** Eliminates spreadsheet recalculations and shifting condition penalties in the middle of initiative, while ensuring Level 1 characters still have a meaningful Regular HP buffer (e.g., 10 Regular HP at 16 Max HP).
+- **Rejected Alternative:** Applying debuffs mid-combat as HP crosses thresholds (slowed down combat and caused death spirals) or applying `⌊HP/4⌋` to low-HP Level 1 casters.
+- **Canonical Files:** `AISummary/20_Healing.md`, `Rules/03_CoreSystems/Healing.md`
+
+### DD-03: No Supernatural Magic — Tech + Concoctions Only
+- **Decision:** All PF2e spell effects are either replaced by **Clockwork/Neither Technology (Devices)** or **Biomedical Concoctions**, or removed. Neither-tech operates at 100% in the Neither, attenuated (half) in the Zone, and 0% in pure Aither.
+- **Why:** Keeps the Victorian steampunk/industrial-alchemy tone intact and creates distinct tactical environments (Saturated Spire/Warrens vs. Low-Radiant Frontier vs. Unpowered Wilderness/Aither) where different classes shine.
+- **Rejected Alternative:** Allowing standard PF2e arcane/divine spellcasters alongside steampunk gear (undermined the world's core premise and invalidated technology scarcity).
+- **Canonical Files:** `AISummary/10_Magic.md`, `AISummary/30_ClassEnvironments.md`, `Rules/04_EquipmentAndTech/NeitherTeck/`
+
+---
+
+## Class & Balance Decisions
+
+### DD-04: Three-Tier Actor Framework (Core / NPC / Creature)
+- **Decision:** `Classes/Core/` classes are used symmetrically by PCs, key NPCs, and humanoid adversaries. `Classes/NPC/` civilian classes are intentionally tuned **a few levels weaker** than Core classes. `Classes/Creature/` holds modular templates for non-humanoid threats.
+- **Why:** Lets GMs populate the world with realistic craftsmen, laborers, and sailors without encouraging players to build underpowered civilian PCs, while keeping full humanoid adversaries cleanly balanced against PCs.
+- **Rejected Alternative:** Making Commoner/Laborer fully competitive with Core PC classes (diluted class identity and cluttered player choices).
+- **Canonical Files:** `.agents/AGENTS.md`, `AISummary/00_RulesFoundation.md`, `Classes/NPC/`, `Classes/Creature/`
+
+### DD-05: Chirurgeon Uses Unarmored Caster Chassis + Save-Only Abilities
+- **Decision:** The Chirurgeon is trained only in Unarmored Defense and Simple/Unarmed weapons, uses `INT` for AC (Analytical Defense), scales abilities via `INT`/`WIS` multipliers, and triggers Fortitude/Reflex saves rather than weapon attack rolls.
+- **Why:** Self-enforcing balance—prevents players from treating the Chirurgeon as a heavy-armored frontline martial with free healing and force fields.
+- **Rejected Alternative:** Giving Chirurgeon martial armor/weapon proficiencies (turned it into an unkillable frontliner in `combat_sim` benchmarks).
+- **Canonical Files:** `Classes/Core/Chirurgeon.md`, `AISummary/20_Healing.md`
+
+### DD-06: Social Class & Character Class Are Independent (With One Exception)
+- **Decision:** Any social class can play any character class, except the **Noble** and **Merchant** classes require matching starting Social Status because their class features represent legal estates, guilds, and cartels.
+- **Why:** Encourages rich concepts (e.g., Noble Survivor, Merchant Soldier) without artificial gatekeeping, while preventing nonsensical mechanics like an impoverished outlaw wielding Great House Privy Council privileges.
+- **Rejected Alternative:** Restricting character classes to specific social brackets or requiring heavy "justification" essays at character creation.
+- **Canonical Files:** `AISummary/00_RulesFoundation.md`, `World/03_SocialClasses.md`, `Rules/01_CharacterCreation/createacharacter.md`
+
+### DD-07: Opportunity Cost Engine for Starting Social Class (Draft — `edges.md`)
+- **Decision:** Rather than piling punitive roleplay restrictions onto high-status Nobles/Merchants, draft customization uses a **12-Point Edge Budget** where higher starting Social Class costs more Edge Points.
+- **Why:** Complex social restrictions often invite rules-lawyering rather than deterring power-gaming. Hard opportunity cost at character creation makes low-status characters mechanically competitive via extra combat/heritage/skill Edges.
+- **Rejected Alternative:** Trying to balance Noble wealth and sword rights purely with narrative drawbacks.
+- **Status:** Draft concept in `Rules/_drafts/edges.md` (not yet promoted to core canon).
+
+---
+
+## Setting, Law & Equipment Decisions
+
+### DD-08: Hard Civil Spire Weapon Law (Zero Loopholes)
+- **Decision:** Inside Civil Spire wards, civilians may carry only fists and **1d4 mundane knives**. Only Standard Nobles (Status 65+), Wall Merchants, Great Nobles, and their retainers may carry a **1d6 mundane dueling blade**—with **no exotic materials, no runes, and no clockwork mods**.
+- **Why:** Keeps urban Spire intrigue tense and distinct from frontier warfare, gives Social Status real teeth, and prevents endless player attempts to smuggle disguised warhammers or clockwork swords into salons.
+- **Rejected Alternative:** Allowing class-feat exemptions, disguised cane-swords, or minor clockwork upgrades inside Civil Spire wards.
+- **Canonical Files:** `AISummary/00_RulesFoundation.md`, `World/02_WorldAndLaw.md`, `World/03_SocialClasses.md`
+
+### DD-09: Independent Social Skills (`Understanding`) & Roll-Free Specific Play
+- **Decision:** Social skills advance on a separate class-tiered track (`13 / 10 / 6 / 5` advancements across Levels 1–20) independent of combat/exploration skill increases, with a 4-tier specificity scale (`Broad +0` to `Specific Person +3`). Aligned, reasonable requests to specific contacts require **no d20 roll**; rolls happen only when the Storyteller deems the outcome uncertain or risky (which also triggers an upfront Inquisitive Ripple warning).
+- **Why:** Rewards roleplay-focused characters without forcing them to sacrifice combat/utility skills, and prevents absurd dice failures when talking to a trusted contact about routine matters.
+- **Rejected Alternative:** Tying all social competence to standard PF2e Diplomacy/Society skill increases and requiring a d20 roll for every social interaction.
+- **Canonical Files:** `AISummary/00_RulesFoundation.md`, `Rules/02_SkillsAndFeats/Skills.md`, `Rules/02_SkillsAndFeats/MasterSkillsReference.md`
+
+---
+
+## Repository & Tooling Decisions
+
+### DD-10: Flat 4-Pillar Root Layout + Auto-Discovering Print Builder
+- **Decision:** Promoted `World/`, `Classes/`, and `Rules/` directly to the repo root alongside `AISummary/`, `Tools/`, `SourceDocuments/`, `Output/`, and `rpg_developer/`. Underscore folders (`_drafts/`, `_templates/`) are automatically excluded from standard printable DOCX builds.
+- **Why:** Supports working on World, Classes, and Rules independently, keeps SVG assets beside the Markdown files that reference them, and lets `Tools/build_printable_books.py` rebuild any single book or all three with zero manual manifest maintenance.
+- **Rejected Alternative:** Keeping World lore, Equipment, testing scripts, and drafts all mixed inside `ClockworkPathfinder/Rules/`.
+- **Canonical Files:** `.agents/AGENTS.md`, `Tools/build_printable_books.py`, `rpg_developer/DEVELOPER_GUIDE.md`
+

@@ -1,7 +1,7 @@
 # Class Environmental Effectiveness & Combat Matrix (Guidance)
 
 - **Location:** `AISummary/30_ClassEnvironments.md`
-- **Precedence:** Setting canon in `AISummary/WorldSummary.md`, rules in `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, `ClockworkPathfinder/Rules/WorldAndLaw.md`, and `ClockworkPathfinder/Rules/NeitherTeck/`.
+- **Precedence:** Setting canon in `AISummary/WorldSummary.md`, rules in `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, `World/02_WorldAndLaw.md`, and `Rules/04_EquipmentAndTech/NeitherTeck/`.
 - **Purpose:** AI and GM design guidance establishing intended class balance, tactical niches, and operational viability across the five primary gameplay environments under the updated Municipal Laws, Cartridge/Radiant Weapon rules, and 13-Class roster.
 
 ---
@@ -60,7 +60,7 @@ Campaign balance and class design are tuned across five core operational environ
 >   - **Mad Bomber consolidated** into the Influence classes and general **Bombardier** munition subsystem.
 >   - **Brute consolidated into Soldier & Pugilist** (*Savage Combatant* feat tree).
 >   - **Miner consolidated into Scout** (*Subterranean Sapper* path).
-> - **Sky Captain Moved to NPC / Vessel Subsystem:** Sky Captain transitioned from PC class to dedicated NPC Class (ClockworkPathfinder/Classes/NPC/SkyCaptain.md) and Naval/Aeronaut subsystem. All non-ship skills are strictly conditioned to vessel decks; PC aeronauts use the 2nd-level Aeronaut Dedication.
+> - **Sky Captain Moved to NPC / Vessel Subsystem:** Sky Captain transitioned from PC class to dedicated NPC Class (Classes/NPC/SkyCaptain.md) and Naval/Aeronaut subsystem. All non-ship skills are strictly conditioned to vessel decks; PC aeronauts use the 2nd-level Aeronaut Dedication.
 > - **The Dedicated Support Duo (Two Complementary Playstyles):**
 >   - **Scholar (The Complex Decision-Maker):** High-AP tactical control, variable telemetry broadcasting, reactive shields, and live resource budgeting.
 >   - **Chirurgeon (The Direct Party Lifeline):** Straightforward, reliable 0-AP medical triage, scaling damage reduction (DR), drone horde administration, and trauma removal.

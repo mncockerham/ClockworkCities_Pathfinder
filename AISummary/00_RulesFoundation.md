@@ -36,11 +36,11 @@
 > [!IMPORTANT]
 > **CLASS TIERS & ACTOR STRUCTURE (PC, NPC, CREATURE CLASS):**
 > 1. **Universal Core Classes:** All standard classes are designed symmetrically for use by Player Characters (PCs), Non-Player Characters (NPCs), and standard Adversaries.
-> 2. **NPC Classes Subcategory (ClockworkPathfinder/Classes/NPC/):**
+> 2. **NPC Classes Subcategory (Classes/NPC/):**
 >    - Designed for weaker civilian, commercial, and support roles (Commoner, Craftsman, Laborer, Professional, Sailor (Air & Sea)) to flesh out the world.
 >    - **Lack of Broad Flexibility:** In most campaigns, they lack sufficient flexibility in abilities and scope of use to make effective PC choices.
 >    - **Tuned Weaker & Design Guardrail:** Stat blocks and progressions are tuned **a few levels weaker** than standard PC classes by default to ensure players do not become too focused on playing them; the GM/Storyteller can power them up with elite templates or extra feats if needed.
-> 3. **Creature Classes (ClockworkPathfinder/Classes/NPC/creature class/):**
+> 3. **Creature Classes (Classes/Creature/):**
 >    - Reserved for more powerful adversaries, wild beasts, bio-monstrosities, or specialized threats outside the standard humanoid class framework.
 
 > [!IMPORTANT]
@@ -92,7 +92,7 @@ In Clockwork Cities, **Social Class (hereditary standing, wealth, status) and Ch
 - **Independence Everywhere Else:** With that single directional exception, Social Class and Character Class are completely unrelated. Having a high Social Class does not restrict you to social classes, nor does being a martial or operative class bar you from high nobility.
 
 ## Spire Social Play & How Social Skills (`Understanding`) Work
-Spire play is intended to be predominantly social—the arena where roleplay-centric players shine—so Social Skills (`Understanding`) operate differently from standard mechanical tests (see [`ClockworkPathfinder/Rules/Skills.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/ClockworkPathfinder/Rules/Skills.md)):
+Spire play is intended to be predominantly social—the arena where roleplay-centric players shine—so Social Skills (`Understanding`) operate differently from standard mechanical tests (see [`Rules/02_SkillsAndFeats/Skills.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/02_SkillsAndFeats/Skills.md)):
 - **7 Victorian 1860 Steampunk Institutional Groups & 4-Tier Specificity Spectrum:** Players choose Broad social skills from **1. Bureaucracy & University Connections**, **2. Labor Organizations**, **3. Trade Guilds & Commercial Houses**, **4. Military**, **5. Law Enforcement**, **6. Criminal Underworld**, and **7. Nobility & High Society**, then set their narrow aspect: **Broad Only (`+0`)**, **Singular Sub-Group (`+1`)**, **Specific Place (`+2`)**, or **Specific Person (`+3`)** (more specific = greater direct impact; less specific = wider range of activities). **Intentionally Open-Ended:** The listed options are examples, not a closed list—players are always free to propose new social skills/contacts and explain why they fit a category, and should never be limited by preconceived notions so long as the group could reasonably exist and be interacted with in the setting.
 - **Independent Social Advancement Track:** Separate from PF2e skill increases/feats, characters earn **Social Advancements** (`13 / 10 / 6 / 5` across Levels 1–20 by Class Social Tier) to either **add a new social skill at `Trained`** or **deepen an existing one** (`Trained [+2]` $\rightarrow$ `Expert [+4]` $\rightarrow$ `Master [+6]` $\rightarrow$ `Legendary [+8]`), with faster rates and earlier level gates favoring social classes.
 - **The Storyteller's 4 Evaluation Factors & Roll-Free Specific Play:** Whenever a player uses a social skill, the Storyteller evaluates **(1) the player's standing d20 bonus**, **(2) how the player created the specific contact**, **(3) what they are asking and how well it aligns with the contact's nature**, and **(4) the risk fulfilling it causes to the person they are talking to**. **Often no roll is needed at all** when working with the **specific aspect** of a skill on an aligned, acceptable-risk request—only when the Storyteller feels **the outcome is unclear** (such as high personal risk to the contact, an out-of-character ask, or operating on the unspecific Broad level with strangers) will the Storyteller **set a Target Number (DC) and ask for a d20 roll**.
@@ -122,7 +122,7 @@ Combat encounters in Clockwork Cities are designed across three distinct gamepla
 ## Adversary Architecture: PC Classes & Creature Templates (Levels 1–15)
 Adversaries across Levels 1–15 are built rapidly without designing custom monsters from scratch:
 - **Humanoids:** Built directly using **PC Classes** (Soldiers, Pugilists, Scouts, Officers, Grey Marketeers, Chirurgeons).
-- **Fauna & Aberrants:** Built by taking unmodified baseline Pathfinder animals and adding 1 to 10 levels of **Modular Creature Templates** (`ClockworkPathfinder/Classes/NPC/creature class/`):
+- **Fauna & Aberrants:** Built by taking unmodified baseline Pathfinder animals and adding 1 to 10 levels of **Modular Creature Templates** (`Classes/Creature/`):
   - **1. Brute (STR):** Muscle hypertrophy, flat damage, knockback, physical resistance, +5 to +50 ft speed.
   - **2. Stalker (DEX):** AC, Reflex, +10 to +50 ft speed, stealth, pounce, precision & bleed.
   - **3. Juggernaut (CON):** Massive HP, physical resistance, Fast Healing 2–12, Trample, stun immunity.
@@ -164,33 +164,33 @@ Because Clockwork Cities features deep institutional backing (*"Worth = who you 
 | 10_Magic.md | Magic conversion (Clockwork Technology & Concoctions) | Draft |
 | 20_Healing.md | Healing & Wound Thresholds (Mortal, Critical, Damage) | Draft |
 | 30_ClassEnvironments.md | Class Environmental Effectiveness & Combat Matrix (Guidance) | Draft |
-| `ClockworkPathfinder/Classes/ClassTemplate.md` | Class Conversion Template | Template |
-| `ClockworkPathfinder/Classes/Soldier.md` | Soldier class (Fighter baseline) | Draft |
-| `ClockworkPathfinder/Classes/Marksman.md` | Marksman class (Tier 0 0-AP Bow & Crossbow specialist) | Draft |
-| `ClockworkPathfinder/Classes/WarRider.md` | WarRider / Spire Cavalier class (Tier 0 0-AP Mounted Combat specialist) | Draft |
-| `ClockworkPathfinder/Classes/Rake.md` | Rake class (Swashbuckler baseline: Salon Fencing, Honor & Social Dueling) | Draft |
-| `ClockworkPathfinder/Classes/Survivor.md` | Survivor class (Rogue baseline) | Draft |
-| `ClockworkPathfinder/Classes/Chirurgeon.md` | Chirurgeon class (Alchemist split: Restorative/Antidote/Acid/Poison) | Draft |
-| `ClockworkPathfinder/Classes/Scout.md` | Scout class (Ranger baseline: Surface Outriders & Subterranean Miners/Sappers) | Draft |
-| `ClockworkPathfinder/Classes/ClockworkEngineer.md` | Clockwork Engineer class (Inventor baseline) | Draft |
-| `ClockworkPathfinder/Classes/ClockworkRifleman.md` | Clockwork Rifleman class (Gunslinger baseline: Gunpowder & Neither-tech) | Draft |
-| `ClockworkPathfinder/Classes/Merchant.md` | Merchant class (Bard replaced: Influence Class - Business, Trade & Freight) | Draft |
-| `ClockworkPathfinder/Classes/Noble.md` | Noble class (Bard replaced: Influence Class - High Society, Councils & Arts) | Draft |
-| `ClockworkPathfinder/Classes/GreyMarketeer.md` | Grey Marketeer class (Bard replaced: Influence Class - Warrens, Smuggling & Underworld) | Draft |
-| `ClockworkPathfinder/Classes/Pugilist.md` | Pugilist class (Monk baseline: Boxers & Street Thugs) | Draft |
-| `ClockworkPathfinder/Classes/Officer.md` | Officer class (Champion baseline: Military, Constables & King's Guard) | Draft |
-| `ClockworkPathfinder/Classes/Scholar.md` | Scholar class (Academic professions: Accountants, Architects, Philosophers, Legal Barristers) | Draft |
-| `ClockworkPathfinder/Rules/RangedWeapons.md` | Ranged Weapons (Gunpowder boosted dice & Neither Cartridge weapons) | Draft |
-| `ClockworkPathfinder/Rules/SocialClasses.md` | Social Classes & Class Fit (Common vs Uncommon breakdown) | Draft |
-| `ClockworkPathfinder/Rules/WorldAndLaw.md` | Setting Overview, Ward Structure, Governance, Legal Hierarchy & Geopolitical Maps (`images/arclean_isles_map.svg`, `images/europe_control_zones_map.svg`) | Draft |
-| `ClockworkPathfinder/Rules/NewAvalon.md` | New Avalon Capital Spire (Wards 1–15, Concentric Walls, Transit & Blueprints in `images/SpireSchematics.html`, `images/spire_page1_elevation.svg`, `images/spire_page2_walls_harbor.svg`) | Draft |
-| `ClockworkPathfinder/Rules/SocialClassAndCorruptionRules.md` | Status Mechanics, Lineage Succession & Neither Corruption Summary | Draft |
-| `ClockworkPathfinder/Rules/ResourcesAndWealth.md` | Wealth Rules for Ward 13, Military, Wards & University; Separate Inner and Ward 13 Warrens Rules; Citizen Bulwark & Currency | Draft |
-| `ClockworkPathfinder/Rules/Skills.md` | Grounded Skills, The 7 Victorian/Steampunk Social Skill (`Understanding`) Groups, 4-Tier Specificity Spectrum & Obligations | Draft |
-| `ClockworkPathfinder/Rules/AncestriesAndHeritages.md` | Humanity Ancestry & 6 Biological Heritages (Feats & Low-Light Vision) | Draft |
-| `ClockworkPathfinder/Rules/mounts.md` | Mounts, Equine Social Status in the Spires & Light/Dark Neither Beast Scaling ($2\times$ / $2.4\times$ HP, $+1$ / $+2$ Damage Dice) | Draft |
-| `ClockworkPathfinder/Rules/feats.md` | Master Feats Reference (Ancestry, Class, Edges, Archetypes & NPC Talents) | Draft |
-| `ClockworkPathfinder/Classes/Archetypes/ArchetypeCatalog.md` | Archetypes (PF2e Remaster available, modified & removed archetypes) | Draft |
-| `ClockworkPathfinder/Equipment/EquipmentCatalog.md` | Equipment (Victorian steampunk gear, Mad Bomber bombs, Chirurgeon sera, ballistics & rations) | Draft |
-| `ClockworkPathfinder/Rules/NeitherTeck/` | NeitherTeck & Clockwork Systems (`NeitherTeckRules.md`, `Weapons.md`, `TacticalRigs.md`) | Draft |
-| `ClockworkPathfinder/Rules/ToDo/FocusAndDevelopment.md` | Development Roadmap, Playtest Scenarios & Priority Backlog | Active |
+| `Classes/_templates/ClassTemplate.md` | Class Conversion Template | Template |
+| `Classes/Core/Soldier.md` | Soldier class (Fighter baseline) | Draft |
+| `Classes/Core/Marksman.md` | Marksman class (Tier 0 0-AP Bow & Crossbow specialist) | Draft |
+| `Classes/Core/WarRider.md` | WarRider / Spire Cavalier class (Tier 0 0-AP Mounted Combat specialist) | Draft |
+| `Classes/Core/Rake.md` | Rake class (Swashbuckler baseline: Salon Fencing, Honor & Social Dueling) | Draft |
+| `Classes/Core/Survivor.md` | Survivor class (Rogue baseline) | Draft |
+| `Classes/Core/Chirurgeon.md` | Chirurgeon class (Alchemist split: Restorative/Antidote/Acid/Poison) | Draft |
+| `Classes/Core/Scout.md` | Scout class (Ranger baseline: Surface Outriders & Subterranean Miners/Sappers) | Draft |
+| `Classes/Core/ClockworkEngineer.md` | Clockwork Engineer class (Inventor baseline) | Draft |
+| `Classes/Core/ClockworkRifleman.md` | Clockwork Rifleman class (Gunslinger baseline: Gunpowder & Neither-tech) | Draft |
+| `Classes/Core/Merchant.md` | Merchant class (Bard replaced: Influence Class - Business, Trade & Freight) | Draft |
+| `Classes/Core/Noble.md` | Noble class (Bard replaced: Influence Class - High Society, Councils & Arts) | Draft |
+| `Classes/Core/GreyMarketeer.md` | Grey Marketeer class (Bard replaced: Influence Class - Warrens, Smuggling & Underworld) | Draft |
+| `Classes/Core/Pugilist.md` | Pugilist class (Monk baseline: Boxers & Street Thugs) | Draft |
+| `Classes/Core/Officer.md` | Officer class (Champion baseline: Military, Constables & King's Guard) | Draft |
+| `Classes/Core/Scholar.md` | Scholar class (Academic professions: Accountants, Architects, Philosophers, Legal Barristers) | Draft |
+| `Rules/04_EquipmentAndTech/RangedWeapons.md` | Ranged Weapons (Gunpowder boosted dice & Neither Cartridge weapons) | Draft |
+| `World/03_SocialClasses.md` | Social Classes & Class Fit (Common vs Uncommon breakdown) | Draft |
+| `World/02_WorldAndLaw.md` | Setting Overview, Ward Structure, Governance, Legal Hierarchy & Geopolitical Maps (`images/arclean_isles_map.svg`, `images/europe_control_zones_map.svg`) | Draft |
+| `World/04_NewAvalon.md` | New Avalon Capital Spire (Wards 1–15, Concentric Walls, Transit & Blueprints in `images/SpireSchematics.html`, `images/spire_page1_elevation.svg`, `images/spire_page2_walls_harbor.svg`) | Draft |
+| `Rules/03_CoreSystems/SocialClassAndCorruptionRules.md` | Status Mechanics, Lineage Succession & Neither Corruption Summary | Draft |
+| `Rules/03_CoreSystems/ResourcesAndWealth.md` | Wealth Rules for Ward 13, Military, Wards & University; Separate Inner and Ward 13 Warrens Rules; Citizen Bulwark & Currency | Draft |
+| `Rules/02_SkillsAndFeats/Skills.md` | Grounded Skills, The 7 Victorian/Steampunk Social Skill (`Understanding`) Groups, 4-Tier Specificity Spectrum & Obligations | Draft |
+| `Rules/01_CharacterCreation/AncestriesAndHeritages.md` | Humanity Ancestry & 6 Biological Heritages (Feats & Low-Light Vision) | Draft |
+| `Rules/05_AdversariesAndAllies/mounts.md` | Mounts, Equine Social Status in the Spires & Light/Dark Neither Beast Scaling ($2\times$ / $2.4\times$ HP, $+1$ / $+2$ Damage Dice) | Draft |
+| `Rules/02_SkillsAndFeats/feats.md` | Master Feats Reference (Ancestry, Class, Edges, Archetypes & NPC Talents) | Draft |
+| `Classes/Archetypes/ArchetypeCatalog.md` | Archetypes (PF2e Remaster available, modified & removed archetypes) | Draft |
+| `Rules/04_EquipmentAndTech/EquipmentCatalog.md` | Equipment (Victorian steampunk gear, Mad Bomber bombs, Chirurgeon sera, ballistics & rations) | Draft |
+| `Rules/04_EquipmentAndTech/NeitherTeck/` | NeitherTeck & Clockwork Systems (`NeitherTeckRules.md`, `Weapons.md`, `TacticalRigs.md`) | Draft |
+| `Rules/_drafts/FocusAndDevelopment.md` | Development Roadmap, Playtest Scenarios & Priority Backlog | Active |

@@ -252,7 +252,7 @@ When a wound threshold is triggered, determine the specific condition based on t
 ---
 
 ## 6. Environmental Exposure Interaction (Shift Scores & Healing)
-Natural healing of regular HP and wound tiers is strictly modulated by the **Total Shift Score** ($\text{Air Shift} + \text{Food Shift}$) per `WorldSummary.md §4` and `ClockworkPathfinder/Rules/TheNeither.md`. Total Shift measures extreme biological displacement (e.g., a human living in a deep-zone Deep One environment eating subterranean dwarven fungi, or an orc trapped in the high Aither eating half-elf food):
+Natural healing of regular HP and wound tiers is strictly modulated by the **Total Shift Score** ($\text{Air Shift} + \text{Food Shift}$) per `WorldSummary.md §4` and `Rules/03_CoreSystems/TheNeither.md`. Total Shift measures extreme biological displacement (e.g., a human living in a deep-zone Deep One environment eating subterranean dwarven fungi, or an orc trapped in the high Aither eating half-elf food):
 
 | Total Shift Score | Healing Rate & Regeneration Effect | Clinical & Field Impact |
 | :---: | :--- | :--- |
