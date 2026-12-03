@@ -1,7 +1,7 @@
 # Stalker (Creature Class / Dexterity Template)
 
 - **Role:** Creature Class / Scalable Dexterity & Ambush Template for Animals & Beasts
-- **Location:** `Classes/Creature/Stalker.md`
+- **Location:** `CreatureCodex/Templates/Stalker.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Creature Building Rules `[GM Core pp. 72–89]`
 - **Design Intent:** Represents heightened natural predatory speed, hyper-accelerated nervous systems, predatory stealth, camouflage, and lethal tendon/throat strikes. Purely physical and biological—no magical phasing or teleportation.
 

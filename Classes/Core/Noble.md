@@ -2,7 +2,7 @@
 
 - **Base Class:** Bard `[Player Core p.94]` (Spellcasting removed; supplemented with non-combat, non-stealth skill progression from Rogue `[Player Core p.168]`)
 - **Status:** **Influence Class** (Magic completely removed; re-engineered into an aristocratic, political, and cultural powerhouse wielding high-society prestige, royal warrants, academic patronage, and sovereign directives)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Social / Influence (Aristocracy, Governance, High Arts & Academic Patronage)
 
 ---
@@ -29,7 +29,7 @@
 ## 2. Core Class Features
 *Spellcasting is completely removed. Like the Merchant and Grey Marketeer, the Noble utilizes accelerated skill progression (Rogue skill rate) and non-magical directives.*
 
-### Noble Advancement (Levels 1–20)
+### Noble Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Adapted from Table 3–6 (Bard) and Table 3–12 (Rogue) [Player Core p.96, 170]*
 
 | Level | Class Features Gained |
@@ -44,16 +44,7 @@
 | **8** | Noble feat, skill feat, skill increase |
 | **9** | Advanced Sovereign Directives, Great Fortitude, skill feat, skill increase |
 | **10** | Attribute boosts (4 attributes), Noble feat, skill feat, skill increase |
-| **11** | General feat, Noble Expertise (class DC to Expert), skill feat, skill increase |
-| **12** | Noble feat, skill feat, skill increase |
-| **13** | Incredible Senses (Perception to Legendary), Light Armor Expertise, skill feat, skill increase, Weapon Mastery |
-| **14** | Noble feat, skill feat, skill increase |
-| **15** | Attribute boosts (4 attributes), Evasion, general feat, Greater Directives, skill feat, skill increase |
-| **16** | Noble feat, skill feat, skill increase |
-| **17** | Greater Resolve, skill feat, skill increase |
-| **18** | Noble feat, skill feat, skill increase |
-| **19** | General feat, Light Armor Mastery, Noble Mastery (class DC to Master), Imperial Peerage, skill feat, skill increase |
-| **20** | Attribute boosts (4 attributes), Noble feat, skill feat, skill increase |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -63,19 +54,18 @@
 | 1 | Hit Points | `[Player Core p.94]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.94]` | **Modified** | Charisma or Intelligence. |
 | 1 | Initial Proficiencies | `[Player Core p.94]` | **Modified** | Perception: Expert.<br>Fortitude: Trained, Reflex: Trained, Will: Expert.<br>Skills: Trained in Society, Diplomacy, one Noble Lore (Heraldry, Court Intrigue, High Arts, or Jurisprudence), plus **6 + Int modifier** additional skills.<br>Attacks: Trained in simple weapons, rapiers, dueling swords, and hand crossbows.<br>Defenses: Trained in light armor and unarmored defense.<br>Class DC: Trained in Noble class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 4 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Nobility & High Society** (*The 25 Great Houses & Royal Court*, *Lesser & Middle Noble Houses*, *High-Society Salons, Gentlemen's Clubs & Patronage*, or *Foreign Embassies & Sky-Dock Enclaves*).<br>• **Selectable Starting Broad Groups (70/30 Rule):** Choose your `4 + CHA Mod` entries primarily (**~70%**) from **Nobility & High Society**, **Bureaucracy & University Connections** (*Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*, *University Collegium*), and **Military** (*Crown Army Regiments*, *Royal Sky Navy*), with up to **~30%** from **Law Enforcement** (*The King's Guard*, *Private House Guards*) or **Trade Guilds & Commercial Houses** (*Wall Merchant Dynasties*, *Merchant Houses*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific house/ministry/club), **3) Specific Place** (`+2`, single ward/court/enclave), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 1 Social Advancement Track (Separate from Skill Increases):** Gain **13 Social Advancements** across Levels 1–20 (**every even level: `2, 4, 6, 8, 10, 12, 14, 16, 18, 20` + bonus at `5, 11, 17`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 6+, **Legendary** at Lv 12+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within your 70% primary sphere). |
-| 1 | Accelerated Skills | `[Player Core p.170]` | **New (from Rogue)** | Gain an additional skill increase and skill feat at 2nd level and **every level thereafter** (total of 19 skill increases and 20 skill feats). |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 4 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Nobility & High Society** (*The 25 Great Houses & Royal Court*, *Lesser & Middle Noble Houses*, *High-Society Salons, Gentlemen's Clubs & Patronage*, or *Foreign Embassies & Sky-Dock Enclaves*).<br>• **Selectable Starting Broad Groups (70/30 Rule):** Choose your `4 + CHA Mod` entries primarily (**~70%**) from **Nobility & High Society**, **Bureaucracy & University Connections** (*Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*, *University Collegium*), and **Military** (*Crown Army Regiments*, *Royal Sky Navy*), with up to **~30%** from **Law Enforcement** (*The King's Guard*, *Private House Guards*) or **Trade Guilds & Commercial Houses** (*Wall Merchant Dynasties*, *Merchant Houses*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific house/ministry/club), **3) Specific Place** (`+2`, single ward/court/enclave), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 1 Social Advancement Track (Separate from Skill Increases):** Gain **13 Social Advancements** across Levels 1–10 (+ Capstone) (**every even level: `2, 4, 6, 8, 10, 12, 14, 16, 18, 20` + bonus at `5, 11, 17`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 6+, **Legendary** at Lv 12+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within your 70% primary sphere). |
+| 1 | Accelerated Skills | `[Player Core p.170]` | **New (from Rogue)** | Gain an additional skill increase and skill feat at 2nd level and **every level thereafter** (skill increase and skill feat every level up to Level 10). |
 | 1 | Aristocratic Pedigree | `[Player Core p.97]` | **Replaced (Muse)** | Your lineage, political faction, and cultural focus:<br>• **Privy Councilor:** Master of municipal law, zoning charters, and crown decrees (Society/Legal Lore).<br>• **University Chancellor:** Benefactor of scientific expeditions, libraries, and archeological digs (Academia Lore/Scholarship).<br>• **Patron of the High Arts:** Cultivator of grand opera, painting, architecture, and high salon culture (Performance/Art Lore).<br>• **Landed Scion (High Aither):** Ancient bloodline with private estate holdings, estate ammunition warrants, and sovereign retainers (Diplomacy/Heraldry). |
 | 1 | Sovereign Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Non-magical commands of aristocratic authority and unshakeable poise:<br>• ***Imperial Poise*** (1 Action; replaces *Courageous Anthem*): You project sovereign confidence and high-status defiance. Allies within 60 feet who hear your voice gain a +1 status bonus to attack rolls, damage rolls, and saving throws against fear and mental effects for 1 round.<br>• ***Imperious Rebuke*** (1 Action; replaces *Rallying Anthem*): You command immediate discipline and defensive bearing; allies within 60 feet gain a +1 status bonus to AC and Reflex saves for 1 round. |
 | 1 | Sovereign Writs & Petitions | — | **New** | You carry royal influence. Once per day, you can issue an official petition, safe-conduct warrant, or legal requisition to bypass minor municipal inspections, obtain private library access, or command an audience with city aldermen without bureaucratic delays. |
 | 1 | Dueling Sword Exemption | `[WorldAndLaw p.5]` | **Canon Feature** | As an accredited Noble, you possess the exclusive legal privilege under Crown Law to **openly wear and draw dueling swords and rapiers** within all municipal wards. |
-| 1 | Noble Retinues | `[retainers.md]` | **New** | You command household subordinates supported entirely by your family house (zero wealth cost; untracked). You start with **2 Retainers** at Level 1, gaining **+1 additional Retainer at Levels 5, 10, 15, and 20** (max 6). Retainer Level = $\lceil \text{Noble Level} / 2 \rceil$. You can also expend 1 retainer slot to grant **two (2) other PCs** part-time employment in your house with free gear upgrades, house livery, short sword carry rights, and hassle-free transit (`[retainers.md]`). |
+| 1 | Noble Retinues | `[retainers.md]` | **New** | You command household subordinates supported entirely by your family house (zero wealth cost; untracked). You start with **2 Retainers** at Level 1, gaining **+1 additional Retainer at Levels 5 and 10** (4 at Lv 10; up to 6 via Capstone Mastery). Retainer Level = $\lceil \text{Noble Level} / 2 \rceil$. You can also expend 1 retainer slot to grant **two (2) other PCs** part-time employment in your house with free gear upgrades, house livery, short sword carry rights, and hassle-free transit (`[retainers.md]`). |
 | 3 | High-Society Lore | `[Player Core p.99]` | **Replaced (Bardic Lore)** | You can use your aristocratic education to Recall Knowledge on any noble house, court scandal, crown treaty, artistic masterpiece, or academic thesis using your Noble Lore or Society. |
 | 7 | Noble's Resolve | `[Player Core p.100]` | **Unchanged** | Will saves increase to Master; success becomes critical success. |
-| 11 | Noble Expertise | `[Player Core p.100]` | **Unchanged** | Class DC increases to Expert. |
-| 13 | Incredible Senses | `[Player Core p.101]` | **Unchanged** | Perception increases to Legendary. |
-| 15 | Evasion | `[Player Core p.101]` | **Unchanged** | Reflex saves increase to Master; success becomes critical success. |
-| 19 | Imperial Peerage | `[Player Core p.101]` | **New** | You stand at the right hand of the King or Privy Council. Common constables cannot arrest you without a direct King's Warrant, and your Sovereign Directives increase their status bonuses to +2. |
+| Capstone *(was 11)* | Noble Expertise | `[Player Core p.100]` | **Unchanged** | Class DC increases to Expert. |
+| Capstone *(was 13)* | Incredible Senses | `[Player Core p.101]` | **Unchanged** | Perception increases to Legendary. |
+| Capstone | Imperial Peerage | `[Player Core p.101]` | **New** | You stand at the right hand of the King or Privy Council. Common constables cannot arrest you without a direct King's Warrant, and your Sovereign Directives increase their status bonuses to +2. |
 
 ---
 

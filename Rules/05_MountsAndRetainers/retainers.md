@@ -1,7 +1,7 @@
 # Retainers & Hirelings Rules
 
 - **Topic:** Retainers, Servants, Household Guards, and Subordinates in Clockwork Cities
-- **Location:** `Rules/05_AdversariesAndAllies/retainers.md`
+- **Location:** `Rules/05_MountsAndRetainers/retainers.md`
 - **Status:** **Active Draft / Complete Rewrite**
 - **Core Design Mandate:** Retainers are a baseline institutional benefit granted by Social Status or Class. They are **never the primary defense or offense of any player character or class**. They exist as simple, low-overhead subordinates without financial tracking or character wealth bookkeeping.
 
@@ -41,20 +41,19 @@ Like retainers, their social standing reflects the household they serve:
 ### Track A: The Baseline Social Status Track
 *For all characters who hold Noble or Merchant social status, but do not take levels in an Influence class.*
 - **Base Nobles & Base Merchants:**
-  - Receive **1 Retainer** at all levels (Levels 1–20).
+  - Receive **1 Retainer** across Levels 1–10 (expandable via Capstone Mastery).
 - **Greater Nobles & Wall Merchants:**
   - Receive **1 Retainer** at Level 1.
   - Receive a **2nd Retainer** starting at Level 5.
 - **Level Formula (Social Status Track):**  
-  $$\text{Retainer Level} = \left\lceil \frac{\text{PC Level}}{4} \right\rceil \quad (\text{Minimum Level 1})$$
+  $$\text{Retainer Level} = \left\lceil \frac{\text{PC Level}}{3} \right\rceil \quad (\text{Minimum Level 1, Cap Level 4 at PC Lv 10})$$
 
 | PC Level | Social Status Retainer Level |
 |:---:|:---:|
-| **Levels 1–4** | Level 1 |
-| **Levels 5–8** | Level 2 |
-| **Levels 9–12** | Level 3 |
-| **Levels 13–16** | Level 4 |
-| **Levels 17–20** | Level 5 |
+| **Levels 1–3** | Level 1 |
+| **Levels 4–6** | Level 2 |
+| **Levels 7–9** | Level 3 |
+| **Level 10** | Level 4 *(+1 via Capstone Mastery, max Lv 5)* |
 
 ---
 
@@ -62,22 +61,18 @@ Like retainers, their social standing reflects the household they serve:
 *Characters with levels in the **Noble**, **Merchant**, or **Grey Marketeer** classes receive superior retainer scaling representing active leadership and organizational networks.*
 
 - **Starting Retainers:** They each start with **2 Retainers** at Level 1.
-- **Retainer Progression (Scaling Up):** They gain **+1 additional Retainer** at **Levels 5, 10, 15, and 20**:
+- **Retainer Progression (Levels 1–10 + Capstone Mastery):** They gain **+1 additional Retainer** at **Levels 5 and 10** (plus up to **+2** more via Capstone Mastery Institutional Milestones):
   - **Levels 1–4:** 2 Retainers
   - **Levels 5–9:** 3 Retainers
-  - **Levels 10–14:** 4 Retainers
-  - **Levels 15–19:** 5 Retainers
-  - **Level 20:** 6 Retainers
-- **Superior Level Formula (Half Level):** Retainers on this track are far more capable, scaling at **half the PC's level** rather than one-quarter:  
-  $$\text{Retainer Level} = \left\lceil \frac{\text{PC Level}}{2} \right\rceil \quad (\text{Minimum Level 1})$$
+  - **Level 10:** 4 Retainers *(up to 6 via Capstone Mastery)*
+- **Superior Level Formula (Half Level):** Retainers on this track are far more capable, scaling at **half the PC's level**:  
+  $$\text{Retainer Level} = \left\lceil \frac{\text{PC Level}}{2} \right\rceil \quad (\text{Minimum Level 1, Cap Level 5 at PC Lv 10})$$
 
 | PC Level | Class Track Retainer Level | Total Retainers |
 |:---:|:---:|:---:|
 | **Levels 1–4** | Level 1–2 (Lv 1 at 1–2, Lv 2 at 3–4) | 2 |
 | **Levels 5–9** | Level 3–5 | 3 |
-| **Levels 10–14** | Level 5–7 | 4 |
-| **Levels 15–19** | Level 8–10 | 5 |
-| **Level 20** | Level 10 | 6 |
+| **Level 10** | Level 5 *(+1 via Capstone Mastery, max Lv 6)* | 4 *(up to 6 via Capstone)* |
 
 ---
 

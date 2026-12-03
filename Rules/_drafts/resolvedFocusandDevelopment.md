@@ -87,13 +87,13 @@
   - **Spire Law on Volatile Solutions (Civil Balance):** Ward Constables and authorities make **no distinction** between normal items and the improvised concoctions of Mad Bombers or Chirurgeons. In the Spires, a Chirurgeon may legally carry **pre-made healing items** (and safe medical precursors that **can only make healing items**). Carrying volatile offensive solutions (acids, poisons, or precursors that can synthesize them) is a severe violation treated **just as harshly as carrying a live grenade**.
 
 ### D. Miner Consolidation into Scout & Brute Consolidation into Soldier/Pugilist [RESOLVED]
-- **References:** [`Classes/Core/Scout.md`](../../Classes/Core/Scout.md), [`Soldier.md`](../../Classes/Core/Soldier.md), [`Pugilist.md`](../../Classes/Core/Pugilist.md), [`Brute.md`](../../Classes/Creature/Brute.md), [`AISummary/30_ClassEnvironments.md`](../../AISummary/30_ClassEnvironments.md)
+- **References:** [`Classes/Core/Scout.md`](../../Classes/Core/Scout.md), [`Soldier.md`](../../Classes/Core/Soldier.md), [`Pugilist.md`](../../Classes/Core/Pugilist.md), [`Brute.md`](../../CreatureCodex/Templates/Brute.md), [`AISummary/30_ClassEnvironments.md`](../../AISummary/30_ClassEnvironments.md)
 - **Resolution:**
   - **Miner $\rightarrow$ Scout:** The standalone Miner class was consolidated into the **Scout** as the subterranean sapper and deep delver path.
   - **Brute $\rightarrow$ Soldier & Pugilist (*Savage Combatant* Feats at Levels 2, 4, 8):** Applying Rule 1, the standalone Brute (Barbarian) class was removed and replaced by a 3-tier **Savage Combatant** feat tree (*Savage Combatant* Lv 2, *Relentless Savagery* Lv 4, *Savage Onslaught* Lv 8) available to both **Soldiers** and **Pugilists**. Modeled after Rage at a lower mechanical impact (`+1` to `+3` melee/unarmed damage, `+2` to `+4` two-handed melee, scaled Temp HP, –1 AC), it strictly prohibits ranged weapon attacks and imposes a **–2 status penalty to all social interaction and Understanding checks (except Intimidate, which gets +1/+2)** during the state and for 10 minutes afterward.
 
 ### E. Broad-Use Martial Generalists, Environmental Class Balance & NPC Fragility Philosophy [RESOLVED]
-- **References:** [`AISummary/30_ClassEnvironments.md`](../../AISummary/30_ClassEnvironments.md), [`World/02_WorldAndLaw.md`](../../World/02_WorldAndLaw.md), [`Rules/05_AdversariesAndAllies/NPCs.md`](../05_AdversariesAndAllies/NPCs.md), [`AISummary/00_RulesFoundation.md`](../../AISummary/00_RulesFoundation.md)
+- **References:** [`AISummary/30_ClassEnvironments.md`](../../AISummary/30_ClassEnvironments.md), [`World/02_WorldAndLaw.md`](../../World/02_WorldAndLaw.md), [`CreatureCodex/02_NPCs.md`](../../CreatureCodex/02_NPCs.md), [`AISummary/00_RulesFoundation.md`](../../AISummary/00_RulesFoundation.md)
 - **Resolution:**
   - **Generalists (Soldier, Sky Captain, Officer):** Confirmed healthy across all combat theaters; they do not need forced S-tier dominance in High Radiant grids.
   - **Environmental Class Balance Audit Resolved:**

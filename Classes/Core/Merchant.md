@@ -2,7 +2,7 @@
 
 - **Base Class:** Bard `[Player Core p.94]` (Spellcasting removed; supplemented with non-combat, non-stealth skill progression from Rogue `[Player Core p.168]`)
 - **Status:** **Replaced** (Magic completely removed; re-engineered into a social, logistical, and mercantile powerhouse balancing skill mastery, financial incentives, and commercial directives)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Skill / Social (Commerce, Negotiation, Leadership & Logistics)
 
 ---
@@ -29,7 +29,7 @@
 ## 2. Core Class Features
 *Spellcasting is completely removed. To balance the loss of magic, the Merchant adopts the Rogue's accelerated skill progression (skill increases and skill feats at every level), high trained skill counts, and non-combat utility.*
 
-### Merchant Advancement (Levels 1–20)
+### Merchant Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Adapted from Table 3–6 (Bard) and Table 3–12 (Rogue) [Player Core p.96, 170]*
 
 | Level | Class Features Gained |
@@ -44,16 +44,7 @@
 | **8** | Merchant feat, skill feat, skill increase |
 | **9** | Advanced Commercial Directives, Great Fortitude, skill feat, skill increase |
 | **10** | Attribute boosts (4 attributes), Merchant feat, skill feat, skill increase |
-| **11** | General feat, Merchant Expertise (class DC to Expert), skill feat, skill increase |
-| **12** | Merchant feat, skill feat, skill increase |
-| **13** | Incredible Senses (Perception to Legendary), Light Armor Expertise, skill feat, skill increase, Weapon Mastery |
-| **14** | Merchant feat, skill feat, skill increase |
-| **15** | Attribute boosts (4 attributes), Evasion, general feat, Greater Directives, skill feat, skill increase |
-| **16** | Merchant feat, skill feat, skill increase |
-| **17** | Greater Resolve, skill feat, skill increase |
-| **18** | Merchant feat, skill feat, skill increase |
-| **19** | General feat, Light Armor Mastery, Merchant Mastery (class DC to Master), Supreme Syndicate, skill feat, skill increase |
-| **20** | Attribute boosts (4 attributes), Merchant feat, skill feat, skill increase |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -63,19 +54,18 @@
 | 1 | Hit Points | `[Player Core p.94]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.94]` | **Modified** | Charisma or Intelligence. |
 | 1 | Initial Proficiencies | `[Player Core p.94]` | **Modified** | Perception: Expert.<br>Fortitude: Trained, Reflex: Trained, Will: Expert.<br>Skills: Trained in Diplomacy, Society, one mercantile Lore (Trade, Accounting, Banking, or Appraisal), plus **6 + Int modifier** additional skills.<br>Attacks: Trained in simple weapons, light crossbows, and pistols.<br>Defenses: Trained in light armor and unarmored defense.<br>Class DC: Trained in Merchant class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 4 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Trade Guilds & Commercial Houses** (*Merchant Houses, Counting Houses & Exchanges*, *Neither-Tech & Cartridge Factors*, *Sky-Shipwrights, Aeronauts & Zone Riggers*, or *Clockwork Machinists & Gearwrights*).<br>• **Selectable Starting Broad Groups (70/30 Rule):** Choose your `4 + CHA Mod` entries primarily (**~70%**) from **Trade Guilds & Commercial Houses**, **Bureaucracy & University Connections** (*Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*), and **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Spire Transit & Lift Riggers*), with up to **~30%** from **Nobility & High Society** (*Wall Merchant Dynasties*, *Foreign Embassies & Sky-Dock Enclaves*) or **Criminal Underworld** (*Smugglers & Blockade Runners*, *Fences, Pawnshops & Legitimate Fronts*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific guild/syndicate branch), **3) Specific Place** (`+2`, single ward/exchange/dockyard), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 1 Social Advancement Track (Separate from Skill Increases):** Gain **13 Social Advancements** across Levels 1–20 (**every even level: `2, 4, 6, 8, 10, 12, 14, 16, 18, 20` + bonus at `5, 11, 17`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 6+, **Legendary** at Lv 12+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within your 70% primary sphere). |
-| 1 | Accelerated Skills | `[Player Core p.170]` | **New (from Rogue)** | Gained from Rogue: Gain an additional skill increase and an additional skill feat at 2nd level and **every level thereafter** (total of 19 skill increases and 20 skill feats). |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 4 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Trade Guilds & Commercial Houses** (*Merchant Houses, Counting Houses & Exchanges*, *Neither-Tech & Cartridge Factors*, *Sky-Shipwrights, Aeronauts & Zone Riggers*, or *Clockwork Machinists & Gearwrights*).<br>• **Selectable Starting Broad Groups (70/30 Rule):** Choose your `4 + CHA Mod` entries primarily (**~70%**) from **Trade Guilds & Commercial Houses**, **Bureaucracy & University Connections** (*Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*), and **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Spire Transit & Lift Riggers*), with up to **~30%** from **Nobility & High Society** (*Wall Merchant Dynasties*, *Foreign Embassies & Sky-Dock Enclaves*) or **Criminal Underworld** (*Smugglers & Blockade Runners*, *Fences, Pawnshops & Legitimate Fronts*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific guild/syndicate branch), **3) Specific Place** (`+2`, single ward/exchange/dockyard), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 1 Social Advancement Track (Separate from Skill Increases):** Gain **13 Social Advancements** across Levels 1–10 (+ Capstone) (**every even level: `2, 4, 6, 8, 10, 12, 14, 16, 18, 20` + bonus at `5, 11, 17`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 6+, **Legendary** at Lv 12+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within your 70% primary sphere). |
+| 1 | Accelerated Skills | `[Player Core p.170]` | **New (from Rogue)** | Gained from Rogue: Gain an additional skill increase and an additional skill feat at 2nd level and **every level thereafter** (skill increase and skill feat every level up to Level 10). |
 | 1 | Commercial Syndicate | `[Player Core p.97]` | **Replaced (Muse)** | Your commercial background and business network:<br>• **Wall Merchant Dynast:** Focuses on airship logistics, capital investment, and high society contracts (Diplomacy/Society).<br>• **Guild Factor:** Focuses on artisan contracts, material supplies, and guild politics (Crafting/Appraisal).<br>• **Caravan Outfitter:** Focuses on long-haul transport, road security, and trade routes (Survival/Trade).<br>• **Free Broker:** Focuses on fast coin, middleman arbitrage, and warehouse distribution (Deception/Streetwise). |
 | 1 | Commercial Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Non-magical leadership commands and financial incentives (replaces Composition cantrips):<br>• ***Lucrative Incentive*** (1 Action; replaces *Courageous Anthem*): You promise a concrete bonus, bonus wage, or tactical payout to your companions. Allies within 60 feet who hear your directive gain a +1 status bonus to attack rolls, damage rolls, and saves against fear for 1 round.<br>• ***Contractual Defense*** (1 Action; replaces *Rallying Anthem*): You bark defensive positioning clauses; allies within 60 feet gain a +1 status bonus to AC and physical resistance for 1 round. |
 | 1 | Line of Credit | — | **New** | You possess substantial financial backing. Once per day, you can requisition mundane tools, basic transportation, lodging, or emergency gear up to your level's credit limit without paying out of pocket. |
-| 1 | Commercial Retinues | `[retainers.md]` | **New** | You command practical business and security retainers supported entirely by your merchant firm (zero wealth cost; untracked). You start with **2 Retainers** at Level 1, gaining **+1 additional Retainer at Levels 5, 10, 15, and 20** (max 6). Retainer Level = $\lceil \text{Merchant Level} / 2 \rceil$. You can also expend 1 retainer slot to grant **two (2) other PCs** part-time employment in your firm with free gear upgrades, company livery, short sword rights (if Wall Merchant), and hassle-free transit (`[retainers.md]`). |
+| 1 | Commercial Retinues | `[retainers.md]` | **New** | You command practical business and security retainers supported entirely by your merchant firm (zero wealth cost; untracked). You start with **2 Retainers** at Level 1, gaining **+1 additional Retainer at Levels 5 and 10** (4 at Lv 10; up to 6 via Capstone Mastery). Retainer Level = $\lceil \text{Merchant Level} / 2 \rceil$. You can also expend 1 retainer slot to grant **two (2) other PCs** part-time employment in your firm with free gear upgrades, company livery, short sword rights (if Wall Merchant), and hassle-free transit (`[retainers.md]`). |
 | 1 | Spellcasting | `[Player Core p.96]` | **Removed** | All occult spellcasting, spell slots, and magical cantrips are completely removed. |
 | 3 | Market Appraisal | `[Player Core p.99]` | **Replaced (Bardic Lore)** | You can use your mercantile acumen to Recall Knowledge on any item, cargo, contract, guild heraldry, or organization using your Mercantile Lore or Society, even if untrained in the specific topic. |
 | 7 | Merchant's Resolve | `[Player Core p.100]` | **Unchanged** | Will saves increase to Master; success becomes critical success. |
-| 11 | Merchant Expertise | `[Player Core p.100]` | **Unchanged** | Class DC increases to Expert. |
-| 13 | Incredible Senses | `[Player Core p.101]` | **Unchanged** | Perception increases to Legendary. |
-| 15 | Evasion | `[Player Core p.101]` | **Unchanged** | Reflex saves increase to Master; success becomes critical success. |
-| 19 | Supreme Syndicate | `[Player Core p.101]` | **New** | Your commercial network reaches the pinnacle of spire society. You gain automatic merchant house immunity or noble audience access, and your Commercial Directives increase their status bonuses to +2. |
+| Capstone *(was 11)* | Merchant Expertise | `[Player Core p.100]` | **Unchanged** | Class DC increases to Expert. |
+| Capstone *(was 13)* | Incredible Senses | `[Player Core p.101]` | **Unchanged** | Perception increases to Legendary. |
+| Capstone | Supreme Syndicate | `[Player Core p.101]` | **New** | Your commercial network reaches the pinnacle of spire society. You gain automatic merchant house immunity or noble audience access, and your Commercial Directives increase their status bonuses to +2. |
 
 ---
 

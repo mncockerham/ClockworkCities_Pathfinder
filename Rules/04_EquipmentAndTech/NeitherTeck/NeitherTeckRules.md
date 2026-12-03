@@ -149,15 +149,15 @@ $$\mathbf{\text{Active Surge AP per Round}} = \mathbf{\text{Intelligence Modifie
 
 | Technical Tier | Base AP (Lv 1) | Progression Scaling | Target Classes & Tactical Role |
 |:---:|:---:|:---:|---|
-| **Tier 3 (Technical Masters)** | **+2 AP** | **+1 AP at Levels 4, 8, 12, 16, 20** | **Scholar, Clockwork Engineer, Clockwork Engineer**. Master designers capable of firing multiple energy shots or operating complex apparatuses. |
-| **Tier 2 (Technical Specialists)** | **+1 AP** | **+1 AP at Levels 5, 10, 15, 20** | **Scholar, Clockwork Rifleman, Chirurgeon, Clockwork Rifleman / Bombardier**.<br>• *Clockwork Rifleman:* Features **Singular Neither Efficiency**, reducing the AP cost to fire any NeitherTeck ranged weapon by **–1 AP at 1st, –2 AP at 6th, –3 AP at 12th, and –4 AP at 18th level** (minimum 1 AP).<br>• *Chirurgeon & Clockwork Rifleman / Bombardier Autonomy:* Personal class features, quick field vials, medical sera, and infused bombs cost **0 AP** for the creator. |
-| **Tier 1 (Tactical Operatives)** | **+0 AP** | **+1 AP at Levels 6, 12, 18** | **Officer, Sailor (Air & Sea), Survivor, Scout**. Tactical skirmishers relying on signature sidearms and mobility gadgets. |
-| **Tier 0 (Dedicated Martials)** | **+0 AP** | **+1 AP at Levels 10, 20** | **Soldier, Marksman, WarRider (Spire Cavalier), Brute, Pugilist, Dandy**. Pure martial backbone relying on steel, bows, crossbows, mounts, and brawn (0 AP dependency). |
-| **Influence Category** | **+1 AP** | **+1 AP at Levels 6, 12, 18** | **Merchant, Noble, Grey Marketeer** (Commercial directives, mercenary contracts, credit-line triggers). |
+| **Tier 3 (Technical Masters)** | **+2 AP** | **+1 AP at Levels 4, 8, 10** | **Scholar, Clockwork Engineer, Clockwork Engineer**. Master designers capable of firing multiple energy shots or operating complex apparatuses. |
+| **Tier 2 (Technical Specialists)** | **+1 AP** | **+1 AP at Levels 5, 10** | **Scholar, Clockwork Rifleman, Chirurgeon, Clockwork Rifleman / Bombardier**.<br>• *Clockwork Rifleman:* Features **Singular Neither Efficiency**, reducing the AP cost to fire any NeitherTeck ranged weapon by **–1 AP at 1st, –2 AP at 6th, –3 AP at 12th, and –4 AP at 18th level** (minimum 1 AP).<br>• *Chirurgeon & Clockwork Rifleman / Bombardier Autonomy:* Personal class features, quick field vials, medical sera, and infused bombs cost **0 AP** for the creator. |
+| **Tier 1 (Tactical Operatives)** | **+0 AP** | **+1 AP at Levels 6, 10** | **Officer, Sailor (Air & Sea), Survivor, Scout**. Tactical skirmishers relying on signature sidearms and mobility gadgets. |
+| **Tier 0 (Dedicated Martials)** | **+0 AP** | **+1 AP at Level 10** | **Soldier, Marksman, WarRider (Spire Cavalier), Brute, Pugilist, Rake**. Pure martial backbone relying on steel, bows, crossbows, mounts, and brawn (0 AP dependency). |
+| **Influence Category** | **+1 AP** | **+1 AP at Levels 6, 10** | **Merchant, Noble, Grey Marketeer** (Commercial directives, mercenary contracts, credit-line triggers). |
 
-### Progression Table (Levels 1–20 Base AP Before INT Modifier)
+### Progression Table (Levels 1–10 Base AP Before INT Modifier — E10 Cap)
 
-*Note: Add the character's Intelligence modifier to all values below.*
+*Note: Add the character's Intelligence modifier to all values below. Vertical character level caps at Level 10.*
 
 | Level | Tier 3 (Academics) | Tier 2 (Specialists) | Tier 1 (Tactical) | Tier 0 (Martials) |
 |:---:|:---:|:---:|:---:|:---:|
@@ -170,17 +170,7 @@ $$\mathbf{\text{Active Surge AP per Round}} = \mathbf{\text{Intelligence Modifie
 | **7** | 3 | 2 | 1 | 0 |
 | **8** | **4** | 2 | 1 | 0 |
 | **9** | 4 | 2 | 1 | 0 |
-| **10** | 4 | **3** | 1 | **1** |
-| **11** | 4 | 3 | 1 | 1 |
-| **12** | **5** | 3 | **2** | 1 |
-| **13** | 5 | 3 | 2 | 1 |
-| **14** | 5 | 3 | 2 | 1 |
-| **15** | 5 | **4** | 2 | 1 |
-| **16** | **6** | 4 | 2 | 1 |
-| **17** | 6 | 4 | 2 | 1 |
-| **18** | 6 | 4 | **3** | 1 |
-| **19** | 6 | 4 | 3 | 1 |
-| **20** | **7** | **5** | 3 | **2** |
+| **10 (Cap)** | **5** | **3** | **2** | **1** |
 
 ### Equipment Costs & Tier Escalation Rules
 
@@ -192,11 +182,10 @@ To prevent untrained characters from spamming high-level energy weaponry like ca
    - **Medium Cartridge Rifles, Lances & Blunderbusses (1d10–1d12 E/F, Reload 2):** **4 AP** (drops to **3 AP** with matching tag).
    - **Large Cartridge Heavy Arquebuses & Breakers (2d8–2d10 E/F, Reload 3):** **5 AP** (drops to **3 AP** with matching tag).
 3. **Enhancement Tier Cost Escalation (Waived by Matching Discipline Tags):**
-   - **Trained Tag Efficiency (Full Firing Rate):** When a character wields an enhanced weapon (`+1 Niracrest Striking`, `+2 Mitheral Greater Striking`, or `+3 Major Striking`) that **matches one of their trained Discipline Tags** (or via the Clockwork Rifleman's *Singular Neither Efficiency*), the weapon's precision tuning **waives the enhancement tier AP increase**. It continues to cost its base Tagged AP (**2 AP** for Small Cartridge pistols, **3 AP** for Medium/Large weapons—or **1 AP** for a Clockwork Rifleman), allowing full 2-attack/round firing cadence at all levels!
+   - **Trained Tag Efficiency (Full Firing Rate):** When a character wields an enhanced weapon (`+1 Niracrest Striking` or Relic `+2 Mitheral Greater Striking`) that **matches one of their trained Discipline Tags** (or via the Clockwork Rifleman's *Singular Neither Efficiency*), the weapon's precision tuning **waives the enhancement tier AP increase**. It continues to cost its base Tagged AP (**2 AP** for Small Cartridge pistols, **3 AP** for Medium/Large weapons—or **1 AP** for a Clockwork Rifleman), allowing full 2-attack/round firing cadence at all levels!
    - **Untagged / Cross-Discipline Escalation:** When wielded **without** a matching Discipline Tag, enhanced weapons cost **+1 AP per enhancement tier** above base:
      - **Tier 1 (+1 Niracrest / Striking, Lv 4–5):** **+1 AP** untagged (Small: 4 AP; Medium: 5 AP; Large: 6 AP).
-     - **Tier 2 (+2 Mitheral / Greater Striking, Lv 10–12):** **+2 AP** untagged (Small: 5 AP; Medium: 6 AP; Large: 7 AP).
-     - **Tier 3 (Legendary / Major Striking, Lv 16–18):** **+3 AP** untagged (Small: 6 AP; Medium: 7 AP; Large: 8 AP).
+     - **Relic Tier 2 (+2 Mitheral / Greater Striking, Item Lv 11–12):** **+2 AP** untagged (Small: 5 AP; Medium: 6 AP; Large: 7 AP).
 
 ---
 
@@ -205,7 +194,7 @@ To prevent untrained characters from spamming high-level energy weaponry like ca
 1. **The Technical Master & Specialist (Scholar, Clockwork Engineer, Clockwork Engineer, Clockwork Rifleman, Scholar):**
    - **Firing Cadence Benchmarks (Full Firing Rate with Tags):**
      - *Level 1–3:* Can fire a tagged Small Cartridge pistol (`1d8 E` / `1d10 F`, 2 AP) or Medium Cartridge rifle (`1d10 E`, 3 AP) at full firing rate (2 attacks per round while loaded, or 1–2 attacks with reload/support actions).
-     - *Level 4–20:* Because matching Discipline Tags waive the Enhancement Tier AP tax, trained characters maintain their **full 2-shot/round firing cadence** with `+1 Striking` and `+2 Greater Striking` Cartridge Weapons, restricted only by Cartridge Reload actions (**Reload 1** Small, **Reload 2** Medium, **Reload 3** Large) and finite cartridge logistics.
+     - *Level 4–10 (+ Capstone):* Because matching Discipline Tags waive the Enhancement Tier AP tax, trained characters maintain their **full 2-shot/round firing cadence** with `+1 Striking` and Relic `+2 Greater Striking` Cartridge Weapons, restricted only by Cartridge Reload actions (**Reload 1** Small, **Reload 2** Medium, **Reload 3** Large) and finite cartridge logistics.
    - **The Multi-Attack Penalty (MAP) & Grind Limitation:** While Cartridge Weapons deal superior per-shot damage at full standard firearm ranges (`30–150 ft`), they are strictly balanced by **ammunition scarcity across the 70% attrition grind** and multi-action reload windows on Medium/Large cells.
 
 2. **The Dedicated Martial (Soldier, Brute, Pugilist, Scout):**

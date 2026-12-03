@@ -2,7 +2,7 @@
 
 - **Base Class:** Cavalier `[Player Core 2 p.200–201]`, Beastmaster `[Player Core 2 p.199]`, & Fighter/Ranger Mounted Chassis `[Player Core p.136, p.152, p.429–430]`
 - **Status:** **New** (Dedicated **Tier 0 / Lowest AP** Mounted Combat & Strata-Steed Class)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial (Mounted Warfare, Cavalry Charges, Mobile Skirmishing & Bonded War-Mounts)
 - **Active Surge AP Tier:** **Tier 0 (Dedicated Martials — Lowest AP: +0 Base AP at Lv 1, +1 AP at Levels 10 & 20)**
 
@@ -22,7 +22,7 @@
 
 ## 2. Core Class Features
 
-### WarRider Advancement (Levels 1–20)
+### WarRider Advancement (Levels 1–10 + Capstone Mastery)
 
 | Level | Class Features Gained |
 |:---:|---|
@@ -36,16 +36,7 @@
 | **8** | Incredible War-Mount (Nimble or Savage Upgrade), WarRider feat, skill feat |
 | **9** | Advanced Doctrine Technique, Alertness (Perception to Master), WarRider Expertise (class DC to Expert), skill increase |
 | **10** | Attribute boosts (4 attributes), WarRider feat, skill feat *(+1 Base AP from Tier 0)* |
-| **11** | Armor Expertise, general feat, Saddle Evasion (Reflex to Master), skill increase |
-| **12** | WarRider feat, skill feat |
-| **13** | Mounted Weapon Mastery, skill increase |
-| **14** | Specialized War-Mount (1st Specialization), WarRider feat, skill feat |
-| **15** | Attribute boosts (4 attributes), Greater Doctrine Mastery, **Riding to Legendary**, Greater Weapon Specialization, general feat, skill increase |
-| **16** | WarRider feat, skill feat |
-| **17** | Armor Mastery, Apex War-Mount (2nd Specialization), skill increase |
-| **18** | WarRider feat, skill feat |
-| **19** | General feat, Supreme Cavalier, WarRider Mastery (class DC to Master), skill increase |
-| **20** | Attribute boosts (4 attributes), WarRider feat, skill feat *(+1 Base AP from Tier 0)* |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -57,7 +48,7 @@
 | **1** | **Key Attribute** | `[Player Core p.138]` | **Unchanged** | **Strength** or **Dexterity**. |
 | **1** | **Active Surge AP Tier** | `[NeitherTeckRules.md §4]` | **New** | **Tier 0 (Dedicated Martials — Lowest AP):** **+0 Base AP** at Level 1 (+1 AP at Levels 10 and 20). All WarRider features and feats cost **0 AP**. |
 | **1** | **Initial Proficiencies & Automatic Riding Progression** | `[Player Core p.138]` | **Modified** | • **Perception:** Expert.<br>• **Saving Throws:** Expert in Fortitude and Reflex; Trained in Will.<br>• **Skills & Automatic Riding Track:** Trained in **Riding** (which automatically advances for free to **Expert at Lv 3**, **Master at Lv 7**, and **Legendary at Lv 15**!), plus **Aither Nature** or **Survival** (of your native stratum), plus **3 + Int modifier** additional skills.<br>• **Attacks:** Trained in all simple, martial, and unarmed attacks (**Expert** while mounted with your chosen Doctrine weapons; see *Mounted Weapon Expertise*).<br>• **Defenses:** Trained in light armor, medium armor, and unarmored defense (*Spire Cavalier Doctrine* also grants **Heavy Armor** and *Shield Block*).<br>• **Class DC:** Trained in WarRider class DC. |
-| **1** | **Starting Social Skills (`Understanding`) & Social Advancement** | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Crown Army Cavalry Regiments*, *Outland Rangers & Frontier Forts*), **Nobility & High Society** (*Lesser/Middle Nobles*, *The 25 Great Houses* — for Spire Cavaliers), **Trade Guilds** (*Caravan & Shipping Brokers*), or **Law Enforcement** (*Frontier Marshals*).<br>• **Tier 4 Social Advancement Track:** Gain **5 Social Advancements** across Levels 1–20 (**Levels `4, 8, 12, 16, 20`**), capped at **Master**. |
+| **1** | **Starting Social Skills (`Understanding`) & Social Advancement** | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Crown Army Cavalry Regiments*, *Outland Rangers & Frontier Forts*), **Nobility & High Society** (*Lesser/Middle Nobles*, *The 25 Great Houses* — for Spire Cavaliers), **Trade Guilds** (*Caravan & Shipping Brokers*), or **Law Enforcement** (*Frontier Marshals*).<br>• **Tier 4 Social Advancement Track:** Gain **5 Social Advancements** across Levels 1–10 (+ Capstone) (**Levels `4, 8, 12, 16, 20`**), capped at **Master**. |
 | **1** | **Bonded War-Mount & Instinctive Spur** | `[PC1 p.214 / PC2 p.200]` | **Modified** | You gain a **Young Animal Companion** with the **Mount** special ability adapted to your native atmospheric stratum (see Section 2.B).<br>• **Bonus Feat:** You gain the **Ride** general feat `[PC1 p.262]`.<br>• **Instinctive Spur (Level 1 Free Stride):** Even at 1st level, if you do not spend an action to Command your War-Mount on your turn, it can still use **1 action to Stride or Step** at the start or end of your turn. When you spend **1 Action `[one-action]`** to Command your War-Mount, it gains **2 actions** as normal. |
 | **1** | **Rider's Doctrine** | — | **New** | Choose your mounted combat style at 1st level: **1) Spire Cavalier (Heavy Lancer & Cuirassier)**, **2) Outland Outrider (Mounted Archer & Carbineer)**, or **3) Warband Beast-Rider (Pack Savagery & Tusker Raider)** (see Section 2.A). |
 | **1** | **Saddleborn Reflexes** | `[PC1 p.430]` | **Modified** | **Overrides Standard PF2e Area Save Penalty:** In standard PF2e `[PC1 p.430]`, a rider and mount use the *worse* of their two Reflex modifiers against area effects. Through decades of saddle conditioning, you and your Bonded War-Mount instead use the **higher of your Reflex modifier or your mount's Reflex modifier** against all area effects while you are mounted! |
@@ -67,12 +58,11 @@
 | **7** | **Juggernaut & Weapon Specialization** | `[Player Core p.155]` | **Unchanged** | Fortitude saves increase to **Master** (Success becomes Critical Success). Deal +2 damage with Expert weapons, +3 with Master, and +4 with Legendary. |
 | **8** | **Incredible War-Mount** | `[PC2 p.201]` | **Unchanged** | Your Bonded War-Mount automatically advances to a **Nimble** or **Savage** Animal Companion `[PC1 p.214]` (free of feat cost). |
 | **9** | **Advanced Doctrine Technique** | — | **New** | Gain the 9th-level benefit of your **Rider's Doctrine**. Perception increases to **Master**, and WarRider class DC increases to **Expert**. |
-| **11** | **Armor Expertise & Saddle Evasion** | `[Player Core p.155]` | **Unchanged** | All trained armor types increase to **Expert**. Reflex saves increase to **Master** (Success becomes Critical Success for both you and your mount while mounted). |
-| **13** | **Mounted Weapon Mastery** | `[Player Core p.155]` | **Modified** | Your proficiency with all simple, martial, and unarmed attacks increases to **Master** (and **Legendary** while mounted with weapons favored by your *Rider's Doctrine*). |
-| **14** | **Specialized War-Mount** | `[PC2 p.201]` | **Unchanged** | Your Bonded War-Mount gains its first **Specialization** (`[PC1 p.217]`: *Racer*, *Bully*, *Tracker*, *Daredevil*, or *Wrecker*) free of feat cost. |
-| **15** | **Greater Doctrine Mastery & Greater Weapon Spec.** | — | **New** | Gain the 15th-level pinnacle benefit of your **Rider's Doctrine**. Weapon Specialization damage doubles (+4 / +6 / +8). |
-| **17** | **Armor Mastery & Apex War-Mount** | `[Player Core p.156]` | **Modified** | All trained armor types increase to **Master**. Your War-Mount gains a second **Specialization**. |
-| **19** | **Supreme Cavalier** | — | **New** | When you spend 1 Action `[one-action]` to Command your War-Mount, it gains **3 actions** instead of 2! |
+| Capstone *(was 11)* | **Armor Expertise & Saddle Evasion** | `[Player Core p.155]` | **Unchanged** | All trained armor types increase to **Expert**. Reflex saves increase to **Master** (Success becomes Critical Success for both you and your mount while mounted). |
+| Capstone *(was 13)* | **Mounted Weapon Mastery** | `[Player Core p.155]` | **Modified** | Your proficiency with all simple, martial, and unarmed attacks increases to **Master** (and **Legendary** while mounted with weapons favored by your *Rider's Doctrine*). |
+| Capstone *(was 14)* | **Specialized War-Mount** | `[PC2 p.201]` | **Unchanged** | Your Bonded War-Mount gains its first **Specialization** (`[PC1 p.217]`: *Racer*, *Bully*, *Tracker*, *Daredevil*, or *Wrecker*) free of feat cost. |
+| Capstone | **Greater Doctrine Mastery** | — | **New** | Gain the Capstone Mastery pinnacle benefit of your **Rider's Doctrine**. Weapon Specialization damage doubles (+4 / +6 / +8). |
+| Capstone | **Supreme Cavalier** | — | **New** | When you spend 1 Action `[one-action]` to Command your War-Mount, it gains **3 actions** instead of 2! |
 
 ---
 
@@ -82,11 +72,11 @@
 *You are an armored shock-trooper of the Spire regiments, noble tournaments, or heavy vanguard—crushing lines with lance, sabre, and barded warhorse.*
 - **Favored Weapons (+1 Proficiency Tier While Mounted):** Lances, spears, polearms, swords (sabres/broadswords), hammers, and flails.
 - **1st Level — Heavy Barding, Shield Block & One-Handed Lance:**
-  - You become **Trained in Heavy Armor** (scaling to Expert at Lv 11 and Master at Lv 17) and gain the **Shield Block** general feat. Your Bonded War-Mount is also trained in **Heavy Barding**.
+  - You become **Trained in Heavy Armor** (can scale to Expert via Capstone Veteran Defensive Polish) and gain the **Shield Block** general feat. Your Bonded War-Mount is also trained in **Heavy Barding**.
   - **Saddle-Braced Polearms:** While mounted, you can wield any two-handed **Spear or Polearm** (such as a halberd, longspear, or pike) in **one hand**, and it gains the **Jousting d8** trait (adding **+1 circumstance bonus to damage per weapon damage die** when your mount moves at least 10 feet before your Strike; increases to **+2 per die** with a dedicated Lance!).
   - **Mounted Shield (`[PC2 p.201]`):** When you **Raise a Shield** while mounted, both you AND your War-Mount gain your shield's circumstance bonus to AC, and you can use *Shield Block* to prevent damage to your mount as well as yourself!
 - **9th Level — Unstoppable Shock Charge:** When you use *Cavalcade Charge* and hit with a melee Strike, you can attempt a free **Shove** or **Trip** (using your Athletics modifier, ignoring free-hand requirements) against the target with no Multiple Attack Penalty.
-- **15th Level — Cuirassier's Bastion:** While mounted, both you and your War-Mount gain **Physical Resistance equal to half your level** against ranged attacks and Reactive Strikes triggered by your movement.
+- **Capstone Mastery — Cuirassier's Bastion:** While mounted, both you and your War-Mount gain **Physical Resistance equal to half your level** against ranged attacks and Reactive Strikes triggered by your movement.
 
 #### 2. Doctrine of the Outland Outrider (Mounted Archer, Crossbowman & Carbineer)
 *You are a lightning-fast frontier courier, border marshal, or Orc wolf-archer who unleashes dead-eye volleys from a galloping saddle.*
@@ -95,7 +85,7 @@
   - **Steady Stirrups:** While mounted, you ignore the **first range increment penalty** on all ranged weapons, and your ranged Strikes never take penalties from your mount's movement.
   - **Galloping Reload `[one-action]`:** In a single action, you **Command your War-Mount to Stride once** AND perform **1 Interact action to reload** a crossbow/firearm (or draw a thrown weapon / nock a trick arrow).
 - **9th Level — Parthian Shot:** When you use *Cavalcade Charge* with a ranged weapon, your mount's movement **does not trigger Reactive Strikes** from the target of your shot, and on a hit, you deal an extra **1d6 precision damage** (2d6 on a crit).
-- **15th Level — Wind-Runner Volley:** Whenever your mount moves at least 20 feet on your turn, you are **Quickened** for that turn and can use the extra action exclusively to make a **Ranged Strike** or **Interact to Reload**.
+- **Capstone Mastery — Wind-Runner Volley:** Whenever your mount moves at least 20 feet on your turn, you are **Quickened** for that turn and can use the extra action exclusively to make a **Ranged Strike** or **Interact to Reload**.
 
 #### 3. Doctrine of the Warband Beast-Rider (Savage Boar/Wolf Raider & Pack Harrier)
 *Favored by Savage Orc warbands, wasteland reivers, and subterranean tunnel-raiders whose mounts are ferocious predators in their own right.*
@@ -104,13 +94,13 @@
   - **Uncoupled First Bite/Gore:** Normally in PF2e (`[PC1 p.429]`), a rider and mount share a Multiple Attack Penalty (MAP). Under this Doctrine, **your Bonded War-Mount's first Strike each round does NOT count toward your MAP, and your Strikes do not apply MAP to your mount's first Strike each round!**
   - **Mounted Pack Flanking:** Whenever you and your War-Mount are adjacent to an enemy, that enemy is treated as **Flanked (*Off-Guard*)** by both you and your mount—allowing you and your Dire-Boar or Dire-Wolf to tear apart isolated targets together!
 - **9th Level — Gore & Cleave `[two-actions]`:** Command your mount to Stride and make a melee Strike (Tusk/Jaws/Horn), and you simultaneously make a melee Strike against the same target. Both Strikes use your current MAP (0 penalty on first attack!), and if both hit, combine their damage for overcoming resistances and inflict **1d6 persistent bleed**.
-- **15th Level — Apex Predator Frenzy:** Whenever you or your War-Mount reduces an enemy to 0 HP or scores a critical hit, both you and your mount gain **Temporary Hit Points equal to your Level** and your mount can immediately **Stride up to half its Speed** as a free action.
+- **Capstone Mastery — Apex Predator Frenzy:** Whenever you or your War-Mount reduces an enemy to 0 HP or scores a critical hit, both you and your mount gain **Temporary Hit Points equal to your Level** and your mount can immediately **Stride up to half its Speed** as a free action.
 
 ---
 
 ### B. Strata-Adapted Bonded War-Mounts (`[mounts.md]`, `[Player Core p.214–217]`)
 
-Per [mounts.md](../../Rules/05_AdversariesAndAllies/mounts.md) and [`WorldSummary.md §3`](../../AISummary/WorldSummary.md#L35), while Humanity tends to become *smaller and more compact* with deeper Neither exposure, **animals and beasts undergo Neither Hypertrophy—growing larger, denser, and far more lethal in Light and Dark Neither**:
+Per [mounts.md](../../Rules/05_MountsAndRetainers/mounts.md) and [`WorldSummary.md §3`](../../AISummary/WorldSummary.md#L35), while Humanity tends to become *smaller and more compact* with deeper Neither exposure, **animals and beasts undergo Neither Hypertrophy—growing larger, denser, and far more lethal in Light and Dark Neither**:
 - **Tier 1 — Aither, Zone & Spire Mounts (Strata 1–3):** **$1.0\times$ Base HP**, **$+0$ Extra Damage Dice** (`1d8` or `1d6` base). Fastest overland speed and grants **Social Status bonuses** inside civilized Spire wards (`+1` to `+2` Society/Diplomacy/Intimidation; see `[mounts.md §3]`).
 - **Tier 2 — Light Neither Mounts (Strata 4):** **Double Hit Points ($2.0\times$ Base HP)** and **$+1$ Weapon Damage Die** on all natural Strikes (`2d8` at Lv 1 $\rightarrow$ `3d8` at Lv 4 $\rightarrow$ `4d8` at Lv 14)!
 - **Tier 3 — Dark Neither Mounts (Strata 5–6):** **$+20\%$ More Hit Points than Light Neither ($2.4\times$ Base HP)** and **$+2$ Weapon Damage Dice** on all natural Strikes (`3d8` at Lv 1 $\rightarrow$ `4d8` at Lv 4 $\rightarrow$ `5d8` at Lv 14)!
@@ -147,7 +137,7 @@ Per [mounts.md](../../Rules/05_AdversariesAndAllies/mounts.md) and [`WorldSummar
 
 ---
 
-## 4. WarRider Class Feats (Levels 1–20 — All 0 AP)
+## 4. WarRider Class Feats (Levels 1–10 + Capstone — All 0 AP)
 
 | Level | Feat Name | Action | Source / Citation | Mechanical Benefit |
 |:---:|---|:---:|---|---|

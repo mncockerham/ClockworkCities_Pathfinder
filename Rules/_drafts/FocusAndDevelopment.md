@@ -91,7 +91,7 @@ Build a balanced 4-character party following the complete character creation rul
   - Build simple Storyteller guidelines for **downtime preparation time** (hours vs. days) when setting up indirect Opportunity Obligations (when the bound NPC is not directly at the scene).
 
 ### E. NPC Stat Block Templates (Civilized / Protected Tags)
-- **Reference:** [`Rules/05_AdversariesAndAllies/NPCs.md`](../05_AdversariesAndAllies/NPCs.md)
+- **Reference:** [`CreatureCodex/02_NPCs.md`](../../CreatureCodex/02_NPCs.md)
 - **Open Tasks:**
   - Build standardized GM stat blocks for common Spire civilians (e.g., Level 4 Fungus Farm Laborer, Level 6 Ward Clerk, Level 10 Spire Chief Surgeon, Level 5 Sheltered Noble Officer) featuring the **Civilized** and **Protected** tags, and stress-test the 1-Action Command/Rally morale ripple.
 
@@ -111,7 +111,7 @@ Build a balanced 4-character party following the complete character creation rul
   4. **2D Sea & Zone Naval Combat, Piracy & Blockade Running:** Deferred for now — planned approach is to adapt **basic ORC seafaring vessel rules** with minor modifications for Zone airships rather than building a bespoke vehicle engine from scratch.
 
 ### H. Campaign Structure, Surface Environs & Downtime Scope
-- **References:** [`World/04_NewAvalon.md`](../../World/04_NewAvalon.md), [`Rules/03_CoreSystems/ResourcesAndWealth.md`](../03_CoreSystems/ResourcesAndWealth.md), [`Rules/05_AdversariesAndAllies/creaturecodex.md`](../05_AdversariesAndAllies/creaturecodex.md)
+- **References:** [`World/04_NewAvalon.md`](../../World/04_NewAvalon.md), [`Rules/03_CoreSystems/ResourcesAndWealth.md`](../03_CoreSystems/ResourcesAndWealth.md), [`CreatureCodex/01_CreatureCodex.md`](../../CreatureCodex/01_CreatureCodex.md)
 - **Open Tasks & Working Principles:**
   1. **Downtime Scope [CODIFIED — Automatic Social Class Reset]:**
      - Codified in [`ResourcesAndWealth.md`](../03_CoreSystems/ResourcesAndWealth.md) (Section 6) and [`SocialClassAndCorruptionRules.md`](../03_CoreSystems/SocialClassAndCorruptionRules.md): downtime is an automatic reset to Social Class & House standing requiring **no player interaction**—goods beyond social class expectations are consumed, and destroyed/lost gear within social class expectations is automatically restored.

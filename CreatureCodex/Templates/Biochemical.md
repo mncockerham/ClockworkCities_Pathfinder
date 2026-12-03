@@ -1,7 +1,7 @@
 # Biochemical (Creature Class / Caustic & Chemical Template)
 
 - **Role:** Creature Class / Scalable Caustic Acid & Chemical Gland Template for Animals & Beasts
-- **Location:** `Classes/Creature/Biochemical.md`
+- **Location:** `CreatureCodex/Templates/Biochemical.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Acid & Splash Rules `[Player Core 2 p. 44 / GM Core p. 77]`
 - **Design Intent:** Represents biological adaptation to volatile mineral reactions, hyper-acidic digestive gizzards, combustible gas bladders, and caustic secretions. Natural mad science evolved into living predators—grounded in chemical biology without magic.
 

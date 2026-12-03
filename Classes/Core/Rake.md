@@ -2,7 +2,7 @@
 
 - **Base Class:** Swashbuckler `[Player Core 2 p.176]`
 - **Status:** **Modified** (1-to-1 baseline with Pathfinder 2e Remaster Swashbuckler; high-society duelists, salon swordsmen, and courtly rakes obsessed with honor and dueling codes)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial / Skill (Finesse & Social Dueling)
 
 ---
@@ -23,7 +23,7 @@
 ## 2. Core Class Features
 *At baseline, Dandy class features match the Pathfinder 2e Remaster Swashbuckler [Player Core 2 p.176–180] 1-to-1.*
 
-### Rake Advancement (Levels 1–20)
+### Rake Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table 3–14: Swashbuckler Advancement [Player Core 2 p.178]*
 
 | Level | Class Features Gained |
@@ -38,16 +38,7 @@
 | **8** | Rake feat, skill feat |
 | **9** | Combat Flair, Continuous Pace, Precise Strike (4d6), Resolve, skill increase, Swashbuckler Expertise (class DC to Expert) |
 | **10** | Attribute boosts (4 attributes), Rake feat, skill feat |
-| **11** | Alertness, general feat, Light Armor Expertise, skill increase, Vivacious Speed (+20 ft) |
-| **12** | Rake feat, skill feat |
-| **13** | Evasion, Precise Strike (5d6), skill increase, Weapon Mastery |
-| **14** | Rake feat, skill feat |
-| **15** | Attribute boosts (4 attributes), Exemplary Finisher improvement, general feat, Keen Flair, skill increase, Vivacious Speed (+25 ft) |
-| **16** | Rake feat, skill feat |
-| **17** | Precise Strike (6d6), skill increase, Swashbuckler Mastery (class DC to Master) |
-| **18** | Rake feat, skill feat |
-| **19** | General feat, Light Armor Mastery, skill increase, Vivacious Speed (+30 ft) |
-| **20** | Attribute boosts (4 attributes), Rake feat, skill feat |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -57,26 +48,23 @@
 | 1 | Hit Points | `[Player Core 2 p.176]` | **Unchanged** | 10 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core 2 p.176]` | **Unchanged** | Dexterity. |
 | 1 | Initial Proficiencies | `[Player Core 2 p.176]` | **Unchanged** | Perception: Expert.<br>Fortitude: Trained, Reflex: Expert, Will: Expert.<br>Skills: Trained in Acrobatics, plus style skill, plus 4 + Int mod.<br>Attacks: Trained in simple, martial, and unarmed attacks.<br>Defenses: Trained in light armor and unarmored defense.<br>Class DC: Trained in Rake (Swashbuckler) class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 2 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Nobility & High Society** (*High-Society Salons, Gentlemen's Clubs & Patronage*, *Lesser & Middle Noble Houses*, or *Wall Merchant Dynasties & Nouveau Riche*).<br>• **Selectable Starting Broad Groups:** Choose your `2 + CHA Mod` entries from **Nobility & High Society**, **Criminal Underworld** (*Ward 13 Vice Syndicates — "Las Vegas" Underworld*), **Trade Guilds & Commercial Houses** (*Artisans & Luxury Tailors*, *Merchant Houses*), **Bureaucracy & University Connections** (*University Collegium*, *Courts & Assizes*), or **Labor Organizations** (*Domestic Servants, Footmen & Belowstairs Staff*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific dueling club/house/vice ring), **3) Specific Place** (`+2`, single salon/ward/casino), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 2 Social Advancement Track (Separate from Skill Increases):** As a premier salon & society class, Rakes gain **10 Social Advancements** across Levels 1–20 (**every even level: `2, 4, 6, 8, 10, 12, 14, 16, 18, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 7+, **Legendary** at Lv 15+; max 2 Legendary entries). May swap up to **3** entries per level-up. |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 2 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Nobility & High Society** (*High-Society Salons, Gentlemen's Clubs & Patronage*, *Lesser & Middle Noble Houses*, or *Wall Merchant Dynasties & Nouveau Riche*).<br>• **Selectable Starting Broad Groups:** Choose your `2 + CHA Mod` entries from **Nobility & High Society**, **Criminal Underworld** (*Ward 13 Vice Syndicates — "Las Vegas" Underworld*), **Trade Guilds & Commercial Houses** (*Artisans & Luxury Tailors*, *Merchant Houses*), **Bureaucracy & University Connections** (*University Collegium*, *Courts & Assizes*), or **Labor Organizations** (*Domestic Servants, Footmen & Belowstairs Staff*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific dueling club/house/vice ring), **3) Specific Place** (`+2`, single salon/ward/casino), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 2 Social Advancement Track (Separate from Skill Increases):** As a premier salon & society class, Rakes gain **10 Social Advancements** across Levels 1–10 (+ Capstone) (**every even level: `2, 4, 6, 8, 10, 12, 14, 16, 18, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 7+, **Legendary** at Lv 15+; max 2 Legendary entries). May swap up to **3** entries per level-up. |
 | 1 | Panache | `[Player Core 2 p.177]` | **Unchanged** | Gain Panache by performing bold, flamboyant style actions or high-stakes maneuvers in combat. While you have Panache, you gain Vivacious Speed bonuses and can execute Finishers. |
 | 1 | Swashbuckler's Style | `[Player Core 2 p.177]` | **Modified** | Choose an aristocratic or salon style: **Battledancer** (Courtly Dance / Performance), **Braggart** (Aristocratic Bravado / Demoralize), **Fencer** (Salon Fencing / Create a Diversion), **Gymnast** (Acrobatic / Athletics), or **Wit** (Courtly Satire / Bon Mot). |
 | 1 | Confident Finisher | `[Player Core 2 p.177]` | **Unchanged** | High-flair strike consuming Panache; deals Precise Strike damage on a hit, or half Precise Strike damage on a regular failure. |
 | 1 | Precise Strike | `[Player Core 2 p.177]` | **Unchanged** | Deal extra precision damage with agile or finesse melee weapons/unarmed attacks (or thrown agile/finesse weapons). Scales from +2 to +6 (+2d6 to +6d6 on Finishers). |
 | 3 | Opportune Riposte | `[Player Core 2 p.178]` | **Unchanged** | Reaction to strike back when an adjacent enemy critically fails a melee Strike against you. |
-| 3 | Stylish Tricks | `[Player Core 2 p.179]` | **Unchanged** | Bonus skill feats for Acrobatics or your style skill at 3rd and 15th level. |
-| 3 | Vivacious Speed | `[Player Core 2 p.179]` | **Unchanged** | Status bonus to Speed (+10 ft at 3rd, scaling to +30 ft at 19th) while you have Panache (+5 ft even without Panache). |
+| 3 | Stylish Tricks | `[Player Core 2 p.179]` | **Unchanged** | Bonus skill feats for Acrobatics or your style skill at 3rd level (and via Capstone Mastery). |
+| 3 | Vivacious Speed | `[Player Core 2 p.179]` | **Unchanged** | Status bonus to Speed (+10 ft at 3rd, scaling to +20 ft at 9th) while you have Panache (+5 ft even without Panache). |
 | 5 | Weapon Expertise | `[Player Core 2 p.179]` | **Unchanged** | Simple, martial, and unarmed attacks increase to Expert; unlock critical specialization while you have Panache. |
 | 7 | Exemplary Finisher | `[Player Core 2 p.179]` | **Unchanged** | Adds unique style riders to your Finishers (e.g., off-guard, bonuses to subsequent actions, or foes off-balance). |
 | 7 | Great Fortitude | `[Player Core 2 p.179]` | **Unchanged** | Fortitude saves increase to Expert; success becomes critical success. |
 | 9 | Combat Flair | `[Player Core 2 p.179]` | **Unchanged** | Gain Panache under certain failed check conditions or close calls. |
 | 9 | Resolve | `[Player Core 2 p.179]` | **Unchanged** | Will saves increase to Master; success becomes critical success. |
-| 11 | Alertness | `[Player Core 2 p.180]` | **Unchanged** | Perception increases to Master. |
-| 11 | Light Armor Expertise | `[Player Core 2 p.180]` | **Unchanged** | Light armor and unarmored defense increase to Expert. |
-| 13 | Evasion | `[Player Core 2 p.180]` | **Unchanged** | Reflex saves increase to Master; success becomes critical success. |
-| 13 | Weapon Mastery | `[Player Core p.180]` | **Unchanged** | Simple, martial, and unarmed attacks increase to Master. |
-| 15 | Keen Flair | `[Player Core 2 p.180]` | **Unchanged** | Enhanced bonuses and reliability when gaining Panache. |
-| 17 | Swashbuckler Mastery | `[Player Core 2 p.180]` | **Unchanged** | Class DC increases to Master. |
-| 19 | Light Armor Mastery | `[Player Core 2 p.180]` | **Unchanged** | Light armor and unarmored defense increase to Master. |
+| Capstone *(was 11)* | Alertness | `[Player Core 2 p.180]` | **Unchanged** | Perception increases to Master. |
+| Capstone *(was 11)* | Light Armor Expertise | `[Player Core 2 p.180]` | **Unchanged** | Light armor and unarmored defense increase to Expert. |
+| Capstone *(was 13)* | Evasion | `[Player Core 2 p.180]` | **Unchanged** | Reflex saves increase to Master; success becomes critical success. |
+| Capstone *(was 13)* | Weapon Mastery | `[Player Core p.180]` | **Unchanged** | Simple, martial, and unarmed attacks increase to Master. |
 
 ---
 

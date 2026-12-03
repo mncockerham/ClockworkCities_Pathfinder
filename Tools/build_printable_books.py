@@ -1,14 +1,16 @@
 """
-Clockwork Cities Pathfinder — Printable DOCX Compendium Builder
+Clockwork Cities — Printable DOCX Compendium Builder
 
-Generates three print-ready Word (.docx) books from the 4-pillar repository layout:
-  1. Clockwork_world.docx   (from World/)
-  2. Clockwork_classes.docx (from Classes/)
-  3. Clockwork_rules.docx   (from Rules/)
+Generates four print-ready Word (.docx) books from the repository layout:
+  1. Clockwork_world_YYYYMMDD.docx         (from World/)
+  2. Clockwork_classes_YYYYMMDD.docx       (from Classes/)
+  3. Clockwork_rules_YYYYMMDD.docx         (from Rules/)
+  4. Clockwork_CreatureCodex_YYYYMMDD.docx (from CreatureCodex/)
 
 Usage:
-  python Tools/build_printable_books.py                         # Build all 3 books into Output/dateYYYYMMDD/
-  python Tools/build_printable_books.py --book world            # Rebuild only Clockwork_world.docx
+  python Tools/build_printable_books.py                         # Build all 4 books into Output/dateYYYYMMDD/
+  python Tools/build_printable_books.py --book world            # Rebuild only Clockwork_world_YYYYMMDD.docx
+  python Tools/build_printable_books.py --book codex            # Rebuild only Clockwork_CreatureCodex_YYYYMMDD.docx
   python Tools/build_printable_books.py --date 20261202         # Specify output subfolder date
   python Tools/build_printable_books.py --include-drafts        # Also include Rules/_drafts/edges.md
 """
@@ -172,12 +174,6 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
             "Background civilian, trade, labor, professional, and maritime classes representing everyday Spire life.",
             discover_md_files(cls_root / "NPC"),
         ),
-        (
-            "Part IV",
-            "Creature Classes & Adaptation Templates",
-            "Modular creature classes and degenerative adaptation templates for wild beasts, Neither mutants, and engineered horrors.",
-            discover_md_files(cls_root / "Creature"),
-        ),
     ]
     class_parts = [p for p in class_parts if p[3]]
 
@@ -219,15 +215,15 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
         ],
     )
     p5_files = order_with_priority(
-        discover_md_files(rules_root / "05_AdversariesAndAllies"),
-        ["mounts.md", "retainers.md", "NPCs.md", "creaturecodex.md"],
+        discover_md_files(rules_root / "05_MountsAndRetainers"),
+        ["mounts.md", "retainers.md"],
     )
 
     rules_parts = [
         (
             "Part I",
             "Character Creation & Biological Heritages",
-            "Step-by-step character creation, human physiological adaptations, and rare heritages.",
+            "Start-here primer, step-by-step character creation, human physiological adaptations, and rare heritages.",
             p1_files,
         ),
         (
@@ -250,12 +246,35 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
         ),
         (
             "Part V",
-            "Mounts, Retainers, NPCs & Creature Codex",
-            "Equine status and beast scaling, household retainers, NPC rules, and the complete Creature Codex.",
+            "Mounts & Retainers",
+            "Equine social status, Neither beast scaling, Clockwork Horses, and household retainers.",
             p5_files,
         ),
     ]
     rules_parts = [p for p in rules_parts if p[3]]
+
+    # --- 4. CREATURE CODEX (GM ADVERSARIES, NPCS & MODULAR TEMPLATES) ---
+    codex_root = REPO_ROOT / "CreatureCodex"
+    codex_main = order_with_priority(
+        discover_md_files(codex_root, recursive=False),
+        ["01_CreatureCodex.md", "02_NPCs.md"],
+    )
+    codex_templates = discover_md_files(codex_root / "Templates")
+    codex_parts = [
+        (
+            "Part I",
+            "Creature Codex, Adversaries & NPC Rules",
+            "Encounter philosophy (15/70/15), aberrant human sub-types, wasteland fauna, automatons, hazards, adversary tier matrix, and NPC rules.",
+            codex_main,
+        ),
+        (
+            "Part II",
+            "Modular Creature Classes & Adaptation Templates",
+            "Nine modular enhancement vectors and degenerative flaw templates for scaling beasts, Neither mutants, and engineered horrors.",
+            codex_templates,
+        ),
+    ]
+    codex_parts = [p for p in codex_parts if p[3]]
 
     return {
         "world": {
@@ -272,25 +291,36 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
         "classes": {
             "filename": "Clockwork_classes.docx",
             "title": "Clockwork Cities: Classes & Archetypes",
-            "subtitle": "Core Classes, Archetypes, Civilian NPC Classes & Creature Classes",
+            "subtitle": "Core Character Classes, Archetypes & Civilian NPC Classes",
             "description": (
-                "The complete class compendium for Clockwork Cities — featuring all core "
-                "character classes, specialized archetypes, civilian NPC support classes, and modular "
-                "creature classes and mutation templates."
+                "The complete humanoid class compendium for Clockwork Cities — featuring all fifteen core "
+                "character classes (Levels 1–10 + Capstone Mastery), specialized archetypes, and five "
+                "civilian NPC support classes."
             ),
             "parts": class_parts,
         },
         "rules": {
             "filename": "Clockwork_rules.docx",
-            "title": "Clockwork Cities: Core Rules, Equipment & Adversaries",
-            "subtitle": "Character Creation, Heritages, Skills, Feats, Healing, The Neither, Equipment, NeitherTeck & Creature Codex",
+            "title": "Clockwork Cities: Core Rules & Equipment",
+            "subtitle": "Character Creation, Heritages, Skills, Feats, Healing, The Neither, Equipment, NeitherTeck, Mounts & Retainers",
             "description": (
-                "All mechanical rules for playing and running Clockwork Cities (ORC Remaster ruleset): "
-                "character creation, biological heritages, skills and Understanding, feats, wound thresholds, "
-                "atmospheric exposure, wealth, equipment catalogs, NeitherTeck, firearms, ordnance, mounts, "
-                "retainers, and the Creature Codex."
+                "All player-facing mechanical rules for Clockwork Cities (ORC Remaster ruleset): "
+                "start-here primer, character creation, biological heritages, skills and Understanding, feats, "
+                "wound thresholds, atmospheric exposure, wealth, equipment catalogs, NeitherTeck, firearms, "
+                "ordnance, mounts, and retainers."
             ),
             "parts": rules_parts,
+        },
+        "codex": {
+            "filename": "Clockwork_CreatureCodex.docx",
+            "title": "Clockwork Cities: Creature Codex & Adversaries",
+            "subtitle": "Fauna, Aberrants, Automatons, NPCs, Adversary Matrix & Modular Creature Templates",
+            "description": (
+                "The Storyteller's complete guide to encounters, fauna, aberrant human sub-types, Clockwork "
+                "automatons, Spire NPCs, environmental hazards, the Levels -1 to 14 Adversary Tier Matrix, "
+                "and nine modular creature enhancement and adaptation templates."
+            ),
+            "parts": codex_parts,
         },
     }
 
@@ -357,7 +387,7 @@ def render_svg_to_png(svg_path: Path, browser: Path) -> Tuple[Path, int, int]:
 def prerender_all_svgs() -> Dict[Path, Tuple[Path, int, int]]:
     browser = find_browser()
     svg_map: Dict[Path, Tuple[Path, int, int]] = {}
-    for folder in ("World", "Classes", "Rules"):
+    for folder in ("World", "Classes", "Rules", "CreatureCodex"):
         root = REPO_ROOT / folder
         if not root.exists():
             continue
@@ -1896,7 +1926,7 @@ def main() -> None:
     )
     parser.add_argument(
         "--book",
-        choices=["all", "world", "classes", "rules"],
+        choices=["all", "world", "classes", "rules", "codex"],
         default="all",
         help="Which book(s) to build (default: all).",
     )
@@ -1921,7 +1951,7 @@ def main() -> None:
         date_label = args.date
 
     manifests = build_book_manifests(include_drafts=args.include_drafts)
-    targets = ["world", "classes", "rules"] if args.book == "all" else [args.book]
+    targets = ["world", "classes", "rules", "codex"] if args.book == "all" else [args.book]
 
     print("Pre-rendering SVG maps and diagrams to high-DPI PNGs...")
     svg_map = prerender_all_svgs()

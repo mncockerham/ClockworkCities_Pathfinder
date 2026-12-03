@@ -48,7 +48,7 @@ In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0�
 2. **Social Class & Background:** Set starting Social Class (using the 12-Point Edge Budget if active) and a 1-sentence reason for your background.
 3. **Core Class (15 Options):** Chirurgeon, Clockwork Engineer, Clockwork Rifleman, Grey Marketeer, Marksman, Merchant, Noble, Officer, Pugilist, Rake, Scholar, Scout, Soldier, Survivor, or WarRider.
 4. **Skills & `Understanding`:** Assign PF2e skills plus starting Social Skills (`2 Automatic + Class Base + CHA Mod`, choosing Broad Group + Specificity Tier).
-5. **Gear, Currency & Wound Steps:** Note your 3 **Citizen Bulwark** signature items, coin parity (`1 Sl = 1 cp`, `1 W = 1 sp`, `1 L = 1 gp`, `1 N = 10 gp`, `1 Roy = 100 gp`, `1 Pr = 1,000 gp`, `1 Sov = 10,000 gp`), and pre-calculate your **Mortal / Critical / Regular** HP bands.
+5. **Gear, Currency & Level 10 + Capstone Progression:** Note your 3 **Citizen Bulwark** signature items, coin parity (`1 Sl = 1 cp`, `1 W = 1 sp`, `1 L = 1 gp`, `1 N = 10 gp`, `1 Roy = 100 gp`, `1 Pr = 1,000 gp`, `1 Sov = 10,000 gp`), and **Mortal / Critical / Regular** HP bands. Vertical character levels cap at **Level 10**; further play awards horizontal **Capstone Mastery Milestones** (feats, institutional/social mastery, masterwork calibration, or defensive polish).
 
 ---
 
@@ -83,7 +83,7 @@ In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0�
 ### 3. Social Play: `Understanding` vs. `Obligation`
 - **7 Institutional Spheres:** (1) Bureaucracy & University, (2) Labor Organizations, (3) Trade Guilds & Commercial Houses, (4) Military, (5) Law Enforcement, (6) Criminal Underworld, (7) Nobility & High Society. *(Open-ended—propose any reasonable group!)*
 - **4-Tier Specificity Spectrum:** `Broad Only (+0, widest reach)` • `Singular Sub-Group (+1)` • `Specific Place (+2)` • `Specific Person (+3, strongest impact)`.
-- **Independent Social Track:** Advances separately from combat skills (`13 / 10 / 6 / 5` advancements across Lv 1–20 by Class Tier) to add a Trained group or deepen Proficiency (`Trained +2 → Expert +4 → Master +6 → Legendary +8`).
+- **Independent Social Track:** Advances separately from combat skills (`7 / 5 / 4 / 3` advancements across Lv 1–10 by Class Tier, plus Capstone Mastery) to add a Trained group or deepen Proficiency (`Trained +2 → Expert +4 → Master +6 → Legendary +8`).
 - **Roll-Free Specific Play:** Aligned, acceptable-risk requests to a specific contact require **no d20 roll**. The Storyteller asks for a roll only when outcome/risk is unclear—and always gives an upfront **Inquisitive Ripple** warning before you roll.
 - **`Obligation` (Tier 1 Trivial to Tier 5 Life Debt):** Limited-use social debt that *compels* action with **no roll** (refusal causes severe Standing loss).
 

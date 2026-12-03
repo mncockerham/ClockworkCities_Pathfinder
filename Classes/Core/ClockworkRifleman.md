@@ -2,7 +2,7 @@
 
 - **Base Class:** Gunslinger `[Guns & Gears p.106]`
 - **Status:** **Modified** (1-to-1 baseline with Pathfinder 2e Gunslinger; tailored to bridge both traditional gunpowder firearms and Neither-tech cartridge weapons)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial (Firearms, Cartridge Tech & Marksmanship)
 
 ---
@@ -21,7 +21,7 @@
 ## 2. Core Class Features
 *At baseline, Clockwork Rifleman class features match the Pathfinder 2e Gunslinger [Guns & Gears p.106–112] 1-to-1, universally compatible with traditional and Neither-tech guns.*
 
-### Clockwork Rifleman Advancement (Levels 1–20)
+### Clockwork Rifleman Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table 3–1: Gunslinger Advancement [Guns & Gears p.108]*
 
 | Level | Class Features Gained |
@@ -36,16 +36,7 @@
 | **8** | **Clockwork Steed Maintenance Discount (–2 AP)**, Clockwork Rifleman feat, skill feat |
 | **9** | Advanced Deed, Gunslinger Expertise (class DC to Expert), skill increase |
 | **10** | Attribute boosts (4 attributes), Clockwork Rifleman feat, skill feat |
-| **11** | General feat, Juggernaut, Medium Armor Expertise, skill increase |
-| **12** | Clockwork Rifleman feat, skill feat |
-| **13** | Incredible Senses, Light Armor Mastery, skill increase, Weapon Legend |
-| **14** | Clockwork Rifleman feat, skill feat |
-| **15** | Attribute boosts (4 attributes), General feat, Greater Deed, Greater Weapon Specialization, skill increase |
-| **16** | Clockwork Rifleman feat, skill feat |
-| **17** | Juggernaut / Resolve, Medium Armor Mastery, skill increase |
-| **18** | Clockwork Rifleman feat, skill feat |
-| **19** | General feat, Gunslinger Mastery (class DC to Master), skill increase |
-| **20** | Attribute boosts (4 attributes), Clockwork Rifleman feat, skill feat |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -55,7 +46,7 @@
 | 1 | Hit Points | `[Guns & Gears p.106]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Guns & Gears p.106]` | **Unchanged** | Dexterity. |
 | 1 | Initial Proficiencies | `[Guns & Gears p.106]` | **Unchanged** | Perception: Master.<br>Fortitude: Expert, Reflex: Expert, Will: Trained.<br>Skills: Trained in Acrobatics or Athletics, plus 3 + Int mod.<br>Attacks: Master in simple firearms, martial firearms, and crossbows; Trained in advanced firearms and crossbows; Trained in simple/martial weapons and unarmed attacks.<br>Defenses: Trained in light armor, medium armor, and unarmored defense.<br>Class DC: Trained in Clockwork Rifleman class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Arms Bunker Quartermasters & Ordnance Depots*, *Crown Army Regiments & Garrison Infantry*, *Royal Sky Navy*) or **Trade Guilds & Commercial Houses** (*Gunsmiths, Armorers & Ballistic Guilds*, *Neither-Tech & Cartridge Factors*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military**, **Trade Guilds & Commercial Houses**, **Law Enforcement** (*Private House Guards & Licensed Bodyguards*, *The King's Guard*, *Customs & Checkpoints*), **Nobility & High Society** (*Foreign Embassies & Sky-Dock Enclaves*), or **Criminal Underworld** (*Smugglers, Blockade Runners & Illicit Air-Drops*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific gunsmith guild/sharpshooter regiment), **3) Specific Place** (`+2`, single Arms Bunker/wall bastion), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–20 (**every 4 levels: `4, 8, 12, 16, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 13+; capped at **Master**). May swap up to **1** entry per level-up. |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Arms Bunker Quartermasters & Ordnance Depots*, *Crown Army Regiments & Garrison Infantry*, *Royal Sky Navy*) or **Trade Guilds & Commercial Houses** (*Gunsmiths, Armorers & Ballistic Guilds*, *Neither-Tech & Cartridge Factors*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military**, **Trade Guilds & Commercial Houses**, **Law Enforcement** (*Private House Guards & Licensed Bodyguards*, *The King's Guard*, *Customs & Checkpoints*), **Nobility & High Society** (*Foreign Embassies & Sky-Dock Enclaves*), or **Criminal Underworld** (*Smugglers, Blockade Runners & Illicit Air-Drops*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific gunsmith guild/sharpshooter regiment), **3) Specific Place** (`+2`, single Arms Bunker/wall bastion), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–10 (+ Capstone) (**every 4 levels: `4, 8, 12, 16, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 13+; capped at **Master**). May swap up to **1** entry per level-up. |
 | 1 | Singular Expertise | `[Guns & Gears p.107]` | **Unchanged** | Gain a +1 circumstance bonus to damage with firearms and crossbows (increases to +2 with weapon specialization, +3 with greater). |
 | 1 | Singular Neither Efficiency | — | **New** | You possess exceptional marksmanship and mastery over capacitive triggers and energy coils. Whenever you activate and fire any NeitherTeck ranged weapon (cartridge or radiant), the Activation Point (AP) cost is reduced by **–1 AP** (minimum 1 AP). This discount increases to **–2 AP at 6th level**, **–3 AP at 12th level**, and **–4 AP at 18th level** (always to a minimum of 1 AP). |
 | 4, 8 | Clockwork Steed Maintenance Discount | `[mounts.md §8]` | **New** | **Progressive –2 AP Maintenance Discount (Levels `4 and 8` — 15 AP Max Mount Cap):** You are trained in servicing mechanical cavalry mounts. You reduce the Daily Maintenance AP threshold of your personal **Clockwork Horse** (`4 AP` Mark I, `6 AP` Mark II, `8 AP` Mark III, plus `+1/+2 AP` Modular Components, up to the **15 AP maximum total mount value**; see `[mounts.md §8]`) by **–1 AP at 4th level** and **–2 AP at 8th level** (minimum 1 AP). |
@@ -67,10 +58,8 @@
 | 7 | Evasion | `[Guns & Gears p.109]` | **Unchanged** | Reflex saves increase to Master; success becomes critical success. |
 | 7 | Weapon Specialization | `[Guns & Gears p.109]` | **Unchanged** | Deal additional flat damage with weapons in which you are Master. |
 | 9 | Advanced Deed | `[Guns & Gears p.109]` | **Unchanged** | Gain your Way's 9th-level deed (e.g., Vital Shot, Clear the Path, Deadeye). |
-| 11 | Juggernaut | `[Guns & Gears p.109]` | **Unchanged** | Fortitude saves increase to Master; success becomes critical success. |
-| 13 | Weapon Legend | `[Guns & Gears p.109]` | **Unchanged** | Proficiency with simple and martial firearms and crossbows increases to Legendary; advanced firearms increase to Master. |
-| 15 | Greater Deed | `[Guns & Gears p.109]` | **Unchanged** | Gain your Way's pinnacle deed. |
-| 19 | Gunslinger Mastery | `[Guns & Gears p.110]` | **Unchanged** | Class DC increases to Master. |
+| Capstone *(was 11)* | Juggernaut | `[Guns & Gears p.109]` | **Unchanged** | Fortitude saves increase to Master; success becomes critical success. |
+| Capstone *(was 13)* | Weapon Legend | `[Guns & Gears p.109]` | **Unchanged** | Proficiency with simple and martial firearms and crossbows increases to Legendary; advanced firearms increase to Master. |
 
 ---
 

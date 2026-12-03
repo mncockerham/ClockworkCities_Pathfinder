@@ -137,13 +137,13 @@ $$\text{Cost} = \left\lceil \frac{\text{Lowest Status in Bracket}}{10} \right\rc
 
 ---
 
-### What Scales Well Across 1–20 vs. What Stagnates:
+### What Scales Well Across 1–10 (+ Capstone Mastery) vs. What Stagnates:
 - **Scaling Edges (High Lifelong Value):**
-  - **Armor Step-Up:** Gaining access to Medium or Heavy Armor scales permanently because your Armor Class and item bonuses scale with every level and potency rune, keeping you alive at Level 15 just as much as at Level 1.
+  - **Armor Step-Up:** Gaining access to Medium or Heavy Armor scales permanently because your Armor Class and item bonuses scale with every level and potency rune, keeping you alive at Level 10 just as much as at Level 1.
   - **Weapon Category Access:** Unlocks weapon types (e.g., Heavy Cartridge Rifles, Halberds) that utilize weapon specialization and extra damage dice at higher levels.
-  - **AP Scaling (+1 AP at 1, 5, 15):** Directly scales with NeitherTeck power tiers, allowing high-level characters to fire multiple radiant bursts or power complex exoskeletons that lower-AP characters cannot sustain.
+  - **AP Scaling (+1 AP at Levels 1, 5, 10):** Directly scales with NeitherTeck power tiers, allowing high-level characters to fire multiple radiant bursts or power complex exoskeletons that lower-AP characters cannot sustain.
   - **Per-Level HP Scaling (+1 HP per character level):** Scales with level progression ($+1 \times \text{Level}$) rather than being a one-time flat 3 HP bump.
-  - **Outcome Upgrades Over Flat Modifiers:** Rather than "+1 Fortitude", an edge that grants *"Success on saves against Neither sickness becomes a Critical Success"* (or allows rerolling a failed save once per day) remains life-saving at Level 15.
+  - **Outcome Upgrades Over Flat Modifiers:** Rather than "+1 Fortitude", an edge that grants *"Success on saves against Neither sickness becomes a Critical Success"* (or allows rerolling a failed save once per day) remains life-saving at Level 10.
 
 ---
 

@@ -22,9 +22,9 @@ This repository holds a **heavily modified Pathfinder 2e Remaster (ORC)** conver
 
 ---
 
-## 2. The 4-Pillar Repository Structure
+## 2. The 5-Pillar Repository Structure (1 Folder = 1 Printable Book + AI Summary)
 
-The repository is organized around **four primary content pillars** so you can work on **World**, **Classes**, or **Rules** independently without stepping on other areas—plus dedicated folders for tooling, printable output, and legacy reference:
+Each of the four printable compendiums (`World`, `Classes`, `Rules`, `CreatureCodex`) maps **1-to-1** to its own top-level folder so you can edit and rebuild any single book independently:
 
 ```text
 ClockworkCities_Pathfinder/
@@ -32,30 +32,34 @@ ClockworkCities_Pathfinder/
 ├── rpg_developer/               # Human developer guides (this folder)
 │
 ├── AISummary/                   # PILLAR 1: AI Information (compressed canon & design briefs)
-├── World/                       # PILLAR 2: World Information (non-rules setting, lore & maps)
+├── World/                       # PILLAR 2: World Book -> Clockwork_world_YYYYMMDD.docx
 │   ├── 01_History.md
 │   ├── 02_WorldAndLaw.md
 │   ├── 03_SocialClasses.md
 │   ├── 04_NewAvalon.md
 │   └── images/                  # Geopolitical maps & New Avalon schematics (SVG/HTML/PDF)
 │
-├── Classes/                     # PILLAR 3: Class Information (all playable/NPC/creature classes)
-│   ├── Core/                    # 15 core classes (universal PC / NPC / Adversary chassis)
+├── Classes/                     # PILLAR 3: Classes Book -> Clockwork_classes_YYYYMMDD.docx
+│   ├── Core/                    # 15 core humanoid classes (PC / NPC / Adversary chassis)
 │   ├── Archetypes/              # Archetype catalog & custom archetypes
 │   ├── NPC/                     # 5 civilian/support NPC classes (intentionally tuned weaker)
-│   ├── Creature/                # 9 creature classes & adaptation flaw templates
 │   └── _templates/              # Blank ClassTemplate.md (ignored by printable book builds)
 │
-├── Rules/                       # PILLAR 4: Other Rules (mechanics, gear & adversaries)
-│   ├── 01_CharacterCreation/    # Step-by-step creation, Ancestries & Heritages, Rare Heritages
+├── Rules/                       # PILLAR 4: Rules Book -> Clockwork_rules_YYYYMMDD.docx
+│   ├── 01_CharacterCreation/    # StartHere Primer, Chargen, Ancestries & Heritages, Rare Heritages
 │   ├── 02_SkillsAndFeats/       # Skills, Master Skills Reference, Master Feats Reference
 │   ├── 03_CoreSystems/          # Healing & Wounds, The Neither, Social/Corruption rules, Wealth
 │   ├── 04_EquipmentAndTech/     # Equipment Catalog, Social Tiers 1–7, Firearms, NeitherTeck/, Bombardier + images/
-│   ├── 05_AdversariesAndAllies/ # Mounts, Retainers, NPCs, Creature Codex
+│   ├── 05_MountsAndRetainers/   # Player Mounts, Clockwork Horses & Retainers
 │   └── _drafts/                 # Brainstorms (edges.md) & dev trackers (skipped by default builds)
 │
-├── Tools/                       # Printable DOCX builder, buildassist workbooks, combat_sim & examples
-├── Output/                      # Dated printable DOCX exports (e.g., Output/date20261202/*.docx)
+├── CreatureCodex/               # PILLAR 5: GM Adversary Book -> Clockwork_CreatureCodex_YYYYMMDD.docx
+│   ├── 01_CreatureCodex.md      # Encounter philosophy, aberrant sub-types, fauna, automatons, Tier Matrix
+│   ├── 02_NPCs.md               # Storyteller NPC rules, Civilized/Protected tags, morale
+│   └── Templates/               # 9 modular creature classes & adaptation flaw templates
+│
+├── Tools/                       # Printable DOCX builders, buildassist workbooks, combat_sim & examples
+├── Output/                      # Dated printable DOCX exports (gitignored)
 └── SourceDocuments/             # READ-ONLY original/legacy reference docs (NEVER edit or reuse mechanics)
 ```
 
@@ -87,7 +91,7 @@ ClockworkCities_Pathfinder/
 1. **Pick the right tier:**
    - **`Classes/Core/`** — Full classes usable by PCs, important NPCs, and major humanoid adversaries.
    - **`Classes/NPC/`** — Weak civilian/support archetypes (tuned a few levels weaker so they flesh out the world without crowding out core classes).
-   - **`Classes/Creature/`** — Modular creature classes and mutation/flaw templates for non-humanoid threats.
+   - **`CreatureCodex/Templates/`** — Modular creature classes and mutation/flaw templates for non-humanoid threats.
    - **`Classes/Archetypes/`** — Multiclassing rules and specialized dedications.
 2. **Adding a new class:** Copy `Classes/_templates/ClassTemplate.md` into the target subfolder and rename it (e.g., `Classes/Core/Aeronaut.md`). The book builder auto-discovers every `.md` file outside `_templates/`.
 3. **Cross-file sync checklist when changing class mechanics:**
@@ -123,13 +127,14 @@ All scripts live in `Tools/`. Run commands from the **repository root** in Power
 Auto-discovers all chapters from `World/`, `Classes/`, and `Rules/`, pre-renders all SVG maps/diagrams to high-DPI PNGs using headless Chrome/Edge, converts LaTeX formulas and GitHub alert callouts cleanly, and writes three Word books into `Output/dateYYYYMMDD/`:
 
 ```powershell
-# Build all three books into Output/date<TODAY>/:
+# Build all four books into Output/date<TODAY>/:
 python Tools/build_printable_books.py
 
 # Rebuild only one pillar after editing it:
 python Tools/build_printable_books.py --book world
 python Tools/build_printable_books.py --book classes
 python Tools/build_printable_books.py --book rules
+python Tools/build_printable_books.py --book codex
 
 # Build into a specific dated folder, and optionally include Rules/_drafts/edges.md:
 python Tools/build_printable_books.py --date 20261202 --include-drafts
@@ -181,6 +186,9 @@ Keep these core rules front-of-mind when writing new material or reviewing AI-dr
 7. **Encounter Pacing (15 / 70 / 15) & Lethality:**
    - 15% Showcase ("We Are Heroes"), 70% Grueling Attrition ("The Grind"), 15% Mortal Boss Crucibles.
    - Real animals are genuinely lethal (an unmutated Grizzly Bear is a Level 7 Boss); natural beasts disengage at 50% HP unless cornered.
+8. **Level 10 Vertical Cap + Capstone Mastery (E10 — Branch `NietherTeck10`):**
+   - Vertical character levels cap at **Level 10**; post-10 play awards horizontal **Capstone Mastery Milestones** (`createacharacter.md` Step 9).
+   - Retail stores cap at **Item Level 10**; **Item Levels 11–12** are out-of-store Capstone Relics/Masterworks; adversaries cap at **Level 14** (`PL+4` Campaign Cataclysm); Social Advancements scale at **`7 / 5 / 4 / 3`** across Levels 1–10. Do not add Level 15–20 vertical bloat when writing new classes, items, or monsters.
 
 ---
 

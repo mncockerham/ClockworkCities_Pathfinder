@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-02 (Branch `NietherTeck10`) — Option 3: Level 10 Vertical Cap + Capstone Mastery (E10)
+
+### Core System & Progression (`Rules/` & `AISummary/`)
+- Codified **Level 10 Vertical Cap + Capstone Mastery** in `Rules/01_CharacterCreation/createacharacter.md` (Step 9) and `AISummary/00_RulesFoundation.md`: vertical levels lock at **Level 10**, while post-10 play awards horizontal **Capstone Mastery Milestones** (Capstone Feats including up to 2 approved Lv 12–14 grounded feats, Institutional & Social Mastery, Masterwork/Relic Calibration, or one-time Veteran Defensive Polish).
+- Compressed **Social Advancement (`Understanding`)** tracks from `13 / 10 / 6 / 5` (Lv 1–20) to **`7 / 5 / 4 / 3` across Levels 1–10 (+ Capstone)** (`Skills.md`, `MasterSkillsReference.md`) with compressed `Expert / Master / Legendary` gates so social specialists still reach *Legendary* by Levels 9–10.
+- Recalibrated **Bombardier** (`Lv 1 / 4 / 7 / 10` for Influence; `Lv 2 / 5 / 9` for Scholars/Engineers), **Spire Retail Ceiling** (`Item Lv 10` retail cap; `Item Lv 11–12` out-of-store Capstone Relics; resolved `ActivePriorityQueue.md` #1), **Creature Codex** (`Levels -1 to 14`), **Retainers**, **Mounts**, and **Ancestry Feats** (`13th` → `9th Level`, `17th` → `Capstone Mastery`).
+
+### Classes & Creature Codex Split (`Classes/`, `Rules/` & `CreatureCodex/`)
+- Updated all **15 Core Classes**, **Archetypes**, `Sailor.md`, and `_templates/ClassTemplate.md` to **Levels 1–10 + Capstone Mastery**, preserving custom high-tier Clockwork features/doctrines as selectable Capstone Mastery options while dropping generic PF2e Level 15–20 numeric bloat.
+- Split GM adversary content into dedicated top-level **`CreatureCodex/`** (`01_CreatureCodex.md`, `02_NPCs.md`, and `Templates/` with all 9 modular creature templates) and configured `Tools/build_printable_books.py` for **four** books: `Clockwork_world_YYYYMMDD.docx`, `Clockwork_classes_YYYYMMDD.docx`, `Clockwork_rules_YYYYMMDD.docx` (keeping `mounts.md` & `retainers.md` in `Rules/05_MountsAndRetainers/`), and `Clockwork_CreatureCodex_YYYYMMDD.docx` (`--book codex`).
+
+---
+
 ## 2026-12-02 — 4-Pillar Reorganization & First Three-Book Printable Compendium
 
 ### Repository & Developer Tooling

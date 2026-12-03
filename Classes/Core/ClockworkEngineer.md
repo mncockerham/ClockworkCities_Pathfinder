@@ -2,7 +2,7 @@
 
 - **Base Class:** Inventor `[Guns & Gears p.14]`
 - **Status:** **Modified** (1-to-1 baseline with Pathfinder 2e Inventor; tailored for spire machinists, master artisans, and Neither-tech artificers)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Clockwork Technology (Devices, Mechanisms & Hardware)
 
 ---
@@ -20,7 +20,7 @@
 ## 2. Core Class Features
 *At baseline, Clockwork Engineer class features match the Pathfinder 2e Inventor [Guns & Gears p.14–20], with Construct Innovations removed.*
 
-### Clockwork Engineer Advancement (Levels 1–20)
+### Clockwork Engineer Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table 1–1: Inventor Advancement [Guns & Gears p.16]*
 
 | Level | Class Features Gained |
@@ -35,16 +35,7 @@
 | **8** | Clockwork Engineer feat, skill feat |
 | **9** | Clockwork Engineer Expertise (class DC to Expert), **Clockwork Mount Synchronization (–3 AP & +3 Extra Mounts)**, Juggernaut, skill increase |
 | **10** | Attribute boosts (4 attributes), Clockwork Engineer feat, skill feat |
-| **11** | General feat, Medium Armor Expertise, skill increase |
-| **12** | **Clockwork Mount Synchronization (–4 AP & +4 Extra Mounts)**, Clockwork Engineer feat, skill feat |
-| **13** | Complete Reconfiguration, Master Overdrive, skill increase, Weapon Mastery |
-| **14** | Clockwork Engineer feat, skill feat |
-| **15** | Attribute boosts (4 attributes), general feat, Greater Weapon Specialization, Legendary Overdrive, Revolutionary Modification, skill increase |
-| **16** | Clockwork Engineer feat, skill feat |
-| **17** | Clockwork Engineer Mastery (class DC to Master), Medium Armor Mastery, Resolve, skill increase |
-| **18** | Clockwork Engineer feat, skill feat |
-| **19** | General feat, Infinite Invention, skill increase |
-| **20** | Attribute boosts (4 attributes), Clockwork Engineer feat, skill feat |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -54,7 +45,7 @@
 | 1 | Hit Points | `[G&G p.15]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Initial Proficiencies | `[G&G p.15]` | **Modified** | Perception: Trained.<br>Fortitude: Expert, Reflex: Trained, Will: Expert.<br>Skills: Trained in Crafting, plus 3 + Int mod.<br>Attacks: Trained in simple, martial, and unarmed.<br>Defenses: Trained in light and medium armor.<br>Class DC: Trained in Inventor class DC. |
 | 1 | Clockwork Innovation | [G&G p.15] | **Modified** | Choose **Armor Innovation** (powered harness/suit), **Weapon Innovation** (mechanical/radiant enhanced weapon), **Combat Backpack Innovation** (pre-mounted, shoulder-swiveling clockwork turret & deflector harness), or **Clockwork Steed Innovation** (a personal Mark I/II/III **Clockwork Horse**; see `[mounts.md §8]`). Autonomous humanoid/free-roaming Construct companions remain **Removed**. |
-| 3, 6, 9, 12 | Clockwork Mount Synchronization & Squadron Maintenance | `[mounts.md §8]` | **New** | **Progressive –4 AP Maintenance Discount (Levels `3, 6, 9, 12` — 15 AP Max Mount Cap):** You reduce the Daily Maintenance AP threshold of any **Clockwork Horse** (`4 AP` Mark I, `6 AP` Mark II, `8 AP` Mark III, plus `+1/+2 AP` Modular Components, up to the **15 AP maximum total mount value**) by **–1 AP at 3rd level**, **–2 AP at 6th level**, **–3 AP at 9th level**, and **–4 AP at 12th level** (minimum 0 AP).<br>**Squadron Maintenance (+1 Extra Mount per 3 Levels):** In addition to maintaining your own Clockwork Horse, you can maintain **1 additional Clockwork Horse for an ally (using your current discount and your Base AP Capacity) for every 3 Clockwork Engineer levels you possess** (+1 mount at Lv 3, +2 at Lv 6, +3 at Lv 9, +4 at Lv 12, +5 at Lv 15, +6 at Lv 18). Allies riding a Clockwork Horse you maintain require **0 AP** to ride and Command it for 24 hours.<br>**Clockwork Creature Repair (Shop vs. Field):** In an **equipped workshop**, you can roll a **DC 15 Crafting check** (1 hour) to heal a Clockwork Creature by **the amount your roll exceeds 15** ($\text{Roll} - 15$). **Field repairs** take **1 hour**, require a **DC 20 Crafting check**, and heal $\text{Roll} - 20$ up to a **maximum of 10 HP per hour**. |
+| 3, 6, 9, Capstone | Clockwork Mount Synchronization & Squadron Maintenance | `[mounts.md §8]` | **New** | **Progressive –4 AP Maintenance Discount (Levels `3, 6, 9, 12` — 15 AP Max Mount Cap):** You reduce the Daily Maintenance AP threshold of any **Clockwork Horse** (`4 AP` Mark I, `6 AP` Mark II, `8 AP` Mark III, plus `+1/+2 AP` Modular Components, up to the **15 AP maximum total mount value**) by **–1 AP at 3rd level**, **–2 AP at 6th level**, **–3 AP at 9th level**, and **–4 AP via Capstone Mastery** (minimum 0 AP).<br>**Squadron Maintenance (+1 Extra Mount per 3 Levels):** In addition to maintaining your own Clockwork Horse, you can maintain **1 additional Clockwork Horse for an ally (using your current discount and your Base AP Capacity) for every 3 Clockwork Engineer levels you possess** (+1 mount at Lv 3, +2 at Lv 6, +3 at Lv 9, +4 at Lv 12, +5 at Lv 15, +6 at Lv 18). Allies riding a Clockwork Horse you maintain require **0 AP** to ride and Command it for 24 hours.<br>**Clockwork Creature Repair (Shop vs. Field):** In an **equipped workshop**, you can roll a **DC 15 Crafting check** (1 hour) to heal a Clockwork Creature by **the amount your roll exceeds 15** ($\text{Roll} - 15$). **Field repairs** take **1 hour**, require a **DC 20 Crafting check**, and heal $\text{Roll} - 20$ up to a **maximum of 10 HP per hour**. |
 | 1 | Explode | `[G&G p.16]` | **Unchanged** | Vent pent-up kinetic or electrical energy from your innovation in a 5-ft emanation (or 10-ft with Unstable). |
 | 1 | Overdrive | `[G&G p.16]` | **Unchanged** | Temporarily supercharge your mechanism with a Crafting check for bonus damage. |
 

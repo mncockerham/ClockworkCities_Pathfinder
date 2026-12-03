@@ -1,7 +1,7 @@
 # Incomplete Adaptation (Creature Flaw & Degeneration Template)
 
 - **Role:** Creature Flaw / De-buff Template for Maladapted, SICK, or Displaced Fauna & Aberrants
-- **Location:** `Classes/Creature/incompleteadaptation.md`
+- **Location:** `CreatureCodex/Templates/incompleteadaptation.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Condition Rules `[Player Core p. 442]`
 - **Design Intent:** Represents animals, beasts, or aberrant humanoids struggling to adapt to a foreign Neither density (or suffering from Neither starvation/poisoning). Instead of complex granular debuffs, Storytellers can quickly apply stat/damage penalties and select thematic biological malfunctions.
 

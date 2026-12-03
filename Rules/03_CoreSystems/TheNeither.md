@@ -81,7 +81,7 @@ Crossing the Zone is inherently perilous: the energy and atmospheric reaction bu
    - Because they bridge the vital divide between Upper Neither lands and Aither/polar trade, almost all tunnel crossings are **heavily guarded by military garrisons, toll-houses, or fortress redoubts at one or both ends**.
 4. **Zone Running (Testing One's Luck):**
    - The desperate, the exiled, smugglers, and reckless adventurers attempt to cross the Zone on foot or open mount without tunnel shelter or airship protection.
-   - **The Lethal Strike (No Survival Buffer):** Even a **Level 20 character with maximum Hit Points and peak equipment will die instantly from a direct Zone lightning strike**. There are no saving throws, resistance soak, or dying states for a direct hit; it is an absolute gamble of survival.
+   - **The Lethal Strike (No Survival Buffer):** Even a **max-level (Level 10 Capstone) character with maximum Hit Points and peak equipment will die instantly from a direct Zone lightning strike**. There are no saving throws, resistance soak, or dying states for a direct hit; it is an absolute gamble of survival.
    - **The Risk Table (d20 Roll):**
      - **Calm Zone & Favorable / Fast Terrain:** Only a natural `1` on a d20 results in a fatal lightning strike (**1 in 20 failure rate / 5% death chance**).
      - **Difficult, Rough, or Slow Terrain:** Prolonged exposure elevates the danger to a failure on `1–15` on a d20 (**15 in 20 failure rate / 75% death chance**).

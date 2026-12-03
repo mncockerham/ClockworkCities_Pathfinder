@@ -13,7 +13,7 @@
 
 This archetype allows any class to open up high-end NeitherTeck operations. 
 - **Dedication at 4th Level:** Grants an immediate **+1 Activation Point (AP)** boost to your round-by-round capacity and opens access to specialized tuning feats.
-- **Access to Higher Calibration Feats:** Grants access to the **8th, 12th, and 18th level** calibration feats shared with Artisans and Scholars.
+- **Access to Higher Calibration Feats:** Grants access to the **8th-level and Capstone** calibration feats shared with Artisans and Scholars.
 - **Unique Purchase Constraint:** Feats sharing the same calibration tier (*NeitherTeck Advanced Calibration*, *Master Calibration*, *Supreme Calibration*) can **only be purchased once** across a character's entire build (taking it via your base class prevents taking it via this archetype, and vice versa).
 
 ---
@@ -38,7 +38,7 @@ This archetype allows any class to open up high-end NeitherTeck operations.
 
 ---
 
-### Level 12
+### Capstone Mastery Feat (Post-Level 10)
 #### NeitherTeck Master Calibration — Feat 12
 - **Traits:** Archetype
 - **Prerequisites:** *NeitherTeck Advanced Calibration*.
@@ -47,9 +47,3 @@ This archetype allows any class to open up high-end NeitherTeck operations.
 
 ---
 
-### Level 18
-#### NeitherTeck Supreme Calibration — Feat 18
-- **Traits:** Archetype
-- **Prerequisites:** *NeitherTeck Master Calibration*.
-- **Benefit:** You achieve peak synchronization with resonant atmospheric fields, operating heavy inductive arrays and high-capacity capacitors with effortless cognitive flow. Your per-round Activation Point (AP) pool permanently increases by **+2 AP**.
-- **Special:** You can only take *NeitherTeck Supreme Calibration* once across your character build.

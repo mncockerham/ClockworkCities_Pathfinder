@@ -2,7 +2,7 @@
 
 - **Base Class:** [Pathfinder 2e Remaster Class Name] `[Player Core p.###]`
 - **Status:** **Modified** | **Replaced** | **New**
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial / Skill | Clockwork Technology (Devices) | Concoctions (Biomedical/Chemical)
 
 ---
@@ -19,7 +19,7 @@
 ## 2. Core Class Features
 *Document changes, replacements, or additions to base Pathfinder class features per `AISummary/00_RulesFoundation.md`. Unchanged base features can be referenced briefly.*
 
-### Class Advancement (Levels 1–20)
+### Class Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table [Book p.###]*
 
 | Level | Class Features Gained |
@@ -34,16 +34,7 @@
 | **8** | Class feat, skill feat |
 | **9** | [9th-level feature], skill increase |
 | **10** | Attribute boosts (4 attributes), Class feat, skill feat |
-| **11** | [11th-level feature], general feat, skill increase |
-| **12** | Class feat, skill feat |
-| **13** | [13th-level feature], skill increase |
-| **14** | Class feat, skill feat |
-| **15** | Attribute boosts (4 attributes), [15th-level feature], general feat, skill increase |
-| **16** | Class feat, skill feat |
-| **17** | [17th-level feature], skill increase |
-| **18** | Class feat, skill feat |
-| **19** | [19th-level feature], general feat, skill increase |
-| **20** | Attribute boosts (4 attributes), Class feat, skill feat |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -52,7 +43,7 @@
 |---|---|---|---|---|
 | 1 | Hit Points | `[Book p.###]` | **Unchanged** | [e.g., 10 + Con modifier] |
 | 1 | Initial Proficiencies | `[Book p.###]` | **Modified** | [List weapon/armor/skill adjustments; note firearms/combustion restrictions] |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + [1–4] Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** [Pick 2 from the class's core Victorian/Steampunk sphere].<br>• **Selectable Starting Broad Groups:** [List allowed Broad Groups from the 7 Victorian/Steampunk spheres].<br>• **Narrow Aspect Choice:** Player chooses specificity tier (**Broad Only** `+0`, **Singular Sub-Group** `+1`, **Specific Place** `+2`, or **Specific Person** `+3`).<br>• **Social Advancement Track (Separate from Skill Increases):** [Tier 1–4 schedule (`13 / 10 / 6 / 5` advancements across Lv 1–20); spend each to add a new Broad Social Skill at Trained OR deepen an existing entry through **Expert $\rightarrow$ Master $\rightarrow$ Legendary** per class gates]. |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + [1–4] Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** [Pick 2 from the class's core Victorian/Steampunk sphere].<br>• **Selectable Starting Broad Groups:** [List allowed Broad Groups from the 7 Victorian/Steampunk spheres].<br>• **Narrow Aspect Choice:** Player chooses specificity tier (**Broad Only** `+0`, **Singular Sub-Group** `+1`, **Specific Place** `+2`, or **Specific Person** `+3`).<br>• **Social Advancement Track (Separate from Skill Increases):** [Tier 1–4 schedule (`7 / 5 / 4 / 3` advancements across Lv 1–20); spend each to add a new Broad Social Skill at Trained OR deepen an existing entry through **Expert $\rightarrow$ Master $\rightarrow$ Legendary** per class gates]. |
 | 1 | Key Attribute | `[Book p.###]` | **Unchanged** | [e.g., Strength or Dexterity] |
 | 1 | [Unique Class Feature] | `[Book p.###]` | **Modified** | [Adaptation to setting constraints] |
 | 1 | [Caster / Tech Feature] | `[Book p.###]` | **Replaced** | [Device calibration / Concoction stabilization per `AISummary/10_Magic.md`] |

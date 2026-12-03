@@ -2,7 +2,7 @@
 
 - **Base Class:** Alchemist (Chirurgeon) `[Player Core 2 p.44]`
 - **Status:** **Modified** (Split from Alchemist; specialized exclusively in restorative concoctions, antidotes, acids, and poisons; mutagen and familiar feats removed)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Concoctions (Biomedical & Toxicological)
 
 ---
@@ -39,7 +39,7 @@ For **Orc raiding warbands**, **Deep One fungal cults**, and **wilderness tribes
 ## 2. Core Class Features
 *At baseline, Chirurgeon class features match the Pathfinder 2e Remaster Alchemist [Player Core 2 p.44–53], restricted to restorative items, antidotes, poisons, and acids.*
 
-### Chirurgeon Advancement (Levels 1–20)
+### Chirurgeon Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table 2–2: Alchemist Advancement [Player Core 2 p.46]*
 
 | Level | Class Features Gained |
@@ -54,16 +54,7 @@ For **Orc raiding warbands**, **Deep One fungal cults**, and **wilderness tribes
 | **8** | Chirurgeon feat, skill feat, Surgical Swarm Array (Extended Range & Multi-Target Administration) |
 | **9** | Double Brew, Alertness (Perception to Expert), skill increase |
 | **10** | Attribute boosts (4 attributes), Chirurgeon feat, Improved Adrenal Injector (2 Damage Overdose), skill feat |
-| **11** | General feat, Great Fortitude (Fortitude to Master), skill increase, Simple Weapon Expertise |
-| **12** | Chirurgeon feat, skill feat |
-| **13** | Greater Field Discovery, Unarmored Defense Expertise, skill increase |
-| **14** | Chirurgeon feat, skill feat |
-| **15** | Attribute boosts (4 attributes), Evasion (Reflex to Master), general feat, Concoction Mastery (class DC to Master), skill increase |
-| **16** | Chirurgeon feat, skill feat |
-| **17** | Concoction Alacrity, skill increase |
-| **18** | Chirurgeon feat, skill feat |
-| **19** | General feat, Unarmored Defense Mastery, skill increase |
-| **20** | Attribute boosts (4 attributes), Chirurgeon feat, skill feat |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -117,8 +108,8 @@ While instant mid-combat surgery remains impossible, the Chirurgeon possesses th
   6. **Neuro-Spore Metabolic Depression:** On a failed Fortitude save, target suffers a status penalty to saves and perception equal to **$\lfloor \text{WIS modifier} / 2 \rfloor$** (min –1).
 
 - **Spellcaster Weapon & Armor Chassis (The Pure Medic Trade-Off):**
-  - **Armor:** Trained in Unarmored Defense only (advances to Expert at Level 13, Master at Level 19). They wear no heavy plates or bulky gear.
-  - **Weapons:** Trained in Simple Weapons and Unarmed attacks only (advances to Expert at Level 11, never Master).
+  - **Armor:** Trained in Unarmored Defense only (can advance to Expert via Capstone Veteran Defensive Polish). They wear no heavy plates or bulky gear.
+  - **Weapons:** Trained in Simple Weapons and Unarmed attacks only (can advance to Expert via Capstone Veteran Defensive Polish).
   - **The Self-Enforcing Balance:** With caster weapon proficiencies and all abilities scaling strictly with INT and WIS, taking martial stats (STR/DEX) cripples their AC, destroys their save DCs, and zeroes out their multipliers. Committing 100% to INT and WIS makes them the ultimate field-survival and triage commander.
 
 ---
@@ -129,7 +120,7 @@ While instant mid-combat surgery remains impossible, the Chirurgeon possesses th
 | 1 | Hit Points | `[Player Core 2 p.44]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core 2 p.44]` | **Unchanged** | Intelligence. |
 | 1 | Initial Proficiencies & Analytical Defense | `[Player Core 2 p.44]` | **Modified** | **Caster Proficiency Chassis.**<br>• Perception: Trained.<br>• Saves: Fortitude: Expert, Reflex: Trained, Will: Expert.<br>• Skills: Trained in Crafting, Medicine, plus 3 + Int mod.<br>• Attacks: Trained in simple weapons and unarmed attacks (advances to Expert at Lv 11, never Master).<br>• Defenses: Trained in **unarmored defense only** (advances to Expert at Lv 13, Master at Lv 19).<br>• Class DC: Trained in Chirurgeon class DC (scales with INT).<br>• **Analytical Defense:** You calculate physical threat vectors analytically. You use your **Intelligence modifier in place of Dexterity** for your **Armor Class (AC)**: $\text{AC} = 10 + \text{Proficiency} + \text{INT Modifier}$ (no Dex cap unarmored).<br>• **Neither-Bio Resonance:** In the Neither, Warrens, or Wilds, replace **Dexterity with Intelligence** for all DEX skills (Stealth, Thievery, Acrobatics), and replace **Strength with Wisdom** for all STR skills (Athletics).<br>• **All Enemy Effects Trigger Saves:** Offensive concoctions, solvents, neuro-spores, and drone injections do not use attack rolls; they trigger **Fortitude or Reflex saves** against your **Class DC** ($10 + \text{Prof} + \text{INT}$). |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 2 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Bureaucracy & University Connections** (*Sanatoriums, Chirurgery & Public Health*, *University Collegium & Natural Philosophy*) or **Trade Guilds & Commercial Houses** (*Alchemists, Apothecaries & Spore-Brewers*).<br>• **Selectable Starting Broad Groups:** Choose your `2 + CHA Mod` entries from **Bureaucracy & University Connections** (*Public Health/Sanatoriums/Coroners*), **Trade Guilds & Commercial Houses** (*Apothecaries/Spore-Brewers*), **Military** (*Crown Army Regiments / Field Hospitals*), **Labor Organizations** (*Agricultural Combines & Mela Vat Workers*, *Subterranean Miners & Sump Crews*), or **Criminal Underworld** (*Fences, Pawnshops & Back-Alley Stitchers*, *Warrens Rookeries*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific apothecary guild/medical faculty), **3) Specific Place** (`+2`, single hospital/sanatorium/ward clinic), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 3 Social Advancement Track (Separate from Skill Increases):** Gain **6 Social Advancements** across Levels 1–20 (**every 3 levels: `3, 6, 9, 12, 15, 18`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 11+, **Legendary** at Lv 18+; max 1 Legendary entry in your core sphere). May swap up to **2** entries per level-up. |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 2 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Bureaucracy & University Connections** (*Sanatoriums, Chirurgery & Public Health*, *University Collegium & Natural Philosophy*) or **Trade Guilds & Commercial Houses** (*Alchemists, Apothecaries & Spore-Brewers*).<br>• **Selectable Starting Broad Groups:** Choose your `2 + CHA Mod` entries from **Bureaucracy & University Connections** (*Public Health/Sanatoriums/Coroners*), **Trade Guilds & Commercial Houses** (*Apothecaries/Spore-Brewers*), **Military** (*Crown Army Regiments / Field Hospitals*), **Labor Organizations** (*Agricultural Combines & Mela Vat Workers*, *Subterranean Miners & Sump Crews*), or **Criminal Underworld** (*Fences, Pawnshops & Back-Alley Stitchers*, *Warrens Rookeries*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific apothecary guild/medical faculty), **3) Specific Place** (`+2`, single hospital/sanatorium/ward clinic), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 3 Social Advancement Track (Separate from Skill Increases):** Gain **4 Social Advancements** across Levels 1–10 (**at Levels `3, 5, 8, 10`**, plus more via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 4+, **Master** at Lv 7+, **Legendary** at Lv 10+; max 1 Legendary entry in your core sphere). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 11+, **Legendary** at Lv 18+; max 1 Legendary entry in your core sphere). May swap up to **2** entries per level-up. |
 | 1 | Biomedical Autonomy (0 AP Cost) | New | **New** | All personal healing tonics, restorative sera, auto-injectors, and medical concoctions you prepare, self-administer, or ingest cost **0 Active Surge AP** (and 1 action to self-administer). Administering tonics to an external ally in combat follows standard rules: a 2-Action activity [AA] via direct application or directed micro-drone delivery. |
 | 1 | Galvanic Ward Rig | New | **New** | **Personal Emergency Force Field (1/Hour).** A compact waist-mounted clockwork condenser pack. Once per hour as a Single Action [A] (or Reaction [R] when targeted by an attack), you activate the ward to gain Temporary Hit Points equal to **$\\text{Level} \\times \\text{INT modifier}$** (min  \\times \\text{INT}$ at Level 1; lasts 1 minute or until depleted). Incoming damage drains Temporary HP first; while this barrier holds, damage cannot puncture downward into Critical or Mortal wound thresholds (AISummary/20_Healing.md). |
 | 1 | Hemostatic Coagulants | New | **New** | **Combat Bleed Removal.** Pressurized fibrin foam / carbolic spray. As a Single Action [A] (or Reaction [R] when an adjacent ally takes piercing or slashing damage), you apply rapid coagulant to stop active bleeding. Attempt a **First Aid (Medicine or Crafting) check against $\text{DC } 15 + \text{Bleed Rate}$** (e.g., stopping 1d6 bleed has a DC of $15 + 6 = 21$; a flat 3 bleed has a DC of $15 + 3 = 18$).<br>• **Success:** The persistent bleed damage ends immediately.<br>• **Critical Success:** The bleed ends immediately, and the target gains 5 Temporary HP from cellular sealing.<br>• **Failure:** The coagulant fails to seal the laceration; the bleed persists, but the target gains a +2 circumstance bonus to their next end-of-turn recovery flat check.<br>• **Critical Failure:** The wound site is aggravated; no effect. |
@@ -144,8 +135,7 @@ While instant mid-combat surgery remains impossible, the Chirurgeon possesses th
 | 10 | Improved Adrenal Injector | New | **New** | **Cardiovascular Shock Reducer (Overdose Capped at 2 Damage).** At 10th level, your advanced neuro-vascular buffers and carbolic stabilizers eliminate the lethal cardiac risks of back-to-back adrenaline surges. When a creature under your care receives subsequent/overdose Adrenal Injections between fights or in rapid succession, the physiological strain deals **only a flat 2 points of direct damage** (instead of standard 1d6 damage), virtually eliminating the threat of accidental cardiac rupture or PC death. |
 | 8 | Surgical Swarm Array | New | **New** | **Extended Swarm Radius & Multi-Vector Delivery (60 ft).** Your clockwork horde expands into a coordinated multi-drone network:<br>• **Extended Range:** Delivery and swarming radius increases to **60 feet**.<br>• **Multi-Target Inoculation:** By expending 1 additional Versatile Vial, your swarm splits into sub-vectors, delivering a restorative salve, hemostatic foam, or prophylactic resin to **up to 3 separate allies** across the battlefield in a single 2-action command.<br>• **Swarm Screen:** While your micro-drones orbit you or an ally, they provide **Lesser Cover (+1 circumstance bonus to AC)** against ranged attacks. |
 | 9 | Double Brew | [Player Core 2 p.48] | **Unchanged** | Spend 2 actions and 2 vials to rapidly prepare 2 concoctions simultaneously. |
-| 13 | Greater Field Discovery | `[Player Core 2 p.48]` | **Modified** | When creating healing or restorative concoctions using Advanced Concoctions, you gain additional batches per reagent. |
-| 17 | Concoction Alacrity | `[Player Core 2 p.49]` | **Unchanged** | Quick Concoction costs only 1 action for two items or free action triggers. |
+| Capstone *(was 13)* | Greater Field Discovery | `[Player Core 2 p.48]` | **Modified** | When creating healing or restorative concoctions using Advanced Concoctions, you gain additional batches per reagent. |
 
 ---
 

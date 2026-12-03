@@ -361,7 +361,7 @@ def build_primer(date_str: str) -> Path:
     add_bullet(ccc, "Step 2 — Social Class & Background:", "Select starting Social Class (12-Point Edge Budget if active) + a 1-sentence personal reason.", font_pt=7.5, space_after=1.0)
     add_bullet(ccc, "Step 3 — Core Class (15 Options):", "Chirurgeon, Clockwork Engineer, Clockwork Rifleman, Grey Marketeer, Marksman, Merchant, Noble, Officer, Pugilist, Rake, Scholar, Scout, Soldier, Survivor, or WarRider.", font_pt=7.5, space_after=1.0)
     add_bullet(ccc, "Step 4 — Skills & Understanding:", "Assign standard skills plus starting Social Skills (2 Auto + Class Base + CHA Mod; pick Broad Group + Specificity).", font_pt=7.5, space_after=1.0)
-    add_bullet(ccc, "Step 5 — Gear & Wound Bands:", "Record 3 Citizen Bulwark items, coin parity (1 Sl=1 cp, 1 W=1 sp, 1 L=1 gp, 1 N=10 gp, 1 Roy=100 gp, 1 Pr=1k gp, 1 Sov=10k gp), and Mortal/Critical/Regular HP steps.", font_pt=7.5, space_after=0.0)
+    add_bullet(ccc, "Step 5 — Gear, Wounds & E10 Cap:", "Record 3 Citizen Bulwark items, coin parity (1 Sl=1 cp, 1 W=1 sp, 1 L=1 gp, 1 N=10 gp, 1 Roy=100 gp, 1 Pr=1k gp, 1 Sov=10k gp), and HP steps. Vertical levels cap at Lv 10; post-10 play grants horizontal Capstone Mastery.", font_pt=7.5, space_after=0.0)
 
     # =======================================================================
     # EXPLICIT PAGE BREAK -> PAGE 2 (SIDE B — BACK): AT-THE-TABLE REFERENCE
@@ -435,7 +435,7 @@ def build_primer(date_str: str) -> Path:
     card_header(b_right, "3. Social Play: Understanding vs. Obligation")
     add_bullet(b_right, "7 Institutional Spheres:", "(1) Bureaucracy/University, (2) Labor, (3) Trade Guilds, (4) Military, (5) Law Enforcement, (6) Underworld, (7) Nobility. Open-ended—propose any fitting group.", font_pt=7.4)
     add_bullet(b_right, "4 Specificity Tiers:", "Broad Only (+0, widest reach) • Sub-Group (+1) • Specific Place (+2) • Specific Person (+3, strongest impact).", font_pt=7.4)
-    add_bullet(b_right, "Separate Advancement Track:", "13 / 10 / 6 / 5 Social Advancements across Lv 1–20 by Class Tier (add Trained group or raise Trained +2 → Expert +4 → Master +6 → Legendary +8).", font_pt=7.4)
+    add_bullet(b_right, "Separate Advancement Track:", "7 / 5 / 4 / 3 Social Advancements across Lv 1–10 by Class Tier (+ Capstone Mastery) to add a Trained group or raise Trained +2 → Expert +4 → Master +6 → Legendary +8.", font_pt=7.4)
     add_bullet(b_right, "Roll-Free Specific Play:", "Aligned, acceptable-risk requests to a specific contact need NO d20 roll. Storyteller calls for a roll only when outcome/risk is unclear—always giving an upfront Inquisitive Ripple warning first.", font_pt=7.4)
     add_bullet(b_right, "Obligation (Tier 1 Trivial – Tier 5 Life Debt):", "Limited-use social debt that compels action with NO roll (refusal causes severe Standing loss).", font_pt=7.4, space_after=0.5)
 

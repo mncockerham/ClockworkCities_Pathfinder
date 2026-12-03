@@ -1,7 +1,7 @@
 # Burrower (Creature Class / Subterranean & Tunnel Template)
 
 - **Role:** Creature Class / Scalable Subterranean & Ambush Template for Animals & Beasts
-- **Location:** `Classes/Creature/Burrower.md`
+- **Location:** `CreatureCodex/Templates/Burrower.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Burrowing & Tremorsense Rules `[GM Core p. 77]`
 - **Design Intent:** Represents specialized spade claws, thick snout plates, acoustic vibration whiskers, and sinkhole collapse ambushes evolved by badgers, moles, trapdoor vermin, and subterranean quarry lizards. Grounded in fossorial biology—no magical earth-phasing.
 

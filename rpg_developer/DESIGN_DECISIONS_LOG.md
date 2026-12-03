@@ -38,10 +38,10 @@ Whenever you settle a non-obvious rule debate, add a short row or section below 
 ## Class & Balance Decisions
 
 ### DD-04: Three-Tier Actor Framework (Core / NPC / Creature)
-- **Decision:** `Classes/Core/` classes are used symmetrically by PCs, key NPCs, and humanoid adversaries. `Classes/NPC/` civilian classes are intentionally tuned **a few levels weaker** than Core classes. `Classes/Creature/` holds modular templates for non-humanoid threats.
+- **Decision:** `Classes/Core/` classes are used symmetrically by PCs, key NPCs, and humanoid adversaries. `Classes/NPC/` civilian classes are intentionally tuned **a few levels weaker** than Core classes. `CreatureCodex/Templates/` holds modular templates for non-humanoid threats.
 - **Why:** Lets GMs populate the world with realistic craftsmen, laborers, and sailors without encouraging players to build underpowered civilian PCs, while keeping full humanoid adversaries cleanly balanced against PCs.
 - **Rejected Alternative:** Making Commoner/Laborer fully competitive with Core PC classes (diluted class identity and cluttered player choices).
-- **Canonical Files:** `.agents/AGENTS.md`, `AISummary/00_RulesFoundation.md`, `Classes/NPC/`, `Classes/Creature/`
+- **Canonical Files:** `.agents/AGENTS.md`, `AISummary/00_RulesFoundation.md`, `Classes/NPC/`, `CreatureCodex/Templates/`
 
 ### DD-05: Chirurgeon Uses Unarmored Caster Chassis + Save-Only Abilities
 - **Decision:** The Chirurgeon is trained only in Unarmored Defense and Simple/Unarmed weapons, uses `INT` for AC (Analytical Defense), scales abilities via `INT`/`WIS` multipliers, and triggers Fortitude/Reflex saves rather than weapon attack rolls.
@@ -92,4 +92,10 @@ Whenever you settle a non-obvious rule debate, add a short row or section below 
 - **Why:** Eliminates tedious spreadsheet tracking of rent, taxes, mundane ammo/wardrobe wear, and downtime chores while keeping Social Status meaningful and ensuring players return to every adventure equipped appropriately for their rank.
 - **Rejected Alternative:** Requiring players to manually budget monthly upkeep ledgers, track replacement costs for everyday gear, or run separate crafting/income downtime minigames between adventures.
 - **Canonical Files:** `Rules/03_CoreSystems/ResourcesAndWealth.md` (§6), `Rules/03_CoreSystems/SocialClassAndCorruptionRules.md`, `AISummary/00_RulesFoundation.md`
+
+### DD-12: Level 10 Vertical Cap + Capstone Mastery (E10 Progression — `NietherTeck10`)
+- **Decision:** Vertical character levels cap at **Level 10** (`+10` level-based proficiency ceiling; retail store ceiling at **Item Level 10**; out-of-store Capstone Relics at **Item Levels 11–12**; Creature Codex ceiling at **Level 14**, `PL+4`). Post-Level 10 progression grants **Capstone Mastery Milestones** every 1,000 XP / story arc for horizontal growth (Capstone Feats including up to 2 grounded Lv 12–14 feats, Institutional & Social Mastery, Masterwork/Relic Calibration, or one-time Veteran Defensive Polish). Social Advancements compress to **`7 / 5 / 4 / 3`** across Levels 1–10 so social specialists still reach *Legendary* by Level 9–10.
+- **Why:** Preserves grounded Victorian human physicality, keeps Civil Spire law enforcement (Level 5–6 King's Guard squads) and firearms/mega-fauna permanently dangerous, eliminates PF2e Level 13–20 superheroic/rune bloat (*Major Striking*), and keeps long campaigns rewarding via horizontal mastery.
+- **Rejected Alternative:** Full 1–20 vertical leveling (rendered Spire constables mathematically irrelevant past Level 11, required inventing pseudo-magical Level 15–20 tech, and strained Active Surge AP math) or a hard dead-stop at Level 10 with no post-cap progression.
+- **Canonical Files:** `Rules/01_CharacterCreation/createacharacter.md` (§9), `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, `Rules/02_SkillsAndFeats/Skills.md`, `Rules/04_EquipmentAndTech/EquipmentCatalog.md`, `CreatureCodex/01_CreatureCodex.md`
 

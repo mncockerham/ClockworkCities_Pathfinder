@@ -1,7 +1,7 @@
 # Clockwork Cities — Mounts, Equine Social Status & Neither Beast Scaling
 
 - **Base System:** Pathfinder 2e Remaster (`[Player Core p.214–217, 429–430]`, `[Player Core 2 p.199–201]`, `[Monster Core p.198]`, `[GM Core]`)
-- **Location:** `Rules/05_AdversariesAndAllies/mounts.md`
+- **Location:** `Rules/05_MountsAndRetainers/mounts.md`
 - **Status:** **Active Rules Document**
 - **Related Documents:** [WarRider.md](../../Classes/Core/WarRider.md), [TheNeither.md](../03_CoreSystems/TheNeither.md), [ResourcesAndWealth.md](../03_CoreSystems/ResourcesAndWealth.md), [AncestriesAndHeritages.md](../01_CharacterCreation/AncestriesAndHeritages.md)
 
@@ -107,7 +107,7 @@ $$\mathbf{\text{Base Companion HP}} = \text{Ancestry HP} + \left(6 + \text{Mount
 - **Tier 2 (Light Neither Mount):** $\text{Total HP} = \mathbf{2.0 \times \text{Base Companion HP}}$
 - **Tier 3 (Dark Neither Mount):** $\text{Total HP} = \mathbf{2.4 \times \text{Base Companion HP}}$ *(round down)*
 
-### Master War-Mount Companion Table (Levels 1–20 Progression)
+### Master War-Mount Companion Table (Levels 1–10 + Capstone Progression)
 
 | Mount Type & Atmospheric Tier | Native Strata | Base Stat Modifiers (Lv 1) | Speed & Senses | Total HP Examples<br>*(Lv 1 / Lv 4 / Lv 8 / Lv 14)* | Natural Strike Damage<br>*(Lv 1 $\rightarrow$ Lv 4 $\rightarrow$ Lv 14)* | Support Benefit & Innate Traits |
 |---|---|---|---|---|---|---|
@@ -233,12 +233,12 @@ For **Clockwork Engineers**, **Clockwork Riflemen**, and mechanized Spire expedi
    - *Note:* Daily maintenance checks your **total AP capacity** during morning calibration; it does **not** lock out or reduce your per-round Active Surge AP pool during combat!
    - **24-Hour Shutdown:** If a Clockwork Horse is not calibrated during daily preparations by an operator who meets its Required Maintenance AP, its escapements de-synchronize after 24 hours and **it shuts down completely**, becoming an immobile statue until 10 minutes of qualified maintenance is performed.
 2. **Progressive Class Maintenance Discounts:**
-   - **Clockwork Engineer (Up to `–4 AP` Discount — Earned at Levels `3, 6, 9, 12`):**
+   - **Clockwork Engineer (Up to `–4 AP` Discount — Earned at Levels `3, 6, 9` + Capstone):**
      - **Levels 1–2:** `0` Discount.
      - **Level 3:** **`–1 AP` Discount**.
      - **Level 6:** **`–2 AP` Discount**.
      - **Level 9:** **`–3 AP` Discount**.
-     - **Level 12+:** **`–4 AP` Full Discount** (minimum 0 AP).
+     - **Capstone Mastery (Post-Lv 10):** **`–4 AP` Full Discount** (minimum 0 AP).
    - **Clockwork Rifleman (Up to `–2 AP` Discount — Earned at Levels `4 and 8`):**
      - **Levels 1–3:** `0` Discount.
      - **Level 4:** **`–1 AP` Discount**.
@@ -250,9 +250,7 @@ For **Clockwork Engineers**, **Clockwork Riflemen**, and mechanized Spire expedi
      - **Level 3+ (`–1 AP` Discount):** **2** Clockwork Mounts (Personal + **1** Ally).
      - **Level 6+ (`–2 AP` Discount):** **3** Clockwork Mounts (Personal + **2** Allies).
      - **Level 9+ (`–3 AP` Discount):** **4** Clockwork Mounts (Personal + **3** Allies — *a full 4-PC party!*).
-     - **Level 12+ (`–4 AP` Discount):** **5** Clockwork Mounts (Personal + **4** Allies).
-     - **Level 15+ (`–4 AP` Discount):** **6** Clockwork Mounts (Personal + **5** Allies).
-     - **Level 18+ (`–4 AP` Discount):** **7** Clockwork Mounts (Personal + **6** Allies — *a full mechanized cavalry squad!*).
+     - **Capstone Mastery (`–4 AP` Discount):** **5** Clockwork Mounts (Personal + **4** Allies).
    - When an Engineer maintains a Clockwork Horse for an ally, the Engineer synchronizes the saddle controls to that ally for 24 hours—allowing a **Soldier**, **WarRider**, **Officer**, or **Noble** to ride and Command the Clockwork Horse with **0 AP required from the rider**!
 4. **Unified Riding, Maneuver & Morale Rules for Clockwork Horses:**
    - **Identical to Normal War-Trained Mounts:** Clockwork Horses use the **exact same game rules as normal living mounts** (`[PC1 p.429–430]`, `[WarRider.md §3]`) for riding, mounting and dismounting (`[one-action]` Move), *Command an Animal* (`[one-action]` for 2 mount actions; automatic with the *Ride* feat or as a WarRider's Bonded War-Mount), and all special mounted maneuvers.
@@ -290,9 +288,9 @@ All three chassis share **Construct Immunities**: immune to **Bleed, Poison, Dis
 Just like weapon *Potency*, *Striking*, and armor *Resilient* runes (`[00_RulesFoundation.md]`), Clockwork Horse **Chassis Marks** and **Modular Components** are gated by **Item Level & Crafting Rank**:
 1. **Standard `+1 AP` Modules (Item Levels 2–4, Trained in Crafting):** Available in Spire Guild shops and military quartermasters during early tiers (Levels 2–4).
 2. **Heavy / Overclocked `+2 AP` Modules (Item Levels 8–10, Expert in Crafting):** Available starting at Levels 8–10.
-3. **The Level 12 Spire Retail Ceiling (`12 AP` Retail Store Cap vs. `15 AP` Masterwork Cap):**
-   - **Levels 1–12 (Retail & Requisition Limit — Max `12 AP` Value):** Standard Spire commerce and military requisitions supply chassis and modules up to a **Total Mount AP Value of `12 AP`** (e.g., a Mark III `8 AP` Destrier with `+4 AP` of modules).
-   - **Levels 13–20 (Masterwork & Era 1 Vault Limit — `13 to 15 AP` Value):** Pushing a Clockwork Horse from `12 AP` to the **`15 AP` Maximum Cap** requires custom fabrication by a **Master Clockwork Engineer (Level 12+)** or salvaging **Era 1 Vault / Royal Masterwork** components.
+3. **The Level 10 Spire Retail Ceiling (`12 AP` Retail Store Cap vs. `15 AP` Capstone Masterwork Cap):**
+   - **Levels 1–10 (Retail & Requisition Limit — Max `12 AP` Value):** Standard Spire commerce and military requisitions supply chassis and modules up to a **Total Mount AP Value of `12 AP`** (e.g., a Mark III `8 AP` Destrier with `+4 AP` of modules).
+   - **Capstone Relics (Item Levels 11–12 — `13 to 15 AP` Value):** Pushing a Clockwork Horse from `12 AP` to the **`15 AP` Maximum Cap** requires custom fabrication via **Capstone Mastery** or salvaging **Era 1 Vault / Royal Masterwork** components.
 
 | Modular Component | Focus | **`+1 AP` Standard Module**<br>*(Item Levels 2–4 — Trained Crafting)* | **`+2 AP` Heavy / Overclocked Module**<br>*(Item Levels 8–10 — Expert Crafting)* |
 |---|---|---|---|
@@ -310,31 +308,29 @@ In addition to passive chassis upgrades, a maintainer can install **Active Comba
 - **Rider Activation (`[one-action]`, 1/Round):** While mounted, the rider can spend **1 Action `[one-action]`** (pulling a saddle lever or depressing a stirrup pedal; **0 in-combat AP cost**) to trigger an installed Active Combat Module.
 - **Tactical Role (Bypasses the –5 Second-Attack Penalty Without Outshining the PC):**
   - **Uncoupled from MAP:** Because the attack originates from the Clockwork Horse's independent mechanism, **it neither suffers from nor increases the rider's Multiple Attack Penalty (MAP)**! This gives a mounted Rifleman, Engineer, or Cavalier a reliable third-action or follow-up attack instead of taking a –5 / –10 MAP penalty.
-  - **Functional Level = $\left\lceil \frac{3}{4} \times \text{Player Level} \right\rceil$ at Expert Proficiency (`+4`):** To ensure the horse's auxiliary module is never as accurate as the PC's primary attack, the Clockwork Horse calculates its Module Attack Bonus and Save DC using **Expert Proficiency (`+4`)**, its **Chassis Attribute Modifier** (`+3` at Lv 1–7, `+4` at Lv 8–15, `+5` at Lv 16+), and **$\left\lceil \frac{3}{4} \times \text{Player Level} \right\rceil$ (rounded up)**:
+  - **Functional Level = $\left\lceil \frac{3}{4} \times \text{Player Level} \right\rceil$ at Expert Proficiency (`+4`):** To ensure the horse's auxiliary module is never as accurate as the PC's primary attack, the Clockwork Horse calculates its Module Attack Bonus and Save DC using **Expert Proficiency (`+4`)**, its **Chassis Attribute Modifier** (`+3` at Lv 1–7, `+4` at Lv 8–10, `+5` on Capstone Relic), and **$\left\lceil \frac{3}{4} \times \text{Player Level} \right\rceil$ (rounded up)**:
     $$\mathbf{\text{Horse Module Attack Bonus}} = \mathbf{4\text{ (Expert)} + \text{Mount Mod } (+3\text{ to }+5) + \left\lceil \tfrac{3}{4} \times \text{Player Level} \right\rceil}$$
     $$\mathbf{\text{Horse Module Save DC}} = \mathbf{14\text{ (10 + Expert)} + \text{Mount Mod } (+3\text{ to }+5) + \left\lceil \tfrac{3}{4} \times \text{Player Level} \right\rceil}$$
 
 #### Quick Reference: Horse Module Attack, Save DC & Damage by Player Level
-*(To ensure the mount's auxiliary weapon always deals less damage than even a non-combat PC wielding max-level gear, module damage adds **no flat attribute modifier** and scales only at **Levels 1, 8, and 16**—capping at `3d4` for `+1 AP` modules and `3d6` for `+2 AP` modules).*
+*(To ensure the mount's auxiliary weapon always deals less damage than even a non-combat PC wielding max-level gear, module damage adds **no flat attribute modifier** and scales only at **Levels 1, 8, and Capstone Relic**—capping at `3d4` for `+1 AP` modules and `3d6` for `+2 AP` modules).*
 
 | Player Level | Effective Mount Level ($\lceil \frac{3}{4} \times \text{Lv} \rceil$) | Mount Mod | **Horse Module Attack Bonus** *(0 MAP!)* | **Horse Module Save DC** | **`+1 AP` Module Damage** *(Item Lv 3+)* | **`+2 AP` Module Damage** *(Item Lv 8+)* |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | **Lv 1–2** | **1–2** | +3 | **`+8` / `+9`** | **DC 18 / 19** | *— (Requires Item Lv 3)* | *— (Requires Item Lv 8)* |
 | **Lv 3–4** | **3** | +3 | **`+10`** | **DC 20** | **`1d4`** | *— (Requires Item Lv 8)* |
 | **Lv 8** | **6** | +4 | **`+14`** | **DC 24** | **`2d4`** | **`2d6`** |
-| **Lv 12** | **9** | +4 | **`+17`** | **DC 27** | `2d4` | `2d6` |
-| **Lv 16** | **12** | +5 | **`+21`** | **DC 31** | **`3d4`** | **`3d6`** |
-| **Lv 20** | **15** | +5 | **`+24`** | **DC 34** | `3d4` | `3d6` |
+| **Lv 10 (Cap)** | **8** | +4 | **`+16`** | **DC 26** | **`2d4`** *(Capstone Relic: `3d4`)* | **`2d6`** *(Capstone Relic: `3d6`)* |
 
 #### Active `[one-action]` Combat Modules Catalog
-*(All active modules deal **`1d4` $\rightarrow$ `2d4` (Lv 8) $\rightarrow$ `3d4` (Lv 16)** at the **Item Lv 3 (`+1 AP` Low)** tier, or **`2d6` (Lv 8) $\rightarrow$ `3d6` (Lv 16)** at the **Item Lv 8 (`+2 AP` Moderate)** tier, with no flat damage modifier).*
+*(All active modules deal **`1d4` $\rightarrow$ `2d4` (Lv 8) $\rightarrow$ `3d4` (Capstone Relic)** at the **Item Lv 3 (`+1 AP` Low)** tier, or **`2d6` (Lv 8) $\rightarrow$ `3d6` (Capstone Relic)** at the **Item Lv 8 (`+2 AP` Moderate)** tier, with no flat damage modifier).*
 
-| Active Combat Module | Attack Type & Range | **Item Lv 3: `+1 AP` Standard Tier**<br>*(Low: `1d4` $\rightarrow$ `2d4` Lv 8 $\rightarrow$ `3d4` Lv 16)* | **Item Lv 8: `+2 AP` Heavy Tier**<br>*(Moderate: `2d6` Lv 8 $\rightarrow$ `3d6` Lv 16)* |
+| Active Combat Module | Attack Type & Range | **Item Lv 3: `+1 AP` Standard Tier**<br>*(Low: `1d4` $\rightarrow$ `2d4` Lv 8 $\rightarrow$ `3d4` Capstone)* | **Item Lv 8: `+2 AP` Heavy Tier**<br>*(Moderate: `2d6` Lv 8 $\rightarrow$ `3d6` Capstone)* |
 |---|---|---|---|
-| **6. Chest-Mounted Flechette Swivel-Gun** | **Ranged Strike**<br>*(Range 30 ft)* | **`1d4` piercing** *(Lv 8: `2d4`, Lv 16: `3d4`)*. | **`2d6` piercing** *(Lv 16: `3d6`)*. |
-| **7. Boiler Steam-Scald Vent** | **Area Save**<br>*(15-ft Cone or 5-ft Emanation; Basic Reflex)* | **`1d4` fire/bludgeoning** *(Lv 8: `2d4`, Lv 16: `3d4`)*. Steam mist grants mount & rider *Concealed* vs. targets that critically fail (1 round). | **`2d6` fire/bludgeoning** *(Lv 16: `3d6`)*. Targets that fail their Reflex save are pushed **5 feet** away from the mount. |
-| **8. Capacitive Shock-Bumper** | **Melee Strike**<br>*(Reach 5 ft)* | **`1d4` electricity/B** *(Lv 8: `2d4`, Lv 16: `3d4`)*. On a hit, target **cannot take Reactions** against the Clockwork Horse's movement this turn. | **`2d6` electricity/B** *(Lv 16: `3d6`)*. On a hit, target is **Off-Guard** until the start of your next turn and cannot take Reactions this turn. |
-| **9. Pneumatic Harpoon Winch** | **Ranged Strike**<br>*(Range 30 ft)* | **`1d4` piercing** *(Lv 8: `2d4`, Lv 16: `3d4`)*. On a hit, winches a Medium or smaller target **10 feet** closer to the Clockwork Horse. | **`2d6` piercing** *(Lv 16: `3d6`)*. On a hit, winches a Large or smaller target **15 feet** closer (and knocks *Prone* on a crit). |
+| **6. Chest-Mounted Flechette Swivel-Gun** | **Ranged Strike**<br>*(Range 30 ft)* | **`1d4` piercing** *(Lv 8: `2d4`, Capstone Relic: `3d4`)*. | **`2d6` piercing** *(Capstone Relic: `3d6`)*. |
+| **7. Boiler Steam-Scald Vent** | **Area Save**<br>*(15-ft Cone or 5-ft Emanation; Basic Reflex)* | **`1d4` fire/bludgeoning** *(Lv 8: `2d4`, Capstone Relic: `3d4`)*. Steam mist grants mount & rider *Concealed* vs. targets that critically fail (1 round). | **`2d6` fire/bludgeoning** *(Capstone Relic: `3d6`)*. Targets that fail their Reflex save are pushed **5 feet** away from the mount. |
+| **8. Capacitive Shock-Bumper** | **Melee Strike**<br>*(Reach 5 ft)* | **`1d4` electricity/B** *(Lv 8: `2d4`, Capstone Relic: `3d4`)*. On a hit, target **cannot take Reactions** against the Clockwork Horse's movement this turn. | **`2d6` electricity/B** *(Capstone Relic: `3d6`)*. On a hit, target is **Off-Guard** until the start of your next turn and cannot take Reactions this turn. |
+| **9. Pneumatic Harpoon Winch** | **Ranged Strike**<br>*(Range 30 ft)* | **`1d4` piercing** *(Lv 8: `2d4`, Capstone Relic: `3d4`)*. On a hit, winches a Medium or smaller target **10 feet** closer to the Clockwork Horse. | **`2d6` piercing** *(Capstone Relic: `3d6`)*. On a hit, winches a Large or smaller target **15 feet** closer (and knocks *Prone* on a crit). |
 
 #### Example Daily Loadouts Across Progression
 - **Level 1–3 Clockwork Engineer (`INT +4`, `+2 Class Base` = `6 AP`; `0` Discount at Lv 1–2, `–1 AP` at Lv 3):**

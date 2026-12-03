@@ -17,7 +17,7 @@ All combatants, allies, and adversaries in Clockwork Cities are structured under
 2. **NPC Civilian Classes Subcategory (Classes/NPC/):**
    Civilian and support archetypes (Commoner, Craftsman, Laborer, Professional, Sailor (Air & Sea)) exist to flesh out Spire life and civic roles.
 
-3. **Creature Classes Subcategory (Classes/Creature/):**
+3. **Creature Classes Subcategory (CreatureCodex/Templates/):**
    When more powerful adversaries, Neither-mutated monstrosities, wild beasts, or specialized apex predators are needed outside the humanoid class framework, they are built using dedicated **Creature Classes** (such as *Brute*, *Juggernaut*, *Stalker*, *Pack*, *Venomous*, *Biochemical*, *Burrower*, and *Galvanic*).
 
 However, high level or class competence does not inherently mean someone has been hardened by real, life-or-death violence or harsh wilderness survival. To reflect the insulating safety of sheltered urban life versus the grueling brutality of the outside world, NPCs can possess two unique traits/tags: **Civilized** and **Protected**.
@@ -48,7 +48,7 @@ These tags represent individuals who have led relatively sheltered lives, isolat
     - **No Combat Reactions:** They lack seasoned battlefield reflexes and **cannot use combat reactions** (such as *Reactive Strike* or defensive parries) triggered by hostile movements or attacks.
     - **Physical Feat Restrictions:** They should **seldom have feats** that increase physical statistics, raw toughness, athletic endurance, or martial reflexes (such as *Toughness*, *Diehard*, or reactive counters), reflecting an unconditioned body.
   - *Situational Mechanics:*
-    - **Trauma Collapse (Mortal Wounds):** The moment a Civilized NPC suffers their first point of **Mortal damage** (crossing below the Step 2 threshold per [`AISummary/20_Healing.md`](../../AISummary/20_Healing.md)), they collapse into near-complete uselessness. They drop held items and curl up in terror and agony. They take no voluntary actions on their turn unless an ally within 30 feet spends **1 Action to Command or Rally** them (auditory); even when directed, they act at a –2 circumstance penalty and cannot take hostile actions.
+    - **Trauma Collapse (Mortal Wounds):** The moment a Civilized NPC suffers their first point of **Mortal damage** (crossing below the Step 2 threshold per [`AISummary/20_Healing.md`](../AISummary/20_Healing.md)), they collapse into near-complete uselessness. They drop held items and curl up in terror and agony. They take no voluntary actions on their turn unless an ally within 30 feet spends **1 Action to Command or Rally** them (auditory); even when directed, they act at a –2 circumstance penalty and cannot take hostile actions.
     - **Combat Hesitation:** In the first round of an unexpected or lethal combat, a Civilized creature that has not acted yet takes a –2 circumstance penalty to Initiative and saving throws against Fear or Demoralize effects.
     - **Harsh Environment Vulnerability:** When exposed to wilderness hazards, environmental Neither exposure, or severe deprivation (starvation, thirst, extreme temperatures without Spire heating/cooling), their saving throws are one degree of success worse than rolled.
     - **Civil Composure:** While within their familiar urban environment and operating under civil law, they gain a +1 circumstance bonus to Lore and Society checks regarding civic procedures, local commerce, and routine trade.
@@ -62,7 +62,7 @@ These tags represent individuals who have led relatively sheltered lives, isolat
     - **No Combat Reactions:** They **cannot take combat reactions** of any kind.
     - **Feat Restrictions:** They are virtually barred from selecting physical conditioning, survival, or combat grit feats, reflecting artificial training and utter lack of real-world trial.
   - *Situational Mechanics:*
-    - **Premature Trauma Collapse (Critical Wounds):** Because of their extreme sheltered fragility, a Protected NPC collapses early: the moment they suffer their first point of **Critical damage** (crossing below the regular Damage threshold per [`AISummary/20_Healing.md`](../../AISummary/20_Healing.md)), they collapse into uselessness, curling into a ball or freezing in blind panic. They take no independent actions and require an ally to spend **1 Action to Command/Rally** them to perform even simple retreat or seek cover.
+    - **Premature Trauma Collapse (Critical Wounds):** Because of their extreme sheltered fragility, a Protected NPC collapses early: the moment they suffer their first point of **Critical damage** (crossing below the regular Damage threshold per [`AISummary/20_Healing.md`](../AISummary/20_Healing.md)), they collapse into uselessness, curling into a ball or freezing in blind panic. They take no independent actions and require an ally to spend **1 Action to Command/Rally** them to perform even simple retreat or seek cover.
     - **Morale Ripple (Loss of Figurehead):** If a Protected NPC collapses or panics in front of subordinates (bodyguards, retainers, junior employees, or lower-standing troops), all allied subordinates must immediately succeed at a **Will saving throw against Demoralize** (DC equal to the triggering attack's DC or standard level DC) or become **Frightened 1** as their leadership and sponsor buckles.
     - **Shock of Violence:** The first time a Protected character takes damage in an encounter (even regular Damage from firearms, concussive blasts, or bladed weapons), they become **Frightened 1** (or increase their Frightened value by 1) as physical panic and disbelief set in.
     - **Fragile Fortitude:** Their wound thresholds and recovery checks against mortal bleeding or infectious exposure suffer a –2 penalty unless treated immediately in a sterile, indoor environment.
@@ -95,12 +95,12 @@ The **[Civilized]** and **[Protected]** tags are **not permanent biological cond
   - *High Society & Oligarchs:* Rakes / Dandies, Nobles, and Merchants leveraging hirelings, legal retainers, and deep purse reserves.
 
 ## Dedicated Civilian NPC Classes
-To quickly populate spires, courts, markets, and factories with believable everyday citizens without using complex PC class chassis, the following dedicated civilian NPC classes are available in [`Classes/NPC/`](../../Classes/NPC):
-- **[Laborer](../../Classes/NPC/Laborer.md):** Physical workforce (dockers, fungal farm hands, factory drudges, boiler tenders). Solid Fortitude, heavy hauling, tool-weapon mastery, and bar-brawler feats.
-- **[Professional](../../Classes/NPC/Professional.md):** Educated specialists (barristers/advocates, accountants, university teachers, diplomats). High mental saves, legal/forensic mastery, bureaucratic shielding, and fragile combat profiles.
-- **[Commoner / Burgher](../../Classes/NPC/Commoner.md):** Urban commercial baseline (tavern keepers, stall shopkeepers, innkeepers, domestic servants). High Will, rumor gathering, and counter-cover defense.
-- **[Sailor (Air & Sea)](../../Classes/NPC/Sailor.md):** Ship and airship crew, riggers, deckhands, and vessel skippers. Mobile acrobats and kinetics aboard rolling decks and aerial riggings, with dedicated piloting actions and deck conditionings.
-- **[Craftsman / Artisan Apprentice](../../Classes/NPC/Craftsman.md):** Guild rank-and-file (blacksmith strikers, tanners, carpenters, bricklayers). Everyday repairs, forge/vat resistances, and trade tool strikes without the heroic NeitherTeck masterworks of PC Artisans.
+To quickly populate spires, courts, markets, and factories with believable everyday citizens without using complex PC class chassis, the following dedicated civilian NPC classes are available in [`Classes/NPC/`](../Classes/NPC):
+- **[Laborer](../Classes/NPC/Laborer.md):** Physical workforce (dockers, fungal farm hands, factory drudges, boiler tenders). Solid Fortitude, heavy hauling, tool-weapon mastery, and bar-brawler feats.
+- **[Professional](../Classes/NPC/Professional.md):** Educated specialists (barristers/advocates, accountants, university teachers, diplomats). High mental saves, legal/forensic mastery, bureaucratic shielding, and fragile combat profiles.
+- **[Commoner / Burgher](../Classes/NPC/Commoner.md):** Urban commercial baseline (tavern keepers, stall shopkeepers, innkeepers, domestic servants). High Will, rumor gathering, and counter-cover defense.
+- **[Sailor (Air & Sea)](../Classes/NPC/Sailor.md):** Ship and airship crew, riggers, deckhands, and vessel skippers. Mobile acrobats and kinetics aboard rolling decks and aerial riggings, with dedicated piloting actions and deck conditionings.
+- **[Craftsman / Artisan Apprentice](../Classes/NPC/Craftsman.md):** Guild rank-and-file (blacksmith strikers, tanners, carpenters, bricklayers). Everyday repairs, forge/vat resistances, and trade tool strikes without the heroic NeitherTeck masterworks of PC Artisans.
 - **Tool AP Discount:** Each civilian NPC class possesses a 1-point AP discount on tools matching their registered daily trade.
 
 ---

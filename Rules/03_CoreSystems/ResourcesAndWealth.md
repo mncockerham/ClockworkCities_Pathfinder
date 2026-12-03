@@ -88,7 +88,7 @@ Every character's access to money, equipment, and personnel is governed by five 
   - If a character's Standing drops, their task concludes, or they leave their post, these items are immediately recalled. Losing requisitioned equipment is judged by the organization's quartermaster based on the item's rarity/cost and whether it was lost in honorable service versus negligence.
 
 ### 4. Retainers (Subordinates, Institutional Support & The Part-Time PC Option)
-- **Governed by Dedicated Rules:** All mechanics for NPC retainers, bodyguards, and hirelings are codified in [Rules/05_AdversariesAndAllies/retainers.md](../05_AdversariesAndAllies/retainers.md).
+- **Governed by Dedicated Rules:** All mechanics for NPC retainers, bodyguards, and hirelings are codified in [Rules/05_MountsAndRetainers/retainers.md](../05_AdversariesAndAllies/retainers.md).
 - **Zero Cost & Not Tracked in Character Wealth:** Retainers are supported entirely by the sponsoring family house, commercial firm, or syndicate pipeline. There is **no cost to having them**, and they are **never tracked as part of character wealth or personal property limits**.
 - **Two Acquisition Tracks:**
   - *Social Status Track:* Base Nobles/Merchants get 1 Retainer (all levels); Greater Nobles/Wall Merchants get 1 at Lv 1, 2nd at Lv 5. (Retainer Level = $\\lceil \\text{PC Level}/4 \\rceil$, min 1).

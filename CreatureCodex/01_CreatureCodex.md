@@ -127,7 +127,7 @@ Outside the protective grounding shields of Great Spires and walled hamlets, the
 ### D. Apex Mutant: The Neither Colossus (Grave Behemoth)
 - **Habitat:** Deep surface chasms, dead spire ruins, and epicenter craters of ancient cataclysms.
 - **Description:** Mountainous, quadrupedal horrors composed of calcified bone, fossilized Neithercrete, and boiling Neither sludge.
-- **Combat Role:** Crucible / Boss Encounter (Level 12 to Level 16 Behemoth).
+- **Combat Role:** Crucible / Boss Encounter (Level 12 to Level 14 Behemoth).
 - **Key Abilities:**
   - **Atmospheric Dead Zone (Aura 60 ft):** Squeezes surrounding air; counts as **Hostile Air (Air Shift Level 3)** to all living creatures within the aura.
   - **Ground-Shaking Slam:** `3d12+12` bludgeoning with 15-foot reach + Greater Push.
@@ -211,7 +211,7 @@ To allow Storytellers to quickly grab standard natural animals and scale them wi
 
 ## 9. Modular Enhancement Templates (Scaling to Any Threat Level)
 
-By applying one or more **Modular Enhancement Templates** (`Classes/Creature/`), a Storyteller can instantly scale any unmodified animal up or down along eight biological and environmental vectors:
+By applying one or more **Modular Enhancement Templates** (`CreatureCodex/Templates/`), a Storyteller can instantly scale any unmodified animal up or down along eight biological and environmental vectors:
 
 ```
                           ┌──> [Brute (STR)]: +HP, flat dmg, knockback, resistance, fury
@@ -252,9 +252,9 @@ By applying one or more **Modular Enhancement Templates** (`Classes/Creature/`),
 
 ---
 
-## 10. Comprehensive Adversary Tier Matrix (Levels -1 to 16)
+## 10. Comprehensive Adversary Tier Matrix (Levels -1 to 14 — E10 Capstone Scale)
 
-This master matrix allows Storytellers to immediately select appropriate adversaries across all four setting bands and the rescaled animal hierarchy:
+Under the **Level 10 Character Cap + Capstone Mastery** framework, **Levels 11–14** represent Severe to Extreme Boss Crucibles (`PL+1` to `PL+4`) for max-level characters:
 
 | Level | Adversary Name | Category | HP | AC | Typical Group / Role | Setting Context |
 |:---:|---|---|:---:|:---:|---|---|
@@ -284,9 +284,9 @@ This master matrix allows Storytellers to immediately select appropriate adversa
 | **9** | **King's Guard Inquisitor** | Crown Enforcer | 145 | 29 | Strike team leader | High-radiance wands; total eradication mandate. |
 | **10** | **Grizzly Bear (Solo Martial Match)** | **Benchmark** | — | — | **Single L10 Hero Required** | **Fair 1-on-1 martial test of a Level 10 Champion/Soldier.** |
 | **10** | **Royal Clockwork Colossus** | Super-Construct | 185 | 30 | Citadel gates | Hardness 12; dual rotary radiant cannons. |
-| **11** | **Vampire Patriarch / Matriarch** | Aberrant Mastermind | 195 | 31 | Ancient shadow noble | High-society ruler; dominates thralls; rapid regeneration. |
-| **12** | **Great Mammoth / Behemoth** | Natural Mega-Fauna | 240 | 31 | Herd matriarch | Trample, massive reach, sweeps entire frontlines. |
-| **14** | **Apex Neither Colossus** | Ancient Horror | 290 | 35 | Crucible Encounter | Atmospheric dead-zone aura; cartridge jams; massive sweep. |
-| **16** | **Deep Void Sovereign** | Abyssal Cataclysm | 360 | 38 | Campaign Capstone | Layer 6 entity; boiling steam and cellular necrotic decay. |
+| **11** | **Vampire Patriarch / Matriarch** | Aberrant Mastermind | 195 | 31 | `PL+1` Boss vs L10 Party | High-society ruler; dominates thralls; rapid regeneration. |
+| **12** | **Great Mammoth / Behemoth** | Natural Mega-Fauna | 240 | 32 | `PL+2` Severe Boss vs L10 Party | Trample, massive reach, sweeps entire frontlines. |
+| **13** | **Apex Neither Colossus** | Ancient Horror | 275 | 34 | `PL+3` Crucible Boss vs L10 Party | Atmospheric dead-zone aura; cartridge jams; massive sweep. |
+| **14** | **Deep Void Sovereign** | Abyssal Cataclysm | 320 | 36 | `PL+4` Campaign Capstone Boss | Layer 6 entity; boiling steam and cellular necrotic decay. |
 
 

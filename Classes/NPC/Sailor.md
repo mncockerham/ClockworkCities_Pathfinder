@@ -85,7 +85,7 @@ Every NPC Sky Captain is designated with one of four primary masteries:
 * **Weapons:** Master Dueling Saber (+17, 2d6+5 S, Deadly d8), Twin Heavy Pistols (+16, 2d6+3 P).
 * **Tactics:** Aggressively grapples and boards, using *Broadside Battery Cadence* followed by leading the boarding charge with *Deck Panache*.
 
-### Tier 3: Royal Sky Navy Commodore (Level 12 NPC)
+### Tier 3: Royal Sky Navy Commodore (Level 10 Capstone NPC)
 * **Role:** Flag officer commanding Spire battle fleets, aerial blockades, or massive war dreadnoughts.
 * **HP:** 180 (Deck) / 120 (On Foot) | **AC:** 32 (Deck) / 27 (On Foot)
 * **Skills:** Military Warfare Lore +24, Airship Lore +24, Society +22, Diplomacy +22.

@@ -230,14 +230,14 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Incredible Improvisation `[Player Core p.48]`:** *Prerequisite: Clever Improviser.* Once per day, gain a +4 circumstance bonus to an untrained skill check.
 - **Multitalented `[Player Core p.48]` `[Modified]`:** Gain a 2nd-level Multiclass Dedication feat, ignoring its attribute prerequisites if you are a Half-Elf or blurred-heritage Human.
 
-#### 13th Level
+#### 9th Level
 - **Pinnacle of Human Grit:** Once per day when you would be reduced to 0 HP by an attack or hazard, you can drop to 1 HP instead. If you do, your adrenaline surges, granting you a +10-foot status bonus to Speed for 1 round.
 - **Polymath Apprentice:** Gain trained proficiency in three skills of your choice, or improve two skills from trained to expert.
 - **Bounce Back `[Player Core p.48]` `[Modified]`:** Once per day when you regain consciousness from 0 HP, you do not suffer the post-knockout initiative penalty and immediately clear 1 step of nonlethal disorientation (`[Healing.md §6]`).
 - **Stubborn Persistence `[Player Core p.48]`:** Succeed at a DC 15 flat check to ignore becoming *Fatigued* after forced marches, night watches, or long foundry shifts.
 - **Unconventional Expertise `[Player Core p.49]`:** *Prerequisite: Unconventional Weaponry.* Advance your chosen unconventional weapon to Expert/Master matching your primary class weapon proficiency.
 
-#### 17th Level
+#### Capstone Mastery Feats (Post-Level 10)
 - **Heroic Presence `[one-action]` `[Player Core p.49]` `[Modified]`:** *(Non-magical leadership)* Once per day, rally up to 10 allies within 30 feet, granting them Temporary HP equal to your Level + CHA modifier and a +2 status bonus to Will saves against fear for 1 minute.
 
 ---
@@ -274,12 +274,12 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Death's Drums `[Player Core p.56]` `[Modified]`:** While carrying an active **Critical or Mortal Wound** (`[Healing.md]`) or taking persistent bleed/fire damage, you gain a **+2 status bonus to Fortitude saves**.
 - **Undying Ferocity `[Player Core p.56]`:** *Prerequisite: Orc Ferocity.* When you trigger *Orc Ferocity*, you also gain Temporary Hit Points equal to your Character Level.
 
-#### 13th Level
+#### 9th Level
 - **Neither-Storm Navigator (Also Half-Elf):** You read the howling atmospheric surges. When guiding a team, vehicle, or caravan through a Neither Storm, reduce the effective storm intensity by 1 level for your entire group.
 - **Unstoppable Bulk:** Your dense muscle and bone absorb kinetic shock. You gain physical resistance 3 against bludgeoning and slashing damage.
 - **Incredible Ferocity `[Player Core p.56]`:** *Prerequisite: Orc Ferocity.* You can use *Orc Ferocity* once per hour instead of once per day.
 
-#### 17th Level
+#### Capstone Mastery Feats (Post-Level 10)
 - **Rampaging Ferocity `[free-action]` `[Player Core p.57]`:** *Prerequisite: Orc Ferocity.* When you trigger *Orc Ferocity*, immediately make a single melee Strike or Stride as a free action.
 
 ---
@@ -307,7 +307,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Elf Step `[one-action]` `[Player Core p.44]`:** Step 5 feet twice in a single action to slip out of melee reach or flank in a duel.
 - **Expert Longevity `[Player Core p.44]`:** *Prerequisite: Ancestral Longevity.* Upgrade your daily archive study skill to **Expert** proficiency.
 
-#### 13th Level
+#### 9th Level
 - **Pure Bloodline Memory / Universal Longevity `[Player Core p.44]` `[Modified]`:** You access pre-collapse technical archives. Once per day, you can attempt any Knowledge, Crafting, or Medicine check as if you possessed Master proficiency, and you can swap your *Longevity* skills with 10 minutes of reference review.
 - **Avenge Ally `[one-action]` `[Player Core p.44]`:** When within 30 feet of an unconscious or dying ally, make a Strike with a fortune roll (roll twice and take the higher result) against the foe who downed them.
 
@@ -336,7 +336,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Feather-Step Descent:** You know how to catch air drafts. You treat all falls as if they were 20 feet shorter.
 - **Pinch Time / Hyper-Focus `[Player Core p.59]` `[Modified]`:** *(Non-magical reflex surge)* Once per day, become *Quickened* for 1 round (your extra action can be used to Stride, Step, Balance, or Interact with airship rigging/reloads).
 
-#### 13th Level
+#### 9th Level
 - **Neither-Storm Navigator (Also Orc):** Reduce effective storm intensity by 1 level when navigating an airship or leading a party through a Neither Storm.
 - **High-Altitude Mastery:** You can operate in the highest reaches of the Aither or the depths of the Zone indefinitely without suffering hypoxia or cold exposure.
 
@@ -369,13 +369,13 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Mountain's Stoutness `[Player Core p.40]` `[Modified]`:** Increases your maximum Hit Points by your **Character Level** (stacking with *Toughness* to expand your **3-Step Wound Thresholds** per `[Healing.md §2]`), and increases your Biological Death Threshold by $+0.5 \times \text{Step}$.
 - **Structural Stress Reader `[Player Core p.40]` `[Replaces Stonewalker]`:** *(Replaces magical *Meld into Stone*)* By spending 1 minute inspecting a tunnel or Spire foundation, you determine the exact thickness of walls, locate hollow chambers up to 30 feet behind stone, and identify the exact load-bearing point to place a demolition charge.
 
-#### 13th Level
+#### 9th Level
 - **Unyielding Stone:** When an effect would force you to move or knock you prone, you can use a reaction ([reaction]) to plant your footing, completely negating the forced movement or remaining standing.
 - **Deep-Vein Master:** You can navigate completely dark tunnels and labyrinthine mines without needing to map your route; you never lose your sense of depth or direction underground.
 - **March the Mines `[Player Core p.41]` `[Modified]`:** *(Non-magical pathfinding)* When leading a party through subterranean mines, Warrens tunnels, or mountain passes, double your party's overland travel speed and leave zero tracks.
 - **Telluric Power `[Player Core p.41]`:** Deal a +1 circumstance bonus to damage per weapon damage die on melee Strikes when both you and the target are standing on the same stone, earth, or Neithercrete surface.
 
-#### 17th Level
+#### Capstone Mastery Feats (Post-Level 10)
 - **Stonewall `[reaction]` `[Player Core p.41]` `[Modified]`:** *(Physical bracing, not petrification)* Once per day as a reaction when hit by a physical strike or blast, lock your stance and armor joints to gain **Resistance 15 to all physical damage** and immunity to forced movement until the start of your next turn (becoming *Slowed 1* for 1 round).
 
 ---
@@ -395,6 +395,6 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Caustic Blood:** Your blood is saturated with reactive subterranean minerals and acids. When you take slashing or piercing damage from an adjacent foe, that foe takes acid damage equal to half your level.
 - **Geothermal Fortitude:** You gain a +2 circumstance bonus on Fortitude saves against poisons and exhaustion, and require only 4 hours of sleep per day.
 
-#### 13th Level
+#### 9th Level
 - **Volcanic Tolerance:** Increase your Fire Resistance to equal your character level. You can submerge your bare hands directly into molten bronze, glass, or boiling sulfur for up to 1 round without taking damage.
 - **Void Acclimation:** You can survive exposure to extreme atmospheric pressure and deep-earth toxic gases that would crush or suffocate surface humans.

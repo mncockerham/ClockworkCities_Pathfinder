@@ -2,7 +2,7 @@
 
 - **Base Class:** Fighter `[Player Core p.136]`
 - **Status:** **Modified** (1-to-1 baseline with Pathfinder 2e Remaster Fighter; ready for setting customization)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial
 
 ---
@@ -19,7 +19,7 @@
 ## 2. Core Class Features
 *At baseline, Soldier class features match the Pathfinder 2e Remaster Fighter [Player Core p.138] 1-to-1.*
 
-### Soldier Advancement (Levels 1–20)
+### Soldier Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table 3–8: Fighter Advancement [Player Core p.138]*
 
 | Level | Class Features Gained |
@@ -34,16 +34,7 @@
 | **8** | **Sharing Shield Defense (2 Adjacent Allies)**, Soldier feat, skill feat |
 | **9** | Combat Flexibility, Juggernaut, skill increase |
 | **10** | Attribute boosts (4 attributes), Soldier feat, skill feat |
-| **11** | Armor Expertise, Soldier Expertise (class DC to Expert), general feat, skill increase |
-| **12** | Soldier feat, skill feat |
-| **13** | Weapon Legend, skill increase |
-| **14** | Soldier feat, skill feat |
-| **15** | Attribute boosts (4 attributes), Evasion, **Formation Fighting (`+3`)**, Improved Flexibility, general feat, skill increase |
-| **16** | Soldier feat, skill feat |
-| **17** | Armor Mastery, skill increase |
-| **18** | Soldier feat, skill feat |
-| **19** | Versatile Legend, general feat, skill increase |
-| **20** | Attribute boosts (4 attributes), Soldier feat, skill feat |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -53,10 +44,10 @@
 | 1 | Hit Points | `[Player Core p.138]` | **Unchanged** | 10 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.138]` | **Unchanged** | Strength or Dexterity. |
 | 1 | Initial Proficiencies | `[Player Core p.138]` | **Unchanged** | Perception: Expert.<br>Fortitude: Expert, Reflex: Expert, Will: Trained.<br>Skills: Trained in Athletics or Acrobatics, plus 3 + Int mod.<br>Attacks: Expert in simple, martial, and unarmed; Trained in advanced.<br>Defenses: Trained in light, medium, heavy armor, and unarmored defense.<br>Class DC: Trained in Soldier (Fighter) class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Crown Army Regiments & Garrison Infantry*, *Siege Artillery & Great Arc Cannon Batteries*, *Arms Bunker Quartermasters & Ordnance Depots*, or *Outland Rangers & Frontier Forts*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military**, **Law Enforcement** (*Ward Constabulary & Precinct Watch*, *Private House Guards & Licensed Bodyguards*), **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Foundrymen, Millhands & Boilermakers*), or **Criminal Underworld** (*Ward 13 Prize-Fighting Pits*, *Warrens Rookeries & Street Gangs*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific regiment/guard company), **3) Specific Place** (`+2`, single barracks/ward/bunker), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–20 (**every 4 levels: `4, 8, 12, 16, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 13+; capped at **Master**). May swap up to **1** entry per level-up. |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Crown Army Regiments & Garrison Infantry*, *Siege Artillery & Great Arc Cannon Batteries*, *Arms Bunker Quartermasters & Ordnance Depots*, or *Outland Rangers & Frontier Forts*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military**, **Law Enforcement** (*Ward Constabulary & Precinct Watch*, *Private House Guards & Licensed Bodyguards*), **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Foundrymen, Millhands & Boilermakers*), or **Criminal Underworld** (*Ward 13 Prize-Fighting Pits*, *Warrens Rookeries & Street Gangs*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific regiment/guard company), **3) Specific Place** (`+2`, single barracks/ward/bunker), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–10 (+ Capstone) (**every 4 levels: `4, 8, 12, 16, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 13+; capped at **Master**). May swap up to **1** entry per level-up. |
 | 1 | Reactive Strike | `[Player Core p.138]` | **Unchanged** | Make a melee Strike as a reaction against a creature that manipulates, moves, or makes a ranged attack. |
 | 1 | Shield Block | `[Player Core p.138]` | **Unchanged** | Shield Block general feat granted as a bonus class feature. |
-| 1, 7, 15 | **Formation Fighting (`+1 / +2 / +3`)** | `[feats.md]` | **New** | **Trench & Phalanx Infantry Drill:** Whenever you are fighting **within 10 feet** of at least one other **Soldier** (or any ally who has the **Formation Drill** general feat; see `[feats.md §4.A]`), you gain a **+1 circumstance bonus to melee damage rolls and to saving throws and DCs against Fear, Shove, Trip, and Grapple**. This bonus increases to **+2 at 7th level** and **+3 at 15th level**. In addition, while you are **adjacent (within 5 feet)** to a Soldier or *Formation Drill* ally, **neither of you can be Flanked** (unless both of you are flanked simultaneously). *(Tactical Trade-Off: Bunching up in formation negates flanking and boosts melee/shield defense, but exposes the formation to **Bombardier** manifolds and area-of-effect blasts!)* |
+| 1, 7, Capstone | **Formation Fighting (`+1 / +2 / +3`)** | `[feats.md]` | **New** | **Trench & Phalanx Infantry Drill:** Whenever you are fighting **within 10 feet** of at least one other **Soldier** (or any ally who has the **Formation Drill** general feat; see `[feats.md §4.A]`), you gain a **+1 circumstance bonus to melee damage rolls and to saving throws and DCs against Fear, Shove, Trip, and Grapple**. This bonus increases to **+2 at 7th level** and **+3 via Capstone Mastery**. In addition, while you are **adjacent (within 5 feet)** to a Soldier or *Formation Drill* ally, **neither of you can be Flanked** (unless both of you are flanked simultaneously). *(Tactical Trade-Off: Bunching up in formation negates flanking and boosts melee/shield defense, but exposes the formation to **Bombardier** manifolds and area-of-effect blasts!)* |
 | 1, 8 | **Sharing Shield Defense (`+2 AC`)** | — | **New** | **Overlapping Shield Wall:** Whenever you are wielding a shield and use **Raise a Shield `[one-action]`**, you can extend a **+2 circumstance bonus to AC** to **1 ally in an adjacent square** (5 feet) for as long as they remain adjacent to you while your shield is raised. At **8th level**, you can extend this **+2 circumstance bonus to AC** to **up to 2 allies in adjacent squares**! |
 | 1 | Soldier Feat | `[Player Core p.138]` | **Unchanged** | 1st-level class feat. |
 | 3 | Bravery | `[Player Core p.139]` | **Unchanged** | Will saves increase to Expert. Success vs. fear becomes critical success; reduce frightened condition by 1 when frightened. |
@@ -64,13 +55,9 @@
 | 7 | Battlefield Surveyor | `[Player Core p.139]` | **Unchanged** | Perception increases to Master; +2 circumstance bonus to Perception initiative rolls. |
 | 9 | Combat Flexibility | `[Player Core p.139]` | **Unchanged** | Gain one flexible 1st- or 2nd-level Soldier feat during daily preparations. |
 | 9 | Juggernaut | `[Player Core p.139]` | **Unchanged** | Fortitude saves increase to Master. Success becomes critical success. |
-| 11 | Armor Expertise | `[Player Core p.139]` | **Unchanged** | Proficiency with light, medium, heavy, and unarmored defense increases to Expert. |
-| 11 | Soldier Expertise | `[Player Core p.139]` | **Unchanged** | Soldier class DC increases to Expert. |
-| 13 | Weapon Legend | `[Player Core p.139]` | **Unchanged** | Proficiency with chosen weapon group increases to Legendary; all other simple, martial, and unarmed attacks increase to Master. |
-| 15 | Evasion | `[Player Core p.139]` | **Unchanged** | Reflex saves increase to Master. Success becomes critical success. |
-| 15 | Improved Flexibility | `[Player Core p.139]` | **Unchanged** | Combat Flexibility grants a second flexible feat up to 8th level. |
-| 17 | Armor Mastery | `[Player Core p.139]` | **Unchanged** | Proficiency with light, medium, heavy, and unarmored defense increases to Master. |
-| 19 | Versatile Legend | `[Player Core p.139]` | **Unchanged** | Master proficiency with advanced weapons; Legendary with simple, martial, and unarmed attacks. |
+| Capstone *(was 11)* | Armor Expertise | `[Player Core p.139]` | **Unchanged** | Proficiency with light, medium, heavy, and unarmored defense increases to Expert. |
+| Capstone *(was 11)* | Soldier Expertise | `[Player Core p.139]` | **Unchanged** | Soldier class DC increases to Expert. |
+| Capstone *(was 13)* | Weapon Legend | `[Player Core p.139]` | **Unchanged** | Proficiency with chosen weapon group increases to Legendary; all other simple, martial, and unarmed attacks increase to Master. |
 
 ---
 

@@ -61,8 +61,8 @@ To determine which Pathfinder 2e Remaster (and core legacy) archetypes are avail
 | **Beastmaster** | PC2 p.199 | **Modified** | Handlers of domesticated mastiffs, falconry for nobles, or trained vermin-hounds in the Warrens. *No supernatural bonding; training and handling only.* |
 | **Bounty Hunter** | PC2 p.201 | **Unchanged** | Warrens headhunters, bail enforcement agents tracking fugitive debtors across wards. |
 | **Celebrity** | PC2 p.202 | **Unchanged** | Aristocratic socialites, famous arena pugilists, theater stars in Ward 13 luxury circles. |
-| **Cavalier / WarRider** *(Core Class)* | PC2 p.202 | **Note** | Elevated to the full 1–20 **[WarRider (Spire Cavalier)](../Core/WarRider.md)** class (with its own *WarRider / Cavalier Dedication* at Feat 2). Base Cavalier archetype feats integrate directly into the WarRider class progression. |
-| **Dandy** *(Core Archetype)* | PC2 p.203 | **Note** | In our system, **Dandy** is elevated to a full 1–20 base class. Base feats from the archetype feed directly into the Dandy class feats list. |
+| **Cavalier / WarRider** *(Core Class)* | PC2 p.202 | **Note** | Elevated to the core 1–10 (+ Capstone) **[WarRider (Spire Cavalier)](../Core/WarRider.md)** class (with its own *WarRider / Cavalier Dedication* at Feat 2). Base Cavalier archetype feats integrate directly into the WarRider class progression. |
+| **Dandy** *(Core Archetype)* | PC2 p.203 | **Note** | In our system, **Dandy** is elevated to a core 1–10 (+ Capstone) base class. Base feats from the archetype feed directly into the Dandy class feats list. |
 | **Dual-Weapon Warrior** | PC2 p.205 | **Unchanged** | Twin-shortsword salon duelists, Warrens trench knife fighters, boarding shock troops. |
 | **Duelist** | PC2 p.206 | **Unchanged** | Formal single-blade aristocratic dueling masters, rapier and smallsword fencing masters. |
 | **Gladiator** | PC2 p.209 | **Unchanged** | Prizefighters in illegal Warrens pits or sponsored combatants in noble amphitheaters. |
@@ -72,7 +72,7 @@ To determine which Pathfinder 2e Remaster (and core legacy) archetypes are avail
 | **Medic** | PC2 p.215 | **Modified** | Emergency trauma responders, frontline field stretchermen, biological triage practitioners (synergizes with 3-Step Wound rules). |
 | **Pirate** | PC2 p.216 | **Modified** | **Sky Pirate / Airship Raider**. Corsair boarding experts, grappling-hook assault troops raiding merchant dirigibles in the Zone. |
 | **Poisoner** | PC2 p.217 | **Modified** | Chemical saboteurs, venom distillers extracting paralyzing extracts from subterranean Neither fungi. |
-| **Scout** *(Core Archetype)* | PC2 p.219 | **Note** | Elevated to a core 1–20 class in Clockwork Cities. Base archetype feats integrate directly into the Scout class progression. |
+| **Scout** *(Core Archetype)* | PC2 p.219 | **Note** | Elevated to a core 1–10 (+ Capstone) class in Clockwork Cities. Base archetype feats integrate directly into the Scout class progression. |
 | **Snarecrafter** | PC2 p.221 | **Modified** | Trap engineers, tripwire defensive specialists, minefield and perimeter barricade technicians. |
 | **Vehicle Mechanic / Driver** | GMC / PC2 | **Modified** | **Airship Helmsman / Rigging Specialist**. Directing boiler mechanics, pneumatic levers, steering vanes, and radiant engine regulators. |
 | **Vigilante** | PC2 / APG | **Modified** | Dual-identity aristocrats acting as Warrens masked vigilantes or guild operatives running covert off-the-books operations. |

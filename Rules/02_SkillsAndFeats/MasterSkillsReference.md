@@ -183,10 +183,10 @@ Whenever you acquire a social skill, you choose **either a Broad or Narrow focus
 
 Characters acquire starting Social Skills based on their class's civic integration:
 
-| Social Tier & Classes | Starting Class Base | Social Advancement Levels *(Separate from Skill Increases)* | Total Advancements (Lv 1–20) | Max Cap | Re-Training Rate |
+| Social Tier & Classes | Starting Class Base | Social Advancement Levels *(Separate from Skill Increases)* | Total Advancements (Lv 1–10) | Max Cap | Re-Training Rate |
 | :--- | :---: | :--- | :---: | :---: | :---: |
-| **Tier 1: The Influence Trio**<br>*(Merchant, Noble, Grey Marketeer)* | **4** | Every Even Level (`2, 4, 6, 8, 10, 12, 14, 16, 18, 20`) + Bonus at Levels `5, 11, 17` | **13** | **Legendary** *(Uncapped)* | Swap up to 4 entries / level |
-| **Tier 2: Social, Maritime & Guild Leaders**<br>*(Rake, Scholar, NPC Sailor)* | **3** *(Rake 2)* | Every Even Level (`2, 4, 6, 8, 10, 12, 14, 16, 18, 20`) | **10** | **Legendary** *(Max 2)* | Swap up to 3 entries / level |
-| **Tier 3: Tech & Command Specialists**<br>*(Officer, Clockwork Engineer, Chirurgeon)* | **2** | Every 3 Levels (`3, 6, 9, 12, 15, 18`) | **6** | **Legendary** *(Max 1 in core sphere)* | Swap up to 2 entries / level |
-| **Tier 4: Frontline Martials & Field Operatives**<br>*(Soldier, Pugilist, Survivor, Clockwork Rifleman, Scout)* | **1** | Every 4 Levels (`4, 8, 12, 16, 20`) | **5** | **Master** *(Cannot reach Legendary without archetype)* | Swap up to 1 entry / level |
+| **Tier 1: The Influence Trio**<br>*(Merchant, Noble, Grey Marketeer)* | **4** | Every Even Level (`2, 4, 6, 8, 10`) + Bonus at Levels `3, 7` | **7** *(+ Capstone)* | **Legendary** *(Uncapped)* | Swap up to 4 entries / level |
+| **Tier 2: Social, Maritime & Guild Leaders**<br>*(Rake, Scholar, NPC Sailor)* | **3** | Every Even Level (`2, 4, 6, 8, 10`) | **5** *(+ Capstone)* | **Legendary** *(Max 2)* | Swap up to 3 entries / level |
+| **Tier 3: Tech & Command Specialists**<br>*(Officer, Clockwork Engineer, Chirurgeon)* | **2** | Levels `3, 5, 8, 10` | **4** *(+ Capstone)* | **Legendary** *(Max 1 in core sphere)* | Swap up to 2 entries / level |
+| **Tier 4: Frontline Martials & Field Operatives**<br>*(Soldier, Marksman, WarRider, Pugilist, Survivor, Clockwork Rifleman, Scout)* | **1** | Every 3 Levels (`3, 6, 9`) | **3** *(+ Capstone)* | **Master** *(Cannot reach Legendary without archetype)* | Swap up to 1 entry / level |
 

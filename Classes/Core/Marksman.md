@@ -2,7 +2,7 @@
 
 - **Base Class:** Composite of Fighter (Archer) `[Player Core p.136]`, Gunslinger (Crossbow) `[Guns & Gears p.106]`, and Archer Archetype `[Player Core 2 p.196]`
 - **Status:** **New** (Dedicated **Tier 0 / Lowest AP** non-magical, non-NeitherTeck Bow & Crossbow Martial Class)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial (Bows, Crossbows, Mechanical Tension & All-Strata Ballistics)
 - **Active Surge AP Tier:** **Tier 0 (Dedicated Martials — Lowest AP: +0 Base AP at Lv 1, +1 AP at Levels 10 & 20)**
 
@@ -24,7 +24,7 @@
 
 ## 2. Core Class Features
 
-### Marksman Advancement (Levels 1–20)
+### Marksman Advancement (Levels 1–10 + Capstone Mastery)
 
 | Level | Class Features Gained |
 |:---:|---|
@@ -38,16 +38,7 @@
 | **8** | Marksman feat, skill feat |
 | **9** | Advanced Creed Technique, Iron Nerve (Will to Expert), Marksman Expertise (class DC to Expert), skill increase |
 | **10** | Attribute boosts (4 attributes), Marksman feat, skill feat *(+1 Base AP from Tier 0)* |
-| **11** | Armor Expertise, general feat, Juggernaut, skill increase |
-| **12** | Marksman feat, skill feat |
-| **13** | Bow & Crossbow Legend, Incredible Senses (Perception to Legendary), skill increase |
-| **14** | Marksman feat, skill feat |
-| **15** | Attribute boosts (4 attributes), Greater Creed Mastery, Greater Weapon Specialization, Improved Evasion, general feat, skill increase |
-| **16** | Marksman feat, skill feat |
-| **17** | Armor Mastery, skill increase |
-| **18** | Marksman feat, skill feat |
-| **19** | General feat, Marksman Mastery (class DC to Master), Supreme Fletcher, skill increase |
-| **20** | Attribute boosts (4 attributes), Marksman feat, skill feat *(+1 Base AP from Tier 0)* |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -59,7 +50,7 @@
 | **1** | **Key Attribute** | `[Player Core p.138]` | **Unchanged** | **Dexterity** (or Strength for heavy compound bow / siege arbalest builds). |
 | **1** | **Active Surge AP Tier** | `[NeitherTeckRules.md §4]` | **New** | **Tier 0 (Dedicated Martials — Lowest AP):** **+0 Base AP** at Level 1 (+1 AP at Levels 10 and 20). All Marksman class features and feats cost **0 AP**. |
 | **1** | **Initial Proficiencies** | `[PC1 p.138 / G&G p.106]` | **Modified** | • **Perception:** Expert.<br>• **Saving Throws:** Expert in Fortitude and Reflex; Trained in Will.<br>• **Skills:** Trained in Acrobatics, Athletics, or Stealth, plus **3 + Int modifier** additional skills.<br>• **Attacks:** **Expert** in all simple and martial **Bows and Crossbows**; **Trained** in advanced Bows and Crossbows; **Trained** in all other simple and martial weapons and unarmed attacks.<br>• **Defenses:** Trained in light armor, medium armor, and unarmored defense.<br>• **Class DC:** Trained in Marksman class DC. |
-| **1** | **Starting Social Skills (`Understanding`) & Social Advancement** | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Outland Rangers & Frontier Forts*, *Crown Army Regiments & Wall Watch*), **Trade Guilds & Commercial Houses** (*Fletchers, Bowyers & Artisans*, *Caravan & Shipping Brokers*), or **Law Enforcement** (*Frontier Marshals*, *Ward Constabulary*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military**, **Law Enforcement**, **Labor Organizations** (*Subterranean Miners, Agricultural Combines, Caravan Teamsters*), **Trade Guilds**, or **Criminal Underworld** (*Warrens Rookeries, Smugglers, Bounty Hunters*).<br>• **Tier 4 Social Advancement Track:** Gain **5 Social Advancements** across Levels 1–20 (**Levels `4, 8, 12, 16, 20`**), capped at **Master**. |
+| **1** | **Starting Social Skills (`Understanding`) & Social Advancement** | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Outland Rangers & Frontier Forts*, *Crown Army Regiments & Wall Watch*), **Trade Guilds & Commercial Houses** (*Fletchers, Bowyers & Artisans*, *Caravan & Shipping Brokers*), or **Law Enforcement** (*Frontier Marshals*, *Ward Constabulary*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military**, **Law Enforcement**, **Labor Organizations** (*Subterranean Miners, Agricultural Combines, Caravan Teamsters*), **Trade Guilds**, or **Criminal Underworld** (*Warrens Rookeries, Smugglers, Bounty Hunters*).<br>• **Tier 4 Social Advancement Track:** Gain **5 Social Advancements** across Levels 1–10 (+ Capstone) (**Levels `4, 8, 12, 16, 20`**), capped at **Master**. |
 | **1** | **Tension & Draw Mastery** | `[G&G p.107]` | **Modified** | Through compound cams, leaf-spring prods, and heavy draw conditioning, you gain a **+1 circumstance bonus to damage rolls with all Bows and Crossbows** (increases to **+2 at 7th level** with Weapon Specialization, and **+3 at 15th level** with Greater Weapon Specialization). In addition, you treat **Advanced Bows and Crossbows** (such as Repeating Crossbows and Compound Greatbows) as **Martial** weapons for proficiency. |
 | **1** | **Marksman's Creed** | — | **New** | Choose your primary archery or arbalest specialization at 1st level: **1) Creed of the Longbowman**, **2) Creed of the Arbalist**, or **3) Creed of the Warrens Skirmisher** (see full details below). |
 | **1** | **Fletcher's Craft (Specialty Ammo)** | — | **New** | You gain the *Specialty Crafting (Woodworking/Fletching)* skill feat. During daily preparations, you can assemble a batch of **4 + half your level** non-magical **Mechanical Trick Arrows or Bolts** at zero cost and **0 AP** (see Section 2.B below). |
@@ -67,11 +58,10 @@
 | **5** | **Bow & Crossbow Mastery** | `[Player Core p.139]` | **Modified** | Your proficiency with all simple, martial, and advanced **Bows and Crossbows** increases to **Master**, and you unlock **critical specialization effects** with Bows (pinning targets to surfaces, 10-ft Interact to pull free) and Crossbows (1d8 persistent bleed + 1-action to remove). Your proficiency with other simple and martial weapons increases to **Expert**. |
 | **7** | **Evasion & Weapon Specialization** | `[Player Core p.155]` | **Unchanged** | Reflex saves increase to **Master** (Success becomes Critical Success). Deal +2 additional damage with Expert weapons, +3 with Master weapons, and +4 with Legendary weapons (stacking with *Tension & Draw Mastery*). |
 | **9** | **Advanced Creed Technique & Iron Nerve** | — | **New** | Gain the 9th-level benefit of your **Marksman's Creed**. Will saves increase to **Expert** (Success vs. fear becomes Critical Success), and Marksman class DC increases to **Expert**. |
-| **11** | **Armor Expertise & Juggernaut** | `[Player Core p.155]` | **Unchanged** | Light armor, medium armor, and unarmored defense increase to **Expert**. Fortitude saves increase to **Master** (Success becomes Critical Success). |
-| **13** | **Bow & Crossbow Legend & Incredible Senses** | `[Player Core p.139]` | **Modified** | Your proficiency with all simple, martial, and advanced **Bows and Crossbows** increases to **Legendary**. Your proficiency with other simple and martial weapons increases to **Master**. Perception increases to **Legendary**. |
-| **15** | **Greater Creed Mastery, Greater Weapon Spec. & Improved Evasion** | — | **New** | Gain the 15th-level pinnacle benefit of your **Marksman's Creed**. Weapon Specialization damage increases to +4 (Expert), +6 (Master), and +8 (Legendary). Reflex saves increase to **Legendary**. |
-| **17** | **Armor Mastery** | `[Player Core p.156]` | **Unchanged** | Light armor, medium armor, and unarmored defense increase to **Master**. |
-| **19** | **Marksman Mastery & Supreme Fletcher** | — | **New** | Marksman class DC increases to **Master**. Your daily batch of free Mechanical Trick Arrows/Bolts increases to **10 + half your level**, and their save DCs always use your Marksman class DC. |
+| Capstone *(was 11)* | **Armor Expertise & Juggernaut** | `[Player Core p.155]` | **Unchanged** | Light armor, medium armor, and unarmored defense increase to **Expert**. Fortitude saves increase to **Master** (Success becomes Critical Success). |
+| Capstone *(was 13)* | **Bow & Crossbow Legend & Incredible Senses** | `[Player Core p.139]` | **Modified** | Your proficiency with all simple, martial, and advanced **Bows and Crossbows** increases to **Legendary**. Your proficiency with other simple and martial weapons increases to **Master**. Perception increases to **Legendary**. |
+| Capstone | **Greater Creed Mastery** | — | **New** | Gain the Capstone Mastery pinnacle benefit of your **Marksman's Creed**. Weapon Specialization damage increases to +4 (Expert), +6 (Master), and +8 (Legendary). Reflex saves increase to **Legendary**. |
+| Capstone | **Marksman Mastery & Supreme Fletcher** | — | **New** | Marksman class DC increases to **Master**. Your daily batch of free Mechanical Trick Arrows/Bolts increases to **10 + half your level**, and their save DCs always use your Marksman class DC. |
 
 ---
 
@@ -81,7 +71,7 @@
 *You master high-draw yew, horn, and pulley-assisted compound bows, sending a hail of heavy shafts downrange faster than any rifleman can cycle a bolt.*
 - **1st Level — Point-Blank & Rapid Nocking:** You gain the *Point-Blank Shot* stance `[Player Core p.140]` as a bonus feat (while in the stance, you do not take the –2 *Volley* penalty with longbows inside 30 feet, and you gain a +2 circumstance bonus to damage with shortbows and crossbows within their first range increment, replacing the +1 from *Tension & Draw Mastery* while within that range). In addition, when making multiple Strikes on your turn with a `Reload 0` Bow, your Multiple Attack Penalty is reduced from –5 / –10 to **–4 / –8**.
 - **9th Level — Elastic Cam Momentum:** When you hit a target with a Bow Strike, your next Bow Strike against the same target before the end of your turn ignores Lesser and Standard Cover and reduces its Multiple Attack Penalty by an additional 1 (to **–3 / –6**).
-- **15th Level — Unbroken Hail:** When using *Double Shot* or *Triple Shot* with a Bow, you do not take the feat's –2 penalty to your attack rolls.
+- **Capstone Mastery — Unbroken Hail:** When using *Double Shot* or *Triple Shot* with a Bow, you do not take the feat's –2 penalty to your attack rolls.
 
 #### 2. Creed of the Arbalist (Heavy Crossbow & Ratchet Crank Specialist)
 *You wield steel-prod crossbows, repeating magazine crossbows, and heavy siege arbalests capable of punching clean through boiler-plate armor.*
@@ -89,7 +79,7 @@
   - **Upgraded Bolt Die:** Any simple or martial Crossbow you wield increases its weapon damage die by **one step** (`1d4` $\rightarrow$ `1d6`, `1d6` $\rightarrow$ `1d8`, `1d8` $\rightarrow$ `1d10`, `1d10` $\rightarrow$ `1d12`), and gains the **Propulsive** trait (adding half your Strength modifier, if positive, to damage from heavy mechanical bracing).
   - **Ratchet Crank Reload `[one-action]`:** In a single action, you perform **1 Interact action to reload** your crossbow AND either **Stride up to half your Speed**, **Step**, or **Take Cover**. If you are wielding a `Reload 2` Heavy Crossbow/Arbalest, spending **2 Actions** completes the entire 2-action reload *plus* lets you Step or Take Cover!
 - **9th Level — Armor-Punching Windlass:** Your Crossbow Strikes ignore the first **5 points of physical Resistance or Shield Hardness** on the target, and on a critical hit, the target is knocked **5 feet directly backward** (or knocked *Prone* if backed against a wall).
-- **15th Level — Split-Second Ratchet:** You treat all `Reload 2` Heavy Crossbows as **`Reload 1`**, and once per round you can perform a 1-action Crossbow reload as a **free action `[free-action]`** at the start of your turn.
+- **Capstone Mastery — Split-Second Ratchet:** You treat all `Reload 2` Heavy Crossbows as **`Reload 1`**, and once per round you can perform a 1-action Crossbow reload as a **free action `[free-action]`** at the start of your turn.
 
 #### 3. Creed of the Warrens Skirmisher (Silent Ambush & Trick-Shot Specialist)
 *You operate in the vertical catwalks of the Warrens, smoky alleyways, and dense Neither fog—striking unseen with takedown bows, hand crossbows, and grappling bolts.*
@@ -97,7 +87,7 @@
   - **Ambush Precision:** Whenever you hit an *Off-Guard* target with a Bow or Crossbow within its first two range increments, you deal an extra **1d6 precision damage** (increasing to **2d6 at 9th level** and **3d6 at 15th level**).
   - **Skirmisher's Reload `[one-action]`:** Interact to reload a crossbow (or draw a specialty arrow for a bow) and either **Hide**, **Sneak**, or **Create a Diversion** as a single action. When you make a Bow or Crossbow Strike while Hidden, the flat DC or Stealth penalty to remain Hidden after firing is reduced by half.
 - **9th Level — Catwalk & Rubble Stalker:** You are never *Off-Guard* while Balancing or Climbing, can fire a two-handed Bow or Crossbow while clinging to a ladder, rope, or wall, and gain a +10-foot status bonus to Speed during the first round of combat.
-- **15th Level — Phantom Fletcher:** Making a Bow or Crossbow Strike while Hidden or Undetected no longer automatically reveals your location; observers must succeed at an active Seek check against your Stealth DC to pinpoint where the shaft came from.
+- **Capstone Mastery — Phantom Fletcher:** Making a Bow or Crossbow Strike while Hidden or Undetected no longer automatically reveals your location; observers must succeed at an active Seek check against your Stealth DC to pinpoint where the shaft came from.
 
 ---
 

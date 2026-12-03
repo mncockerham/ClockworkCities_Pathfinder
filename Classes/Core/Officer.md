@@ -2,7 +2,7 @@
 
 - **Base Class:** Champion `[Player Core 2 p.18]`
 - **Status:** **Modified** (1-to-1 baseline with Pathfinder 2e Remaster Champion; religious deity, holy/unholy sanctification, and divine magic replaced with secular institutional commissions: Military Officers, Constabulary Chiefs, and the King's Guard)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial (Heavy Armor Mastery, Defensive Reactions & Tactical Authority)
 
 ---
@@ -19,7 +19,7 @@
 ## 2. Core Class Features
 *At baseline, Officer class features match the Pathfinder 2e Remaster Champion [Player Core 2 p.18–25], with divine/deity traits replaced with secular Command Mandates.*
 
-### Officer Advancement (Levels 1–20)
+### Officer Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table 2–4: Champion Advancement [Player Core 2 p.20]*
 
 | Level | Class Features Gained |
@@ -34,16 +34,7 @@
 | **8** | Officer feat, skill feat |
 | **9** | Juggernaut, Officer Expertise (class DC to Expert), Tactical Strike, skill increase |
 | **10** | Attribute boosts (4 attributes), Officer feat, skill feat |
-| **11** | Alertness, general feat, Line of Duty, skill increase |
-| **12** | Officer feat, skill feat |
-| **13** | Armor Mastery (Heavy armor to Master), skill increase, Weapon Mastery |
-| **14** | Officer feat, skill feat |
-| **15** | Attribute boosts (4 attributes), General feat, Greater Weapon Specialization, Resolve, skill increase |
-| **16** | Officer feat, skill feat |
-| **17** | Legendary Armor Mastery (Heavy armor to Legendary), skill increase |
-| **18** | Officer feat, skill feat |
-| **19** | General feat, Officer Mastery (class DC to Master), Supreme Commander, skill increase |
-| **20** | Attribute boosts (4 attributes), Officer feat, skill feat |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -53,7 +44,7 @@
 | 1 | Hit Points | `[Player Core 2 p.18]` | **Unchanged** | 10 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core 2 p.18]` | **Unchanged** | Strength or Dexterity. |
 | 1 | Initial Proficiencies | `[Player Core 2 p.18]` | **Modified** | Perception: Trained.<br>Fortitude: Expert, Reflex: Trained, Will: Expert.<br>Skills: Trained in Society or Warfare/Legal Lore, plus 2 + Int mod.<br>Attacks: Trained in simple, martial, and unarmed attacks.<br>Defenses: **Trained in all armor (light, medium, heavy) and unarmored defense**; trained in shields.<br>Class DC: Trained in Officer (Champion) class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 2 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Crown Army Regiments & Garrison Infantry*, *Royal Sky Navy*, *Siege Artillery*, or *Arms Bunker Quartermasters*) or **Law Enforcement** (*Ward Constabulary & Precinct Watch*, *The King's Guard*).<br>• **Selectable Starting Broad Groups:** Choose your `2 + CHA Mod` entries from **Military**, **Law Enforcement**, **Bureaucracy & University Connections** (*Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*), or **Nobility & High Society** (*Lesser & Middle Noble Houses*, *The 25 Great Houses & Royal Court*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific regiment/command/ministry), **3) Specific Place** (`+2`, single ward precinct/fortress/bunker), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 3 Social Advancement Track (Separate from Skill Increases):** Gain **6 Social Advancements** across Levels 1–20 (**every 3 levels: `3, 6, 9, 12, 15, 18`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 11+, **Legendary** at Lv 18+; max 1 Legendary entry in your core sphere). May swap up to **2** entries per level-up. |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 2 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Crown Army Regiments & Garrison Infantry*, *Royal Sky Navy*, *Siege Artillery*, or *Arms Bunker Quartermasters*) or **Law Enforcement** (*Ward Constabulary & Precinct Watch*, *The King's Guard*).<br>• **Selectable Starting Broad Groups:** Choose your `2 + CHA Mod` entries from **Military**, **Law Enforcement**, **Bureaucracy & University Connections** (*Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*), or **Nobility & High Society** (*Lesser & Middle Noble Houses*, *The 25 Great Houses & Royal Court*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific regiment/command/ministry), **3) Specific Place** (`+2`, single ward precinct/fortress/bunker), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 3 Social Advancement Track (Separate from Skill Increases):** Gain **4 Social Advancements** across Levels 1–10 (**at Levels `3, 5, 8, 10`**, plus more via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 4+, **Master** at Lv 7+, **Legendary** at Lv 10+; max 1 Legendary entry in your core sphere). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 11+, **Legendary** at Lv 18+; max 1 Legendary entry in your core sphere). May swap up to **2** entries per level-up. |
 | 1 | Command Mandate | `[Player Core 2 p.19]` | **Replaced (Deity/Cause)** | Your institutional commission and jurisdiction:<br>• **King's Guard Commission:** Supreme royal authority; answers only to the King; legal power to deputize citizens and arrest nobles with King's warrant. Grants the *Retributive Mandate* reaction.<br>• **Constabulary Command:** High-ranking ward constabulary leadership; focused on riot pacification, civic order, and keeping subordinates safe. Grants the *Arresting Interception* reaction.<br>• **Military Field Command:** Regular army captains and fortress garrison officers; focused on tactical formation defense and escorting vital personnel. Grants the *Tactical Withdrawal* reaction. |
 | 1 | Officer's Reaction | `[Player Core 2 p.20]` | **Replaced (Champion's Reaction)** | Unique defensive reaction triggered when an ally within 15 ft is damaged:<br>• ***Retributive Mandate (King's Guard):*** Grant the ally resistance to all damage equal to 2 + your level, and make a melee Strike or step toward the attacker.<br>• ***Arresting Interception (Constable):*** Intercept the blow, forcing the enemy to either deal no damage to the ally or take enfeebled 2 and deal reduced damage.<br>• ***Tactical Withdrawal (Military):*** Grant the ally resistance equal to 2 + your level and allow them to immediately take a free Step. |
 | 1 | Shield Block | `[Player Core 2 p.20]` | **Unchanged** | Shield Block general feat granted as a bonus class feature. |
@@ -61,11 +52,9 @@
 | 7 | Armor Expertise | `[Player Core 2 p.21]` | **Unchanged** | All armor (including heavy armor) increases to Expert. |
 | 9 | Juggernaut | `[Player Core 2 p.21]` | **Unchanged** | Fortitude saves increase to Master; success becomes critical success. |
 | 9 | Tactical Strike | `[Player Core 2 p.21]` | **Replaced (Divine Smite)** | When you use your Officer's Reaction, you deal persistent bleeding or tactical bludgeoning damage to the offending enemy. |
-| 11 | Line of Duty | `[Player Core 2 p.22]` | **Unchanged** | You and nearby allies gain bonuses against fear and mental coercion. |
-| 13 | Armor Mastery | `[Player Core 2 p.22]` | **Unchanged** | Heavy armor and other defenses increase to Master. |
-| 15 | Resolve | `[Player Core 2 p.22]` | **Unchanged** | Will saves increase to Master; success becomes critical success. |
-| 17 | Legendary Armor Mastery | `[Player Core 2 p.22]` | **Unchanged** | Heavy armor and other defenses increase to **Legendary** (unrivaled pinnacle defense). |
-| 19 | Supreme Commander | `[Player Core 2 p.22]` | **New** | You can use your Officer's Reaction twice per round. |
+| Capstone *(was 11)* | Line of Duty | `[Player Core 2 p.22]` | **Unchanged** | You and nearby allies gain bonuses against fear and mental coercion. |
+| Capstone *(was 13)* | Armor Mastery | `[Player Core 2 p.22]` | **Unchanged** | Heavy armor and other defenses increase to Master. |
+| Capstone | Supreme Commander | `[Player Core 2 p.22]` | **New** | You can use your Officer's Reaction twice per round. |
 
 ---
 

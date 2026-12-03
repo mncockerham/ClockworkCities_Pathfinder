@@ -2,7 +2,7 @@
 
 - **Base Class:** Modified Investigator chassis (Academic, Knowledge & Analytical Specialization; item crafting and occult/alchemy removed) `[Player Core 2 p.40]`
 - **Status:** **New / Replaced**
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Knowledge / Skill / Intellect
 
 ---
@@ -39,7 +39,7 @@
 
 ## 2. Core Class Features
 
-### Class Advancement (Levels 1–20)
+### Class Advancement (Levels 1–10 + Capstone Mastery)
 
 | Level | Class Features |
 |:---:|---|
@@ -53,37 +53,28 @@
 | **8** | Scholar Feat, Skill Feat |
 | **9** | Ancestry Feat, Skill Increase, Predictive Trajectory (reaction to warn allies) |
 | **10** | Ability Boosts, Scholar Feat, Skill Feat, Tier 3 Telemetry (+3 Bonuses / 15 Hardness) |
-| **11** | General Feat, Skill Increase, Master Academic Recall, Weapon Specialization |
-| **12** | Scholar Feat, Skill Feat |
-| **13** | Ancestry Feat, Skill Increase, Incredible Analytical Depth |
-| **14** | Scholar Feat, Skill Feat |
-| **15** | Ability Boosts, General Feat, Skill Increase, Legendary Scholar's Field |
-| **16** | Scholar Feat, Skill Feat |
-| **17** | Ancestry Feat, Skill Increase, Master Academic Strike |
-| **18** | Scholar Feat, Skill Feat |
-| **19** | General Feat, Skill Increase, Universal Polymath |
-| **20** | Ability Boosts, Scholar Feat, Skill Feat, Total Analytical Supremacy |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
 ### Hit Points & Proficiencies
 - **Hit Points:** 8 + Constitution modifier per level.
-- **Perception:** Expert (improves to Master at 9th level, Legendary at 17th level).
+- **Perception:** Expert (improves to Master at 9th level).
 - **Saving Throws:**
-  - Fortitude: Trained (improves to Expert at 11th level).
+  - Fortitude: Trained (can improve to Expert via Capstone Polish).
   - Reflex: Trained (improves to Expert at 7th level).
-  - Will: Expert (improves to Master at 5th level, Legendary at 15th level).
+  - Will: Expert (improves to Master at 5th level).
 - **Skills:** Trained in Society, Academia Lore, your Academic Specialty Lore, plus 5 + Intelligence modifier additional skills.
-- **Bombardier Progression (Delayed Track):** Scholars can unlock and advance the Bombardier combat skill for Reaction Manifolds on a delayed progression: Trained at 3rd level, Expert at 9th level, and Master at 17th level (DC = 10 + Level + Prof + Int mod). Receiving training grants a Reaction Manifold for free.
-  - **Academic Mastery:** You gain a Skill Increase and a Skill Feat at **every level** (2nd through 20th). At 3rd, 7th, and 15th levels, you gain an additional Lore skill increase.
+- **Bombardier Progression (Delayed Track):** Scholars can unlock and advance the Bombardier combat skill for Reaction Manifolds on a delayed progression: Trained at 2nd level, Expert at 5th level, and Master at 9th level (DC = 10 + Level + Prof + Int mod). Receiving training grants a Reaction Manifold for free.
+  - **Academic Mastery:** You gain a Skill Increase and a Skill Feat at **every level** (2nd through 10th). At 3rd and 7th levels, you gain an additional Lore skill increase.
 - **Attacks:** Trained in simple weapons, rapiers, shortswords, canes/clubs, crossbows, and light Neither cartridge pistols. Improves to Expert at 5th level, Master at 17th level.
-- **Defenses:** Trained in light armor and unarmored defense. Improves to Expert at 13th level.
+- **Defenses:** Trained in light armor and unarmored defense. Can improve to Expert via Capstone Veteran Defensive Polish.
 - **Starting Social Skills (`Understanding`) & Social Advancement:**
   - **Total Starting Pool (Trained):** `2 Automatic + 3 Class Base + CHA Modifier` (min 1 selectable; see [`Skills.md`](../../Rules/02_SkillsAndFeats/Skills.md)).
   - **2 Automatic Broad Entries:** Choose 2 from **Bureaucracy & University Connections** (*University Collegium & Natural Philosophy*, *Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*, *Zone & Radiant Grid Authorities*, or *Sanatoriums, Chirurgery & Public Health*).
   - **Selectable Starting Broad Groups:** Choose your `3 + CHA Mod` entries from **Bureaucracy & University Connections**, **Trade Guilds & Commercial Houses** (*Neither-Tech & Cartridge Factors*, *Alchemists, Apothecaries & Spore-Brewers*, *Merchant Houses & Counting Houses*), **Nobility & High Society** (*High-Society Salons & Patronage*, *Foreign Embassies & Sky-Dock Enclaves*, *Lesser & Middle Noble Houses*), or **Law Enforcement** (*Courts/Magistrates*, *The King's Guard*).
   - **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific college/ministry/bureau), **3) Specific Place** (`+2`, single ward/court/observatory), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).
-  - **Tier 2 Social Advancement Track (Separate from Skill Increases):** Gain **10 Social Advancements** across Levels 1–20 (**every even level: `2, 4, 6, 8, 10, 12, 14, 16, 18, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 7+, **Legendary** at Lv 15+; max 2 Legendary entries). May swap up to **3** entries per level-up.
+  - **Tier 2 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–10 (**every even level: `2, 4, 6, 8, 10`**, plus more via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 6+, **Legendary** at Lv 10+; max 2 Legendary entries). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 7+, **Legendary** at Lv 15+; max 2 Legendary entries). May swap up to **3** entries per level-up.
 
 ---
 
@@ -180,27 +171,9 @@ You use intellect and empirical observation rather than brute muscle or instinct
 - **Actuarial Certainty:** When you roll *Analytical Assessment* and the d20 roll is lower than 10, you can spend an action to discard the result and focus on directing allies or interacting with items instead without wasting combat momentum.
 - **Civic Authority:** Your recognized standing in universities and municipal bureaus grants you access to restricted city archives, high-level municipal council hearings, and sealed court records without bribery or warrants.
 
-### 12th Level
+### Capstone Mastery Feats (Post-Level 10 — Selectable up to 2)
 - **NeitherTeck Master Calibration (Scholar):** Prerequisites: *NeitherTeck Advanced Calibration*. Your cognitive modeling effortlessly balances cascading inductive fields. Your per-round Activation Point (AP) pool permanently increases by **+2 AP**.
 
-### 14th Level
 - **Coordinated Stratagem ([two-actions], 3 AP):** Design a synchronized tactical maneuver. Spend 3 AP to allow you and up to three allies within 30 feet to immediately Stride up to half speed without triggering reactions from enemies you have analyzed.
 - **Systemic Collapse ([two-actions], 3 AP):** Strike an enemy or construct at its vital nexus point. On a hit, in addition to weapon and *Calculated Strike* damage, the target must succeed at a Fortitude save against your class DC or become *Paralyzed* or *Immobilized* for 1 round as its mechanical joints or nervous cluster locks up.
 
-### 18th Level
-- **NeitherTeck Supreme Calibration (Scholar):** Prerequisites: *NeitherTeck Master Calibration*. You perceive electromagnetic radiant flux as pure mathematical symmetry. Your per-round Activation Point (AP) pool permanently increases by **+2 AP**.
-- **Universal Polymath:** You are considered Master in all Lore skills, and can attempt any Recall Knowledge check as a free action at the start of each round.
-- **Master Plan ([three-actions]):** Once per day, lay out a comprehensive contingency plan for a specific objective. For the next hour, whenever you or any party member rolls a critical failure on an attack roll, skill check, or saving throw related to that objective, treat it as a regular failure instead.
-
-### 20th Level
-- **Total Analytical Supremacy:** You analyze the world with machine-like speed. At the start of every combat round, you gain one free action and **2 free AP** that can only be used for *Analytical Assessment*, Recall Knowledge, or *Tactical Instruction*.
-
----
-
-## 4. Multiclass Scholar Archetype
-
-Characters wishing to gain advanced academic, legal, or architectural insights can take the Scholar Archetype:
-- **Scholar Dedication (Feat 2):** Requires Intelligence +2. You gain trained proficiency in two Lore skills of your choice, Society, and can use *Analytical Assessment* once per encounter.
-- **Basic Academic Theory (Feat 4):** Gain a 1st- or 2nd-level Scholar feat.
-- **Calculated Precision (Feat 6):** When you successfully hit a target after *Analytical Assessment*, deal an additional 1d6 precision damage.
-- **Advanced Academic Theory (Feat 8):** Gain a Scholar feat of up to half your character level.

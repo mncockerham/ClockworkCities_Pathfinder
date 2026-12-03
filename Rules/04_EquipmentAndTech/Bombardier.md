@@ -12,20 +12,20 @@
 Bombardier advances along structured proficiency tracks depending on class role, representing access to institutional patronage, laboratories, and specialized reaction manifolds:
 
 ### Track A: Primary Influence Classes (Noble, Merchant, Grey Marketeer)
-*Full 1–20 Progression (Wizard Spellcasting Parity)*
+*Full 1–10 Progression (+ Capstone Mastery)*
 - **Trained (Level 1):** Unlocks **1 chosen effect profile**; dispenser stabilizes **3 grenade slots per effect**. Reservoir stores **15 total charges** ($5 \times \text{Capacity}$). You can create and hold only Tier 1 grenades.
-- **Expert (Level 7):** Unlocks **2 chosen effect profiles**; dispenser capacity increases to **4 grenade slots per effect** (up to 8 ready grenades). Reservoir stores **20 total charges per effect** ($5 \times \text{Capacity}$). You can create and hold grenades up to Tier 2.
-- **Master (Level 15):** Unlocks **3 chosen effect profiles**; dispenser capacity increases to **5 grenade slots per effect** (up to 15 ready grenades). Reservoir stores **25 total charges per effect** ($5 \times \text{Capacity}$). You can create and hold grenades up to Tier 3.
-- **Legendary (Level 19):** Unlocks **4 chosen effect profiles**; dispenser capacity increases to **6 grenade slots per effect** (up to 24 ready grenades). Reservoir stores **30 total charges per effect** ($5 \times \text{Capacity}$). You can create and hold grenades up to Tier 4.
+- **Expert (Level 4):** Unlocks **2 chosen effect profiles**; dispenser capacity increases to **4 grenade slots per effect** (up to 8 ready grenades). Reservoir stores **20 total charges per effect** ($5 \times \text{Capacity}$). You can create and hold grenades up to Tier 2.
+- **Master (Level 7):** Unlocks **3 chosen effect profiles**; dispenser capacity increases to **5 grenade slots per effect** (up to 15 ready grenades). Reservoir stores **25 total charges per effect** ($5 \times \text{Capacity}$). You can create and hold grenades up to Tier 3.
+- **Legendary (Level 10):** Unlocks **4 chosen effect profiles**; dispenser capacity increases to **6 grenade slots per effect** (up to 24 ready grenades). Reservoir stores **30 total charges per effect** ($5 \times \text{Capacity}$). You can create and hold grenades up to Tier 4.
 
 ---
 
 ### Track B: Technical & Scholastic Specialists (Clockwork Engineer, Scholar)
 *Delayed Start & Capped Progression (Boosting Technical Specialists)*
-Technical classes gain access to Bombardier through university research, guild workshops, and precision machining, but begin their training later than high-society patrons and cap at Expert or Master:
-- **Starting Level (Trained):** Begins at **Level 3** (or Level 5 depending on class feature/archetype dedication). Unlocks **1 chosen effect profile** with **3 ready slots** and a 15-charge reservoir. You can create and hold only Tier 1 grenades.
-- **Expert (Level 9 or 11):** Unlocks **2 chosen effect profiles** with **4 ready slots each** (8 total ready grenades) and 40 reservoir charges. You can create and hold grenades up to Tier 2.
-- **Master (Level 17, Scholar/Engineer Cap):** Unlocks **3 chosen effect profiles** with **5 ready slots each** (15 total ready grenades) and 75 reservoir charges. You can create and hold grenades up to Tier 3. *(Scholars and Clockwork Engineers can reach Master; neither can reach Legendary without an Influence Class)*.
+Technical classes gain access to Bombardier through university research, guild workshops, and precision machining, but begin their training later than high-society patrons and cap at Master:
+- **Starting Level (Trained):** Begins at **Level 2** (or Level 4 via archetype dedication). Unlocks **1 chosen effect profile** with **3 ready slots** and a 15-charge reservoir. You can create and hold only Tier 1 grenades.
+- **Expert (Level 5):** Unlocks **2 chosen effect profiles** with **4 ready slots each** (8 total ready grenades) and 40 reservoir charges. You can create and hold grenades up to Tier 2.
+- **Master (Level 9, Scholar/Engineer Cap):** Unlocks **3 chosen effect profiles** with **5 ready slots each** (15 total ready grenades) and 75 reservoir charges. You can create and hold grenades up to Tier 3. *(Scholars and Clockwork Engineers cap at Master; neither can reach Legendary without an Influence Class).*
 
 ---
 
@@ -33,32 +33,29 @@ Technical classes gain access to Bombardier through university research, guild w
 *Archetype Progression for Other Classes (Capped at Expert)*
 Characters of other classes (such as Soldiers, Scouts, Pugilists, or Officers) who take an **Influence Archetype** (Noble Dedication, Merchant Dedication, or Grey Marketeer Dedication) can gain access to Bombardier through their new social sponsor:
 - **Archetype Dedication (Feat 4 or 6):** Grants **Trained** proficiency in Bombardier and an issued baseline Reaction Manifold (1 Effect Profile, 3 ready slots, 15-charge reservoir). You can create and hold only Tier 1 grenades.
-- **Advanced Munitions Feat (Feat 12):** Upgrades proficiency to **Expert** (2 Effect Profiles, 4 ready slots each, 40-charge reservoir). You can create and hold grenades up to Tier 2.
+- **Advanced Munitions Feat (Feat 8 or Capstone Feat):** Upgrades proficiency to **Expert** (2 Effect Profiles, 4 ready slots each, 40-charge reservoir). You can create and hold grenades up to Tier 2.
 - **Strict Cap:** Archetype access is **strictly capped at Expert**. They cannot reach Master or Legendary without full primary class progression.
 
 ---
 
-### Progression Summary Table
+### Progression Summary Table (Levels 1–10 + Capstone Mastery)
 
-| Class Track                                               |   Trained    |   Expert    |    Master    |  Legendary   | Max Effects / Max Ready Slots  |
-| --------------------------------------------------------- | :----------: | :---------: | :----------: | :----------: | :----------------------------: |
-| **Primary Influence** (*Noble, Merchant, Grey Marketeer*) |   **Lv 1**   |  **Lv 7**   |  **Lv 15**   |  **Lv 19**   | 4 Profiles / 24 Ready Grenades |
-| **Scholars & Clockwork Engineers**                        |   **Lv 3**   |  **Lv 9**   |  **Lv 17**   | — *(Capped)* | 3 Profiles / 15 Ready Grenades |
-| **Influence Archetypes** (*Dedication Feats*)             | **Feat 4/6** | **Feat 12** | — *(Capped)* | — *(Capped)* | 2 Profiles / 8 Ready Grenades  |
+| Class Track                                               |   Trained    |   Expert   |    Master    |  Legendary   | Max Effects / Max Ready Slots  |
+| --------------------------------------------------------- | :----------: | :--------: | :----------: | :----------: | :----------------------------: |
+| **Primary Influence** (*Noble, Merchant, Grey Marketeer*) |   **Lv 1**   |  **Lv 4**  |   **Lv 7**   |  **Lv 10**   | 4 Profiles / 24 Ready Grenades |
+| **Scholars & Clockwork Engineers**                        |   **Lv 2**   |  **Lv 5**  |   **Lv 9**   | — *(Capped)* | 3 Profiles / 15 Ready Grenades |
+| **Influence Archetypes** (*Dedication Feats*)             | **Feat 4/6** | **Feat 8** | — *(Capped)* | — *(Capped)* | 2 Profiles / 8 Ready Grenades  |
 
 ### Manifold Reaction Selection (Dual & Triple Effect Generation)
-Rather than locking a dispenser slot into a single rigid payload, the internal pneumatic manifold expands to synthesize alternative reactive payloads for each tier:
+Rather than locking a dispenser slot into a single rigid payload, the internal pneumatic manifold expands to synthesize alternative reactive payloads for each tier across Levels 1–10:
 - **Maximum Grenade Tier:** Your Bombardier proficiency rank limits the highest-tier grenades you can create, load, or hold: Trained allows Tier 1, Expert Tier 2, Master Tier 3, and Legendary Tier 4. You can still create and hold grenades of any lower tier you have unlocked.
 - **Level 1 (Single Effect):** The Tier 1 generator stabilizes 1 chosen chemical reaction (e.g., *Concentrated Acid*).
-- **Level 3 (Dual Reaction Generator — Tier 1):** The Tier 1 manifold expands to store **2 distinct reactions**. When drawing a Tier 1 ready grenade, the Bombardier chooses which of the 2 reactions to prime and toss.
-- **Level 5 (Triple Reaction Generator — Tier 1):** The Tier 1 manifold expands to store **3 distinct reactions** (e.g., choosing on use between *Acid*, *Shrapnel*, or *Rime Pellet*).
-- **Level 7 (Tier 2 Unlocked — Single Reaction):** Unlocks Tier 2 payloads with 1 chosen reaction (e.g., *Fireball*).
-- **Level 9 (Dual Reaction Generator — Tier 2):** The Tier 2 manifold expands to store **2 distinct reactions**.
-- **Level 11 (Triple Reaction Generator — Tier 2):** The Tier 2 manifold expands to store **3 distinct reactions**.
-- **Level 15 (Tier 3 Unlocked — Single Reaction):** Unlocks Tier 3 payloads with 1 chosen reaction.
-- **Level 17 (Dual Reaction Generator — Tier 3):** The Tier 3 manifold expands to store **2 distinct reactions**.
-- **Level 19 (Tier 4 Unlocked — Dual Reaction):** Unlocks Tier 4 apex payloads with 2 distinct reactions; Tier 3 expands to **3 distinct reactions**.
-- **Level 20 (Apex Masterwork — Triple Reaction All Tiers):** The Tier 4 manifold achieves masterwork calibration, expanding to **3 distinct reactions**. At Level 20, **every active tier (Tiers 1, 2, 3, and 4) offers 3 distinct effects on use**.
+- **Level 2 (Dual Reaction Generator — Tier 1):** The Tier 1 manifold expands to store **2 distinct reactions**. When drawing a Tier 1 ready grenade, the Bombardier chooses which of the 2 reactions to prime and toss.
+- **Level 3 (Triple Reaction Generator — Tier 1):** The Tier 1 manifold expands to store **3 distinct reactions** (e.g., choosing on use between *Acid*, *Shrapnel*, or *Rime Pellet*).
+- **Level 4 (Tier 2 Unlocked — Dual Reaction):** Unlocks Tier 2 payloads with **2 distinct reactions** (e.g., *Fireball*), expanding to **3 distinct reactions at Level 6**.
+- **Level 7 (Tier 3 Unlocked — Dual Reaction):** Unlocks Tier 3 payloads with **2 distinct reactions**, expanding to **3 distinct reactions at Level 9**.
+- **Level 10 (Tier 4 Unlocked — Dual Reaction):** Unlocks Tier 4 apex payloads with **2 distinct reactions**.
+- **Capstone Mastery Calibration (Post-Level 10):** A Capstone Masterwork manifold calibration expands Tier 4 to **3 distinct reactions**, so **every active tier (Tiers 1–4) offers 3 distinct effects on use**.
 
 #### Choosing & Reconfiguring Stored Reactions (Workshop, Supply Lines & Military Logistics)
 - **Selection by Dispenser Tier (1 to 3 Items):** Depending on the dispenser\'s calibration and character level, players choose the **1 to 3 items** it makes for each active tier manifold (e.g. 1 at Lv 1, 2 at Lv 3, 3 at Lv 5).

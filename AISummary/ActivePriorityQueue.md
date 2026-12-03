@@ -1,8 +1,7 @@
 # Active Priority Queue
 
-## 1. NeitherTeck Striking Rune AP Drain vs. Martial Scaling
-- **Problem:** Martials gain `Weapon Mastery` at Level 5 (+2 hit, critical specialization) while maintaining 0 Base AP. If fundamental weapon runes add +1 AP per tier (Striking = +1 AP, Greater Striking = +2 AP), martials are completely priced out of firing enhanced NeitherTeck weapons, while Technical classes take disproportionate turn-resource penalties.
-- **Task:** Calibrate whether higher-tier materials/capacitors (Niracrest, Mitheral) absorb the extra AP drain, or if fundamental weapon runes increase damage without increasing action AP cost.
+## 1. NeitherTeck Striking Rune AP Drain vs. Martial Scaling [RESOLVED via E10 Cap]
+- **Resolution:** Adopting **Level 10 Vertical Cap + Capstone Mastery (E10)** on branch `NietherTeck10` eliminates Level 13–20 *Major Striking* bloat. Retail gear caps at **Item Level 10** (`+2 Striking`), while **Item Levels 11–12** (`+2 Greater Striking` / Masterwork Exosuits) are rare out-of-store Capstone Relics—and wielding a weapon with a matching Discipline Tag waives the enhancement AP tax (`AISummary/10_Magic.md`).
 
 ## 2. Low-Level Trauma Ceiling Floor [RESOLVED]
 - **Resolution:** Simplified step sizing and low-level threshold rules in `AISummary/20_Healing.md`:

@@ -132,8 +132,7 @@ Unlike standard fantasy games with bags of random gold, gear is governed by your
 Wrap up your character sheet:
 - **Armor Class (AC):** $10 + \text{DEX mod (up to cap)} + \text{Armor Item Bonus} + \text{Proficiency Bonus}$.
 - **Hit Points & Combat Box Setup (AISummary/20_Healing.md):**
-  - Calculate your 3 Health Tiers: **Regular Damage**, **Critical Wounds**, and **Mortal Wounds** using your Step size ($\lfloor 	ext{Max HP}/4 
-floor$, or flat 3/3 for HP $\le 16$).
+  - Calculate your 3 Health Tiers: **Regular Damage**, **Critical Wounds**, and **Mortal Wounds** using your Step size ($\lfloor \text{Max HP} / 4 \rfloor$, or flat 3/3 for HP $\le 16$).
   - Record the Max and Current values for all three tiers on your sheet.
   - At any time and before combat, conduct a quick 30-second Health Audit to verify that any days rested, morning Chirurgeon concoctions received, or items used earlier were actually marked down. Set up your **Active Combat Box**: $\text{Available HP} = \text{Current Regular} + \text{Current Critical} + \text{Current Mortal}$. Track incoming damage as a single running **Total Damage** tally, noting any nonlethal points in a **Nonlethal Pool**. At negative HP, compare the two to see if you are stable or dying. Post-combat: heal damage equal to current nonlethal, apply remaining damage downward (Current Regular -> Current Critical -> Current Mortal), and record any resulting health tier wound penalties on your character sheet.
 - **Active Power (AP):** Record your starting Active Surge pool (Tier 0 Martials = 0 AP; Tier 1 Operatives = 0 AP; Influence = 1 AP; Technical/Engineers = 2–3 AP; add +1 AP if you purchased the *AP Battery Surge Edge*).
@@ -151,6 +150,24 @@ Because Clockwork Cities features deep institutional backing (*"Worth = who you 
   - A trusted street runner, partner, or syndicate protégé (Survivors/Grey Marketeers).
 - **Inherited Assets & Standing:** The replacement character inherits the deceased character's **institutional standing, guild charters, family titles, leased quarters, and recovered personal gear**. 
 - **Party Continuity:** This ensures that the party's social clout, legal standing, and ongoing story arcs continue seamlessly without resetting the player to a penniless outcast.
+
+---
+
+## Step 9: Campaign Progression — Level 10 Cap & Capstone Mastery (E10)
+
+Clockwork Cities caps vertical character levels at **Level 10** to preserve grounded human physicality, Civil Spire law enforcement tension, and the lethality of firearms and wasteland mega-fauna across an entire campaign.
+
+### 1. Vertical Progression (Levels 1–10)
+- Characters advance normally from **Level 1 through Level 10** using standard Pathfinder 2e Remaster class chassis, Hit Points, attribute boosts (Lv 5 & Lv 10), skill increases, and Clockwork Social Advancements (`7 / 5 / 4 / 3` across Levels 1–10 by Class Social Tier).
+- At **Level 10**, vertical numeric scaling stops: Character Level remains **10**, level-based proficiency bonus locks at **`+10`**, and maximum Hit Points no longer inflate.
+
+### 2. Horizontal Post-10 Progression: Capstone Mastery
+Campaigns do not end at Level 10. Every **1,000 XP** (or major Storyteller arc milestone) earned after reaching Level 10 grants **1 Capstone Mastery Milestone** instead of Level 11+. Each time you earn a Capstone Mastery Milestone, choose **one** of the following horizontal advancements:
+
+1. **Capstone Feat:** Gain **1 additional Class Feat, Archetype Feat, Skill Feat, or Ancestry Feat** of **Level 10 or lower**—OR select **1 Grounded Capstone Feat** (approved non-magical class/ancestry feats originally listed at Levels 12–14, treated as Level 10; maximum **2** Capstone-tier 12–14 feats per character).
+2. **Institutional & Social Mastery:** Gain **1 Social Advancement** (`Understanding` — add a new Trained network or deepen an existing network up to your class's proficiency cap) **plus** an institutional milestone (such as `+1` Retainer slot up to +2 max, a guild council seat, an airship berth charter, or `+10` Standing in your primary sponsor).
+3. **Masterwork & Relic Calibration:** Expand your **Citizen Bulwark** by **+1 protected signature item slot** (up to 5 total) **OR** gain **+1 Passive Loadout Capacity** (maximum `+2` from Capstone Mastery) to field bespoke **Item Level 11–12 Spire Masterwork or Era 1 Vault** gear.
+4. **Veteran Defensive Polish *(Maximum Once)*:** Advance **one** armor defense or saving throw proficiency that your base PF2e chassis would normally have unlocked at Levels 11–13 by **one step** (e.g., Trained $\rightarrow$ Expert in class armor or a lagging save; never exceeding Master in armor or your class's role ceiling).
 
 You are now ready to enter the Great Spires and the Neither wastelands!
 

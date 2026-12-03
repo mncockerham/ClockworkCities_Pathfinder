@@ -2,7 +2,7 @@
 
 - **Base Class:** Ranger `[Player Core p.152]`
 - **Status:** **Modified** (1-to-1 baseline with Pathfinder 2e Remaster Ranger; tailored for Neither wasteland navigators, caravan outriders, and spire perimeter guards)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial / Skill (Tracking, Neither Navigation & Ranged Combat)
 
 ---
@@ -21,7 +21,7 @@
 ## 2. Core Class Features
 *At baseline, Scout class features match the Pathfinder 2e Remaster Ranger [Player Core p.152–157] 1-to-1.*
 
-### Scout Advancement (Levels 1–20)
+### Scout Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table 3–10: Ranger Advancement [Player Core p.154]*
 
 | Level | Class Features Gained |
@@ -36,16 +36,7 @@
 | **8** | Scout feat, skill feat |
 | **9** | Juggernaut, Nature's Edge / Subterranean Edge, Scout Expertise (class DC to Expert), skill increase |
 | **10** | Attribute boosts (4 attributes), Scout feat, skill feat |
-| **11** | General feat, Medium Armor Expertise, skill increase, Wild Stride / Cave Stride |
-| **12** | **Declared Environment (3rd)**, **Trailblazer's Guidance (`+9`)**, Scout feat, skill feat |
-| **13** | Skill increase, Weapon Mastery |
-| **14** | Scout feat, skill feat |
-| **15** | Attribute boosts (4 attributes), General feat, Greater Weapon Specialization, Improved Evasion, skill increase |
-| **16** | Scout feat, skill feat |
-| **17** | Incredible Senses (Tremorsense/Darkness focus), Medium Armor Mastery, skill increase |
-| **18** | Scout feat, skill feat |
-| **19** | General feat, Master Edge, Scout Mastery (class DC to Master), skill increase |
-| **20** | Attribute boosts (4 attributes), Scout feat, skill feat |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -55,10 +46,10 @@
 | 1 | Hit Points | `[Player Core p.152]` | **Unchanged** | 10 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.152]` | **Unchanged** | Dexterity or Strength. |
 | 1 | Initial Proficiencies | `[Player Core p.152]` | **Modified** | Perception: Expert.<br>Fortitude: Expert, Reflex: Expert, Will: Trained.<br>Skills: Trained in Survival, plus Nature, Lore (Mining), or Lore (Subterranean), plus 4 + Int mod.<br>Attacks: Trained in simple weapons, martial weapons (including bows, crossbows, picks, and hammers), and unarmed attacks.<br>Defenses: Trained in light armor, medium armor, and unarmored defense.<br>Class DC: Trained in Scout (Ranger) class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Outland Rangers, Foresters & Frontier Forts*, *Arms Bunker Quartermasters*) or **Labor Organizations** (*Subterranean Miners, Sappers & Sump Crews*, *Agricultural Combines & Mela Vat Workers*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military** (*Outland Rangers / Perimeter Bunkers*), **Labor Organizations** (*Miners/Sappers*, *Agricultural Combines*, *Dockers & Caravan Teamsters*), **Trade Guilds & Commercial Houses** (*Merchant Houses & Caravan Brokers*, *Artisans & Neithercrete Masons*), or **Criminal Underworld** (*Smugglers, Blockade Runners & Tunnel Runners*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire & Outlands), **2) Singular Sub-Group** (`+1`, specific sapper union/caravan line/ranger company), **3) Specific Place** (`+2`, single mine shaft/outer gate/fort), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–20 (**every 4 levels: `4, 8, 12, 16, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 13+; capped at **Master**). May swap up to **1** entry per level-up. |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Outland Rangers, Foresters & Frontier Forts*, *Arms Bunker Quartermasters*) or **Labor Organizations** (*Subterranean Miners, Sappers & Sump Crews*, *Agricultural Combines & Mela Vat Workers*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military** (*Outland Rangers / Perimeter Bunkers*), **Labor Organizations** (*Miners/Sappers*, *Agricultural Combines*, *Dockers & Caravan Teamsters*), **Trade Guilds & Commercial Houses** (*Merchant Houses & Caravan Brokers*, *Artisans & Neithercrete Masons*), or **Criminal Underworld** (*Smugglers, Blockade Runners & Tunnel Runners*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire & Outlands), **2) Singular Sub-Group** (`+1`, specific sapper union/caravan line/ranger company), **3) Specific Place** (`+2`, single mine shaft/outer gate/fort), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–10 (+ Capstone) (**every 4 levels: `4, 8, 12, 16, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 13+; capped at **Master**). May swap up to **1** entry per level-up. |
 | 1 | Hunt Prey | `[Player Core p.153]` | **Modified** | Designate a single creature (or structural fault / subterranean passage) as your hunted prey. Gain bonuses to Seek, Track, and ignore second range increment penalties. Subterranean Scouts refer to this as *Survey Quarry*. **Free at Initiative:** You can use *Hunt Prey* as a **Free Action** when rolling Initiative. |
-| 1, 6, 12 | **Declared Environment (`Favored Stratum`)** | `[Skills.md]` | **New** | At 1st level, declare **1 Primary Environment** from the 6 Survival Strata (**Aither**, **The Zone**, **Upper Neither / Spire**, **Lower Neither / Outlands**, **Subterranean / Mines**, or **The Deep**). You declare a **2nd Environment at 6th level** and a **3rd Environment at 12th level**. While in any of your Declared Environments, you gain a **+2 circumstance bonus to Survival, Stealth, and Perception (Seek & Initiative)** checks, and you ignore natural/rubble difficult terrain. |
-| 1, 6, 12 | **Trailblazer's Guidance (`+3 / +6 / +9` Out-of-Combat Party Bonus)** | — | **New** | **Out-of-Combat Stealth & Survival Sharing:** Outside of combat, whenever allies within 60 feet follow your lead on a **Stealth** or **Survival** check, each ally adds **`+3` (Levels 1–5)**, **`+6` (Levels 6–11)**, or **`+9` (Levels 12+)** to their Stealth or Survival modifier, **up to a maximum total modifier equal to your own total Stealth or Survival modifier**!<br>• **30-Foot Target Restriction (Communication Required):** Because guiding the party requires you to actively communicate, whisper directions, and signal where to step, **this bonus CANNOT apply when any hostile target or guard is within 30 feet** (it enables long-range patrol evasion and wasteland/tunnel navigation, not sneaking right past an adjacent guard). |
+| 1, 6, Capstone | **Declared Environment (`Favored Stratum`)** | `[Skills.md]` | **New** | At 1st level, declare **1 Primary Environment** from the 6 Survival Strata (**Aither**, **The Zone**, **Upper Neither / Spire**, **Lower Neither / Outlands**, **Subterranean / Mines**, or **The Deep**). You declare a **2nd Environment at 6th level** and a **3rd Environment via Capstone Mastery**. While in any of your Declared Environments, you gain a **+2 circumstance bonus to Survival, Stealth, and Perception (Seek & Initiative)** checks, and you ignore natural/rubble difficult terrain. |
+| 1, 6, Capstone | **Trailblazer's Guidance (`+3 / +6 / +9` Out-of-Combat Party Bonus)** | — | **New** | **Out-of-Combat Stealth & Survival Sharing:** Outside of combat, whenever allies within 60 feet follow your lead on a **Stealth** or **Survival** check, each ally adds **`+3` (Levels 1–5)**, **`+6` (Levels 6–11)**, or **`+9` (Levels 12+)** to their Stealth or Survival modifier, **up to a maximum total modifier equal to your own total Stealth or Survival modifier**!<br>• **30-Foot Target Restriction (Communication Required):** Because guiding the party requires you to actively communicate, whisper directions, and signal where to step, **this bonus CANNOT apply when any hostile target or guard is within 30 feet** (it enables long-range patrol evasion and wasteland/tunnel navigation, not sneaking right past an adjacent guard). |
 | 1, 7 | **Point-Man's Warning (`+1 / +2` Party Initiative)** | — | **New** | Allies within 30 feet of you gain a **+1 circumstance bonus to Initiative rolls** (increasing to **+2 at 7th level**), and you can use *Hunt Prey* as a **Free Action** when rolling Initiative. |
 | 1, 7 | **Field Sapper & Trapper (Quick Snares / Deadfalls)** | `[PC1 p.159]` | **New** | Each day during preparations, you rig **$2 + \lfloor \text{Half your Level} \rfloor$ free Quick Snares, Tripwires, or Sapper Deadfalls** (0 cost; issued/scavenged). Deploying a snare in an adjacent square takes **2 Actions `[two-actions]`** (reducing to **1 Action `[one-action]` at 7th level**) and uses your **Scout Class DC** (dealing **`1d8` + `1d8` per 3 levels** piercing/bludgeoning damage or inflicting *Immobilized* / *Off-Guard* on a failed Reflex save). |
 | 1 | Hunter's Edge | `[Player Core p.153]` | **Modified** | Tactical edge against designated prey: **Flurry** (rapid double-strikes with crossbows, blades, or picks), **Outwit** (bonus to AC, Deception, Intimidation, Stealth, and Recall Knowledge/structural fault finding), or **Precision** (additional precision damage on your first hit each round). |
@@ -71,14 +62,9 @@
 | 9 | Juggernaut | `[Player Core p.155]` | **Unchanged** | Fortitude saves increase to Master; success becomes critical success. |
 | 9 | Nature's Edge / Subterranean Edge | `[Player Core p.155]` | **Unchanged** | Enemies in difficult natural terrain, Neither sludge, or subterranean rock scree are off-guard to you. |
 | 9 | Scout Expertise | `[Player Core p.155]` | **Unchanged** | Scout class DC increases to Expert. |
-| 11 | Medium Armor Expertise | `[Player Core p.155]` | **Unchanged** | Light, medium, and unarmored defense increase to Expert. |
-| 11 | Wild Stride / Cave Stride | `[Player Core p.155]` | **Unchanged** | Ignore difficult terrain from rubble, Neither sludge, scree, roots, and uneven rock. |
-| 13 | Weapon Mastery | `[Player Core p.155]` | **Unchanged** | Simple, martial, and unarmed attacks increase to Master. |
-| 15 | Improved Evasion | `[Player Core p.156]` | **Unchanged** | Reflex saves increase to Legendary; critical failure becomes failure; take half damage on regular failure. |
-| 17 | Incredible Senses | `[Player Core p.156]` | **Unchanged** | Perception increases to Legendary. Gain imprecise Tremorsense (30 feet) or Low-Light/Darkvision enhancement through acoustic stone listening. |
-| 17 | Medium Armor Mastery | `[Player Core p.156]` | **Unchanged** | Light, medium, and unarmored defense increase to Master. |
-| 19 | Master Edge | `[Player Core p.156]` | **Unchanged** | Benefits from Hunter's Edge improve significantly. |
-| 19 | Scout Mastery | `[Player Core p.156]` | **Unchanged** | Scout class DC increases to Master. |
+| Capstone *(was 11)* | Medium Armor Expertise | `[Player Core p.155]` | **Unchanged** | Light, medium, and unarmored defense increase to Expert. |
+| Capstone *(was 11)* | Wild Stride / Cave Stride | `[Player Core p.155]` | **Unchanged** | Ignore difficult terrain from rubble, Neither sludge, scree, roots, and uneven rock. |
+| Capstone *(was 13)* | Weapon Mastery | `[Player Core p.155]` | **Unchanged** | Simple, martial, and unarmed attacks increase to Master. |
 
 ---
 

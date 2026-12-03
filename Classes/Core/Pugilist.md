@@ -2,7 +2,7 @@
 
 - **Base Class:** Monk `[Player Core 2 p.140]`
 - **Status:** **Modified** (1-to-1 baseline with Pathfinder 2e Remaster Monk; mystical ki magic removed; reflavored around prize-ring boxing, technical footwork, and street thug brutality)
-- **Availability:** **Primary PC Class** (Full 1–20 progression)
+- **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial (Unarmed Brawling, Technical Boxing & Street Infighting)
 
 ---
@@ -19,7 +19,7 @@
 ## 2. Core Class Features
 *At baseline, Pugilist class features match the Pathfinder 2e Remaster Monk [Player Core 2 p.140–145], with supernatural/mystical ki abilities reflavored into athletic endurance and adrenaline surges.*
 
-### Pugilist Advancement (Levels 1–20)
+### Pugilist Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table 3–10: Monk Advancement [Player Core 2 p.142]*
 
 | Level | Class Features Gained |
@@ -34,16 +34,7 @@
 | **8** | Pugilist feat, skill feat |
 | **9** | Incredible Movement (+15 ft), Metal Knuckles (treat strikes as adamantine for hardness), Pugilist Expertise (class DC to Expert), skill increase |
 | **10** | Attribute boosts (4 attributes), Pugilist feat, skill feat |
-| **11** | General feat, Path to Perfection (third save to Master), Perceptive Hearing, skill increase |
-| **12** | Pugilist feat, skill feat |
-| **13** | Incredible Movement (+20 ft), Pugilist Master Defenses (unarmored to Master), skill increase, Weapon Mastery |
-| **14** | Pugilist feat, skill feat |
-| **15** | Attribute boosts (4 attributes), General feat, Greater Weapon Specialization, Second Path to Perfection (one Master save becomes Legendary), skill increase |
-| **16** | Pugilist feat, skill feat |
-| **17** | Incredible Movement (+25 ft), Pugilist Mastery (class DC to Master), skill increase |
-| **18** | Pugilist feat, skill feat |
-| **19** | General feat, Legendary Unarmored Defense (unarmored to Legendary), skill increase |
-| **20** | Attribute boosts (4 attributes), Pugilist feat, skill feat |
+| **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
 
@@ -53,16 +44,14 @@
 | 1 | Hit Points | `[Player Core 2 p.140]` | **Unchanged** | 10 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core 2 p.140]` | **Unchanged** | Strength or Dexterity. |
 | 1 | Initial Proficiencies | `[Player Core 2 p.140]` | **Unchanged** | Perception: Trained.<br>Fortitude: Expert, Reflex: Expert, Will: Expert (all three saving throws begin at Expert).<br>Skills: Trained in Athletics or Acrobatics, plus 4 + Int mod.<br>Attacks: Trained in simple weapons and unarmed attacks.<br>Defenses: **Expert in unarmored defense** (no armor allowed).<br>Class DC: Trained in Pugilist (Monk) class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Foundrymen, Millhands & Boilermakers*, or *Spire Transit & Lift Riggers*) or **Criminal Underworld** (*Ward 13 Vice Syndicates — Prize-Fighting Pits*, *Warrens Rookeries, Street Gangs & Footpads*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Labor Organizations**, **Criminal Underworld**, **Law Enforcement** (*Ward Constabulary & Precinct Watch*), or **Nobility & High Society** (*High-Society Salons, Gentlemen's Clubs & Sporting Patrons*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific union/boxing circuit/gang), **3) Specific Place** (`+2`, single prize-ring/ward/dockyard), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–20 (**every 4 levels: `4, 8, 12, 16, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 13+; capped at **Master**). May swap up to **1** entry per level-up. |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Foundrymen, Millhands & Boilermakers*, or *Spire Transit & Lift Riggers*) or **Criminal Underworld** (*Ward 13 Vice Syndicates — Prize-Fighting Pits*, *Warrens Rookeries, Street Gangs & Footpads*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Labor Organizations**, **Criminal Underworld**, **Law Enforcement** (*Ward Constabulary & Precinct Watch*), or **Nobility & High Society** (*High-Society Salons, Gentlemen's Clubs & Sporting Patrons*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific union/boxing circuit/gang), **3) Specific Place** (`+2`, single prize-ring/ward/dockyard), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–10 (+ Capstone) (**every 4 levels: `4, 8, 12, 16, 20`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 5+, **Master** at Lv 13+; capped at **Master**). May swap up to **1** entry per level-up. |
 | 1 | Flurry of Blows | `[Player Core 2 p.141]` | **Unchanged** | 1 Action. Make two unarmed Strikes against a single target or two different targets. Multiple attack penalty increases only after both strikes are completed. |
 | 1 | Powerful Fist | `[Player Core 2 p.141]` | **Unchanged** | Unarmed strikes deal 1d6 damage (instead of 1d4). You can choose to deal nonlethal or lethal damage without taking the standard –2 circumstance penalty. |
 | 3 | Incredible Movement | `[Player Core 2 p.141]` | **Unchanged** | Gain a +10 foot status bonus to Speed while unarmored, scaling up to +30 feet at higher levels. |
 | 3 | Path to Perfection | `[Player Core 2 p.142]` | **Unchanged** | Advance one saving throw from Expert to Master (success becomes critical success). Further saves advance at 7th and 11th levels. |
 | 5 | Hardened Knuckles | `[Player Core 2 p.142]` | **Modified** | Replaces *Mystic Strikes*: Conditioned bone density and leaded wraps allow your unarmed strikes to count as cold iron and silver for bypassing damage resistances. |
 | 9 | Metal Knuckles | `[Player Core 2 p.142]` | **Modified** | Replaces *Metal Strikes*: Devastating kinetic leverage allows your unarmed strikes to bypass hardness and count as adamantine. |
-| 13 | Master Unarmored Defense | `[Player Core 2 p.143]` | **Unchanged** | Unarmored defense increases to Master. |
-| 15 | Second Path to Perfection | `[Player Core 2 p.143]` | **Unchanged** | Choose one of your Master saving throws; it advances to Legendary (critical failure becomes regular failure; take half damage on regular failure). |
-| 19 | Legendary Unarmored Defense | `[Player Core 2 p.143]` | **Unchanged** | Unarmored defense increases to Legendary. |
+| Capstone *(was 13)* | Master Unarmored Defense | `[Player Core 2 p.143]` | **Unchanged** | Unarmored defense increases to Master. |
 
 ---
 

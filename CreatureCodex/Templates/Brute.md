@@ -1,7 +1,7 @@
 # Brute (Creature Class / Corruption Template)
 
 - **Role:** Creature Class / Scalable Corruption Template for Animals, Beasts & Mutants
-- **Location:** `Classes/Creature/Brute.md`
+- **Location:** `CreatureCodex/Templates/Brute.md`
 - **Baseline Reference:** PF2e Barbarian `[Player Core 2 p.78–93]` / Legacy Brute Class
 - **System Purpose:** A modular template that can be added to (or subtracted from) any baseline animal or creature stat block to represent differing degrees of **Neither corruption, adrenaline surge, feral muscle hypertrophy, and predatory rage**.
 
