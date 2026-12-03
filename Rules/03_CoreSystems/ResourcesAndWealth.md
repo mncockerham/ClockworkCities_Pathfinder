@@ -1,6 +1,6 @@
 # Resources, Wealth & Currency Rules
 
-- **Topic:** Game Mechanics for Institutional vs. Personal Wealth, The Four Resource Streams, The Citizen Bulwark, and the Industrial Hard-Alloy Currency System
+- **Topic:** Game Mechanics for Institutional vs. Personal Wealth, The Four Social Class Resource Categories (*Equipment Budget*, *Monthly Spending*, *Equipment Slots*, *Consumable Slots*), Class Modifiers, Group Writs & Royal Decrees, and the Industrial Hard-Alloy Currency System
 - **Location:** `Rules/03_CoreSystems/ResourcesAndWealth.md`
 - **Status:** **Draft**
 - **Authoritative Reference:** `AISummary/WorldSummary.md` (Sections 7 & 8), `AISummary/00_RulesFoundation.md`
@@ -60,79 +60,115 @@ In the Great Spires of Clockwork Cities, personal pocket cash is secondary to in
 
 ---
 
-## 2. The Five Player Resource Categories
+## 2. The Four Player Resource Categories, Class Modifiers & Warrants
 
-Every character's access to money, equipment, and personnel is governed by five distinct resource categories determined by their **Group Status**, **Role**, and **Internal Standing**:
+Every character's access to equipment, consumables, and discretionary coin is governed by **four monthly-refreshing resource categories**. **Social Class sets your base values**, while **Character Class applies targeted modifiers** (never replacing the Social Class base).
 
-### 1. Monthly Spending Allowance (Discretionary & Excess Expenses Only)
-- **All Expected Lifestyle Costs Absorbed by the Organization:** Your sponsoring institution directly covers all normal lifestyle expenses appropriate to a person of your status tier and role. Dining at restaurants of your status tier (or below), boarding in appropriate quarters, standard daily rations, uniforms/clothing, routine carriage travel, and even hosting or treating a small party of colleagues/guests within reason **is automatically charged to the organization's ledger and never costs personal coin**.
-  - **Spire Leases & Group Housing (Setting Lore, Not Player Accounting):** In the world of the Spires, the cost of leasing any location follows a strict in-universe formula (with a regulated surcharge on wealth generation), with the managing Nobles collecting rent and finding new tenants when spaces are empty. Each Ward—and where in the Ward a property sits—defines its cost, and most people live in apartments supplied by their guild or family. **Mechanically, this is purely narrative worldbuilding:** players never calculate rent formulas, square footage, or property surcharges at the table—your housing and workspace quality simply reflect your group's current Status and your Standing within it.
-- **When Personal Spending is Used:** Your liquid **Monthly Spending Allowance** is spent only when you choose to **live beyond your station** (e.g., a Status 2 laborer booking a luxury private box in Ward 13), pay bribes, stake personal gambling bets, purchase unauthorized black-market goods, or stock **Commercial Battle Consumables & Pocket Gadgets** (`../04_EquipmentAndTech/EquipmentCatalog.md` §8).
-  - **Commercial Battle Consumables (Noble & Merchant Combat Sink):** Wealthy characters—particularly **Nobles** and **Merchants**—commonly convert discretionary coin into single-use **Commercial Battle Consumables** (factory-sealed alchemical flasks and pocket clockwork gadgets; costs TBD). Unlike class abilities, these items are strictly **one-and-done**, carry explicit weight (`lbs` and `Bulk`), require **`[one-action]` Throw / Deploy** (`0 AP`, up to 20 ft, no attack roll), force a **Fixed DC 13** saving throw (`10 + 1 [Lv 1] + 2 [Trained] + 0 [Attr Mod]`, never scaling with character level or attributes), and remain strictly weaker than dedicated *Chirurgeon*, *Bombardier*, or *Clockwork Engineer* class features.
+> [!IMPORTANT]
+> **Baseline Lifestyle Is Always Free & Automatic:**
+> Your Social Class and sponsoring institution automatically absorb all normal living expenses appropriate to your station—housing/quarters, daily meals, standard wardrobe, ward transit tolls, and a legal `1d4` mundane utility knife (plus an unmodified `1d6` mundane dueling blade if your Status grants Sword Rights). The four resource categories below represent **only** your tactical gear, consumables, and discretionary spending.
 
-### 2. Personal Property Cap (`1 × Monthly Spending Limit`)
-- **Strict Personal Ceiling:** With core combat equipment exempted by *The Citizen Bulwark* (see Category 5 below) and operational mission gear supplied by your organization (see Category 3 below), players may keep personal items and pocket coin **only up to their Monthly Spending Limit (`1 × Monthly Spending`)**.
-- **Surplus Wealth Disposal:** All personal wealth, coin, or unexempted items above your `1 × Monthly Spending Limit` (excluding your 3 *Citizen Bulwark* items and items formally granted for *exceptional service to house or crown*) cannot be kept:
-  - **Aligned Citizens (Returned to Organization):** All wealth above this limit is automatically returned to the organization you are part of (House, Guild, University, or Military treasury), which may increase your **Standing** depending on the current wealth and supply needs of the organization.
-  - **Unaligned Individuals (Stolen or Spent):** If a character is unaligned—or attempts to hide surplus wealth from their organization—all wealth above their Monthly Spending Limit is rapidly **stolen** (by thieves, extortionists, or corrupt officials) or **spent** on fleeting luxuries, vice, food, and drink.
-- **Gambling Stakes & Windfalls:**
-  - *Gambling Stakes Rule:* If a character intends to keep gambling winnings as personal wealth, the initial stakes **must be staked out of personal spending cash**, never organizational credit. If house/guild credit is used to gamble, all winnings belong to the house ledger.
-  - *Windfall Disposal:* Any gambling streak or illicit score pushing a character above their `1 × Monthly Spending Limit` must be spent immediately on consumables/favors, returned to their organization, or lost to theft/vice before the month ends.
+### A. Definitions of the Four Resource Categories (Monthly Refresh)
 
-### 3. Requisitioned Equipment (The Institutional Library & Task Exemption)
-- **Personal Limits Never Apply to Organizational Mission Gear:** The `1 × Monthly Spending` Personal Property Cap and Citizen Bulwark limits **never apply to items that your organization can afford and believes you need to perform your role or given tasks**.
-- **Adaptable Institutional Library:** Rather than fixed purchases, organizational equipment functions as an adaptable library. Whenever you return to your house estate, guildhall, or military barracks, you can requisition and swap out equipment appropriate to your role and upcoming assignment (e.g., drawing a heavy trench respirator, diagnostic array, or masterwork tools for an expedition).
-- **Bound by Organizational Profile & Means:** An organization can only issue what it can afford and what fits its institutional profile (e.g., a Blacksmith's Guild can issue masterwork metallurgy and pneumatic tools, but cannot issue an elven gunpowder dueling pistol; a Great House armory can issue ancestral plate and rapiers, but does not stock illegal Warrens gas grenades).
-- **Strict Organizational Ownership:** **All requisitioned items always belong to the organization, never to the player.**
-  - They cannot be sold or permanently gifted by the player.
-  - High-status PCs may temporarily loan a requisitioned item to a party ally for a mission, but the item legally remains the organization's property and is governed by the borrower's accountability to that house/guild.
-  - If a character's Standing drops, their task concludes, or they leave their post, these items are immediately recalled. Losing requisitioned equipment is judged by the organization's quartermaster based on the item's rarity/cost and whether it was lost in honorable service versus negligence.
-
-### 4. Retainers (Subordinates, Institutional Support & The Part-Time PC Option)
-- **Governed by Dedicated Rules:** All mechanics for NPC retainers, bodyguards, and hirelings are codified in [Rules/05_MountsAndRetainers/retainers.md](../05_AdversariesAndAllies/retainers.md).
-- **Zero Cost & Not Tracked in Character Wealth:** Retainers are supported entirely by the sponsoring family house, commercial firm, or syndicate pipeline. There is **no cost to having them**, and they are **never tracked as part of character wealth or personal property limits**.
-- **Two Acquisition Tracks:**
-  - *Social Status Track:* Base Nobles/Merchants get 1 Retainer (all levels); Greater Nobles/Wall Merchants get 1 at Lv 1, 2nd at Lv 5. (Retainer Level = $\\lceil \\text{PC Level}/4 \\rceil$, min 1).
-  - *Influence Class Track (Noble, Merchant, Grey Marketeer):* Start with 2 Retainers at Lv 1; gain +1 Retainer at Levels 5, 10, 15, and 20. (Retainer Level = $\\lceil \\text{PC Level}/2 \\rceil$, min 1).
-- **The Part-Time PC Retainer Option:** A PC may expend **1 Retainer Slot** to bring **two (2) other player characters** onto the house payroll as part-time retainers. The employed PCs upgrade their mundane gear to the base retainer level for free, receive house liveries, gain short sword carry rights (if the house guards have them), and enjoy hassle-free Spire transit. Extra mission gear checked out must be returned at shift end. Transgressions result in dual accountability (punished by both home guild and sponsoring house).
-
-### 5. The Citizen Bulwark (3-Item PC Upkeep & Resource Exemption)
-- **Lore & Legal History:** Clockwork and NeitherTeck technologies require constant calibration, lubrication, and costly spare parts—ongoing upkeep far beyond what most residents of the Spire could ever afford under their personal spending limits. This is offset by one of the oldest surviving laws from the dawn of the Spire era: **The Citizen Bulwark**.
-  - **The Statutory Grant:** The law grants skilled citizens municipal and institutional funding and spare-parts access to maintain **3 items of personal gear** (traditionally framed as *1 suit of protective armor, 1 primary weapon, and 1 additional clockwork/defense item*).
-  - **The Militia Anachronism:** Under the ancient text of the Bulwark, each participating citizen agrees to serve in the Spire Militia in times of need. *(More recent Crown laws have long since codified that militia service is a mandatory requirement of ALL citizens during a crisis anyway—the fact that the Citizen Bulwark still frames militia duty as a voluntary agreement shows just how old the law is).*
-- **Mechanical Budget Rule (Any 3 Items Outside Spire Limits — Player's Choice):**
-  - While citizens traditionally select 1 armor, 1 weapon, and 1 clockwork defense item, **this breakdown is not mandatory**.
-  - **Player Freedom:** If a player chooses to maintain **3 weapons**, **3 pieces of specialized gear/apparatus**, or any random assortment of equipment that fits their character concept, **the rules explicitly allow it**. Players are never forced into an optimal combat trinity; a dedicated scholar, sniper, or artisan can freely dedicate their 3 slots to whatever tools, secondary blades, or gear they cherish.
-  - Every PC keeps and maintains **any 3 designated personal items completely outside of the normal resource limits in the Spire** (exempt from the `1 × Monthly Spending` Personal Property Cap, ongoing upkeep drain, and routine organizational repossession).
-- **Level-Adjusted Price & PF2e Progression Alignment (`[GM Core p.58]`):**
-  - The allowed price and tier of each of the 3 Citizen Bulwark items is **adjusted by Character Level (supporting permanent items up to Item Level = Character Level)** and aligns directly with the normal Pathfinder 2e permanent magic item progression (`[GM Core p.58, Table 2–10]`).
-  - This ensures every PC—regardless of social class or personal spending cap—can maintain level-appropriate fundamental enhancements (`+1 Niracrest`, `Striking`, `Resilient`, `+2 Mitheral`, `Greater Striking`, etc.) and clockwork upgrades as they advance in level.
-  - *(Note: Standard municipal carry, peace-bonding, and cartridge/converter checkout laws in `WorldAndLaw.md` still apply in public wards, and items above the Level 12 retail store ceiling must still be acquired via expeditions, vaults, or commissions).*
+1. **Equipment Budget *(Monthly Refresh Pool)*:**
+   - The maximum **total `gp` (Labor / Nobel) value** allowed across all non-Writ permanent items held in your **Equipment Slots**.
+   - Even at the highest aristocratic ranks, Equipment Budget grants only a **modest `+1` bump in baseline gear** (e.g., Full Plate plus a single `+1 Niracrest` weapon)—never allowing a player to buy mid- or high-tier enhanced armaments out of pocket.
+   - During each monthly/Downtime refresh, any lost, damaged, or destroyed baseline gear within your Equipment Budget is **automatically repaired or replaced at zero cost**, and you may freely swap non-Writ slot items within your budget.
+2. **Monthly Spending *(Discretionary Cash Refresh)*:**
+   - Liquid personal cash refreshed each month/Downtime. Growth across Social Classes is noticeable—allowing wealthy characters to fund bribes, high-stakes wagers, travel beyond their station, and full belts of consumables—without breaking combat balance.
+   - **Primary Tactical Use:** Purchasing single-use **Consumables** up to your **Consumable Slots** ceiling.
+   - **Strict Firewall:** Monthly Spending **cannot** be pooled with your Equipment Budget or hoarded across months to overbuy permanent equipment. Any unspent surplus resets at Downtime (returned to your organization for potential Standing gains if aligned, or lost to vice, taxes, and extortion if unaligned).
+3. **Equipment Slots *(Permanent Gear Capacity)*:**
+   - The maximum number of permanent combat, protective, or specialized utility items (weapons, armor, shields, respirators, diagnostic rigs, clockwork tools) you can maintain and field across adventures.
+   - Any combination of items is permitted (e.g., 3 weapons, or 1 armor + 1 rifle + 1 shield + 2 tools)—players are never forced into a fixed weapon/armor/item trinity.
+4. **Consumables *(Consumable Slots)*:**
+   - The maximum number of **single-use (`1-and-done`) items**—such as **Commercial Battle Consumables & Pocket Gadgets** (`../04_EquipmentAndTech/EquipmentCatalog.md` §8), healing coagulants/sera, antitoxins, and signal flares—that you may purchase using your **Monthly Spending** and carry per refresh.
 
 ---
 
-### 6. Institutional Gifts & Exceptional Service Dispensations (Items Far Beyond Wealth)
+### B. Social Class Base Resource Table (`1 gp = 1 Labor [L]`, `10 gp = 1 Nobel [N]`)
 
-One foundational question of the Spire economy is: **How do characters acquire and permanently keep items whose value dwarfs their personal wealth and social standing?**
+| Social Class Bracket | Status Range | 1) Equipment Budget | 2) Monthly Spending | 3) Equipment Slots | 4) Consumable Slots | Typical Baseline Gear Benchmark |
+|---|:---:|:---:|:---:|:---:|:---:|---|
+| **Non-Citizen / Warrens Outcast** | $\le 0$ | **8 gp** *(8 L)* | **1 gp** *(1 L)* | **2** | **0** | Leather (`2 gp`) + bow, club, or axe (`1–3 gp`) |
+| **Penal / Bondsman / Indentured** | 1–5 | **8 gp** *(8 L)* | **1 gp** *(1 L)* | **2** | **0** | Basic work/penal tools + padded coat |
+| **Unskilled Physical Labor** | 6–10 | **12 gp** *(1 N, 2 L)* | **2 gp** *(2 L)* | **3** | **0** | Leather + melee weapon + standard crossbow |
+| **Trusted Laborers** | 11–15 | **16 gp** *(1 N, 6 L)* | **4 gp** *(4 L)* | **3** | **1** | Studded vest + melee OR 1 scrap/service pistol (`12 gp`) |
+| **Apprentices & Enlisted Recruits** | 21–25 | **20 gp** *(2 N)* | **5 gp** *(5 L)* | **3** | **1** | Service breastplate (`8 gp`) + crossbow or sidearm |
+| **Freemen / Freewomen** | 16–20 | **25 gp** *(2 N, 5 L)* | **8 gp** *(8 L)* | **3** | **1** | Breastplate + Neither pistol/rifle (`12–14 gp`) |
+| **Guild Craftsmen & Artisans** | 26–55 | **30 gp** *(3 N)* | **10 gp** *(1 N)* | **3** | **1** | Masterwork tools + rifle/pistol + breather mask |
+| **Military & Constabulary** | 26–65 | **35 gp** *(3 N, 5 L)* | **8 gp** *(8 L)* | **3** | **1** | Service Arc Rifle (`14 gp`) + Breastplate + Shield/Sidearm |
+| **Academia & University** | 45–70 | **35 gp** *(3 N, 5 L)* | **12 gp** *(1 N, 2 L)* | **3** | **2** | Hazard/diagnostic gear + 2 chemical/medical consumables |
+| **Standard Merchants** | 30–70 | **35 gp** *(3 N, 5 L)* | **18 gp** *(1 N, 8 L)* | **3** | **2** | Fine mundane kit + cash for 2 battle consumables |
+| **Lesser Nobility (Working Gentry)** | 55–60 | **45 gp** *(4 N, 5 L)* | **20 gp** *(2 N)* | **3** | **2** | Either 1 `+1 Niracrest` blade (`36 gp`) OR full mundane kit |
+| **Standard Nobility (Landed Peers)** | 65–75 | **60 gp** *(6 N)* | **35 gp** *(3 N, 5 L)* | **3** | **3** | 1 `+1 Niracrest` rapier/pistol (`37–50 gp`) + light armor |
+| **Wall Merchants** | 80–90 | **75 gp** *(7 N, 5 L)* | **60 gp** *(6 N)* | **3** | **4** | 1 `+1 Niracrest` firearm + hazmat/coat; 4 consumables |
+| **Great House Nobles** | 85–95 | **80 gp** *(8 N)* | **75 gp** *(7 N, 5 L)* | **3** | **4** | Full Plate (`30 gp`) + 1 `+1 Niracrest` weapon; 4 consumables |
 
-Because characters cannot hoard surplus coin under the `1 × Monthly Spending` cap, top-tier items are almost never acquired through ordinary retail shopping. Instead, they are bestowed as **Institutional Gifts and Royal Dispensations for exceptional service**:
+*(Note: Standard municipal Civil Spire carry, peace-bonding, and cartridge/converter checkout laws in `World/02_WorldAndLaw.md` always apply regardless of what items occupy your slots).*
 
-- **Service as the True Currency:** Exceptional service rendered to a **Trade Guild**, a **Great Noble House**, a **High Collegium**, the **Municipal Watch**, or directly to the **Crown / King** is rewarded through formal honorific grants:
-  - **"In the King's Name":** Prior to high tier (Levels 1–9), imperial dispensations are issued *in the King's name* by ward bailiffs, garrison colonels, or chancellor magistrates. Only when players enter high-tier play (**Level 10+**) do rewards stem directly from an audience with the Sovereign himself or the Privy Council.
-- **The Two Forms of Institutional Gifts:**
-  1. **The Sovereign Right of Retention (Keep-Right Patent):**
-     - When a character recovers a rare, legendary, or pre-collapse Era 1 artifact during an expedition—an item that legally belongs to the Crown or the sponsoring institution—the granting authority issues a formal **Keep-Right Patent** (signed and stamped with municipal/royal seals).
-     - This patent grants the PC the permanent legal right to own, maintain, and carry the item despite their lower social station. Constables, guild assayers, and tax collectors must recognize the patent; any attempt by lower officials to seize it is treated as royal theft.
-  2. **The "Bespoke Patronage" Store Selection:**
-     - The benefactor issues a **Letter of Introduction & Patronage** directing the character to a specific, high-tier artisan workshop, master guild salon, or private noble factorum.
-     - Upon arrival, the shop proprietor—already compensated or commanded by the patron—greets the character, closes the doors to the public, and presents a curated selection of exceptional masterworks.
-     - The character is invited to select an item of their choice as a formal token of gratitude. The transaction involves zero personal coin from the PC; the invoice is settled entirely through the patron's institutional treasury or royal debt credits.
-- **Cross-Institutional Patronage (Third-Party Gifts):**
-  - An institutional gift **does not have to come from your own organization**. A working-class Soldier or Warrens Survivor who saves a Wall Merchant’s heir, uncovers an assassination plot against a Great House, or defends an Artisan guildhall from saboteurs can receive a gift from that outside faction.
-  - **Immunity from Own House Repossession:** Because the gift is backed by an outside entity's formal decree or Crown warrant, the PC's own house, guild, or regiment **cannot legally confiscate or repossess the item** into the general house library. It remains the personal, recognized property of the individual who earned it.
-- **Integration with the Citizen Bulwark Exception (The King's Exemption):**
-  - **Standard Institutional Gifts Consume a Citizen Bulwark Slot:** When a Trade Guild, a Noble House, an individual patron, or an outside benefactor gives you an item far beyond your wealth, **it must occupy one of your 3 designated Citizen Bulwark slots** to be retained personally. (While these 3 slots are traditionally 1 armor, 1 weapon, and 1 defense item, a player may freely allocate them to any 3 items they choose, including multiple weapons or non-combat gear). If your 3 Bulwark slots are already full, you must choose which item to surrender/replace, or the new gift must be deposited into your house/guild library.
-  - **The Royal Exemption (Granted by or in the Name of the King):** The sole legal exception occurs when an item is **granted directly by the King, or formally bestowed in the King's Name by a royal bailiff or high magistrate**. A royal dispensation carries sovereign authority that transcends municipal statute: it **exists completely outside and in addition to your 3 Citizen Bulwark slots**, granting a permanent extra retention slot that cannot be taxed, confiscated, or contested by any guild or house.
+---
+
+### C. Character Class Resource Modifiers
+
+Character Class modifies your Social Class baseline as follows (**Martial** classes expand **Equipment Slots** and kit budget; **Influence** classes strongly boost **Monthly Spending** and **Consumable Slots**; **NPC Civilian Classes** in `Classes/NPC/` receive **`+0`** across all categories):
+
+| Role Group | Core Class | Equipment Budget Mod | Monthly Spending Mod | Equipment Slots Mod | Consumable Slots Mod |
+|---|---|:---:|:---:|:---:|:---:|
+| **Martials** | **Soldier** | **+10 gp** | — | **+2** | — |
+| | **Clockwork Rifleman** | **+10 gp** | — | **+2** | — |
+| | **War Rider** | **+10 gp** | — | **+2** | — |
+| | **Marksman** | **+5 gp** | — | **+2** | — |
+| | **Pugilist** | — | — | **+1** | **+1** |
+| | **Officer** | **+5 gp** | **+25%** | **+1** | **+1** |
+| **Operatives** | **Scout** | **+5 gp** | — | **+1** | **+1** |
+| | **Survivor** | **+5 gp** | — | **+1** | **+1** |
+| | **Rake** | — | **+25%** | **+1** | **+1** |
+| **Technicals** | **Clockwork Engineer** | **+10 gp** | — | **+2** | — |
+| | **Chirurgeon** | — | — | **+1** | **+2** |
+| | **Scholar** | **+5 gp** | **+25%** | **+1** | **+1** |
+| **Influence** | **Noble** | — | **+50%** | — | **+4** |
+| | **Merchant** | — | **+50%** | — | **+6** |
+| | **Grey Marketeer** | — | **+25%** | **+1** | **+4** |
+
+*(Percentage modifiers to Monthly Spending round to the nearest `1 sp` / `1 Worker`; e.g., a Standard Merchant [Status 40, base `18 gp`] of the Merchant class gets `27 gp` Monthly Spending and `2 + 6 = 8` Consumable Slots).*
+
+---
+
+### D. Group Writs, Royal Decrees & Storyteller Non-Leveling Advancements
+
+Because Equipment Budgets cap at `80–90 gp` even for Great House Nobles, mid- and high-tier equipment (`+1 Striking` weapons at `100+ gp`, `+1` and `Resilient` armors at `162–500+ gp`, Powered Exosuits, and `+2 Mitheral` masterworks) **cannot be overbought with starting or monthly coin**. Instead, superior items are unlocked through service warrants and Storyteller advancements:
+
+1. **Authority Scope — Group Writs vs. Royal Decrees:**
+   - **Group Writs *(Exceeds Budget; Uses `1 Equipment Slot`)*:** Issued by your sponsoring **House, Trade Guild, Military Regiment, Collegium, or Syndicate**—or by an allied outside faction for exceptional service. Authorizes you to keep an item whose value **exceeds your Equipment Budget** (`0 gp` counted against your budget), **occupying `1 Equipment Slot`** (which is why Martial classes with `+1/+2` extra slots can field more Writ-backed weapons and armor). Cannot be confiscated by rival guilds/houses; if your slots are full, choose which existing slot item to retire or store in your group's armory.
+   - **Royal Decrees *(Exceeds Budget AND Outside Slot Limits — `0 Slots`)*:** Granted directly by **the King** or formally bestowed ***In the King's Name*** by a royal bailiff, garrison commandant, or high magistrate for extraordinary service to the Crown. The item **does NOT count against your Equipment Budget AND sits completely outside your Equipment Slots (`0 Slots` consumed)**.
+2. **The Three Warrant Tiers (Applies to Both Writs and Royal Decrees):**
+   Both Group Writs and Royal Decrees are issued at one of three tiers governing **what items qualify** and **what happens if the item is lost or destroyed**:
+
+| Warrant Tier | Eligible Equipment | If Lost, Stolen, or Destroyed |
+|---|---|---|
+| **1) Lesser** *(Lesser Writ / Lesser Royal Decree)* | **Single Specific Item** (e.g., salvaged battlefield prize, contraband prototype, or personal heirloom). | **No Replacement Supplied.** Applies strictly to that one physical item; if lost or destroyed, the warrant expires permanently. |
+| **2) Standard** *(Writ / Royal Decree)* | **Normal Level-Appropriate Gear Only** (standard guild/armory catalog items up to Character Level; never unique or overpowered items). | **Automatically Replaced.** Repaired or replaced with an identical item during Downtime at zero cost. |
+| **3) Greater** *(Greater Writ / Greater Royal Decree)* | **Unique or Overpowered Items** (Era 1 relics, bespoke experimental prototypes, or above-curve gear); **records an explicit `gp` Value**. | **Converts to Standard Warrant (`≤ Listed gp`).** The unique item itself cannot be duplicated, *but* the player converts the warrant into a **Standard Writ or Standard Royal Decree** for any normal catalog item costing **that listed `gp` value or less**. |
+
+3. **Temporary Mission Issue *(Organizational Loaners)*:**
+   - For specialized assignments, your organization may still temporarily issue mission-specific hardware from its armory/library (e.g., deep-zone hazmat rigs, demolition charges, survey arrays). Loaned mission gear belongs strictly to the organization and is returned immediately when the assignment concludes.
+4. **Storyteller Advancements & Rising in Social Class:**
+   - Because gear power is decoupled from raw coin hoarding, the Storyteller can award meaningful progression at the end of any investigation, political triumph, or frontier arc **without advancing Character Level**:
+     - **Granting a Lesser, Standard, or Greater Writ / Royal Decree**;
+     - **Permanent Slot Advancement** (`+1 Equipment Slot` or `+1 Consumable Slot` via promotion or Capstone Mastery);
+     - **Permanent Stipend / Budget Increase** (`+10 gp` to `+25 gp` added to Equipment Budget or Monthly Spending); or
+     - **Rising in Social Class *(Requires Royal Decree Equivalent + Story Justification)*:** Climbing into a higher, previously unearned Social Class is intentionally arduous. To permanently advance in Social Class during play (distinct from reclaiming a dormant status already paid for at chargen), a character must **earn the equivalent of a Standard or Greater Royal Decree reward** (investing that milestone into social elevation rather than gear) **AND possess clear in-story justification** (such as marriage into a house, acquiring qualifying commercial vessels/warehouses, formal regimental/collegium elevation, or a signed royal patent).
+
+---
+
+### E. Retainers (Institutional Support & The Part-Time PC Option)
+- **Governed by Dedicated Rules:** Full mechanics for NPC retainers, bodyguards, and hirelings are codified in [retainers.md](../05_MountsAndRetainers/retainers.md).
+- **Zero Cost & Outside Equipment Slots:** Retainers are funded directly by your sponsoring house, firm, or syndicate and never consume your Equipment Budget, Monthly Spending, or Equipment Slots.
+- **Two Acquisition Tracks:**
+  - *Social Status Track:* Standard Nobles/Merchants get 1 Retainer; Greater Nobles/Wall Merchants get 1 at Lv 1 and a 2nd at Lv 5 ($\text{Retainer Level} = \lceil \text{PC Level}/4 \rceil$, min 1).
+  - *Influence Class Track (Noble, Merchant, Grey Marketeer):* Start with 2 Retainers at Lv 1; gain +1 Retainer at Levels 5 and 10 (up to 6 via Capstone Mastery; $\text{Retainer Level} = \lceil \text{PC Level}/2 \rceil$, min 1).
+- **The Part-Time PC Retainer Option:** A PC may expend **1 Retainer Slot** to place **two (2) other player characters** onto the house payroll as part-time retainers, upgrading their mundane baseline gear to the base retainer tier (`20–35 gp`), issuing house livery, granting short sword carry rights (if house guards hold them), and covering Spire transit tolls (`../05_MountsAndRetainers/retainers.md`).
 
 ---
 
@@ -211,8 +247,8 @@ Between adventures, **downtime is an automatic reset to your Social Class and Ho
 
 > [!IMPORTANT]
 > **The Downtime Reset Rule (Zero Bookkeeping):**
-> Between adventures, characters tend to their ordinary guild, house, military, or civic obligations off-screen and automatically reset to their Social Class baseline:
-> 1. **Surplus Goods & Windfalls Consumed:** Excess coin, luxury consumables (including unexpended **Commercial Battle Consumables** stockpiled above your personal allowance), and transitory goods acquired *above* your Social Class baseline (beyond your Personal Property Cap and protected Citizen Bulwark items) are naturally spent, taxed, gifted, or consumed maintaining lifestyle, social debts, and household obligations.
-> 2. **Standard Class Gear Automatically Restored:** Any everyday clothing, mundane weapons, armor, tools, or standard equipment *within your Social Class expectations* that was damaged, expended, or destroyed during the previous adventure is automatically repaired, restocked, or replaced by your household, guild, or institutional upkeep—at no extra tracking cost to the player.
-> 3. **What Carries Over:** Your **Social Status & Standing**, **Permanent Institutional Wealth** (housing, workshop, retainers), **Citizen Bulwark** (3 protected signature/combat items), **Experience / Level**, and any **story-critical relics or Obligations** persist across adventures.
+> Between adventures, characters tend to their ordinary guild, house, military, or civic obligations off-screen and automatically refresh to their **4-Category Resource Baseline** (Social Class + Class Modifiers):
+> 1. **Surplus Coin & Unslotted Goods Consumed:** Excess coin, windfalls, unslotted loot, and surplus consumables acquired *above* your **Equipment Slots**, **Consumable Slots**, **Group Writs**, and **Royal Decrees** are naturally spent, returned to your sponsor (potentially boosting Standing), taxed, or consumed maintaining lifestyle and household obligations.
+> 2. **Equipment Budget, Writs & Monthly Spending Refreshed:** Any damaged, expended, or destroyed gear within your **Equipment Budget**—as well as normal gear backed by **Standard Writs or Standard Royal Decrees**—is automatically repaired or replaced at zero tracking cost *(note: destroyed **Lesser** Writ/Decree items are NOT replaced, while destroyed **Greater** Writ/Decree unique items convert into a Standard Writ/Decree up to their listed `gp` value)*. Your **Monthly Spending** refreshes to full, allowing you to immediately restock your **Consumable Slots** for the next adventure.
+> 3. **What Carries Over:** Your **Social Status & Standing**, **Permanent Institutional Wealth** (housing, workshop, retainers), **Equipment & Consumable Slot counts**, **Group Writs & Royal Decrees**, **Experience / Level**, and any **Obligations** persist across adventures.
 > 4. **Wounds & Exposure:** Extended downtime between arcs also allows Critical (days) and Mortal (weeks) wounds and Neither Shift recovery clocks to run to completion unless the next adventure begins immediately.

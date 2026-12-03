@@ -35,7 +35,7 @@ In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0�
 - **Key Social Rules:**
   - **Social Class ≠ Character Class:** Any social class can play any character class (*only* the **Noble** and **Merchant** classes require matching Social Status). One believable backstory sentence is always enough—no gatekeeping essays.
   - **Ward Sponsorship:** Lower-status characters may enter upper wards freely alongside a companion whose Status meets that ward's threshold (if tolls are paid) or with a formal Summons.
-  - **The Brutal Fall:** There is zero grace period—criminal censure or unpaid bills (once friends stop floating you) force liquidation and immediate downward ward eviction.
+  - **The Brutal Fall & Steep Rise:** Criminal censure or unpaid bills force immediate liquidation and downward ward eviction (zero grace period). Permanently rising into an unearned Social Class requires **both** a **Standard/Greater Royal Decree–level reward** and concrete story justification.
 
 ### 4. Civil Spire Law & Survival Reality
 - **Hard Civil Spire Weapon Law (Zero Loopholes):** Inside civil Spire wards, civilians may carry only **fists** and **1d4 mundane utility knives**. Only **Standard Nobles (Status 65+), Wall Merchants, Great Nobles, and their guards/retainers** may carry a **1d6 mundane dueling blade**—with **zero** exotic materials, runes, or clockwork modifications.
@@ -48,7 +48,7 @@ In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0�
 2. **Social Class & Background:** Set starting Social Class (using the 12-Point Edge Budget if active) and a 1-sentence reason for your background.
 3. **Core Class (15 Options):** Chirurgeon, Clockwork Engineer, Clockwork Rifleman, Grey Marketeer, Marksman, Merchant, Noble, Officer, Pugilist, Rake, Scholar, Scout, Soldier, Survivor, or WarRider.
 4. **Skills & `Understanding`:** Assign PF2e skills plus starting Social Skills (`2 Automatic + Class Base + CHA Mod`, choosing Broad Group + Specificity Tier).
-5. **Gear, Currency & Level 10 + Capstone Progression:** Note your 3 **Citizen Bulwark** signature items, coin parity (`1 Sl = 1 cp`, `1 W = 1 sp`, `1 L = 1 gp`, `1 N = 10 gp`, `1 Roy = 100 gp`, `1 Pr = 1,000 gp`, `1 Sov = 10,000 gp`), and **Mortal / Critical / Regular** HP bands. Vertical character levels cap at **Level 10**; further play awards horizontal **Capstone Mastery Milestones** (feats, institutional/social mastery, masterwork calibration, or defensive polish).
+5. **Gear, 4-Category Allotment & Level 10 + Capstone Progression:** Record your **4 Resource Stats** from **Social Class + Class Modifiers** (`Equipment Budget`, `Monthly Spending`, `Equipment Slots`, and `Consumable Slots`; higher-value gear uses a **Group Writ** [1 slot] or **Royal Decree** [0 slots] at *Lesser* [no replace], *Standard* [replaced normal gear], or *Greater* [unique w/ `gp` fallback]), coin parity (`1 Sl = 1 cp`, `1 W = 1 sp`, `1 L = 1 gp`, `1 N = 10 gp`, `1 Roy = 100 gp`, `1 Pr = 1,000 gp`, `1 Sov = 10,000 gp`), and **Mortal / Critical / Regular** HP bands. Vertical character levels cap at **Level 10**; further play awards horizontal **Capstone Mastery Milestones** and Storyteller Writ/Slot advancements.
 
 ---
 
@@ -96,6 +96,6 @@ In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0�
 
 ### 5. Downtime: Automatic Social Class Reset (Zero Bookkeeping)
 Between adventures, **downtime requires no player micromanagement**—it automatically resets your character to your **Social Class & House/Institutional baseline**:
-- **Surplus Goods Consumed:** Excess pocket coin, windfalls, and consumables *above* your Social Class baseline (outside your 3 protected **Citizen Bulwark** items and Permanent Wealth) are spent off-screen on lifestyle, taxes, and obligations.
-- **Class Gear Automatically Restored:** Any standard clothing, mundane arms, tools, or gear *within your Social Class expectations* that was damaged, lost, or destroyed during the adventure is automatically repaired or replaced by your household/guild upkeep.
-- **Persistent Progress:** Social Status & Standing, Permanent Wealth, Citizen Bulwark items, Level/XP, story relics, and Obligations always carry over.
+- **Surplus Goods Consumed:** Excess pocket coin, windfalls, and unslotted loot *above* your **Equipment Slots**, **Consumable Slots**, **Group Writs**, and **Royal Decrees** are spent or returned to your sponsor off-screen.
+- **Budget & Spending Refreshed:** Damaged or lost gear within your **Equipment Budget** and **Standard Writs/Decrees** is automatically repaired or replaced (*Lesser*: not replaced if lost; *Greater*: converts to Standard `≤ gp` value if lost), and **Monthly Spending** refreshes to restock your **Consumable Slots**.
+- **Persistent Progress:** Social Status & Standing, Permanent Wealth, Equipment/Consumable Slot counts, Group Writs & Royal Decrees, Level/XP, and Obligations always carry over.

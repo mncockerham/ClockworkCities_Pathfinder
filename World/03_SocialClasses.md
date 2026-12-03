@@ -103,6 +103,8 @@ When a character holds dual statuses, the following rules apply:
 - **Purchasing a Higher Dormant Status (Player Control of Narrative Arc):**
   - A player character **can deliberately purchase a higher Social Class at character creation than the station they currently inhabit** (e.g. paying the Edge Points for Wall Merchant or Noble while starting play living in the Warrens or serving as an enlisted private).
   - **Player Controls How & When Proper Status is Reclaimed:** The player retains complete control over how and when their character reclaims their proper status. Whenever the player decides their character's redemption arc reaches its turning point (producing a hidden signet ring, settling an old family debt, or revealing their true heritage), their full purchased status is restored without Storyteller gatekeeping.
+- **Rising Into an Unearned Higher Social Class During Play (Royal Decree Equivalent + Story Justification):**
+  - Climbing into a **new, previously unearned Social Class** during a campaign requires **both**: **(1) earning a Storyteller reward equivalent to a Standard or Greater Royal Decree** (dedicating that sovereign-caliber reward to social elevation; see `../Rules/03_CoreSystems/ResourcesAndWealth.md` §2.D), **and (2) concrete in-story justification** (such as marriage into a recognized house, acquiring qualifying commercial vessels or warehouses, earning a senior regimental/collegium appointment, or receiving an explicit royal patent from the Crown).
 
 ### Mandatory Class Restrictions: Noble & Merchant Only
 Across the entire Spire setting and class system:

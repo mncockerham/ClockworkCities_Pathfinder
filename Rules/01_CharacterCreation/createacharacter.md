@@ -112,15 +112,16 @@ Clockwork Cities uses standard Pathfinder 2e Remaster attribute boosts (`[Player
 
 ---
 
-## Step 6: Select Starting Gear & Citizen Bulwark Slots
-Unlike standard fantasy games with bags of random gold, gear is governed by your institutional backing (`[ResourcesAndWealth.md]`):
+## Step 6: Select Starting Gear & 4-Category Resource Allotment
+Unlike standard fantasy games with bags of random gold, equipment and spending cash are set by your **Social Class base** plus your **Character Class modifiers** (`../03_CoreSystems/ResourcesAndWealth.md` §2):
 
-1. **Starting Personal Funds:**
-   - Record your monthly spending allowance based on your Social Status tier (e.g., Status 1 = 2 Nobels, Status 3 = 20 Nobels, Status 5 = 100 Nobels).
-2. **Select Your 3 Citizen Bulwark Slots (Player Choice):**
-   - Every citizen has the recognized right to retain and maintain **any 3 core items of your choice** (weapons, armor, or NeitherTeck devices) that can never be permanently confiscated or stolen under ordinary Spire law.
-   - Equip your basic class weapons, ammunition cartridges, and armor.
-   - *(Note: Ensure your weapons comply with Spire carrying laws—pack weapons in cases when traveling through public wards, or carry a mundane steel dueling rapier if you hold noble/merchant status).*
+1. **Calculate Your Four Refreshing Resource Categories:**
+   - Look up your **Social Class Base** (`8 gp` to `80 gp` Equipment Budget; `1 gp` to `75 gp` Monthly Spending; `2–3` Equipment Slots; `0–4` Consumable Slots) and add your **Core Class Modifiers** (Martials gain `+1` to `+2` Equipment Slots and `+5–10 gp` Equipment Budget; Influence classes gain `+25–50%` Monthly Spending and `+4` to `+6` Consumable Slots).
+   - *(Everyday Social Class lifestyle—quarters, meals, wardrobe, ward tolls, and a legal `1d4` utility knife—is automatic and costs nothing).*
+2. **Fill Your Equipment Slots & Consumable Slots:**
+   - Choose permanent weapons, armor, shields, or tools up to your **Equipment Slots** count whose combined price does not exceed your **Equipment Budget** (`1 gp = 1 Labor`, `10 gp = 1 Nobel`).
+   - Spend your **Monthly Spending** on single-use consumables (such as Section 8 **Commercial Battle Consumables** in `../04_EquipmentAndTech/EquipmentCatalog.md`, coagulant sera, or flares) up to your **Consumable Slots** limit, keeping leftover cash for bribes, wagers, or travel extras.
+   - *(During play, **Group Writs** [`1 Equipment Slot`] and **Royal Decrees** [`0 Slots`] unlock higher-value gear across three tiers: **Lesser** [single item, not replaced if lost], **Standard** [auto-replaced normal level-appropriate gear], and **Greater** [unique/overpowered item carrying a listed `gp` value that converts to a Standard warrant `≤ gp` if lost]. Permanently rising in Social Class requires earning a **Standard or Greater Royal Decree–level reward** plus in-story justification. Remember Civil Spire carrying laws when inside public wards!)*
 
 ---
 
@@ -166,7 +167,7 @@ Campaigns do not end at Level 10. Every **1,000 XP** (or major Storyteller arc m
 
 1. **Capstone Feat:** Gain **1 additional Class Feat, Archetype Feat, Skill Feat, or Ancestry Feat** of **Level 10 or lower**—OR select **1 Grounded Capstone Feat** (approved non-magical class/ancestry feats originally listed at Levels 12–14, treated as Level 10; maximum **2** Capstone-tier 12–14 feats per character).
 2. **Institutional & Social Mastery:** Gain **1 Social Advancement** (`Understanding` — add a new Trained network or deepen an existing network up to your class's proficiency cap) **plus** an institutional milestone (such as `+1` Retainer slot up to +2 max, a guild council seat, an airship berth charter, or `+10` Standing in your primary sponsor).
-3. **Masterwork & Relic Calibration:** Expand your **Citizen Bulwark** by **+1 protected signature item slot** (up to 5 total) **OR** gain **+1 Passive Loadout Capacity** (maximum `+2` from Capstone Mastery) to field bespoke **Item Level 11–12 Spire Masterwork or Era 1 Vault** gear.
+3. **Masterwork & Relic Calibration:** Gain **+1 permanent Equipment Slot** (up to `+2` from Capstone Mastery) **OR** gain **+1 Passive Loadout Capacity** (maximum `+2` from Capstone Mastery) to field Writ- or Royal Decree-backed **Item Level 11–12 Spire Masterwork or Era 1 Vault** gear.
 4. **Veteran Defensive Polish *(Maximum Once)*:** Advance **one** armor defense or saving throw proficiency that your base PF2e chassis would normally have unlocked at Levels 11–13 by **one step** (e.g., Trained $\rightarrow$ Expert in class armor or a lagging save; never exceeding Master in armor or your class's role ceiling).
 
 You are now ready to enter the Great Spires and the Neither wastelands!

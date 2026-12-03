@@ -69,6 +69,7 @@
   - **Academic Mastery:** You gain a Skill Increase and a Skill Feat at **every level** (2nd through 10th). At 3rd and 7th levels, you gain an additional Lore skill increase.
 - **Attacks:** Trained in simple weapons, rapiers, shortswords, canes/clubs, crossbows, and light Neither cartridge pistols. Improves to Expert at 5th level, Master at 17th level.
 - **Defenses:** Trained in light armor and unarmored defense. Can improve to Expert via Capstone Veteran Defensive Polish.
+- **Class Resource Modifiers (`ResourcesAndWealth.md §2`):** Modifies your Social Class resource baseline by **+5 gp Equipment Budget**, **+25% Monthly Spending**, **+1 Equipment Slot**, and **+1 Consumable Slot**, funding analytical instruments, academic stipends, and punched-tape/chemical consumables.
 - **Starting Social Skills (`Understanding`) & Social Advancement:**
   - **Total Starting Pool (Trained):** `2 Automatic + 3 Class Base + CHA Modifier` (min 1 selectable; see [`Skills.md`](../../Rules/02_SkillsAndFeats/Skills.md)).
   - **2 Automatic Broad Entries:** Choose 2 from **Bureaucracy & University Connections** (*University Collegium & Natural Philosophy*, *Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*, *Zone & Radiant Grid Authorities*, or *Sanatoriums, Chirurgery & Public Health*).
