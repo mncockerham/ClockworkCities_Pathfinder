@@ -116,7 +116,7 @@ Clockwork Cities uses standard Pathfinder 2e Remaster attribute boosts (`[Player
 Unlike standard fantasy games with bags of random gold, equipment and spending cash are set by your **Social Class base** plus your **Character Class modifiers** (`../03_CoreSystems/ResourcesAndWealth.md` §2):
 
 1. **Calculate Your Four Refreshing Resource Categories:**
-   - Look up your **Social Class Base** (`8 gp` to `80 gp` Equipment Budget; `1 gp` to `75 gp` Monthly Spending; `2–3` Equipment Slots; `0–4` Consumable Slots) and add your **Core Class Modifiers** (Martials gain `+1` to `+2` Equipment Slots and `+5–10 gp` Equipment Budget; Influence classes gain `+25–50%` Monthly Spending and `+4` to `+6` Consumable Slots).
+   - Look up your **Social Class Base** (`8 gp` to `80 gp` Equipment Budget; `1 gp` to `75 gp` Monthly Spending; `2–3` Equipment Slots; `0–4` Consumable Slots) and add your **Core Class Modifiers** (Martials gain `+1` to `+2` Equipment Slots and `+5–10 gp` Equipment Budget—**Marksmen** and **Clockwork Riflemen** also get **1 free mundane base ranged weapon** in `1` of their slots at `0 gp` against budget, and **lose `1` slot** if they carry no ranged weapons; Influence classes gain `+25–50%` Monthly Spending and `+4` to `+6` Consumable Slots).
    - *(Everyday Social Class lifestyle—quarters, meals, wardrobe, ward tolls, and a legal `1d4` utility knife—is automatic and costs nothing).*
 2. **Fill Your Equipment Slots & Consumable Slots:**
    - Choose permanent weapons, armor, shields, or tools up to your **Equipment Slots** count whose combined price does not exceed your **Equipment Budget** (`1 gp = 1 Labor`, `10 gp = 1 Nobel`).

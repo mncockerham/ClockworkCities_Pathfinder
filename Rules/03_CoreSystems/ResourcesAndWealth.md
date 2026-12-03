@@ -116,9 +116,9 @@ Character Class modifies your Social Class baseline as follows (**Martial** clas
 | Role Group | Core Class | Equipment Budget Mod | Monthly Spending Mod | Equipment Slots Mod | Consumable Slots Mod |
 |---|---|:---:|:---:|:---:|:---:|
 | **Martials** | **Soldier** | **+10 gp** | — | **+2** | — |
-| | **Clockwork Rifleman** | **+10 gp** | — | **+2** | — |
+| | **Clockwork Rifleman** | **+10 gp** *(+ Free Base Ranged Weapon)* | — | **+2\*** | — |
 | | **War Rider** | **+10 gp** | — | **+2** | — |
-| | **Marksman** | **+5 gp** | — | **+2** | — |
+| | **Marksman** | **+5 gp** *(+ Free Base Ranged Weapon)* | — | **+2\*** | — |
 | | **Pugilist** | — | — | **+1** | **+1** |
 | | **Officer** | **+5 gp** | **+25%** | **+1** | **+1** |
 | **Operatives** | **Scout** | **+5 gp** | — | **+1** | **+1** |
@@ -132,6 +132,10 @@ Character Class modifies your Social Class baseline as follows (**Martial** clas
 | | **Grey Marketeer** | — | **+25%** | **+1** | **+4** |
 
 *(Percentage modifiers to Monthly Spending round to the nearest `1 sp` / `1 Worker`; e.g., a Standard Merchant [Status 40, base `18 gp`] of the Merchant class gets `27 gp` Monthly Spending and `2 + 6 = 8` Consumable Slots).*
+
+- **\*Marksman (Archer) & Clockwork Rifleman — Free Base Ranged Weapon & Mandatory Ranged Slot:**
+  - **Free Base Ranged Weapon (`0 gp` Against Budget; Uses `1 Equipment Slot`):** Both **Marksmen** and **Clockwork Riflemen** receive **1 free mundane base ranged weapon** (`0 gp` counted against their Equipment Budget, occupying `1` of their Equipment Slots)—any mundane Bow or Crossbow for a Marksman, or any mundane Firearm (including base Neither Cartridge pistols/rifles) or Crossbow for a Clockwork Rifleman.
+  - **Dedicated Ranged Slot Rule (`–1 Slot` Without Ranged Weapons):** One of their bonus Equipment Slots is dedicated to ranged arms: if a Marksman or Clockwork Rifleman carries **no ranged weapons at all**, they **lose `1 Equipment Slot`** (reducing their class slot modifier from `+2` to `+1`). *(Upgrading into a Writ- or Decree-backed ranged weapon still satisfies having a ranged weapon, freeing them to retire the starter base weapon without losing the slot).*
 
 ---
 
