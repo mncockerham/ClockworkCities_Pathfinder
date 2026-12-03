@@ -153,12 +153,20 @@ Because Equipment Budgets cap at `80–90 gp` even for Great House Nobles, mid- 
 
 3. **Temporary Mission Issue *(Organizational Loaners)*:**
    - For specialized assignments, your organization may still temporarily issue mission-specific hardware from its armory/library (e.g., deep-zone hazmat rigs, demolition charges, survey arrays). Loaned mission gear belongs strictly to the organization and is returned immediately when the assignment concludes.
-4. **Storyteller Advancements & Rising in Social Class:**
+4. **Storyteller Advancements & The 3-Step Social Climb Gate:**
    - Because gear power is decoupled from raw coin hoarding, the Storyteller can award meaningful progression at the end of any investigation, political triumph, or frontier arc **without advancing Character Level**:
      - **Granting a Lesser, Standard, or Greater Writ / Royal Decree**;
      - **Permanent Slot Advancement** (`+1 Equipment Slot` or `+1 Consumable Slot` via promotion or Capstone Mastery);
      - **Permanent Stipend / Budget Increase** (`+10 gp` to `+25 gp` added to Equipment Budget or Monthly Spending); or
-     - **Rising in Social Class *(Requires Royal Decree Equivalent + Story Justification)*:** Climbing into a higher, previously unearned Social Class is intentionally arduous. To permanently advance in Social Class during play (distinct from reclaiming a dormant status already paid for at chargen), a character must **earn the equivalent of a Standard or Greater Royal Decree reward** (investing that milestone into social elevation rather than gear) **AND possess clear in-story justification** (such as marriage into a house, acquiring qualifying commercial vessels/warehouses, formal regimental/collegium elevation, or a signed royal patent).
+     - **Rising in Social Class *(3-Step Warrant Gate + Escrow Rule)*:** To prevent players from taking a low starting Social Class to hoard character-creation Edge Points and then climbing into high society for free, permanently advancing into a **previously unearned Social Class** requires **both concrete in-story justification** (marriage, qualifying commercial/estate assets, senior promotion, or royal patent) **AND sacrificing earned equipment warrants for every tier crossed** *(reclaiming a dormant rank already paid for at character creation remains exempt)*:
+
+| Upward Social Climb | Edge Value Gained | Required Reward Cost *(Plus Story Justification)* |
+|---|:---:|---|
+| **Tier I $\rightarrow$ Tier II / Entry Tier III**<br>*(Warrens/Penal $\rightarrow$ Laborer $\rightarrow$ Guild / Soldier / Base Merchant, up to Status ~35)* | `+1 to +3 Edge Pts` | **1 Standard Group Writ** per tier step *(sacrifices an equipment upgrade)* |
+| **Tier III $\rightarrow$ Upper Tier III / Lesser or Standard Noble**<br>*(Entering University `45+`, Lesser Noble `55+`, or Standard Noble `65+` w/ Sword Rights)* | `+2 to +3 Edge Pts` per step | **1 Standard Royal Decree** per tier step |
+| **Entering the Apex**<br>*(Wall Merchant `80+` or Great House Noble `85+`)* | `+9 to +10 Edge Pts` total | **1 Greater Royal Decree** *(on top of prior steps)* |
+
+   - **No Free Rung-Skipping (The Escrow Rule):** Every Social Tier crossed must be paid for. If a dramatic story event (such as marrying into nobility or a sudden royal appointment) vaults a character across multiple tiers at once, their Social Status rises immediately for roleplay, **but their next earned Group Writs and Royal Decrees are automatically absorbed in escrow** (representing dowries, patronage debts, and proving oneself to skeptical peers) until the full ladder cost is paid off.
 
 ---
 

@@ -1977,7 +1977,26 @@ def main() -> None:
                 chapter_num += 1
 
         out_path = out_dir / dated_filename
-        doc.save(str(out_path))
+        try:
+            doc.save(str(out_path))
+        except PermissionError:
+            rev = 2
+            while True:
+                alt_path = out_dir / f"{base_stem}_{args.date}_v{rev}.docx"
+                if not alt_path.exists():
+                    out_path = alt_path
+                    break
+                try:
+                    with open(alt_path, "ab"):
+                        out_path = alt_path
+                        break
+                except PermissionError:
+                    rev += 1
+            print(
+                f"  [NOTE] '{dated_filename}' is currently open/locked (e.g., in Word); "
+                f"saving to '{out_path.name}' instead."
+            )
+            doc.save(str(out_path))
         size_kb = out_path.stat().st_size / 1024.0
         print(
             f"  [SAVED] {out_path} ({size_kb:,.1f} KB) | "

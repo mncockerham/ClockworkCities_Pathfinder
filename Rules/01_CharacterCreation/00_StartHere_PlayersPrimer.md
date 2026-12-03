@@ -35,7 +35,7 @@ In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0�
 - **Key Social Rules:**
   - **Social Class ≠ Character Class:** Any social class can play any character class (*only* the **Noble** and **Merchant** classes require matching Social Status). One believable backstory sentence is always enough—no gatekeeping essays.
   - **Ward Sponsorship:** Lower-status characters may enter upper wards freely alongside a companion whose Status meets that ward's threshold (if tolls are paid) or with a formal Summons.
-  - **The Brutal Fall & Steep Rise:** Criminal censure or unpaid bills force immediate liquidation and downward ward eviction (zero grace period). Permanently rising into an unearned Social Class requires **both** a **Standard/Greater Royal Decree–level reward** and concrete story justification.
+  - **The Brutal Fall & Steep Rise:** Criminal censure or unpaid bills force immediate liquidation and downward eviction (zero grace period). Rising into an unearned Social Class requires story justification + **1 Standard Writ** per step ($\le 35$), **1 Standard Royal Decree** per step (University/Noble), and **1 Greater Royal Decree** (Wall Merchant/Great House); multi-tier leaps hold future warrants **in escrow**.
 
 ### 4. Civil Spire Law & Survival Reality
 - **Hard Civil Spire Weapon Law (Zero Loopholes):** Inside civil Spire wards, civilians may carry only **fists** and **1d4 mundane utility knives**. Only **Standard Nobles (Status 65+), Wall Merchants, Great Nobles, and their guards/retainers** may carry a **1d6 mundane dueling blade**—with **zero** exotic materials, runes, or clockwork modifications.

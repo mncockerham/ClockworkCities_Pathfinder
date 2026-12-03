@@ -45,6 +45,10 @@ $$\text{Cost} = \left\lceil \frac{\text{Lowest Status in Bracket}}{10} \right\rc
 | **Wall Merchants** | 80–90 | 80 | 8 | **+1 Sword Rights & Retainers** | **9 Points** | **3 Remaining** |
 | **Great House Nobles** | 85–95 | 85 | 9 | **+1 Sword Rights & Retainers** | **10 Points** | **2 Remaining** |
 
+> [!IMPORTANT]
+> **Closing the "Low-Status Edge Hoarder" Loophole (3-Step Climb Gate & Escrow Rule):**
+> Starting at a low Social Class to spend all 12 Edge Points on combat/attribute boosts and then trying to climb into nobility in play carries a real, equivalent opportunity cost (`../03_CoreSystems/ResourcesAndWealth.md` §2.D). Permanently rising into an **unearned** Social Class requires story justification **plus** sacrificing **1 Standard Group Writ** per step up to Status ~35, **1 Standard Royal Decree** per step into University (`45+`), Lesser Noble (`55+`), or Standard Noble (`65+`), and **1 Greater Royal Decree** to enter Wall Merchant (`80+`) or Great House (`85+`). Rungs cannot be skipped for free: if marriage or a royal act jumps multiple tiers at once, future earned Writs/Decrees are absorbed **in escrow** until every crossed tier is paid off. *(Characters who paid Edge Points at character creation for a higher **Dormant Status** reclaim it for free whenever their story arc turns).*
+
 
 ## 2. Potential Edge Options (Menu of Working Ideas)
 
