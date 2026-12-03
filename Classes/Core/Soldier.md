@@ -10,7 +10,7 @@
 ## 1. Setting Overview
 *The disciplined backbone of spire garrisons, ward constabularies, merchant escorts, and the King's Guard.*
 
-- **In-World Identity (Mandatory Military / Regimental Drill):** Unlike street brawlers (**[Pugilist](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Pugilist.md)**), salon duelists (**[Rake](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Rake.md)**), or bowmen (**[Marksman](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Marksman.md)**), every **Soldier** has undergone formal **frontline infantry, trench warfare, constabulary riot-wall, or organized warband phalanx training**. They are the disciplined backbone of Spire garrisons, Ward Constabularies, Great House guard regiments, and elite trench-line shock units.
+- **In-World Identity (Mandatory Military / Regimental Drill):** Unlike street brawlers (**[Pugilist](Pugilist.md)**), salon duelists (**[Rake](Rake.md)**), or bowmen (**[Marksman](Marksman.md)**), every **Soldier** has undergone formal **frontline infantry, trench warfare, constabulary riot-wall, or organized warband phalanx training**. They are the disciplined backbone of Spire garrisons, Ward Constabularies, Great House guard regiments, and elite trench-line shock units.
 - **Typical Social Class & Backing:** Military track (Enlisted: Status 2, Sergeant: Status 3, Officer: Status 4) or Citizen/Laborer prior to service. Many serfs and debtors enter military service as their primary avenue to earn free status.
 - **Physical / Scientific Explanation:** Rigorous physical conditioning, weapon mastery, shield drill, and mechanical armor familiarity adapted to urban choke points, spire ramparts, and close-quarters fighting in the Neither.
 
@@ -75,7 +75,7 @@
 ---
 
 ## 3. Class Feats
-*Base melee and shield Fighter feats `[Player Core p.140–147]` are adopted 1-to-1 at baseline. Pure bow/crossbow feats (*Point-Blank Shot*, *Triple Shot*, *Incredible Aim*, *Impossible Volley*) are moved to the **[Marksman](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Marksman.md)** class.*
+*Base melee and shield Fighter feats `[Player Core p.140–147]` are adopted 1-to-1 at baseline. Pure bow/crossbow feats (*Point-Blank Shot*, *Triple Shot*, *Incredible Aim*, *Impossible Volley*) are moved to the **[Marksman](Marksman.md)** class.*
 
 ### Feat Overview by Level
 | Level | Feats Available | Base Reference | Status | Notes |

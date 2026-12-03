@@ -114,7 +114,7 @@ Whenever an Elven traditional gunpowder firearm is used within the Aither, its b
 
 ## 4B. Mechanical Bows & Crossbows (0 AP / All-Strata Weapons)
 
-*Unlike Gunpowder weapons (which explode outside the Aither) and NeitherTeck Energy weapons (which require 2–5 AP per shot, finite Spire cartridges, and fail in the Aither), **Bows and Crossbows cost 0 AP, require zero cartridges, never overheat, and operate at 100% effectiveness across all 6 atmospheric strata.** Preferred weapons of the **[Marksman](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Marksman.md)**, **[Scout](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Scout.md)**, and **[Soldier](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Soldier.md)**.*
+*Unlike Gunpowder weapons (which explode outside the Aither) and NeitherTeck Energy weapons (which require 2–5 AP per shot, finite Spire cartridges, and fail in the Aither), **Bows and Crossbows cost 0 AP, require zero cartridges, never overheat, and operate at 100% effectiveness across all 6 atmospheric strata.** Preferred weapons of the **[Marksman](../../Classes/Core/Marksman.md)**, **[Scout](../../Classes/Core/Scout.md)**, and **[Soldier](../../Classes/Core/Soldier.md)**.*
 
 | Weapon | Category | Group | Damage | Range | Reload | Capacity | Bulk | Hands | Traits | Base Reference & Setting Notes |
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|---|---|

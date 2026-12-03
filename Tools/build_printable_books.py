@@ -18,8 +18,10 @@ from __future__ import annotations
 import argparse
 import re
 import subprocess
+import sys
 import tempfile
 import xml.etree.ElementTree as ET
+import zipfile
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -34,6 +36,7 @@ from docx.shared import Inches, Pt, RGBColor
 from PIL import Image
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+LEGAL_NOTICE_PATH = REPO_ROOT / "Tools" / "LEGAL_AND_ORC_NOTICE.md"
 PNG_CACHE_DIR = Path(tempfile.gettempdir()) / "clockwork_cities_svg_cache"
 
 CHROME_PATHS = [
@@ -182,7 +185,7 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
     rules_root = REPO_ROOT / "Rules"
     p1_files = order_with_priority(
         discover_md_files(rules_root / "01_CharacterCreation"),
-        ["createacharacter.md", "AncestriesAndHeritages.md", "RareHeritages.md"],
+        ["00_StartHere_PlayersPrimer.md", "createacharacter.md", "AncestriesAndHeritages.md", "RareHeritages.md"],
     )
     if include_drafts:
         edges_p = rules_root / "_drafts" / "edges.md"
@@ -271,7 +274,7 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
             "title": "Clockwork Cities: Classes & Archetypes",
             "subtitle": "Core Classes, Archetypes, Civilian NPC Classes & Creature Classes",
             "description": (
-                "The complete class compendium for Clockwork Cities Pathfinder — featuring all core "
+                "The complete class compendium for Clockwork Cities — featuring all core "
                 "character classes, specialized archetypes, civilian NPC support classes, and modular "
                 "creature classes and mutation templates."
             ),
@@ -282,7 +285,7 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
             "title": "Clockwork Cities: Core Rules, Equipment & Adversaries",
             "subtitle": "Character Creation, Heritages, Skills, Feats, Healing, The Neither, Equipment, NeitherTeck & Creature Codex",
             "description": (
-                "All mechanical rules for playing and running Clockwork Cities Pathfinder (PF2e Remaster base): "
+                "All mechanical rules for playing and running Clockwork Cities (ORC Remaster ruleset): "
                 "character creation, biological heritages, skills and Understanding, feats, wound thresholds, "
                 "atmospheric exposure, wealth, equipment catalogs, NeitherTeck, firearms, ordnance, mounts, "
                 "retainers, and the Creature Codex."
@@ -791,7 +794,7 @@ def create_styled_document(book: Dict[str, Any], date_label: str) -> docx.Docume
     phr = hr.paragraphs[0]
     phr.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     phr.paragraph_format.space_after = Pt(2)
-    rr = phr.add_run("Clockwork Cities Pathfinder")
+    rr = phr.add_run("Clockwork Cities  •  Playtest Edition")
     rr.font.name = "Calibri"
     rr.font.size = Pt(8.5)
     rr.font.color.rgb = RGB_MUTED
@@ -857,7 +860,7 @@ def add_cover_page(doc: docx.Document, book: Dict[str, Any], date_label: str) ->
     p_eye = doc.add_paragraph()
     p_eye.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p_eye.paragraph_format.space_after = Pt(10)
-    r_eye = p_eye.add_run("CLOCKWORK CITIES PATHFINDER  •  REMASTER COMPENDIUM")
+    r_eye = p_eye.add_run("CLOCKWORK CITIES  •  PLAYTEST COMPENDIUM")
     r_eye.font.name = "Calibri"
     r_eye.font.size = Pt(11.0)
     r_eye.font.bold = True
@@ -973,10 +976,54 @@ def add_cover_page(doc: docx.Document, book: Dict[str, Any], date_label: str) ->
     pf.alignment = WD_ALIGN_PARAGRAPH.CENTER
     pf.paragraph_format.space_before = Pt(28)
     pf.paragraph_format.space_after = Pt(0)
-    rf = pf.add_run(f"Base Ruleset: Pathfinder 2e Remaster (ORC)  •  Compiled: {date_label}")
+    rf = pf.add_run(f"Clockwork Cities  •  ORC License Supplement  •  Compiled: {date_label}")
     rf.font.name = "Calibri"
     rf.font.size = Pt(9.0)
     rf.font.color.rgb = RGB_MUTED
+
+    doc.add_page_break()
+
+
+def add_legal_notice_page(doc: docx.Document, renderer: "MarkdownDocxRenderer") -> None:
+    """Insert Page 2: Copyright, ORC License Notice & Trademark Disclaimer from Tools/LEGAL_AND_ORC_NOTICE.md."""
+    if not LEGAL_NOTICE_PATH.exists():
+        raise FileNotFoundError(
+            f"Mandatory legal notice file missing: {LEGAL_NOTICE_PATH}. "
+            "Cannot generate DOCX without Copyright & ORC License disclaimer."
+        )
+
+    p_hdr = doc.add_paragraph()
+    p_hdr.paragraph_format.space_before = Pt(0)
+    p_hdr.paragraph_format.space_after = Pt(8)
+    add_paragraph_bottom_border(p_hdr, HEX_NAVY, "12")
+    rh = p_hdr.add_run("Copyright, ORC License & Compatibility Notice")
+    rh.font.name = "Georgia"
+    rh.font.size = Pt(16.0)
+    rh.font.bold = True
+    rh.font.color.rgb = RGB_NAVY
+
+    # Render LEGAL_AND_ORC_NOTICE.md inside a clean subtle bordered colophon box (in_box=True keeps it out of TOC)
+    raw = LEGAL_NOTICE_PATH.read_text(encoding="utf-8", errors="replace")
+    # Drop the top H1 since we already rendered a dedicated page header
+    lines = raw.splitlines()
+    if lines and lines[0].strip().startswith("# "):
+        raw = "\n".join(lines[1:]).lstrip()
+
+    tokens = renderer.md_parser(raw)
+
+    box = doc.add_table(rows=1, cols=1)
+    box.alignment = WD_TABLE_ALIGNMENT.CENTER
+    set_table_fixed_layout(box, 7.1)
+    set_box_borders(box, HEX_BORDER)
+    cell = box.rows[0].cells[0]
+    set_cell_width_dxa(cell, 7.1)
+    set_cell_shading(cell, "FAFBFD")
+    set_cell_margins(cell, top=120, bottom=120, left=160, right=160)
+
+    first_p = cell.paragraphs[0]
+    renderer._render_blocks(tokens, container=cell, source_dir=LEGAL_NOTICE_PATH.parent, in_box=True)
+    if len(cell.paragraphs) > 1 and not first_p.text:
+        first_p._element.getparent().remove(first_p._element)
 
     doc.add_page_break()
 
@@ -1726,11 +1773,126 @@ class MarkdownDocxRenderer:
 
 
 # ---------------------------------------------------------------------------
+# AUTOMATED ORC LICENSE, COPYRIGHT & QUALITY VERIFIER
+# ---------------------------------------------------------------------------
+REQUIRED_LEGAL_PHRASES = [
+    "Copyright",
+    "ORC Notice",
+    "TX 9-307-067",
+    "azoralaw.com/orclicense",
+    "Reserved Material",
+    "Expressly Designated Licensed Material",
+    "Attribution",
+    "Paizo Inc.",
+    "not affiliated with",
+]
+
+FORBIDDEN_OGL_AND_IP_PATTERNS = {
+    "OGL 'Flat-Footed' (use 'Off-Guard')": re.compile(r"\bflat-footed\b", re.I),
+    "OGL 'Attack of Opportunity' (use 'Reactive Strike')": re.compile(r"\battack of opportunity\b", re.I),
+    "OGL 'Bag of Holding' (use 'Spacious Pouch')": re.compile(r"\bbag of holding\b", re.I),
+    "OGL 'Magic Missile' (use 'Force Barrage')": re.compile(r"\bmagic missile\b", re.I),
+    "Competitor trademark ('D&D' / 'Dungeons & Dragons')": re.compile(r"\b(?:D&D|Dungeons\s*&\s*Dragons)\b", re.I),
+    "Paizo Reserved Setting ('Golarion' / 'Absalom' / deities)": re.compile(
+        r"\b(Golarion|Absalom|Abadar|Iomedae|Pharasma|Sarenrae|Asmodeus|Desna|Torag|Calistria)\b", re.I
+    ),
+    "Hardcoded local file URI (username leak)": re.compile(r"file:///c:/Users/", re.I),
+    "Unneeded 'Clockwork [Cities] Pathfinder' branding": re.compile(r"\bClockwork\s+(?:Cities\s+)?Pathfinder\b", re.I),
+}
+
+FORMATTING_PATTERNS = {
+    "Raw LaTeX command": re.compile(r"\\(text|textbf|mathbf|frac|tfrac|lfloor|rfloor|lceil|rceil|times|le|ge|begin|end)\b"),
+    "Raw $$ delimiter": re.compile(r"\$\$"),
+    "Raw HTML <br>": re.compile(r"<br\s*/?>", re.I),
+    "Raw GitHub [!ALERT] tag": re.compile(r"\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]"),
+    "Missing diagram placeholder": re.compile(r"\[Diagram:"),
+}
+
+
+def verify_docx_orc_and_quality(docx_path: Path) -> List[str]:
+    """Re-open saved DOCX and verify ORC notice, trademark hygiene, OGL cleanliness, and formatting."""
+    errors: List[str] = []
+    d = docx.Document(str(docx_path))
+
+    # Collect all body + table text
+    body_paras = [p.text for p in d.paragraphs]
+    all_texts = list(body_paras)
+    for tbl in d.tables:
+        for row in tbl.rows:
+            for cell in row.cells:
+                all_texts.extend(cp.text for cp in cell.paragraphs)
+    full_text = "\n".join(all_texts)
+
+    # 1. Verify Copyright & ORC Notice presence
+    missing_legal = [phrase for phrase in REQUIRED_LEGAL_PHRASES if phrase not in full_text]
+    if missing_legal:
+        errors.append(f"Missing required Copyright/ORC Notice phrases: {', '.join(missing_legal)}")
+
+    # 2. Verify 'Pathfinder' does NOT appear on Cover Page (before first page break), Running Headers/Footers, or H1 titles
+    sec = d.sections[0]
+    hf_text = "\n".join(
+        [p.text for p in sec.header.paragraphs]
+        + [cp.text for t in sec.header.tables for r in t.rows for c in r.cells for cp in c.paragraphs]
+        + [p.text for p in sec.footer.paragraphs]
+        + [cp.text for t in sec.footer.tables for r in t.rows for c in r.cells for cp in c.paragraphs]
+    )
+    if re.search(r"\bpathfinder\b", hf_text, re.I):
+        errors.append("Trademark hygiene: 'Pathfinder' found in running header or footer.")
+
+    # Cover page check: inspect elements before the first explicit page break
+    cover_chunks: List[str] = []
+    for child in d.element.body:
+        tag = child.tag.split("}")[-1]
+        if tag == "p":
+            if child.findall(".//" + qn("w:br")):
+                # Check if this paragraph contains a page break
+                brs = child.findall(".//" + qn("w:br"))
+                if any(b.get(qn("w:type")) == "page" for b in brs):
+                    break
+            cover_chunks.append("".join(child.itertext()))
+        elif tag == "tbl":
+            cover_chunks.append("".join(child.itertext()))
+    cover_text = "\n".join(cover_chunks)
+    if re.search(r"\bpathfinder\b", cover_text, re.I):
+        errors.append("Trademark hygiene: 'Pathfinder' found on the Cover Page.")
+
+    for p in d.paragraphs:
+        if p.style and p.style.name == "Heading 1" and re.search(r"\bpathfinder\b", p.text, re.I):
+            errors.append(f"Trademark hygiene: 'Pathfinder' found in chapter title (Heading 1): '{p.text}'")
+
+    # 3. Scan for legacy OGL / competitor / Golarion IP / local URI leaks
+    for label, pat in FORBIDDEN_OGL_AND_IP_PATTERNS.items():
+        hits = pat.findall(full_text)
+        if hits:
+            errors.append(f"ORC/IP check failed — {label}: {len(hits)} hit(s) (e.g. {hits[:3]})")
+
+    # 4. Scan for formatting / unparsed table issues & XML validity
+    unparsed_tables = [p.text[:80] for p in d.paragraphs if p.text.strip().startswith("|") and p.text.count("|") >= 3]
+    if unparsed_tables:
+        errors.append(f"Formatting check failed — {len(unparsed_tables)} unparsed Markdown table(s).")
+
+    for label, pat in FORMATTING_PATTERNS.items():
+        hits = pat.findall(full_text)
+        if hits:
+            errors.append(f"Formatting check failed — {label}: {len(hits)} hit(s)")
+
+    try:
+        with zipfile.ZipFile(docx_path) as z:
+            for xml_part in ("word/document.xml", "word/settings.xml", "word/styles.xml", "word/header1.xml", "word/footer1.xml"):
+                if xml_part in z.namelist():
+                    ET.fromstring(z.read(xml_part))
+    except Exception as exc:
+        errors.append(f"OOXML integrity error: {exc}")
+
+    return errors
+
+
+# ---------------------------------------------------------------------------
 # CLI ENTRY POINT
 # ---------------------------------------------------------------------------
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Build printable Clockwork Cities DOCX books into Output/dateYYYYMMDD/."
+        description="Build printable Clockwork Cities DOCX books into Output/dateYYYYMMDD/ with automatic ORC & Copyright verification."
     )
     parser.add_argument(
         "--book",
@@ -1765,14 +1927,18 @@ def main() -> None:
     svg_map = prerender_all_svgs()
     print(f"[OK] {len(svg_map)} SVG assets ready.\n")
 
+    any_failures = False
     for key in targets:
         book = manifests[key]
-        print(f"Building {book['filename']}...")
+        base_stem = Path(book["filename"]).stem
+        dated_filename = f"{base_stem}_{args.date}.docx"
+        print(f"Building {dated_filename}...")
         doc = create_styled_document(book, date_label)
+        renderer = MarkdownDocxRenderer(doc, svg_map)
         add_cover_page(doc, book, date_label)
+        add_legal_notice_page(doc, renderer)
         add_toc_page(doc, book)
 
-        renderer = MarkdownDocxRenderer(doc, svg_map)
         chapter_num = 1
         for part_num, part_title, part_desc, chapters in book["parts"]:
             add_part_divider(doc, part_num, part_title, part_desc, chapters)
@@ -1780,7 +1946,7 @@ def main() -> None:
                 renderer.render_chapter(md_path, chapter_num, display_title)
                 chapter_num += 1
 
-        out_path = out_dir / book["filename"]
+        out_path = out_dir / dated_filename
         doc.save(str(out_path))
         size_kb = out_path.stat().st_size / 1024.0
         print(
@@ -1789,8 +1955,26 @@ def main() -> None:
             f"{renderer.stats['tables']} tables, "
             f"{renderer.stats['images']} embedded figures, "
             f"{renderer.stats['callouts']} callouts, "
-            f"{renderer.stats['code_blocks']} diagrams/formulas\n"
+            f"{renderer.stats['code_blocks']} diagrams/formulas"
         )
+
+        # Automated ORC License, Copyright Disclaimer & Formatting Verification
+        issues = verify_docx_orc_and_quality(out_path)
+        if issues:
+            any_failures = True
+            print(f"  [ORC & LEGAL VERIFY: FAIL] {len(issues)} issue(s) found in {dated_filename}:")
+            for iss in issues:
+                print(f"    - {iss}")
+        else:
+            print(
+                f"  [ORC & LEGAL VERIFY: PASS] Copyright & ORC Notice present | "
+                f"Cover/Header/H1 trademark-clean | Zero OGL/IP/URI/formatting issues."
+            )
+        print()
+
+    if any_failures:
+        print("[ERROR] One or more DOCX books failed ORC License / Copyright verification.")
+        sys.exit(1)
 
 
 if __name__ == "__main__":

@@ -12,7 +12,7 @@
 
 ## 1. The Core 12-Point Edge Budget Concept
 
-Every character receives a budget of **10 Edge Points** during character creation.
+Every character receives a budget of **12 Edge Points** during character creation.
 
 ### The Baseline Status Rule & Social Class Entry Costs (12 Edge Points Budget)
 

@@ -48,7 +48,7 @@ Whenever you add levels of the **Burrower Template** to a base animal, apply the
 - **Vibration Echo:** Tremorsense allows the creature to pinpoint the location of creatures moving across the surface even through 5 feet of solid stone.
 
 ### 4th-Level Feats:
-- **Burst From Below ([two-actions]):** The creature burrows up to its Burrow Speed beneath a surface target and erupts upward with a primary melee Strike. The target is caught **Flat-Footed** against the Strike; on a hit, the target must make a Fortitude save against the creature's Sinkhole DC or be knocked **Prone**.
+- **Burst From Below ([two-actions]):** The creature burrows up to its Burrow Speed beneath a surface target and erupts upward with a primary melee Strike. The target is caught **Off-Guard** against the Strike; on a hit, the target must make a Fortitude save against the creature's Sinkhole DC or be knocked **Prone**.
 - **Sinkhole Collapse ([two-actions]):** The creature undermines a 10-foot square of earth or loose foundation beneath foes. The ground collapses into difficult terrain (a 5-foot deep trench); creatures in the area must succeed on a Reflex save or fall into the pit, taking `2d6` bludgeoning damage and becoming Prone.
 - **Reinforced Gular Plate:** Grants a +2 circumstance bonus to AC against ranged attacks while in a trench or hole.
 

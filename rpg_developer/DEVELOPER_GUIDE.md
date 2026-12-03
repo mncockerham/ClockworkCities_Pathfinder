@@ -228,9 +228,9 @@ Following these simple habits ensures `Tools/build_printable_books.py` always re
 ## 8. Git, Versioning & Pre-Break Checklist
 
 ### How Git Is Configured Here
-- `.gitignore` intentionally ignores `*.docx`, `~$*.docx`, and `__pycache__/`.
+- `.gitignore` intentionally ignores `Output/`, `*.docx`, `~$*.docx`, and `__pycache__/`.
 - **Why:** Markdown files and Python scripts diff cleanly in Git; generated Word `.docx` files are large binaries that can be regenerated anytime from Markdown via `Tools/build_printable_books.py`.
-- Keep dated printable builds in `Output/dateYYYYMMDD/` for sharing, printing, or playtesting—they remain on your local drive / OneDrive without bloating Git history.
+- All newly generated `.docx` files include a `_YYYYMMDD` date suffix (e.g., `Output/date20261202/Clockwork_rules_20261202.docx`) so printed/shared playtest copies are always self-dated on your local drive / OneDrive without bloating Git history.
 
 ### 5-Minute Checklist Before Taking a Multi-Month Break
 1. **Park half-finished work** in `Rules/_drafts/` (or mark sections clearly as `Draft`).

@@ -66,7 +66,7 @@
 | 3 | Stylish Tricks | `[Player Core 2 p.179]` | **Unchanged** | Bonus skill feats for Acrobatics or your style skill at 3rd and 15th level. |
 | 3 | Vivacious Speed | `[Player Core 2 p.179]` | **Unchanged** | Status bonus to Speed (+10 ft at 3rd, scaling to +30 ft at 19th) while you have Panache (+5 ft even without Panache). |
 | 5 | Weapon Expertise | `[Player Core 2 p.179]` | **Unchanged** | Simple, martial, and unarmed attacks increase to Expert; unlock critical specialization while you have Panache. |
-| 7 | Exemplary Finisher | `[Player Core 2 p.179]` | **Unchanged** | Adds unique style riders to your Finishers (e.g., flat-footed, bonuses to subsequent actions, or foes off-balance). |
+| 7 | Exemplary Finisher | `[Player Core 2 p.179]` | **Unchanged** | Adds unique style riders to your Finishers (e.g., off-guard, bonuses to subsequent actions, or foes off-balance). |
 | 7 | Great Fortitude | `[Player Core 2 p.179]` | **Unchanged** | Fortitude saves increase to Expert; success becomes critical success. |
 | 9 | Combat Flair | `[Player Core 2 p.179]` | **Unchanged** | Gain Panache under certain failed check conditions or close calls. |
 | 9 | Resolve | `[Player Core 2 p.179]` | **Unchanged** | Will saves increase to Master; success becomes critical success. |

@@ -87,3 +87,9 @@ Whenever you settle a non-obvious rule debate, add a short row or section below 
 - **Rejected Alternative:** Keeping World lore, Equipment, testing scripts, and drafts all mixed inside `ClockworkPathfinder/Rules/`.
 - **Canonical Files:** `.agents/AGENTS.md`, `Tools/build_printable_books.py`, `rpg_developer/DEVELOPER_GUIDE.md`
 
+### DD-11: Downtime Is an Automatic Social-Class Reset (Zero Player Bookkeeping)
+- **Decision:** Between adventures, downtime requires **no player interaction**—characters automatically reset to their Social Class & House/Institutional baseline. Surplus transitory goods/coin beyond Social Class expectations are consumed off-screen, while any damaged/destroyed standard gear within Social Class expectations is automatically restored.
+- **Why:** Eliminates tedious spreadsheet tracking of rent, taxes, mundane ammo/wardrobe wear, and downtime chores while keeping Social Status meaningful and ensuring players return to every adventure equipped appropriately for their rank.
+- **Rejected Alternative:** Requiring players to manually budget monthly upkeep ledgers, track replacement costs for everyday gear, or run separate crafting/income downtime minigames between adventures.
+- **Canonical Files:** `Rules/03_CoreSystems/ResourcesAndWealth.md` (§6), `Rules/03_CoreSystems/SocialClassAndCorruptionRules.md`, `AISummary/00_RulesFoundation.md`
+

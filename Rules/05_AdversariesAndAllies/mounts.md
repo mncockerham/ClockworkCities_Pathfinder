@@ -3,7 +3,7 @@
 - **Base System:** Pathfinder 2e Remaster (`[Player Core p.214–217, 429–430]`, `[Player Core 2 p.199–201]`, `[Monster Core p.198]`, `[GM Core]`)
 - **Location:** `Rules/05_AdversariesAndAllies/mounts.md`
 - **Status:** **Active Rules Document**
-- **Related Documents:** [WarRider.md](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/WarRider.md), [TheNeither.md](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/03_CoreSystems/TheNeither.md), [ResourcesAndWealth.md](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/03_CoreSystems/ResourcesAndWealth.md), [AncestriesAndHeritages.md](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/01_CharacterCreation/AncestriesAndHeritages.md)
+- **Related Documents:** [WarRider.md](../../Classes/Core/WarRider.md), [TheNeither.md](../03_CoreSystems/TheNeither.md), [ResourcesAndWealth.md](../03_CoreSystems/ResourcesAndWealth.md), [AncestriesAndHeritages.md](../01_CharacterCreation/AncestriesAndHeritages.md)
 
 ---
 
@@ -42,7 +42,7 @@ All mounts and animal companions in Clockwork Cities are categorized into **thre
 2. **Simple Mount HP Pools, Riding Skill, Morale (Bolting) & Healing (`[Skills.md]`, `[20_Healing.md]`):**
    - **Normal Single HP Pools Only:** To keep mounted play fast and simple at the table, all mounts use **normal single Hit Point pools for animals** (mounts do **not** track 3-Step Regular / Critical / Mortal wound thresholds).
    - **Riding Skill, Morale (Bolting) & 0 HP Rules (`[Skills.md]`):**
-     - **Riding Checks & Proficiency Tiers:** Controlling a mount, performing special mounted maneuvers, and resisting being *Unseated* use the **Riding (`DEX / WIS`)** skill. Standard classes can advance *Riding* up to **Expert**; taking the *WarRider Dedication* unlocks **Master** (Lv 7+); the **[WarRider](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/WarRider.md)** class automatically advances *Riding* for free from **Trained (Lv 1) $\rightarrow$ Expert (Lv 3) $\rightarrow$ Master (Lv 7) $\rightarrow$ Legendary (Lv 15)**.
+     - **Riding Checks & Proficiency Tiers:** Controlling a mount, performing special mounted maneuvers, and resisting being *Unseated* use the **Riding (`DEX / WIS`)** skill. Standard classes can advance *Riding* up to **Expert**; taking the *WarRider Dedication* unlocks **Master** (Lv 7+); the **[WarRider](../../Classes/Core/WarRider.md)** class automatically advances *Riding* for free from **Trained (Lv 1) $\rightarrow$ Expert (Lv 3) $\rightarrow$ Master (Lv 7) $\rightarrow$ Legendary (Lv 15)**.
      - **Non-War-Trained Mounts (`DC 20 Riding Check` at $\ge 50\%$ Damage — 0 Actions):** Civilian riding horses, palfreys, draft horses, and pack mules are not conditioned for lethal trauma. Once a non-war-trained mount takes **50% or more damage** (reduced to $\le 50\%$ of its maximum HP), the rider must succeed at a **0-action DC 20 Riding check every round in combat** (never costs the PC an action or turn!) to keep the mount from bolting. On a failed check, the mount **bolts** (fleeing at full speed away from combat).
      - **War-Trained Mounts (All Bonded War-Mounts, Cavalry Chargers, and Neither War-Beasts):** **Will not bolt** under gunfire, explosions, or trauma (even below 50% HP), and **will fight to the death (0 HP)** without requiring Riding checks to prevent bolting.
      - **Clockwork Horses:** **Never bolt**, are completely immune to fear, and operate until reduced to **0 HP (at `0 HP`, a Clockwork Horse is totally destroyed—reduced to scrap—and cannot be repaired)**.
@@ -197,7 +197,7 @@ While a **Clockwork Horse (`[§8]`)** is the pinnacle mount in the game (capable
 
 ## 7. Ready-to-Field Wolf-Rider & Boar-Rider Warband Templates (Zero Clockwork Tech)
 
-To field a **Savage Orc Raiding Party** (or Outland/Subterranean warband) using **[WarRider.md](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/WarRider.md)** with **0 AP / Zero Clockwork Technology**, combine the rider and their Light or Dark Neither mount into these fast-play encounter templates:
+To field a **Savage Orc Raiding Party** (or Outland/Subterranean warband) using **[WarRider.md](../../Classes/Core/WarRider.md)** with **0 AP / Zero Clockwork Technology**, combine the rider and their Light or Dark Neither mount into these fast-play encounter templates:
 
 ### A. Savage Orc Wolf-Outrider (Harrier & Pack Skirmisher — Lv 2 / Lv 4)
 - **Heritage & Class:** Orc (`Strata 4`) **WarRider** (*Doctrine of the Outland Outrider* or *Warband Beast-Rider*).

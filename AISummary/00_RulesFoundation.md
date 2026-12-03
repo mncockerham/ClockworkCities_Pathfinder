@@ -31,6 +31,7 @@
   - **Only in combat are we concerned with exact mechanical precision, die rolls, action costs, and tactical math.** 
   - Combat requires rigorous, fair balance: dice rolls, AC, saving throws, damage steps, wound thresholds, ranges, cover, and action economy must function with exact, predictable clarity so players and Storytellers share an unambiguous understanding of danger and survival.
 - **The Golden Table Rule:** Treat everything outside of combat as narrative clay to mold exciting roleplay; treat combat as the precise tactical engine where life, limb, and resources are put on the line.
+- **Downtime = Automatic Social Class Reset (Zero Player Bookkeeping):** Between adventures, downtime requires no player interaction—characters automatically reset to their Social Class & House/Institutional baseline (`Rules/03_CoreSystems/ResourcesAndWealth.md §6`). Surplus transitory goods beyond Social Class expectations are consumed off-screen, and any destroyed/expended gear within Social Class expectations is automatically restored. Permanent Wealth, Status/Standing, 3 Citizen Bulwark items, XP/Level, story relics, and Obligations carry over.
 
 ## Precedence & The 3-Tier Design Decision Structure
 > [!IMPORTANT]

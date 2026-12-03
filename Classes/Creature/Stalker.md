@@ -23,7 +23,7 @@ Whenever you add levels of the **Stalker Template** to a base animal, apply the 
 
 | Total Stalker Level | Creature Level Adj. | HP Boost | AC Mod | Reflex Save | Land Speed Boost | Attack / Stealth | Damage Boost (Precision & Bleed) | Modular Stalker Feat Unlocked |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Level +1** | +1 | **+10 HP** | +1 | +2 | **+10 ft** | +1 attack / +2 Stealth | **+1d4 precision** vs flat-footed | *Pounce* (Stride & Strike vs flat-footed) |
+| **Level +1** | +1 | **+10 HP** | +1 | +2 | **+10 ft** | +1 attack / +2 Stealth | **+1d4 precision** vs off-guard | *Pounce* (Stride & Strike vs off-guard) |
 | **Level +2** | +2 | **+20 HP** | +1 | +3 | **+15 ft** | +2 attack / +3 Stealth | **+1d6 precision** | *Nimble Dodge* (+2 AC reaction vs Strike) |
 | **Level +3** | +3 | **+30 HP** | +2 | +4 | **+20 ft** | +3 attack / +4 Stealth | **+1d6 precision + 1d4 persistent bleed** | *Mottled Camouflage* (Hide in light Neither/brush) |
 | **Level +4** | +4 | **+45 HP** | +2 | +5 | **+25 ft** | +4 attack / +5 Stealth | **+2d6 precision + 1d6 persistent bleed**| *Spring Attack* (Stride, Strike, Stride) |
@@ -37,7 +37,7 @@ Whenever you add levels of the **Stalker Template** to a base animal, apply the 
 ## 3. Modular Stalker Feat Menu
 
 ### 1st-Level Feats:
-- **Predatory Pounce ([two-actions]):** The creature Strides up to its Speed. If it was undetected or hidden at the start of its movement, the target is caught Flat-Footed against the creature's melee Strike, triggering precision damage.
+- **Predatory Pounce ([two-actions]):** The creature Strides up to its Speed. If it was undetected or hidden at the start of its movement, the target is caught Off-Guard against the creature's melee Strike, triggering precision damage.
 - **Low Profile:** The creature treats light foliage, dense Neither haze, or low obstacles as providing standard cover (+2 circumstance to AC and Stealth).
 - **Scent the Bleeding:** The creature gains precise scent out to 30 feet against any living target suffering from persistent bleed damage.
 

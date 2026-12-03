@@ -50,7 +50,7 @@ When humanity lingers in incompatible atmospheric densities without proper diet 
 - **Rules Profile (Level -1 to Level 1 Skirmisher):**
   - **Traits:** Humanoid, Goblin, Aberrant.
   - **Low-Light Vision / Scent:** Scent (imprecise) 30 ft.
-  - **Pack Tactics:** Deals an extra `1d4` precision damage against any flat-footed target engaged by an ally.
+  - **Pack Tactics:** Deals an extra `1d4` precision damage against any off-guard target engaged by an ally.
   - **Warren Scramble (1 Action):** Step up to 10 feet through difficult terrain or small crawlspaces without provoking reactions.
   - **Common Gear:** Crude scrap cleavers (`1d6` slashing), blowguns coated in Sump Rot toxin (DC 15 Fortitude or Sickened 1).
 
@@ -171,7 +171,7 @@ Most conflicts in the Spires take place against other people—rival guilds, con
 | **Slum Cutpurse / Thug** | Level -1 | Minion / Harasser | Shiv, club, padded clothes | Group intimidation, pocket sand / dirty tricks (Blinds 1 round). |
 | **Ward Constable** | Level 1 | Frontline Law | Spire Baton (`1d6` bludgeoning), Whistle, Light Armor (AC 16) | **Form the Line:** +1 AC when adjacent to another constable; calls reinforcements in `1d4` rounds. |
 | **Constabulary Sergeant** | Level 3 | Tactical Leader | Officer's Sabre (`1d8`), Medium Breastplate, Hand Cartridge Gun | **Issue Command (1 Action):** Grants an allied constable an immediate reaction to Strike or Stride. |
-| **Syndicate Enforcer** | Level 2 | Heavy Brawler | Heavy Spanner / Cestus, Spire Knives | **Brutal Hold:** Successful Strike grants a free Grapple check; inflicts flat-footed. |
+| **Syndicate Enforcer** | Level 2 | Heavy Brawler | Heavy Spanner / Cestus, Spire Knives | **Brutal Hold:** Successful Strike grants a free Grapple check; inflicts off-guard. |
 | **Syndicate Pistoleer** | Level 3 | Ranged Striker | Dual Cartridge Pistols (`1d8`), Light Leather | **Double Tap (2 Actions):** Fires both pistols at a single target with no multi-attack penalty. |
 | **Guild Duelist (Noble Bravo)** | Level 4 | Precision Skirmisher | Masterwork Dueling Rapier (Hardness 9), Silk Jerkin | **Fair Steel Riposte (Reaction):** Strikes an attacker who critically misses in melee. |
 | **Wall Merchant Armored Guard** | Level 5 | Defensive Anchor | Tower Shield, Halberd, Heavy Plate (AC 23) | **Bulwark Defense:** Can Shield Block for adjacent designated merchant charges. |

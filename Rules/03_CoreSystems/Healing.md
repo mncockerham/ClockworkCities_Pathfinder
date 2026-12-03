@@ -1,8 +1,8 @@
-# Clockwork Pathfinder — Healing, Hit Points, and Mortality
+# Clockwork Cities — Healing, Hit Points, and Mortality
 
 - **Status:** **Core Rules System (In Development)**
 - **Location:** `Rules/03_CoreSystems/Healing.md`
-- **Base Rules:** Rest & Recovery [Player Core p.427], Treat Wounds [Player Core p.240], Dying, Unconscious, & Wounded [Player Core p.410–412]. Precedence per [00_RulesFoundation.md](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/AISummary/00_RulesFoundation.md).
+- **Base Rules:** Rest & Recovery [Player Core p.427], Treat Wounds [Player Core p.240], Dying, Unconscious, & Wounded [Player Core p.410–412]. Precedence per [00_RulesFoundation.md](../../AISummary/00_RulesFoundation.md).
 
 ---
 
@@ -208,7 +208,7 @@ When recovering from deep structural trauma, healing occurs on an extended times
 | **Mortal Wounds (Step 1)** | **$\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ HP per week** (min 1) | **$\text{CON}$ HP per week** (minimum 1, uses full CON modifier) | **1 full week** of continuous clinical surgery/monitoring restores **all regular Damage HP**. |
 
 - **Medical Attention Requirement:** Requires a character trained in Medicine or a professional Chirurgeon to spend at least 1 hour each day (or week) tending to sutures, changing sterile dressings, and monitoring vitals (DC 15 for Critical, DC 20 for Mortal).
-- **Environmental Hazard Warning:** If resting in high Neither exposure (Total Shift Score $\ge 4$), natural healing is cut by 75% or halted entirely per [TheNeither.md](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/03_CoreSystems/TheNeither.md). Deep recovery requires clean Aither wards, sealed airlocks, or hyperbaric sanitariums.
+- **Environmental Hazard Warning:** If resting in high Neither exposure (Total Shift Score $\ge 4$), natural healing is cut by 75% or halted entirely per [TheNeither.md](TheNeither.md). Deep recovery requires clean Aither wards, sealed airlocks, or hyperbaric sanitariums.
 
 ---
 
@@ -244,7 +244,7 @@ Whenever a character enters a deeper wound tier (or when taking damage while alr
 
 ## 6. Lethal vs. Nonlethal Damage & Tracking
 
-Clockwork Pathfinder uses a clean, two-pool damage hierarchy: **Total Damage** and **Nonlethal Damage** ($\text{Lethal Damage} = \text{Total Damage} - \text{Nonlethal Damage}$).
+Clockwork Cities uses a clean, two-pool damage hierarchy: **Total Damage** and **Nonlethal Damage** ($\text{Lethal Damage} = \text{Total Damage} - \text{Nonlethal Damage}$).
 
 ### A. Lethal Damage Takes Precedence in Wound Tiers
 - **Lethal Damage is Always Counted First:** Regardless of the actual chronological order in which hits were received during combat, **all lethal damage is applied against the character's Hit Point tiers first**.
@@ -269,7 +269,7 @@ Clockwork Pathfinder uses a clean, two-pool damage hierarchy: **Total Damage** a
 
 ## 7. Negative Hit Points, Bleeding Out, and Death
 
-Clockwork Pathfinder replaces the standard PF2e flat-check recovery system with a deterministic biological bleed-out clock based on the character's **Step Size** ($\text{Step} = \lfloor \text{Max HP} / 4 \rfloor$):
+Clockwork Cities replaces the standard PF2e flat-check recovery system with a deterministic biological bleed-out clock based on the character's **Step Size** ($\text{Step} = \lfloor \text{Max HP} / 4 \rfloor$):
 
 ### A. Entering Negative Hit Points & The Nonlethal Threshold
 - When Total Damage reduces HP to 0, incoming lethal damage drives the character into negative hit points ($-\text{HP}$).
@@ -319,7 +319,7 @@ Once lethal damage exceeds the nonlethal cushion and cuts into true negative fle
 
 ## 8. Environmental & Atmospheric Interactions
 
-As established in [TheNeither.md](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/03_CoreSystems/TheNeither.md) and [WorldSummary.md](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/AISummary/WorldSummary.md):
+As established in [TheNeither.md](TheNeither.md) and [WorldSummary.md](../../AISummary/WorldSummary.md):
 - **Neither Exposure Modulation:** Natural recuperation is directly suppressed by high Total Shift Scores:
   - **Score 0–1.5:** 100% normal recovery.
   - **Score 2–3.5:** 50% recovery rate.

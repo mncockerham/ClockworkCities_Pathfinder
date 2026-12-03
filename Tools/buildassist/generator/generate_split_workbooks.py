@@ -62,7 +62,7 @@ def setup_section_footer(section, class_name, is_bw=False):
     # Right: Class & Page #
     p_right = c_right.paragraphs[0]
     p_right.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    r_cls = p_right.add_run(f"Clockwork Cities Pathfinder  |  {class_name}  |  Page ")
+    r_cls = p_right.add_run(f"Clockwork Cities  |  {class_name}  |  Page ")
     r_cls.font.size = Pt(8.0)
     r_cls.font.color.rgb = RGBColor(90, 90, 90) if is_bw else RGBColor(100, 110, 130)
     
@@ -183,7 +183,7 @@ CLASSES_DATA = [
             1: ["Officer's Reaction (Vanguard Intercept) [Modified]", "Weight of Guilt [PC2 p.24]", "Vanguard Stance [PC2 p.24]", "Rallying Cry [PC2 p.24]"],
             2: ["Assisting Shot [PC2 p.25]", "Coordinated Strike [PC2 p.25]", "Shield Warden [PC2 p.25]", "Commanding Presence [PC2 p.25]", "Hold the Line [New]"],
             4: ["Aura of Courage [PC2 p.26]", "Defensive Shield Team [PC2 p.26]", "Disarming Command [PC2 p.26]", "Knockdown Order [PC2 p.26]"],
-            6: ["Attack of Opportunity (Command) [PC2 p.27]", "Shield Ally Master [PC2 p.27]", "Tactical Reposition [PC2 p.27]"],
+            6: ["Reactive Strike (Command) [PC2 p.27]", "Shield Ally Master [PC2 p.27]", "Tactical Reposition [PC2 p.27]"],
             8: ["Greater Intercept [PC2 p.28]", "Advance Order! [PC2 p.28]", "Quick Shield Block [PC2 p.28]"],
             10: ["Shield of Grace [PC2 p.29]", "Mass Command Directive [PC2 p.29]", "Aura of Steadfast Resolve [PC2 p.29]"]
         }
@@ -404,7 +404,7 @@ CUSTOM_FEATS_DETAIL = {
         ("Officer's Reaction (Vanguard Intercept)", "Level 1", "Modified",
          "Trigger: An enemy within 15 feet hits an ally with a Strike. You reduce the damage by 2 + your level, and you or an ally may take a 5-foot step. [PC2 p.22]"),
         ("Hold the Line", "Level 2", "New",
-         "When you hit with an attack of opportunity or intercept reaction, the triggering enemy's speed is reduced by 10 feet until the start of its next turn.")
+         "When you hit with an reactive strike or intercept reaction, the triggering enemy's speed is reduced by 10 feet until the start of its next turn.")
     ],
     "Clockwork Engineer": [
         ("Combat Backpack Module", "Level 1", "New Innovation",
@@ -460,6 +460,33 @@ CUSTOM_FEATS_DETAIL = {
     ]
 }
 
+def add_compact_orc_disclaimer(doc, is_bw=False):
+    p_hdr = doc.add_paragraph()
+    p_hdr.paragraph_format.space_before = Pt(10)
+    p_hdr.paragraph_format.space_after = Pt(2)
+    rh = p_hdr.add_run("Copyright, ORC License & Compatibility Notice")
+    rh.font.bold = True
+    rh.font.size = Pt(8.5)
+    rh.font.color.rgb = RGBColor(0, 0, 0) if is_bw else RGBColor(30, 45, 70)
+
+    p = doc.add_paragraph()
+    p.paragraph_format.space_before = Pt(0)
+    p.paragraph_format.space_after = Pt(2)
+    txt = (
+        "Clockwork Cities — Original Setting & Rules Copyright © 2026 Clockwork Cities Author(s). "
+        "Prepared for personal table use and local playtesting; does not reproduce core rulebook text. "
+        "ORC Notice: Licensed under the ORC License (Library of Congress TX 9-307-067; azoralaw.com/orclicense; "
+        "paizo.com/orclicense). Attribution: References ORC Licensed Material from Pathfinder Player Core, "
+        "Player Core 2, GM Core, Monster Core, and Guns & Gears (Remastered) © Paizo Inc. "
+        "Reserved Material: All Clockwork Cities setting lore, names, maps, and artwork are Reserved Material. "
+        "Expressly Designated Licensed Material: None beyond game mechanics. "
+        "Unofficial fan work; not affiliated with or endorsed by Paizo Inc. Pathfinder and associated marks are trademarks of Paizo Inc."
+    )
+    r = p.add_run(txt)
+    r.font.size = Pt(7.5)
+    r.font.color.rgb = RGBColor(70, 70, 70) if is_bw else RGBColor(90, 100, 115)
+
+
 def generate_build_progression_file(is_bw=False):
     doc = docx.Document()
     for s in doc.sections:
@@ -468,7 +495,7 @@ def generate_build_progression_file(is_bw=False):
 
     p_title = doc.add_paragraph()
     p_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r_title = p_title.add_run("CLOCKWORK CITIES PATHFINDER\nCLASS BUILD PROGRESSION WORKBOOK (LEVELS 1–10)")
+    r_title = p_title.add_run("CLOCKWORK CITIES\nCLASS BUILD PROGRESSION WORKBOOK (LEVELS 1–10)")
     r_title.font.name = "Arial"; r_title.font.size = Pt(17); r_title.font.bold = True
     r_title.font.color.rgb = RGBColor(0, 0, 0) if is_bw else RGBColor(30, 45, 70)
     
@@ -498,6 +525,8 @@ def generate_build_progression_file(is_bw=False):
         for c in row:
             for p in c.paragraphs:
                 p.runs[0].font.size = Pt(8.0)
+
+    add_compact_orc_disclaimer(doc, is_bw)
 
     # Set footer for TOC
     setup_section_footer(doc.sections[0], "Master Index", is_bw)
@@ -573,7 +602,8 @@ def generate_build_progression_file(is_bw=False):
 
         pass
 
-    fname = "bw_Clockwork_Class_Build_Progression_Lv1-10.docx" if is_bw else "Clockwork_Class_Build_Progression_Lv1-10.docx"
+    date_tag = datetime.now().strftime("%Y%m%d")
+    fname = f"bw_Clockwork_Class_Build_Progression_Lv1-10_{date_tag}.docx" if is_bw else f"Clockwork_Class_Build_Progression_Lv1-10_{date_tag}.docx"
     out_p = Path(f"Tools/buildassist/{fname}")
     doc.save(out_p)
     print("Saved:", out_p)
@@ -586,7 +616,7 @@ def generate_feats_menu_file(is_bw=False):
 
     p_title = doc.add_paragraph()
     p_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r_title = p_title.add_run("CLOCKWORK CITIES PATHFINDER\nCURATED CLASS FEATS MENU & RULES REFERENCE (LEVELS 1–10)")
+    r_title = p_title.add_run("CLOCKWORK CITIES\nCURATED CLASS FEATS MENU & RULES REFERENCE (LEVELS 1–10)")
     r_title.font.name = "Arial"; r_title.font.size = Pt(17); r_title.font.bold = True
     r_title.font.color.rgb = RGBColor(0, 0, 0) if is_bw else RGBColor(30, 45, 70)
     
@@ -618,6 +648,8 @@ def generate_feats_menu_file(is_bw=False):
         for c in row:
             for p in c.paragraphs:
                 p.runs[0].font.size = Pt(8.0)
+
+    add_compact_orc_disclaimer(doc, is_bw)
 
     # Set footer for TOC
     setup_section_footer(doc.sections[0], "Master Index", is_bw)
@@ -700,7 +732,8 @@ def generate_feats_menu_file(is_bw=False):
 
         pass
 
-    fname = "bw_Clockwork_Class_Feats_Menu_Lv1-10.docx" if is_bw else "Clockwork_Class_Feats_Menu_Lv1-10.docx"
+    date_tag = datetime.now().strftime("%Y%m%d")
+    fname = f"bw_Clockwork_Class_Feats_Menu_Lv1-10_{date_tag}.docx" if is_bw else f"Clockwork_Class_Feats_Menu_Lv1-10_{date_tag}.docx"
     out_f = Path(f"Tools/buildassist/{fname}")
     doc.save(out_f)
     print("Saved:", out_f)

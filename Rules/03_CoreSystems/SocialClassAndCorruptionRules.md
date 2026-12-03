@@ -1,7 +1,7 @@
 # Social Class, Wealth & Neither Exposure Rules
 
 - **Topic:** Game Mechanics for Social Status, Permanent vs. Transitory Wealth, Currency, and Neither Corruption / Environmental Exposure
-- **Status:** **Draft (Mechanics with TBD Conversion Sections)**
+- **Status:** **Active Core Rules Module** (Wealth details in [`ResourcesAndWealth.md`](ResourcesAndWealth.md); Exposure details in [`TheNeither.md`](TheNeither.md))
 - **Authoritative Reference:** `AISummary/WorldSummary.md`
 
 ---
@@ -83,6 +83,7 @@ A fall from social standing is swift, brutal, and completely public—there is n
       2. **Revocation of Sword Rights & Retainers (Wall Merchants):** If falling below Status 80, **Wall Merchants immediately lose their legal sword rights and the legal right to field armed private retainers** in public wards.
       3. **Suspension of Credit & Syndicate Abilities:** Lines of Credit, wholesale networks, and commercial retinues freeze until solvency or guild licensure is restored.
 - **Social Friction:** Characters interacting with social strata significantly above or below their own suffer circumstance penalties to social skill checks (Diplomacy, Deception, Intimidation) proportional to the gap, unless introduced by a recognized patron.
+- **Downtime Reset (Automatic, Zero Player Interaction):** Between adventures, downtime functions as an automatic reset to your Social Class and House/Institutional baseline (see [`ResourcesAndWealth.md`](ResourcesAndWealth.md) Section 6). Surplus transitory goods and consumables beyond your Social Class expectations are consumed/spent off-screen, while any standard gear within your Social Class expectations that was damaged or destroyed is automatically restored. Players never need to micromanage downtime ledgers.
 
 ### Institutional Legacy & Lineage Succession (Mitigating the Cost of Character Death)
 In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grinding attrition fights, character death is an inevitable, looming reality. To ensure players do not lose the institutional and political progress they have spent months advancing, Clockwork Cities features the **Lineage Succession System**:
@@ -103,7 +104,7 @@ In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grind
 
 > [!IMPORTANT]
 > **Money & Resource Rules Relocated:**
-> All mechanics for **Permanent vs. Transitory Wealth**, the **Five Player Resource Categories** (*Monthly Spending Allowance*, *Personal Property Cap*, *Requisitioned Organizational Equipment*, *Retainer Budget*, and *The Citizen Bulwark*), and the **Industrial Hard-Alloy Currency System** (`Pin` through `Sovereign`) have been moved to the dedicated resource module: [`ResourcesAndWealth.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/03_CoreSystems/ResourcesAndWealth.md).
+> All mechanics for **Permanent vs. Transitory Wealth**, the **Five Player Resource Categories** (*Monthly Spending Allowance*, *Personal Property Cap*, *Requisitioned Organizational Equipment*, *Retainer Budget*, and *The Citizen Bulwark*), and the **Industrial Hard-Alloy Currency System** (`Pin` through `Sovereign`) have been moved to the dedicated resource module: [`ResourcesAndWealth.md`](ResourcesAndWealth.md).
 
 ---
 
@@ -113,7 +114,7 @@ In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grind
 
 > [!IMPORTANT]
 > **Core Neither Mechanics Relocated:**
-> For full rules on atmospheric layers, the 6-strata air distance matrix, dietary shift half-points, combined Total Shift Scores, and the temporal combustion surge cycle, see the dedicated reference module: [TheNeither.md](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/03_CoreSystems/TheNeither.md).
+> For full rules on atmospheric layers, the 6-strata air distance matrix, dietary shift half-points, combined Total Shift Scores, and the temporal combustion surge cycle, see the dedicated reference module: [TheNeither.md](TheNeither.md).
 
 ### Quick Reference: Total Shift Score (Air + Food)
 - **Air Shift Levels:** Integer steps (0 to 5) determined by biological distance from your Heritage's native layer.

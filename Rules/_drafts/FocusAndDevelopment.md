@@ -1,8 +1,8 @@
-# Clockwork Pathfinder — Active Development & Playtest Roadmap
+# Clockwork Cities — Active Development & Playtest Roadmap
 
 - **Status:** **Active Backlog & Playtest Tracker**
 - **Location:** `Rules/_drafts/FocusAndDevelopment.md`
-- **Archive of Resolved Systems:** All finalized and codified subsystems have been moved to [`resolvedFocusandDevelopment.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/_drafts/resolvedFocusandDevelopment.md).
+- **Archive of Resolved Systems:** All finalized and codified subsystems have been moved to [`resolvedFocusandDevelopment.md`](resolvedFocusandDevelopment.md).
 - **Current Operational Focus:** 4-Character Level 1 Playtest Party (New Avalon 100-Mile Theater) to stress-test gear sufficiency, combat flow, and healing aftermath.
 - **Guiding Design Hierarchy (`[00_RulesFoundation.md]`):**
   1. **Priority 1:** *Is it fun/beneficial to the game?* (If not, why are we doing it this way?)
@@ -30,19 +30,19 @@ Build a balanced 4-character party following the complete character creation rul
 ## 2. High-Priority Mechanical Systems Needing Calibration & Playtesting
 
 ### A. Ranged Weapons, Cartridge Logistics & Grind Playtesting
-- **Reference:** [`Rules/04_EquipmentAndTech/RangedWeapons.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/04_EquipmentAndTech/RangedWeapons.md), [`Rules/04_EquipmentAndTech/NeitherTeck/Weapons.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/04_EquipmentAndTech/NeitherTeck/Weapons.md)
+- **Reference:** [`Rules/04_EquipmentAndTech/RangedWeapons.md`](../04_EquipmentAndTech/RangedWeapons.md), [`Rules/04_EquipmentAndTech/NeitherTeck/Weapons.md`](../04_EquipmentAndTech/NeitherTeck/Weapons.md)
 - **Open Calibration & Playtest Tasks:**
   1. **Wilderness Ammunition Stress-Testing (Grind Balance):** Now that Cartridge Weapons have full firearm ranges (`30–150 ft`), boosted damage (`1d8` to `2d10`), `Reload 1 / 2 / 3` by cartridge size, and full firing rate with trained Discipline Tags, run multi-day wasteland delves to test how players ration finite cartridges across the 70% attrition grind vs. falling back to bows/crossbows (`Reload 0` / unlimited resupply).
   2. **Poor-Quality Battlefield Weapon Burnout Pacing:** Playtest the **20% reload burnout rate** and **10-minute Field Repair check** on salvaged/poor-quality cartridge weapons during extended delves.
 
 ### C. Neither Exposure Downtime & Medical Purge Pricing
-- **Reference:** [`Rules/03_CoreSystems/TheNeither.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/03_CoreSystems/TheNeither.md)
+- **Reference:** [`Rules/03_CoreSystems/TheNeither.md`](../03_CoreSystems/TheNeither.md)
 - **Open Calibration Tasks:**
   1. **28-Day Rolling Exposure Window:** Playtest the 28-day commuter/shift-worker tracking window in campaigns where parties alternate between the Warrens/surface and upper Spire wards.
   2. **Medical Purge Costs:** Calibrate the monetary cost and ward availability of Chirurgeon clinical purges (*Mela Cleanse*) and high-ward *Hyperbaric Aither Sanatoriums* against the new Monthly Spending Allowance tables.
 
 ### D. Secular "Magic Item" Pricing & Skill-Based DC Scaling
-- **References:** [`Rules/04_EquipmentAndTech/EquipmentCatalog.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/04_EquipmentAndTech/EquipmentCatalog.md) (Sections 5 & 7), [`AISummary/10_Magic.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/AISummary/10_Magic.md), [`Rules/04_EquipmentAndTech/NeitherTeck/NeitherTeckRules.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/04_EquipmentAndTech/NeitherTeck/NeitherTeckRules.md)
+- **References:** [`Rules/04_EquipmentAndTech/EquipmentCatalog.md`](../04_EquipmentAndTech/EquipmentCatalog.md) (Sections 5 & 7), [`AISummary/10_Magic.md`](../../AISummary/10_Magic.md), [`Rules/04_EquipmentAndTech/NeitherTeck/NeitherTeckRules.md`](../04_EquipmentAndTech/NeitherTeck/NeitherTeckRules.md)
 - **Open Design Tasks:**
   1. **Cost & Impact Equilibrium:** Calibrate store prices of *Powered Exoskeletons*, *Protection Suits*, and *Calibrated Nonlethal Munitions* against the new **Citizen Bulwark** level-based item progression (`[GM Core p.58]`) and organizational requisition budgets.
   2. **Spellcasting Proficiency Mirrored via Technical Skills:**
@@ -53,13 +53,13 @@ Build a balanced 4-character party following the complete character creation rul
 ## 2. Class Polish & Environmental Niche Tuning
 
 ### A. The Influence Trio (Merchant, Noble, Grey Marketeer) & Combat Directives
-- **References:** [`Classes/Core/Merchant.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Classes/Core/Merchant.md), [`Noble.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Classes/Core/Noble.md), [`GreyMarketeer.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Classes/Core/GreyMarketeer.md)
+- **References:** [`Classes/Core/Merchant.md`](../../Classes/Core/Merchant.md), [`Noble.md`](../../Classes/Core/Noble.md), [`GreyMarketeer.md`](../../Classes/Core/GreyMarketeer.md)
 - **Open Tasks:**
   1. **Round-by-Round Combat Directives:** Expand active 1-Action and Reaction directives (e.g., *Bounty Designation*, *Retainer Intercept*, *Credit-Line Surge*, *Distracting Bribery*) so Influence classes have dynamic tactical choices on rounds 2–4 beyond *Lucrative Incentive*.
   2. **70/30 Contact & 3/4 Status Loss Playtesting:** Stress-test the 70/30 contact network split and the 3/4 connection loss rule when a Noble (Status < 5) or Merchant (Status < 3) loses their required status tier.
 
 ### C. The Scholar's Analytical Stratagems & Savage Combatant Playtesting
-- **References:** [`Classes/Core/Scholar.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Classes/Core/Scholar.md), [`Soldier.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Classes/Core/Soldier.md), [`Pugilist.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Classes/Core/Pugilist.md)
+- **References:** [`Classes/Core/Scholar.md`](../../Classes/Core/Scholar.md), [`Soldier.md`](../../Classes/Core/Soldier.md), [`Pugilist.md`](../../Classes/Core/Pugilist.md)
 - **Open Tasks:**
   1. **Scholar Specialties:** Playtest the three academic specialties (Architect, Accountant, Natural Philosopher) in tactical encounters alongside the Inspector and Artisan.
   2. **Savage Combatant (Levels 2, 4, 8):** Playtest the new *Savage Combatant*, *Relentless Savagery*, and *Savage Onslaught* feats on Soldiers and Pugilists to verify the melee damage/Temp HP boost feels rewarding while the ranged ban and 10-minute –2 social penalty create fun roleplay consequences.
@@ -69,57 +69,56 @@ Build a balanced 4-character party following the complete character creation rul
 ## 3. World, Resource & Narrative Subsystems to Formalize
 
 ### A. Personal Monthly Allowance Baseline (`ResourcesAndWealth.md`)
-- **References:** [`Rules/03_CoreSystems/ResourcesAndWealth.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/03_CoreSystems/ResourcesAndWealth.md), [`World/03_SocialClasses.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/03_SocialClasses.md)
-- **Context:** The 5-category resource architecture (*Monthly Spending Allowance*, *Personal Property Cap = 1 × Monthly Spending*, *Requisitioned Organizational Equipment*, *Retainer Budget*, and *The Citizen Bulwark 3-Item Exemption*) is codified in [`ResourcesAndWealth.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/03_CoreSystems/ResourcesAndWealth.md). By explicit design, **players never micromanage macro-level costs, property leases, square footage, or institutional gains** (handled abstractly via Status, Standing, and Storyteller adjudication to avoid exploitable loopholes and administrative bog-down).
+- **References:** [`Rules/03_CoreSystems/ResourcesAndWealth.md`](../03_CoreSystems/ResourcesAndWealth.md), [`World/03_SocialClasses.md`](../../World/03_SocialClasses.md)
+- **Context:** The 5-category resource architecture (*Monthly Spending Allowance*, *Personal Property Cap = 1 × Monthly Spending*, *Requisitioned Organizational Equipment*, *Retainer Budget*, and *The Citizen Bulwark 3-Item Exemption*) is codified in [`ResourcesAndWealth.md`](../03_CoreSystems/ResourcesAndWealth.md). By explicit design, **players never micromanage macro-level costs, property leases, square footage, or institutional gains** (handled abstractly via Status, Standing, and Storyteller adjudication to avoid exploitable loopholes and administrative bog-down).
 - **Remaining Task:**
   1. **Simple Personal Allowance & Retainer Reference Table:** Provide a clean, simple reference table of baseline personal pocket money (**Monthly Spending Allowance**) and **Retainer Budget** by Status Tier (without granular macro-cost or lease formulas).
 
 ### B. Civilian Background Feats / Trade Traits
-- **References:** [`Rules/02_SkillsAndFeats/Skills.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/02_SkillsAndFeats/Skills.md), [`World/03_SocialClasses.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/03_SocialClasses.md)
+- **References:** [`Rules/02_SkillsAndFeats/Skills.md`](../02_SkillsAndFeats/Skills.md), [`World/03_SocialClasses.md`](../../World/03_SocialClasses.md)
 - **Open Tasks:**
-  1. **Civilian Background Feats / Trade Traits:** Codify a formal list of working-class background perks (e.g., foundry tool weapon familiarity, guild wholesale discounts, dray handling) in [`SocialClasses.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/03_SocialClasses.md) or [`AncestriesAndHeritages.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/01_CharacterCreation/AncestriesAndHeritages.md). *(Note: The 7 Victorian/Steampunk Broad Social Skill groups, the 4-Tier Specificity Spectrum, and starting Understanding assignments across all 17 class files are now complete and archived in [`resolvedFocusandDevelopment.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/_drafts/resolvedFocusandDevelopment.md)).*
+  1. **Civilian Background Feats / Trade Traits:** Codify a formal list of working-class background perks (e.g., foundry tool weapon familiarity, guild wholesale discounts, dray handling) in [`SocialClasses.md`](../../World/03_SocialClasses.md) or [`AncestriesAndHeritages.md`](../01_CharacterCreation/AncestriesAndHeritages.md). *(Note: The 7 Victorian/Steampunk Broad Social Skill groups, the 4-Tier Specificity Spectrum, and starting Understanding assignments across all 17 class files are now complete and archived in [`resolvedFocusandDevelopment.md`](resolvedFocusandDevelopment.md)).*
 
 ### C. Real-World Skill Bounds & Feat Replacement Index
-- **Reference:** [`Rules/02_SkillsAndFeats/Skills.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/02_SkillsAndFeats/Skills.md)
+- **Reference:** [`Rules/02_SkillsAndFeats/Skills.md`](../02_SkillsAndFeats/Skills.md)
 - **Open Tasks:**
   - Audit standard PF2e Remaster skill feats for Athletics, Acrobatics, Stealth, and Thievery to flag pseudo-magical feats (e.g., *Cat Fall*, *Wall Jump*, *Cloud Jump*, *Slippery Prey*) and rewrite them as technological equipment dependencies (pneumatic soles, grapple lines, winch harnesses, slicking grease).
 
 ### D. Obligation Downtime Preparation Time
-- **References:** [`World/02_WorldAndLaw.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/02_WorldAndLaw.md) (Section 6), [`Rules/02_SkillsAndFeats/Skills.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/02_SkillsAndFeats/Skills.md)
-- **Context:** The distinction between **`Understanding`** (permanent roleplay identity: *who you know and what you know about*) and **`Obligation`** (`Tier 1 Trivial` to `Tier 5 Life Debt` — limited-use forced behavior through societal/family-honor pressure requiring no roll, even if the NPC dislikes or resents you) is now unified and archived in [`resolvedFocusandDevelopment.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/_drafts/resolvedFocusandDevelopment.md).
+- **References:** [`World/02_WorldAndLaw.md`](../../World/02_WorldAndLaw.md) (Section 6), [`Rules/02_SkillsAndFeats/Skills.md`](../02_SkillsAndFeats/Skills.md)
+- **Context:** The distinction between **`Understanding`** (permanent roleplay identity: *who you know and what you know about*) and **`Obligation`** (`Tier 1 Trivial` to `Tier 5 Life Debt` — limited-use forced behavior through societal/family-honor pressure requiring no roll, even if the NPC dislikes or resents you) is now unified and archived in [`resolvedFocusandDevelopment.md`](resolvedFocusandDevelopment.md).
 - **Remaining Open Task:**
   - Build simple Storyteller guidelines for **downtime preparation time** (hours vs. days) when setting up indirect Opportunity Obligations (when the bound NPC is not directly at the scene).
 
 ### E. NPC Stat Block Templates (Civilized / Protected Tags)
-- **Reference:** [`Rules/05_AdversariesAndAllies/NPCs.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/05_AdversariesAndAllies/NPCs.md)
+- **Reference:** [`Rules/05_AdversariesAndAllies/NPCs.md`](../05_AdversariesAndAllies/NPCs.md)
 - **Open Tasks:**
   - Build standardized GM stat blocks for common Spire civilians (e.g., Level 4 Fungus Farm Laborer, Level 6 Ward Clerk, Level 10 Spire Chief Surgeon, Level 5 Sheltered Noble Officer) featuring the **Civilized** and **Protected** tags, and stress-test the 1-Action Command/Rally morale ripple.
 
 ### F. Spire Logistics, Checkpoints & Smuggling Procedures
-- **References:** [`World/04_NewAvalon.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/04_NewAvalon.md), [`World/02_WorldAndLaw.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/02_WorldAndLaw.md) (Section 5)
+- **References:** [`World/04_NewAvalon.md`](../../World/04_NewAvalon.md), [`World/02_WorldAndLaw.md`](../../World/02_WorldAndLaw.md) (Section 5)
 - **Open Tasks:**
   1. **Vertical Transit Schedules & Fares:** Formalize travel durations, fare schedules (Pins/Slivers/Labors), and delay risks along the **Peasant Paths** vs. the **Noble Path** (10× cost).
   2. **Checkpoint Detection DCs:** Define `Stealth / Thievery` vs. Constable `Perception / Understanding` DCs for smuggling unpackaged weapons, illicit low-power radiant converters, volatile solutions, or contraband cartridges/gunpowder, plus `Investigation / Crafting` DCs for detecting counterfeit King's Guard regalia.
   3. **Crisis Conscription Event Engine:** Structured procedures for emergency militia mobilization (rank assignments, temporary cartridge/converter issues, and post-crisis ordnance return).
 
 ### G. Warrens, Tombs, Frontier Boomtowns & 2D Naval/Zone Piracy Subsystems
-- **References:** [`World/04_NewAvalon.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/04_NewAvalon.md), [`World/02_WorldAndLaw.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/02_WorldAndLaw.md), [`World/01_History.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/01_History.md)
+- **References:** [`World/04_NewAvalon.md`](../../World/04_NewAvalon.md), [`World/02_WorldAndLaw.md`](../../World/02_WorldAndLaw.md), [`World/01_History.md`](../../World/01_History.md)
 - **Open Tasks:**
   1. **Warrens & Tombs Exploration Hazards:** Encounter tables for Peasant Paths, Warrens toll gates (12 Pins to 1 Labor), caustic sewage conduits, photosensitive Sycelium crop rot (when exposed to arc flashes/lamps), and the biological **Aberrant Transformation / Degradation Clock** (Goblin, Vampire, Beast, Neanderthal, Troglodyte thresholds).
   2. **Epochal Ruin & Salvage Decay Generator:** Dungeon tables for Era 1 (1715–2110), Era 3 (Proto-Spires), and Era 4 (Dwarven Citadels), plus rapid oxidation/decay rules for pre-collapse salvage exposed to Aither or radiant lamps without vacuum canisters.
   3. **Cartridge Shelf-Life, Frontier Boomtown Resupply & Spire Siege Attrition:** Flat DC 5 check for firing >90-day-old scavenged cartridges; resupply/charging availability in **"Tombstone"-style frontier mining towns** before entering the unpowered Orc warband wilds; and the 4-dial GM Spire Siege Attrition tracker (Munitions, Rations, Grid Stability, Warrens Disease) when Orc warbands or rival kingdoms besiege/blockade a Spire.
-  4. **2D Sea & Zone Naval Combat, Piracy & Blockade Running:** Unified 2D naval rules for both surface ships and Zone airships—covering **1650–1730 Golden Age of Piracy** broadsides and grapple-boarding, **Crown-funded privateers (*Letters of Marque*)** using false-flag merchant deception, and **blockade-running** procedures when arriving at a Spire under sudden naval/aerial blockade.
+  4. **2D Sea & Zone Naval Combat, Piracy & Blockade Running:** Deferred for now — planned approach is to adapt **basic ORC seafaring vessel rules** with minor modifications for Zone airships rather than building a bespoke vehicle engine from scratch.
 
 ### H. Campaign Structure, Surface Environs & Downtime Scope
-- **References:** [`World/04_NewAvalon.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/04_NewAvalon.md), [`Rules/05_AdversariesAndAllies/creaturecodex.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/05_AdversariesAndAllies/creaturecodex.md)
+- **References:** [`World/04_NewAvalon.md`](../../World/04_NewAvalon.md), [`Rules/03_CoreSystems/ResourcesAndWealth.md`](../03_CoreSystems/ResourcesAndWealth.md), [`Rules/05_AdversariesAndAllies/creaturecodex.md`](../05_AdversariesAndAllies/creaturecodex.md)
 - **Open Tasks & Working Principles:**
-  1. **Downtime Scope (Fulfilling Guild & House Responsibilities):**
-     - For current design and upcoming one-shots, **downtime is treated primarily as time spent fulfilling ongoing guild, house, or military responsibilities** (delivering shift work, maintaining workshops, tending institutional patron relationships, and resting off wound thresholds) to justify ongoing Permanent Wealth and monthly spending allowances.
-     - *Future Campaign Expansion:* If playtesting moves beyond one-shots into a full, multi-arc campaign, evaluate whether formalizing complex PF2e-style downtime systems (deep crafting trees, research phases, business management) is genuinely beneficial (Priority 1) or unnecessary bookkeeping.
+  1. **Downtime Scope [CODIFIED — Automatic Social Class Reset]:**
+     - Codified in [`ResourcesAndWealth.md`](../03_CoreSystems/ResourcesAndWealth.md) (Section 6) and [`SocialClassAndCorruptionRules.md`](../03_CoreSystems/SocialClassAndCorruptionRules.md): downtime is an automatic reset to Social Class & House standing requiring **no player interaction**—goods beyond social class expectations are consumed, and destroyed/lost gear within social class expectations is automatically restored.
   2. **The Immediate Surface Environs ("The Shadow of the Spire"):**
      - Map the 50-mile perimeter outside the Outer Wall: drainage sumps/slags, satellite mining camps (Neithercrete limestone & coal), fortified timber hamlets, and the transition boundaries where King's Guard authority drops off and surface raider/Orc territory begins.
-  3. **Faction Flashpoints & Cold Wars:**
-     - Detail 2 to 3 active flashpoints inside New Avalon for instant GM adventure hooks (e.g., University battery-charging extortion vs. Great Noble Houses, Wall Merchant trade disputes vs. surface foundry guilds, and Ward 13 Warren syndicate turf wars).
+  3. **New Avalon Factions, Named NPCs & Starter Adventures (Intentionally Left Open):**
+     - Deliberately left blank for now—named houses, rival factions, and patrons will be authored organically while writing the **2 to 3 starting adventures**.
 
 ---
 

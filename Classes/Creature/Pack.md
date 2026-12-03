@@ -38,7 +38,7 @@ Whenever you add levels of the **Pack Template** to a base animal, apply the sta
 ## 3. Modular Pack Feat Menu
 
 ### 1st-Level Feats:
-- **Pack Tactics:** The creature treats any enemy engaged by at least one ally as **Off-Guard (Flat-Footed)** to all its melee Strikes, dealing its listed pack precision damage.
+- **Pack Tactics:** The creature treats any enemy engaged by at least one ally as **Off-Guard** to all its melee Strikes, dealing its listed pack precision damage.
 - **Pack Yip / Scent Mesh:** The creature gains imprecise scent out to 30 feet, sharing target locations automatically with all packmates within 60 feet.
 - **Loyal Pack Morale:** Gains a +2 circumstance bonus to Will saves against Fear and Demoralize while within 30 feet of at least one conscious ally.
 
@@ -53,7 +53,7 @@ Whenever you add levels of the **Pack Template** to a base animal, apply the sta
 - **Harrying Circle:** Foes threatened by at least two pack members cannot take the Step action and must take a Stride (provoking reactions if applicable).
 
 ### 6th-Level Feats:
-- **Mob Pin ([two-actions]):** Requirement: Two or more pack members threaten the target. The pack members leap onto the victim; target must make a Fortitude save (DC = 10 + Level + Str mod) or become **Restrained** and pinned to the ground (target is immobilized and flat-footed; escapes via Athletics or Acrobatics check).
+- **Mob Pin ([two-actions]):** Requirement: Two or more pack members threaten the target. The pack members leap onto the victim; target must make a Fortitude save (DC = 10 + Level + Str mod) or become **Restrained** and pinned to the ground (target is immobilized and off-guard; escapes via Athletics or Acrobatics check).
 - **Incite the Pack ([one-action], Auditory):** The pack alpha lets out a hunting cry. All packmates within 60 feet gain a +10 foot status bonus to Speed and a +1 status bonus to melee damage for 1 round.
 
 ### 8th-Level Feats:

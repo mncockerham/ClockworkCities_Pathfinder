@@ -4,8 +4,8 @@
 - **Location:** `Rules/04_EquipmentAndTech/NeitherTeck/NeitherTeckRules.md`
 - **Precedence:** Rules in `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, and world facts in `AISummary/WorldSummary.md`.
 - **Companion Files:**
-  - Weapons: [`Weapons.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/04_EquipmentAndTech/NeitherTeck/Weapons.md)
-  - Tactical Rigs & Apparatuses: [`TacticalRigs.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/04_EquipmentAndTech/NeitherTeck/TacticalRigs.md)
+  - Weapons: [`Weapons.md`](Weapons.md)
+  - Tactical Rigs & Apparatuses: [`TacticalRigs.md`](TacticalRigs.md)
 - **Uncommon Gear, Prototypes & Outland Hardware:** The equipment values and costs in these rules reflect **standardized, mass-manufactured Spire hardware**. Non-standard gear—such as **Uncommon or Rare items**, experimental prototypes, salvaged Era 1 relics, bespoke noble masterworks, or crude Orcish outland rigs—**may not follow standard Spire baselines**. Depending on engineering quality, these items may have **higher or lower passive equipped point costs**, require **more or less active surge AP**, or yield modified capabilities.
 
 ---
@@ -123,7 +123,7 @@ Items possess standardized tags indicating their manufacturing origin, ergonomic
 
 > [!TIP]
 > **The GM's Balancing Lever (Bespoke Hardware & Tag Tuning):**
-> Modern D&D 5e and PF2e often suffer from "catalog homogenization," where players simply purchase pre-calculated items from a book, stripping the GM of the classic tool to quietly support struggling players. In Clockwork Cities, **Tags and Custom Hardware are the GM's primary balancing lever**:
+> Modern tabletop RPGs often suffer from "catalog homogenization," where players simply purchase pre-calculated items from a book, stripping the GM of the classic tool to quietly support struggling players. In Clockwork Cities, **Tags and Custom Hardware are the GM's primary balancing lever**:
 > - If a casual or thematic player is falling behind the party's power gamers in tactical effectiveness, the GM can drop an **Uncommon custom-tagged prototype** specifically crafted with their discipline tag (`[Professional]`, `[Airships]`, `[Clandestine]`) or with an **overclocked AP/Passive discount** (e.g., –2 AP instead of –1, or a reduced passive load).
 > - Because a power gamer with a mismatched discipline tag gets zero discount from that item, the GM can hand targeted, game-changing power directly to a specific character without triggering an arms race across the rest of the party!
 

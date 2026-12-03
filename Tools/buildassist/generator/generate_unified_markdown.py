@@ -18,7 +18,7 @@ date_str = datetime.now().strftime("%m/%d/%y")
 
 def generate_progression_markdown():
     lines = [
-        "# Clockwork Cities Pathfinder — Class Build Progression (Levels 1–10)",
+        "# Clockwork Cities — Class Build Progression (Levels 1–10)",
         f"*Master Character Creation & Leveling Sheets | Date Created: {date_str}*",
         "",
         "## Quick Index",
@@ -61,7 +61,7 @@ def generate_progression_markdown():
             "| **9** | Ancestry Feat, Skill Increase, Class Feature | **Ancestry Feat:** ____________________<br>**Skill Inc:** ____________________<br>**Feature:** ____________________ |",
             "| **10** | 4 Ability Boosts, Class Feat, Skill Feat, Social Adv. | **Boosts:** `[ ]STR [ ]DEX [ ]CON [ ]INT [ ]WIS [ ]CHA`<br>**Class Feat:** ____________________<br>**Skill Feat:** ____________________ |",
             "",
-            f"*Clockwork Cities Pathfinder | {cname} | Date: {date_str}*",
+            f"*Clockwork Cities | {cname} | Date: {date_str}*",
             "\n---\n"
         ])
     
@@ -71,7 +71,7 @@ def generate_progression_markdown():
 
 def generate_feats_menu_markdown():
     lines = [
-        "# Clockwork Cities Pathfinder — Curated Class Feats Menu & Rules Reference (Levels 1–10)",
+        "# Clockwork Cities — Curated Class Feats Menu & Rules Reference (Levels 1–10)",
         f"*Curated Setting-Legal Options & Rules Text | Date Created: {date_str}*",
         "",
         "## Quick Index",
@@ -113,7 +113,7 @@ def generate_feats_menu_markdown():
         
         lines.extend([
             "",
-            f"*Clockwork Cities Pathfinder | {cname} Feat Reference | Date: {date_str}*",
+            f"*Clockwork Cities | {cname} Feat Reference | Date: {date_str}*",
             "\n---\n"
         ])
 

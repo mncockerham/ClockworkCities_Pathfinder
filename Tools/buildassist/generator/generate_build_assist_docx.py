@@ -120,7 +120,7 @@ CLASSES_DATA = [
             1: ["Iron Command / Intercept Reaction", "Weight of Guilt", "Vanguard Stance", "Rallying Cry"],
             2: ["Assisting Shot", "Coordinated Strike", "Shield Warden", "Commanding Presence", "Hold the Line"],
             4: ["Aura of Courage", "Defensive Shield Team", "Disarming Command", "Knockdown Order"],
-            6: ["Attack of Opportunity (Command)", "Shield Ally Master", "Tactical Reposition", "Smite Resistance"],
+            6: ["Reactive Strike (Command)", "Shield Ally Master", "Tactical Reposition", "Smite Resistance"],
             8: ["Greater Intercept", "Advance Order!", "Quick Shield Block", "Unfaltering Vanguard"],
             10: ["Shield of Grace", "Mass Command Directive", "Aura of Steadfast Resolve"]
         }
@@ -327,7 +327,7 @@ def create_master_workbook():
     # TITLE COVER
     p_title = doc.add_paragraph()
     p_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r_title = p_title.add_run("CLOCKWORK CITIES PATHFINDER\nMASTER CLASS CREATION & PROGRESSION WORKBOOK")
+    r_title = p_title.add_run("CLOCKWORK CITIES\nMASTER CLASS CREATION & PROGRESSION WORKBOOK")
     r_title.font.name = "Arial"
     r_title.font.size = Pt(20)
     r_title.font.bold = True

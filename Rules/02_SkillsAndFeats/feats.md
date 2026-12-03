@@ -3,12 +3,12 @@
 - **Base System:** Pathfinder 2e Remaster (ORC) `[Player Core, Player Core 2, Guns & Gears]`
 - **Status:** **Master Reference Index (New / Modified / Removed)**
 - **Location:** `Rules/02_SkillsAndFeats/feats.md`
-- **Precedence:** Per [`AISummary/00_RulesFoundation.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/AISummary/00_RulesFoundation.md). Standard Pathfinder 2e feats are used as written (`[Unchanged]`) unless modified, replaced, or removed below.
+- **Precedence:** Per [`AISummary/00_RulesFoundation.md`](../../AISummary/00_RulesFoundation.md). Standard Pathfinder 2e feats are used as written (`[Unchanged]`) unless modified, replaced, or removed below.
 - **Related Documents:**
-  - Ancestry & Heritages: [`AncestriesAndHeritages.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/01_CharacterCreation/AncestriesAndHeritages.md), [`RareHeritages.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/01_CharacterCreation/RareHeritages.md)
-  - Character Creation & Edges: [`createacharacter.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/01_CharacterCreation/createacharacter.md), [`edges.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/_drafts/edges.md)
-  - Curated Lv 1–10 Build Menus: [`Clockwork_Class_Feats_Menu_Lv1-10.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Tools/buildassist/Clockwork_Class_Feats_Menu_Lv1-10.md)
-  - Archetypes: [`ArchetypeCatalog.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Archetypes/ArchetypeCatalog.md), [`NeitherTeckSpecialist.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Archetypes/TechnologyAndEngineering/NeitherTeckSpecialist.md)
+  - Ancestry & Heritages: [`AncestriesAndHeritages.md`](../01_CharacterCreation/AncestriesAndHeritages.md), [`RareHeritages.md`](../01_CharacterCreation/RareHeritages.md)
+  - Character Creation & Edges: [`createacharacter.md`](../01_CharacterCreation/createacharacter.md), [`edges.md`](../_drafts/edges.md)
+  - Curated Lv 1–10 Build Menus: [`Clockwork_Class_Feats_Menu_Lv1-10.md`](../../Tools/buildassist/Clockwork_Class_Feats_Menu_Lv1-10.md)
+  - Archetypes: [`ArchetypeCatalog.md`](../../Classes/Archetypes/ArchetypeCatalog.md), [`NeitherTeckSpecialist.md`](../../Classes/Archetypes/TechnologyAndEngineering/NeitherTeckSpecialist.md)
 
 ---
 
@@ -248,7 +248,7 @@ General feats are gained at **3rd level and every 4 levels thereafter (3, 7, 11,
 | **Feather Step** | `[PC1 p.256]` | `Unchanged` | **Parlor & Gravel Footwork:** Step into difficult terrain (shattered glass, loose mine scree, muddy frontier boardwalks, or crowded salon floors) without slowing down. |
 | **Fleet** | `[PC1 p.256]` | `Unchanged` | **Outrider & Rooftop Runner:** +5-foot status bonus to Speed—vital for sprinting between cover in Wild West street shootouts or chasing targets across Spire catwalks. |
 | **Incredible Initiative** | `[PC1 p.257]` | `Unchanged` | **High-Noon Quick Draw:** +2 circumstance bonus to Initiative rolls; the classic staple for salon pistol duelists, Clockwork Riflemen, and bounty hunters. |
-| **Formation Drill** | `[Soldier.md]` | `New` | **Frontline Trench & Militia Drill:** You have trained in close-order infantry formations alongside enlisted regulars. You count as a **Formation Ally** for the **[Soldier](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Soldier.md)**'s *Formation Fighting* feature. Whenever you are within **10 feet** of a Soldier or another ally with *Formation Drill*, you gain a **+1 circumstance bonus to melee damage rolls and to saving throws and DCs against Fear, Shove, Trip, and Grapple**, and while you are **adjacent (within 5 feet)** to a Soldier or *Formation Drill* ally, **you cannot be Flanked** (unless both of you are flanked simultaneously). *(Only the Soldier class scales the damage/save bonus to +2 at Lv 7 and +3 at Lv 15).* |
+| **Formation Drill** | `[Soldier.md]` | `New` | **Frontline Trench & Militia Drill:** You have trained in close-order infantry formations alongside enlisted regulars. You count as a **Formation Ally** for the **[Soldier](../../Classes/Core/Soldier.md)**'s *Formation Fighting* feature. Whenever you are within **10 feet** of a Soldier or another ally with *Formation Drill*, you gain a **+1 circumstance bonus to melee damage rolls and to saving throws and DCs against Fear, Shove, Trip, and Grapple**, and while you are **adjacent (within 5 feet)** to a Soldier or *Formation Drill* ally, **you cannot be Flanked** (unless both of you are flanked simultaneously). *(Only the Soldier class scales the damage/save bonus to +2 at Lv 7 and +3 at Lv 15).* |
 | **Pet** | `[PC1 p.261]` | `Modified` | **Working Animal:** A mundane domesticated animal (e.g., a Warrens rat-terrier, a miner's canary/ferret for gas detection, or a carrier pigeon). *Strictly mundane behavior; no telepathic link or supernatural senses.* |
 | **Hireling Manager** | `[PC2 p.162]` | `Unchanged` | **Foreman & Valet Oversight:** +2 circumstance bonus when directing civilian porters, survey hands, or domestic servants; coordinates smoothly with the Retainer system (`[retainers.md]`). |
 | **Prescient Planner** | `[PC1 p.261]` / `[PC2 p.163]` | `Unchanged` | **Expedition Quartermaster:** Pull packed mundane frontier or industrial gear (rope, pitons, flares, spare wrench, oil flask) from your rucksack via 1 minute of rummaging. *(Cannot procure restricted Spire contraband, military Neither cartridges, or Reaction Manifold chemicals).* |
@@ -281,7 +281,7 @@ General feats are gained at **3rd level and every 4 levels thereafter (3, 7, 11,
 
 ### C. Skill Feats — Victorian Steampunk & Wild West Reference (`[Player Core p.252–265]`, `[Player Core 2 p.160–165]`)
 
-Per [`Skills.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/02_SkillsAndFeats/Skills.md) and [`MasterSkillsReference.md`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/02_SkillsAndFeats/MasterSkillsReference.md), all Skill Feats must obey **Real-World Physical & Psychological Plausibility**. High-level (Master/Legendary) feats that produce physics-defying or supernatural effects in base Pathfinder are either **Removed** or **Modified** to require Victorian steampunk gear, surgical tools, or grounded human grit.
+Per [`Skills.md`](Skills.md) and [`MasterSkillsReference.md`](MasterSkillsReference.md), all Skill Feats must obey **Real-World Physical & Psychological Plausibility**. High-level (Master/Legendary) feats that produce physics-defying or supernatural effects in base Pathfinder are either **Removed** or **Modified** to require Victorian steampunk gear, surgical tools, or grounded human grit.
 
 #### 1. Acrobatics, Athletics & Stealth (Physical & Infiltration Skills)
 | Skill | Level | Feat Name | Status / Citation | Victorian Steampunk & Wild West Adaptation |

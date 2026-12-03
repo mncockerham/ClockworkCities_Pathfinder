@@ -3,7 +3,7 @@
 - **Document:** Core Rules Master Reference
 - **Location:** `Rules/02_SkillsAndFeats/MasterSkillsReference.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) adapted for the secular steampunk world of Clockwork Cities.
-- **Related Documents:** [`Rules/02_SkillsAndFeats/Skills.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/02_SkillsAndFeats/Skills.md), [`Rules/01_CharacterCreation/createacharacter.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/01_CharacterCreation/createacharacter.md), [`World/03_SocialClasses.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/World/03_SocialClasses.md).
+- **Related Documents:** [`Rules/02_SkillsAndFeats/Skills.md`](Skills.md), [`Rules/01_CharacterCreation/createacharacter.md`](../01_CharacterCreation/createacharacter.md), [`World/03_SocialClasses.md`](../../World/03_SocialClasses.md).
 
 ---
 

@@ -88,7 +88,7 @@ Every character's access to money, equipment, and personnel is governed by five 
   - If a character's Standing drops, their task concludes, or they leave their post, these items are immediately recalled. Losing requisitioned equipment is judged by the organization's quartermaster based on the item's rarity/cost and whether it was lost in honorable service versus negligence.
 
 ### 4. Retainers (Subordinates, Institutional Support & The Part-Time PC Option)
-- **Governed by Dedicated Rules:** All mechanics for NPC retainers, bodyguards, and hirelings are codified in [Rules/05_AdversariesAndAllies/retainers.md](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/05_AdversariesAndAllies/retainers.md).
+- **Governed by Dedicated Rules:** All mechanics for NPC retainers, bodyguards, and hirelings are codified in [Rules/05_AdversariesAndAllies/retainers.md](../05_AdversariesAndAllies/retainers.md).
 - **Zero Cost & Not Tracked in Character Wealth:** Retainers are supported entirely by the sponsoring family house, commercial firm, or syndicate pipeline. There is **no cost to having them**, and they are **never tracked as part of character wealth or personal property limits**.
 - **Two Acquisition Tracks:**
   - *Social Status Track:* Base Nobles/Merchants get 1 Retainer (all levels); Greater Nobles/Wall Merchants get 1 at Lv 1, 2nd at Lv 5. (Retainer Level = $\\lceil \\text{PC Level}/4 \\rceil$, min 1).
@@ -201,3 +201,17 @@ The official currency of Arclean and the Great Spires is not made of soft precio
   - **1,000 Gold Pieces (1,000 gp / 100 pp) = 1 Prince (Pr)**
   - **10,000 Gold Pieces (10,000 gp / 1,000 pp) = 1 Sovereign (Sov)**
 - **No Pin Pricing on Standard Goods:** No standard listed item or equipment in the catalogs is ever priced in Pins. All commercial listings begin at Slivers.
+
+---
+
+## 6. Downtime: Automatic Reset to Social Class Baseline
+
+Between adventures, **downtime is an automatic reset to your Social Class and House/Institutional standing**—it is **not** a bookkeeping minigame and requires **no player micromanagement or interaction**:
+
+> [!IMPORTANT]
+> **The Downtime Reset Rule (Zero Bookkeeping):**
+> Between adventures, characters tend to their ordinary guild, house, military, or civic obligations off-screen and automatically reset to their Social Class baseline:
+> 1. **Surplus Goods & Windfalls Consumed:** Excess coin, luxury consumables, and transitory goods acquired *above* your Social Class baseline (beyond your Personal Property Cap and protected Citizen Bulwark items) are naturally spent, taxed, gifted, or consumed maintaining lifestyle, social debts, and household obligations.
+> 2. **Standard Class Gear Automatically Restored:** Any everyday clothing, mundane weapons, armor, tools, or standard equipment *within your Social Class expectations* that was damaged, expended, or destroyed during the previous adventure is automatically repaired, restocked, or replaced by your household, guild, or institutional upkeep—at no extra tracking cost to the player.
+> 3. **What Carries Over:** Your **Social Status & Standing**, **Permanent Institutional Wealth** (housing, workshop, retainers), **Citizen Bulwark** (3 protected signature/combat items), **Experience / Level**, and any **story-critical relics or Obligations** persist across adventures.
+> 4. **Wounds & Exposure:** Extended downtime between arcs also allows Critical (days) and Mortal (weeks) wounds and Neither Shift recovery clocks to run to completion unless the next adventure begins immediately.

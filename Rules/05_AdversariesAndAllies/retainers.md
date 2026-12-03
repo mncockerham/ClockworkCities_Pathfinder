@@ -371,7 +371,7 @@ Each build focuses on **simple, dedicated skill packages** that directly serve t
 #### 2. Frontier Mercenary Veteran (Line Defense)
 - **Base Class / Archetype:** Soldier (NOT Civilized or Protected)
 - **Key Skills:** Athletics, Intimidation, Survival.
-- **Purpose Feature (*Brutal Counter-Strike*):** Gains Attack of Opportunity / Reactive Strike against beasts or raiders charging the party's squishy members.
+- **Purpose Feature (*Brutal Counter-Strike*):** Gains Reactive Strike against beasts or raiders charging the party's squishy members.
 - **Standard Gear:** Heavy ring-mail coat, reinforced iron shield, broad-bladed heavy battleaxe or crossbow, steel daggers.
 
 #### 3. Neither Forager & Herbalist (Survival Nutrition)

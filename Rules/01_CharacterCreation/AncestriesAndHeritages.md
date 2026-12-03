@@ -51,7 +51,7 @@ All characters, regardless of their heritage, share the core Pathfinder 2e Human
 
 Every character chooses one of the following six biological heritages at 1st level. 
 
-Rather than treating one group as a universal "zero" baseline, all six heritages represent points along the continuous **Strata Spectrum (Strata 1 to 6)**. When determining environmental and dietary strain, calculate distance using the unified **0.5 to 5.0 Total Shift Score** detailed in [TheNeither.md](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/03_CoreSystems/TheNeither.md):
+Rather than treating one group as a universal "zero" baseline, all six heritages represent points along the continuous **Strata Spectrum (Strata 1 to 6)**. When determining environmental and dietary strain, calculate distance using the unified **0.5 to 5.0 Total Shift Score** detailed in [TheNeither.md](../03_CoreSystems/TheNeither.md):
 
 ```
 [Strata 1: High Aither]                                                    [Strata 6: Boiling Deep]

@@ -16,7 +16,7 @@
   - **On the Frontier & In the Wilds — The Outrider / Pony Express Marshal:** Because surface communication between a Spire and a border fort 120 miles away relies on a grueling **6-day mounted relay** across hazardous roads (`[WorldSummary.md §6]`), frontier WarRiders are the lifeline of civilization—riding hardy Outland Mustangs and draft mules through Neither squalls with bow, crossbow, or carbine in hand.
   - **Among Savage Orc Warbands & Deep Clans — The Boar-Rider / Beast-Cavalry:** In the dense Lower Neither (Strata 4) and lightless caverns (Strata 5), where surface horses choke without breather-bags, Orc **WarRiders** thunder into battle astride massive **Neither-Hardened Dire Boars (Tuskers)** and **Wasteland Dire-Wolves**, while Dwarven tunnel-riders mount sure-footed **Subterranean Cave-Rams** and **Monitor Lizards**.
 - **Physical / Scientific Explanation & The 0-AP Advantage:**
-  - **100% Non-AP-Dependent (Tier 0 Lowest AP):** Like the **[Soldier](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Soldier.md)** and **[Marksman](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Classes/Core/Marksman.md)**, the **WarRider** is a **Tier 0 Dedicated Martial** (`+0 Base AP` at Lv 1, `+1 AP` at Lv 10 & 20). Every WarRider class feature, mount command, trampling charge, and feat costs **0 AP** and requires zero clockwork technology.
+  - **100% Non-AP-Dependent (Tier 0 Lowest AP):** Like the **[Soldier](Soldier.md)** and **[Marksman](Marksman.md)**, the **WarRider** is a **Tier 0 Dedicated Martial** (`+0 Base AP` at Lv 1, `+1 AP` at Lv 10 & 20). Every WarRider class feature, mount command, trampling charge, and feat costs **0 AP** and requires zero clockwork technology.
 
 ---
 
@@ -110,7 +110,7 @@
 
 ### B. Strata-Adapted Bonded War-Mounts (`[mounts.md]`, `[Player Core p.214–217]`)
 
-Per [mounts.md](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/Rules/05_AdversariesAndAllies/mounts.md) and [`WorldSummary.md §3`](file:///c:/Users/Mark/OneDrive/Documents/Git/ClockworkCities_Pathfinder-1/AISummary/WorldSummary.md#L35), while Humanity tends to become *smaller and more compact* with deeper Neither exposure, **animals and beasts undergo Neither Hypertrophy—growing larger, denser, and far more lethal in Light and Dark Neither**:
+Per [mounts.md](../../Rules/05_AdversariesAndAllies/mounts.md) and [`WorldSummary.md §3`](../../AISummary/WorldSummary.md#L35), while Humanity tends to become *smaller and more compact* with deeper Neither exposure, **animals and beasts undergo Neither Hypertrophy—growing larger, denser, and far more lethal in Light and Dark Neither**:
 - **Tier 1 — Aither, Zone & Spire Mounts (Strata 1–3):** **$1.0\times$ Base HP**, **$+0$ Extra Damage Dice** (`1d8` or `1d6` base). Fastest overland speed and grants **Social Status bonuses** inside civilized Spire wards (`+1` to `+2` Society/Diplomacy/Intimidation; see `[mounts.md §3]`).
 - **Tier 2 — Light Neither Mounts (Strata 4):** **Double Hit Points ($2.0\times$ Base HP)** and **$+1$ Weapon Damage Die** on all natural Strikes (`2d8` at Lv 1 $\rightarrow$ `3d8` at Lv 4 $\rightarrow$ `4d8` at Lv 14)!
 - **Tier 3 — Dark Neither Mounts (Strata 5–6):** **$+20\%$ More Hit Points than Light Neither ($2.4\times$ Base HP)** and **$+2$ Weapon Damage Dice** on all natural Strikes (`3d8` at Lv 1 $\rightarrow$ `4d8` at Lv 4 $\rightarrow$ `5d8` at Lv 14)!

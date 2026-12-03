@@ -1,0 +1,101 @@
+# Start Here: Clockwork Cities Player's Primer
+
+> **How to Use This Sheet:** Designed to print on **1 US Letter sheet, double-sided** (generate standalone handout via `python Tools/build_players_primer.py`).
+> - **Side A (Front):** The World, Society, Law & Character Creation — read before Session 0.
+> - **Side B (Back):** At-the-Table Core Mechanics Quick-Reference — keep face-up during play.
+
+---
+
+## Side A — The World & Your Place In It
+
+### 1. The Premise in 30 Seconds
+- **Two Worlds in One:** Inside the colossal **Clockwork Spires** (like Arclean's 3-mile-wide, 14,000-foot capital **New Avalon**), life is **1860s Victorian London**—rigid social class, gas/radiant lamps, guilds, salons, and strict weapon laws. Beyond the walls lies a brutal **Wild West frontier** of Orc warbands, ruined proto-spires, and mutated wastes.
+- **No Supernatural Magic:** All "magic" is replaced by **Clockwork / NeitherTeck Devices** (electro-physical & mechanical gear) and **Biomedical Concoctions** (fungal, botanical, and chemical compounds).
+- **Golden Table Rule:** **Non-combat rules are descriptive narrative clay** (never a bureaucratic tax code); **combat rules are exact tactical math** where life, limb, and scarce cartridges are on the line.
+
+### 2. The 6 Atmospheric Strata & 6 Humanity Types
+All six "peoples" are **one human species** biologically mutated to thrive in their native atmospheric layer. Leaving your native layer causes **Neither Exposure** (`Air Shift + Food Shift`).
+
+| Layer | Atmospheric Zone | Native Type | World & Technology Reality |
+|:---:|---|---|---|
+| **1** | **The Aither** *(12,000–14,000+ ft / Peaks)* | **High Elves** | Pristine sunlight & oxygen. **NeitherTeck fails completely.** Gunpowder works (+1 die). |
+| **2** | **The Zone** *(Cloud Sea / High Spire Rims)* | **Half-Elves** | Perpetual lightning squalls & airship trade lanes. **NeitherTeck at ½ power/range/duration.** |
+| **3** | **Upper (Light) Neither** *(Great Spires)* | **Humans** | Sun & moon visible; Spire civilization & Mela/Sycelium farms. **NeitherTeck at 100%.** |
+| **4** | **Lower (Dark) Neither** *(Surface Wastes)* | **Orcs** | Sun obscured; toxic valleys, raiders & frontier badlands. **NeitherTeck at 100%** (no grid). |
+| **5** | **Lightless Neither** *(100–5,000 ft Deep)* | **Dwarves** | Pitch-dark subterranean mines, geothermal dynamos & sappers. **Local grid power only.** |
+| **6** | **The Deep / The Mist** *(5,000–12,000 ft)* | **Deep Ones** | Boiling >100°F steam caverns & ancient fungal redoubts. Extreme pressure & heat. |
+
+### 3. Social Class & Standing (The 0–100 Scale)
+In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0–100`) and internal faction reputation (**Standing** `-99` to `+99`) govern legal rights, ward access, and lifestyle:
+- **≤ 0–5 (Non-Citizens, Warrens & Penal):** No vote, subsistence/barter or bonded labor.
+- **6–25 (Laborers, Freemen & Apprentices):** Working free citizens (Wards 1–11).
+- **26–70 (Guilds `26–55`, Military/Constabulary `26–65`, University `45–70`):** Institutional careers & civic rank.
+- **30–70 & 80–90 (Standard Merchants vs. Wall Merchants):** Shopkeepers/factors (`30–70`) vs. skyship-fleet robber barons (`80–90`; sword rights & retainers). *(10-pt institutional gap at `71–79`).*
+- **55–95 (Lesser `55–60`, Standard `65–75`, Great House Nobles `85–95`):** Lesser Nobles work for a living (*no sword rights*); Standard & Great House Nobles hold sword rights and retainers. **96–100:** Sovereign Apex & King Macelus Wilheart.
+- **Key Social Rules:**
+  - **Social Class ≠ Character Class:** Any social class can play any character class (*only* the **Noble** and **Merchant** classes require matching Social Status). One believable backstory sentence is always enough—no gatekeeping essays.
+  - **Ward Sponsorship:** Lower-status characters may enter upper wards freely alongside a companion whose Status meets that ward's threshold (if tolls are paid) or with a formal Summons.
+  - **The Brutal Fall:** There is zero grace period—criminal censure or unpaid bills (once friends stop floating you) force liquidation and immediate downward ward eviction.
+
+### 4. Civil Spire Law & Survival Reality
+- **Hard Civil Spire Weapon Law (Zero Loopholes):** Inside civil Spire wards, civilians may carry only **fists** and **1d4 mundane utility knives**. Only **Standard Nobles (Status 65+), Wall Merchants, Great Nobles, and their guards/retainers** may carry a **1d6 mundane dueling blade**—with **zero** exotic materials, runes, or clockwork modifications.
+- **Contraband:** Military cartridges, radiant weapon converters, gunpowder, and volatile offensive concoctions are strictly banned inside civil wards (checked at Gate Exchange Depots).
+- **Spire Combat Escalation:** Urban fights are never isolated arenas—**Ward Constables arrive in 1–3 rounds**, and **King's Guard** respond to ordnance or noble threats. End it fast, keep it quiet, or vanish.
+- **Encounter Pacing (15 / 70 / 15):** 15% Heroic Showcase, 70% Grueling Attrition (*The Grind*), 15% Mortal Boss Crucibles. Real animals are deadly (an unmutated **Grizzly Bear is a Level 7 Boss**; natural beasts disengage at 50% HP unless cornered).
+
+### 5. Five-Step Quick Character Creation
+1. **Humanity Heritage:** Pick your native Stratum adaptation (Human, Orc, Half-Elf, Dwarf, High Elf, or Rare Heritage).
+2. **Social Class & Background:** Set starting Social Class (using the 12-Point Edge Budget if active) and a 1-sentence reason for your background.
+3. **Core Class (15 Options):** Chirurgeon, Clockwork Engineer, Clockwork Rifleman, Grey Marketeer, Marksman, Merchant, Noble, Officer, Pugilist, Rake, Scholar, Scout, Soldier, Survivor, or WarRider.
+4. **Skills & `Understanding`:** Assign PF2e skills plus starting Social Skills (`2 Automatic + Class Base + CHA Mod`, choosing Broad Group + Specificity Tier).
+5. **Gear, Currency & Wound Steps:** Note your 3 **Citizen Bulwark** signature items, coin parity (`1 Sl = 1 cp`, `1 W = 1 sp`, `1 L = 1 gp`, `1 N = 10 gp`, `1 Roy = 100 gp`, `1 Pr = 1,000 gp`, `1 Sov = 10,000 gp`), and pre-calculate your **Mortal / Critical / Regular** HP bands.
+
+---
+
+## Side B — At the Table: Core Rules Quick-Reference
+
+### 1. Health, Wounds & Mortality (Zero Mid-Combat Math)
+> **During Combat:** Track **ONLY two running numbers** — **Lethal Damage** and **Nonlethal Damage**. Adrenaline delays wound penalties until **after combat ends**.
+
+- **Step Size Formula:** If **Total HP ≤ 16**, use flat **3 Mortal (1–3) / 3 Critical (4–6) / Rest Regular**. If **Total HP ≥ 17**, `Step = ⌊Max HP / 4⌋`.
+
+| Band | HP Range (from 0) | Natural Healing | Post-Combat Penalty |
+|---|---|---|---|
+| **Regular Damage** | `(2 × Step + 1)` to Max HP | **Hours** (normal PF2e rest/salves) | None |
+| **Critical Wounds** | `(Step + 1)` to `(2 × Step)` | **Days** of quiet rest (`CON` HP/day) | Minor Penalties *(2 days facility care unlocks full Regular HP)* |
+| **Mortal Wounds** | `1` to `Step` | **Weeks** of bed rest (`CON` HP/wk) | Major Penalties *(1 wk facility care unlocks full Regular HP)* |
+
+- **Bleed-Out Clock (Below 0 HP):** `Net Negative Lethal = Total Negative Damage − Nonlethal Damage`. While `≤ 0`, you are **Unconscious & stable**. Above `0`, arterial bleed-out begins; **Death occurs at `Net Negative Lethal ≥ 2 × Step`**.
+
+### 2. The Neither Exposure Matrix (`Air Shift + Food Shift`)
+- **Air Shift (`0–5`):** Integer layer distance from your Heritage's native Stratum.
+- **Food Shift (`0.0–5.0` in `0.5` steps):** Dietary distance from native foods. *(Deep Water Fish is universally safe for Types 1–4.)*
+
+| Total Shift | Effect Summary | Mitigation & Recovery |
+|:---:|---|---|
+| **0.0** | Equilibrium (normal rest & healing). | **Neithercrete shelter:** −1 Air Shift (deep vault −2). |
+| **0.5 – 1.0** | Mild imbalance (rest takes +50% time, −1 Fort vs. disease). | **Sealed Respirator:** −1 Air Shift (up to 8 hrs). |
+| **1.5 – 2.0** | Clumsy 1 or Enfeebled 1; resting HP halved. | **Storms:** −1 intensity per 100 ft underground (0 at 300 ft). |
+| **2.5 – 3.0** | Clumsy 1, Enfeebled 1, Stupefied 1. | **Unified Recovery:** 1 week stabilization in native air/diet + **1 week per Shift point** recovered. |
+| **3.5 – 4.0** | Drained 1, Stupefied 2; weekly Fort save vs. Neither Sickness; healing −75%. | |
+| **4.5+** | Drained 2, Doomed 1; healing halted; 3 months = permanent Aberrant Drift. | |
+
+### 3. Social Play: `Understanding` vs. `Obligation`
+- **7 Institutional Spheres:** (1) Bureaucracy & University, (2) Labor Organizations, (3) Trade Guilds & Commercial Houses, (4) Military, (5) Law Enforcement, (6) Criminal Underworld, (7) Nobility & High Society. *(Open-ended—propose any reasonable group!)*
+- **4-Tier Specificity Spectrum:** `Broad Only (+0, widest reach)` • `Singular Sub-Group (+1)` • `Specific Place (+2)` • `Specific Person (+3, strongest impact)`.
+- **Independent Social Track:** Advances separately from combat skills (`13 / 10 / 6 / 5` advancements across Lv 1–20 by Class Tier) to add a Trained group or deepen Proficiency (`Trained +2 → Expert +4 → Master +6 → Legendary +8`).
+- **Roll-Free Specific Play:** Aligned, acceptable-risk requests to a specific contact require **no d20 roll**. The Storyteller asks for a roll only when outcome/risk is unclear—and always gives an upfront **Inquisitive Ripple** warning before you roll.
+- **`Obligation` (Tier 1 Trivial to Tier 5 Life Debt):** Limited-use social debt that *compels* action with **no roll** (refusal causes severe Standing loss).
+
+### 4. NeitherTeck, Cartridges & Active Surge AP
+- **Operating Environments:**
+  - **Saturated Grid (Spire Walls, Warrens, ≤50 ft of Dynamo):** Unlimited power via attuned converters; tech classes & heavy rigs dominate.
+  - **Low-Radiant Frontier / Wilderness:** Finite military cartridges rule (`Small`: Reload 1, 3–9 shots; `Medium`: Reload 2, 3–6 rifle; `Large`: Reload 3, 3 heavy). No Spire recharge in Orc wilds!
+  - **The Zone:** Half damage/range/duration. **Pure Aither:** NeitherTeck completely dead; gunpowder functions at +1 die size.
+- **Dual Resource Pools:** **Passive Loadout Capacity** limits always-on rigs/armor; **Active Surge AP** refreshes each round to power active tactical discharges and shields. *(Chirurgeon self-heals cost 0 AP.)*
+
+### 5. Downtime: Automatic Social Class Reset (Zero Bookkeeping)
+Between adventures, **downtime requires no player micromanagement**—it automatically resets your character to your **Social Class & House/Institutional baseline**:
+- **Surplus Goods Consumed:** Excess pocket coin, windfalls, and consumables *above* your Social Class baseline (outside your 3 protected **Citizen Bulwark** items and Permanent Wealth) are spent off-screen on lifestyle, taxes, and obligations.
+- **Class Gear Automatically Restored:** Any standard clothing, mundane arms, tools, or gear *within your Social Class expectations* that was damaged, lost, or destroyed during the adventure is automatically repaired or replaced by your household/guild upkeep.
+- **Persistent Progress:** Social Status & Standing, Permanent Wealth, Citizen Bulwark items, Level/XP, story relics, and Obligations always carry over.

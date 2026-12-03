@@ -55,7 +55,7 @@ These rare heritages function identically to versatile heritages or specific her
   - **Sanguine Hunger & Atrophy:** Standard food and drink provide you with zero metabolic sustenance; clean Aither food induces violent nausea. You must consume at least 1 pint of fresh blood from a Type 1, 2, or 3 human (Elf, Half-Elf, or Human) once every 7 days. 
     - Consuming **Orc blood (Type 4)** is thin and bitter, sustaining you for only 2 days per feeding.
     - If you go longer than 7 days without feeding, you become **Enfeebled 1** and **Drained 1**; these conditions increase by 1 each additional week without blood and cannot be removed until you feed.
-  - **Predatory Senses & Fangs:** Your canines are elongated and your senses are wired to track pulsing arterial warmth. You gain an **unarmed Fangs Strike** that deals 1d6 piercing damage (Finesse, Agile). On a critical hit against a flat-footed humanoid target, you latch on and deal an extra 1d4 persistent bleed damage, satisfying half of your weekly blood requirement.
+  - **Predatory Senses & Fangs:** Your canines are elongated and your senses are wired to track pulsing arterial warmth. You gain an **unarmed Fangs Strike** that deals 1d6 piercing damage (Finesse, Agile). On a critical hit against a off-guard humanoid target, you latch on and deal an extra 1d4 persistent bleed damage, satisfying half of your weekly blood requirement.
   - **Pallid Resilience:** Your halting metabolic pulse slows the spread of foreign toxins. You gain a +2 circumstance bonus on saving throws against non-ingested poisons and biological disease.
 
 ---

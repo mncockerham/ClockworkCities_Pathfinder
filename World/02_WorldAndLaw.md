@@ -634,7 +634,7 @@ If a Grey Marketeer stays within the boundaries of legal goods sold through illi
 
 ## 6. Obligations (Forced Behavior via Societal Pressure & Soft Social Currency)
 
-While **Social Skills (`Understanding`)** are permanent, long-term roleplay aids representing **who you know and what you know about** (allowing players to build out a detailed world and differentiate their character from other PCs), **Obligations** are **limited-use markers of forced behavior driven by societal pressure** (see [`Rules/02_SkillsAndFeats/Skills.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/02_SkillsAndFeats/Skills.md)):
+While **Social Skills (`Understanding`)** are permanent, long-term roleplay aids representing **who you know and what you know about** (allowing players to build out a detailed world and differentiate their character from other PCs), **Obligations** are **limited-use markers of forced behavior driven by societal pressure** (see [`Rules/02_SkillsAndFeats/Skills.md`](../Rules/02_SkillsAndFeats/Skills.md)):
 
 - **No Affection or Dice Roll Needed:** An NPC bound by an Obligation **may not like you at all, requires no dice roll to compel, and may deeply resent what you force them to do**. They comply because in a society where *"Worth = who you represent"*, publicly defaulting on a recognized debt or obligation brings ruin upon their family name, guild standing, and personal honor.
   - *Bribery vs. Obligation Example (`Constable Johnathan Treible`):*
