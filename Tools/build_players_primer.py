@@ -478,7 +478,7 @@ def build_primer(date_str: str) -> Path:
     r_lt = pl.add_run(
         "Clockwork Cities © 2026 Clockwork Cities Author(s). Local playtest handout; does not reproduce core rulebook text. "
         "ORC Notice: Licensed under the ORC License (Library of Congress TX 9-307-067; azoralaw.com/orclicense; paizo.com/orclicense); all warranties disclaimed. "
-        "Attribution: References ORC Licensed Material from Pathfinder Player Core © 2023, Player Core 2 © 2024, GM Core © 2023, Monster Core © 2024, and Guns & Gears (Remastered) © 2025, Paizo Inc. "
+        "Attribution: References ORC Licensed Material from Pathfinder Player Core © 2023, Player Core 2 © 2024, GM Core © 2023, Monster Core © 2024, Guns & Gears (Remastered) © 2025, and Treasure Vault (Remastered) © 2025, Paizo Inc. "
         "Reserved Material: All Clockwork Cities setting lore, names, strata, maps, and artwork. Expressly Designated Licensed Material: None beyond game mechanics. "
         "Independent fan supplement; not affiliated with or endorsed by Paizo Inc. Pathfinder and associated marks are trademarks of Paizo Inc."
     )

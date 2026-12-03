@@ -16,6 +16,7 @@ This product is licensed under the **ORC License** located at the Library of Con
   - *Pathfinder GM Core* © 2023, Paizo Inc.
   - *Pathfinder Monster Core* © 2024, Paizo Inc.
   - *Pathfinder Guns & Gears (Remastered)* © 2025, Paizo Inc.
+  - *Pathfinder Treasure Vault (Remastered)* © 2025, Paizo Inc.
   *(If preparing for public or commercial publication, insert the full author credit list from each cited book's official ORC Notice.)*
 - **Reserved Material:** All setting lore, history, geography, social structures, maps, architectural schematics, diagrams, proper names, institutions, organizations, factions, species names, and trade dress unique to **Clockwork Cities** — including but not limited to *Clockwork Cities*, *Arclean*, *New Avalon*, *Arcona Spire*, *Feydial*, *Derdore*, *The Aither*, *The Neither*, *The Zone*, *Neithercrete*, *NeitherTeck*, *Sycelium*, *Mela*, *Niracrest*, *Mitheral*, *King Macelus Wilheart*, the *25 Great Houses*, and all original artwork and layouts — are hereby declared **Reserved Material** and are excluded from the ORC License.
 - **Expressly Designated Licensed Material:** None beyond the game mechanics automatically licensed under the ORC License.

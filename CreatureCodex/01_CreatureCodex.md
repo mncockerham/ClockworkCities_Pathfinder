@@ -133,6 +133,42 @@ Outside the protective grounding shields of Great Spires and walled hamlets, the
   - **Ground-Shaking Slam:** `3d12+12` bludgeoning with 15-foot reach + Greater Push.
   - **Cartridge Resonance Burst:** Any active NeitherTeck cartridge within 30 feet has a 25% chance per turn to violently discharge or jam.
 
+### E. Primeval Neither-Saurians (Reskinned *Monster Core* Dinosaurs & Pterosaurs)
+- **In-World Origin & Habitat:** Deep Neither mutagenesis, warm geothermal sinkholes, and dense Sycelium jungle basins (`Strata 4–6`) drive rapid atavistic gigantism in reptiles—producing osteoderm-plated herbivores, pack-hunting sickle-claws, and Zone-skimming pterosaurs. Orc warbands occasionally break smaller saurians as shock beasts, while eccentric Great House nobles display taxidermied skulls in high salons.
+- **Rules & Behavior Baseline:** Use the listed *Pathfinder Monster Core* (`[MC]`) stat block 1-to-1 as a non-magical **Animal** (`50% Disengagement Rule` applies unless defending a clutch or pushed into cornered fury). Combine freely with `Galvanic`, `Biochemical`, `Venomous`, or `Juggernaut` templates (`CreatureCodex/Templates/`) for mutated variants.
+
+| Clockwork Cities Creature | *Monster Core* Base Chassis | Level | Size & Role | Setting Reskin & Non-Magical Adaptation |
+|---|---|:---:|---|---|
+| **Sump Scythe-Claw** | *Velociraptor* `[MC]` | **Lv 1** | Small Skirmisher | Feathered/scaled drainage-tunnel pack hunter; leaping talons and flanking ambush. |
+| **Badland Slasher** | *Deinonychus* `[MC]` | **Lv 2** | Medium Striker | Fast surface-waste pursuit predator; darting pounce and arterial *persistent bleed* claws. |
+| **Zone Leatherwing** | *Pteranodon* `[MC]` | **Lv 2** | Large Flyer | Glides thermal updrafts beneath the Zone and Sky Docks; snatches deckhands or lookouts. |
+| **Scythe-Claw Hunting Pack** | *Velociraptor Pack* `[MC]` | **Lv 5** | Gargantuan Troop | Swarming pack of 12+ Sump Scythe-Claws overwhelming isolated patrols in ruined wards. |
+| **Slag-Shell Clubtail** | *Ankylosaurus* `[MC]` | **Lv 6** | Huge Tank / Brute | Neithercrete-encrusted carapace plates; bone-shattering tail club (`Stunned` / knockdown). |
+| **Radiant-Fin Ridgeback** | *Stegosaurus* `[MC]` | **Lv 7** | Huge Brute | Broad dorsal plates vent excess geothermal heat (add *Galvanic* Lv +1 for static-arc tail spikes). |
+| **Badland Slasher Pack** | *Deinonychus Pack* `[MC]` | **Lv 7** | Huge Troop | Coordinated wasteland raptor pack capable of tearing apart unescorted caravan teams. |
+| **Iron-Crest Ceratops** | *Triceratops* `[MC]` | **Lv 8** | Huge Charger | Three-horned surface juggernaut; devastating trampling charge and goring frill (`persistent bleed`). |
+| **Mire-Strider Behemoth** | *Brontosaurus* `[MC]` | **Lv 10** | Gargantuan Herd | Towering fungal-canopy grazer; sweeping tail whip and earth-shaking footfalls. |
+| **Cinder-Jaw Apex Tyrant** | *Tyrannosaurus* `[MC]` | **Lv 10** | Gargantuan Boss | Solitary apex horror of the deep wastes; crushing jaws (`Grab` + *Swallow Whole*) and pinning foot. |
+
+### F. Hypertrophic Vermin, Subterranean Borers & Chemical Slimes (Reskinned *Monster Core* Giant Fauna & Oozes)
+- **In-World Origin & Habitat:** Beneath the Spires, nutrient-rich Mela vats, industrial chemical runoff, and lightless geothermal caverns (`Strata 4–6`) breed colossal arthropods, blind constrictors, earth-boring worms, and caustic fungal/chemical sludges.
+- **Rules Baseline:** Use *Monster Core* (`[MC]`) **Animal** or **Mindless Fungus/Ooze** stat blocks with **zero supernatural traits** (strip any planar/magical tags; treat Oozes strictly as physical mycological amoebas or industrial acid spills).
+
+| Clockwork Cities Creature | *Monster Core* Base Chassis | Level | Size & Role | Setting Reskin & Non-Magical Adaptation |
+|---|---|:---:|---|---|
+| **Vat-Trench Skitterer** | *Giant Centipede* `[MC]` | **Lv -1** | Medium Vermin | Common pest in Ward 3 food vats and Warrens; mild paralytic mandible venom. |
+| **Cable-Web Funnel Spider** | *Hunting Spider* `[MC]` | **Lv 1** | Medium Ambush | Spins high-tensile silk across lift shafts and under-hung catwalks; spring-trap web. |
+| **Sump Gulper** | *Giant Frog / Giant Toad* `[MC]` | **Lv 1–2** | Medium/Large | Pale, warty drainage-basin amphibian; 15-ft tongue tether (`Grab`) and swallow. |
+| **Spore-Fang Adder** | *Giant Viper* `[MC]` | **Lv 2** | Medium Striker | Coils near warm steam pipes; reactive strike fangs injecting necrotic Neither-venom. |
+| **Slag-Pincer Scorpion** | *Giant Scorpion* `[MC]` | **Lv 3** | Large Brute | Heavy chitinous desert/slag predator; dual pincer `Grab` + constrict and neurotoxic sting. |
+| **Sycelium Tarantula-Hawk** | *Giant Wasp* `[MC]` | **Lv 3** | Large Flyer | Aggressive fungal-terrace wasp; paralytic ovipositor sting (`Clumsy` / paralysis). |
+| **Chitinous Blight Swarm** | *Centipede / Wasp Swarm* `[MC]` | **Lv 3–4** | Large Swarm | Writhing carpet of sump insects; immune to single-target weapon precision, vulnerable to *Bombardier* splash/fire. |
+| **Caustic Sump-Sludge** | *Sewer Ooze / Ochre Jelly* `[MC]` | **Lv 1–5** | Medium/Large Ooze | **Non-magical biological/chemical mass:** coalesced industrial vat runoff and predatory slime mold; dissolves leather/wood/flesh. |
+| **Thermal Conduit Crusher** | *Giant Anaconda* `[MC]` | **Lv 8** | Huge Brute | 30-foot blind subterranean constrictor nesting around municipal geothermal exchange pipes. |
+| **Bore-Shaft Tunnel Worm** | *Juvenile Cave Worm* `[MC]` | **Lv 8** | Huge Burrower | Blind rock-chewing annelid (`Tremorsense`); burrows solid stone and Neithercrete. |
+| **Tombs Dread-Myriapod** | *Titan Centipede* `[MC]` | **Lv 9** | Gargantuan Brute | 40-foot armored centipede prowling the deep Tombs; tramples squads with lethal venom. |
+| **Abyssal Bore-Leviathan** | *Gray Worm / Cave Worm* `[MC]` | **Lv 11–13** | Gargantuan Boss | Crucible subterranean horror of Strata 5–6; swallows whole vanguard lines and collapses mine galleries. |
+
 ---
 
 ## 4. Clockwork & NeitherTeck Automatons
@@ -159,6 +195,46 @@ Manufactured guardians, defense hulls, and legacy maintenance machines still pro
 - **Description:** 20-foot tall war machines guarding the King’s Citadel, high Aither lift gates, and royal bank vaults.
 - **Armament:** Dual rotary radiant cannons and steam-powered crushers.
 - **Mechanics:** Immune to non-magical mental effects, poison, disease, and standard bleeding. Armed with integrated High-Radiance emitters (`3d10` radiant force).
+
+### D. Universal Clockwork Conversion Rules (Turning *Monster Core* Animated Objects & Constructs into Machines)
+
+Any *Monster Core* (`[MC]`) **Animated Object**, **Animated Statue**, or **Effigy / Construct** can be dropped directly into Clockwork Cities by applying four non-magical conversion rules:
+
+1. **Zero Supernatural Magic or Legacy Antimagic:**
+   - All magical animation rituals, bound elemental spirits, curses, and legacy "golem antimagic" spell-immunity puzzles are **completely removed**.
+   - Every construct carries the **`Construct`**, **`Clockwork`** (or **`NeitherTeck`**), and **`Mindless`** traits, driven physically by wound mainsprings, steam-dampened boilers, pneumatic pistons, punched-brass instruction drums, or wireless radiant induction coils.
+2. **Environmental Medium Dependency (`AISummary/10_Magic.md`):**
+   - **In the Neither & Spires (Strata 3–6):** Operates at **100% capacity** (indefinitely on Spire radiant grids, or 24 hours per key-winding / fuel charge).
+   - **In the Zone (Strata 2):** Suffers **half speed or stepped-down damage** unless burning internal sealed Military Cartridges.
+   - **In Pure Aither (Strata 1):** Neither-powered induction coils and catalytic vats **bleed to zero and shut down completely**; pure spring-wound clockworks operate for at most **10 minutes** before seizing without Neither lubrication/dampening.
+3. **Construct Armor & Physical Weaknesses (Interactive Counterplay):**
+   - Retain PF2e **Construct Armor**: high initial **Hardness** until reduced below **50% Max HP** (or struck by a critical hit that cracks its outer casing), at which point armor plates buckle, Hardness drops, and internal gears are exposed (+1 to +2 AC reduction).
+   - **Mechanical Sabotage (`Disable a Device` — 2 Actions):** Adjacent characters trained in `Thievery` or `Crafting (Clockwork)` who reach an off-guard or grappled automaton can attempt a high-DC check against its Reflex/Fortitude DC to jam an escapement (`Slowed 1`) or vent a steam valve.
+4. **Programming & IFF (Identification Friend-or-Foe):**
+   - Mindless clockworks follow rigid punched-card directives: *"Attack anyone entering Vault 4 without wearing a brass House badge or speaking the daily mechanical chime tone."* Creative players who steal badges, mimic chimes, or stay off pressure plates can bypass them cleanly without combat.
+
+### E. Domestic, Industrial & Vault Automatons (Reskinned *Monster Core* Animated Objects — Levels -1 to 7)
+
+| Clockwork Creation | *Monster Core* Base Chassis | Level | Role & Setting Placement | Mechanical Reflavoring (Zero Magic) |
+|---|---|:---:|---|---|
+| **Self-Sweeping Scrubber Unit** | *Animated Broom* `[MC]` | **Lv -1** | Noble estates, Collegium halls | Malfunctioning spring-wound rotary floor-scrubber; *Dust* becomes blinding **coal-soot / carbolic powder puff**. |
+| **Whirling Surgical / Cutlery Array** | *Animated Silverware Swarm* `[MC]` | **Lv 1** | Chirurgeon labs, Noble kitchens | Broken magnetic-gimbal instrument rack or sorting lathe flinging scalpels and blades. |
+| **Clockwork Parade Watchman** | *Animated Armor* `[MC]` | **Lv 2** | Manor foyers, Guildhall corridors | Empty ceremonial plate harness mounted on an internal brass skeleton with spring-loaded halberd; *Construct Armor*. |
+| **Bronze Vault Automaton** | *Animated Statue* `[MC]` | **Lv 3** | Counting houses, Tomb doors | Heavy cast-bronze sentinel triggered by floor pressure-plates; hydraulic crushing `Grab` + *Construct Armor*. |
+| **Runaway Boiler-Dray / Autocarriage** | *Animated Carriage / Furnace* `[MC]` | **Lv 4–5** | Foundry floors, Ward transit ramps | Overpressured steam wagon or mobile smelting crucible; `Trample` + scalding coal/steam vent instead of magical fire. |
+| **Monumental Spire Caryatid** | *Giant Animated Statue* `[MC]` | **Lv 7** | Royal Lift Gates, Era 3 Ruins | 16-foot granite-and-brass load-bearing pillar sentinel housing counterweights and siege-winch fists. |
+
+### F. Heavy Industrial & Sovereign Chassis (Reskinned Heavy Constructs & Effigies — Levels 4 to 13)
+
+*Note: Traditional OGL "Golems" and spell-immunity mechanics are omitted. Use ORC construct/effigy stat blocks (`[MC]`) or `GM Core` Construct building tables with the purely technological mechanisms below:*
+
+| Clockwork / NeitherTeck Creation | Base Construct Concept | Level | Setting Origin & Armament (100% Technological) |
+|---|---|:---:|---|
+| **Timber-Frame Loader Rig** | Medium/Large Wood Construct `[MC]` | **Lv 4** | Dockyard & lumber-mill hydraulic lifter; splintering rotary saws and cargo-hook grapples (Weakness: Fire/Axes). |
+| **Vitriol Alchemical Automaton** | Alchemical / Acid Construct `[MC]` | **Lv 6–8** | Glass-carboy and leaded-brass chassis built by Guild apothecaries; pressurized syringes and ruptured **caustic acid/spore sprays** on hit. |
+| **Kiln-Fired Neithercrete Hulk** | *Clay Effigy* / Stone Construct `[MC]` | **Lv 8–10** | Massive cast-Neithercrete siege labor frame; pneumatic pile-driver fists (`Slowed` from concussive trauma, not curses; crumbles if exposed long-term to pure Aither sunlight). |
+| **Foundry Blast-Furnace Juggernaut** | Heavy Iron Construct `[MC]` | **Lv 11** | Coal-and-Neither-surge armored foundry titan; vents **superheated toxic boiler gas** (`20-ft emanation`, Fortitude save vs. `Sickened`/`Drained`) and molten slag slams. |
+| **Mitheral Sovereign Warden** | Apex Metal Sentinel `[MC / GMC]` | **Lv 13** | Pre-collapse Era 1 vault guardian or Royal Palace pinnacle construct; Mitheral-alloy *Hardness 15*, self-winding flywheel regeneration, and dual arc-lance emitters. |
 
 ---
 
@@ -188,6 +264,21 @@ The environment itself is frequently as dangerous as any predatory creature:
 - **Neither Static Arc (Zone Fringe):** Random ground arcing along high exposed catwalks. Deals `4d12` electrical damage (DC 22 Reflex save for half); metal armor inflicts a -2 penalty to the save.
 - **Sycelium Spore Bloom:** Stepping on a mature spore pod releases a 15-foot cloud of choking, psychoactive spores. Living humanoids must make a DC 19 Fortitude save or suffer hallucinatory confusion (Confused condition for `1d4` rounds).
 - **Neither Fog Surge:** A sudden rolling cloud of super-concentrated dark Neither. Triples environmental air penalty levels and deals `2d8` persistent void/acid damage per minute to unadapted flesh.
+
+---
+
+## 7. *Monster Core* Reskinning & Magic-Exclusion Guide
+
+When pulling additional adversaries from *Pathfinder Monster Core* (`[MC]`), enforce the setting's **zero-supernatural-magic** rule using this three-tier filter:
+
+| Usability Tier | *Monster Core* Categories | How to Use in Clockwork Cities |
+|---|---|---|
+| **Allowed (Direct or Reskin)** | **Animals, Dinosaurs, Pterosaurs, Giant Vermin/Arthropods, Cave Worms, Swarms, Animated Objects, Non-Magical Constructs, Humanoid NPCs** | Use math and physical traits 1-to-1 (cap adversaries at **Level 14** under E10). Reflavor Animated Objects and Constructs as **Clockwork / NeitherTeck** machines (`§4.D`). Apply the **50% Disengagement Rule** to natural beasts. |
+| **Conditional (Strip Magic First)** | **Drakes, Non-Spellcasting Beasts, Oozes, Giant Fungi/Plants** | **Strip all innate spells, planar tags, curses, and monster languages.** Explain breath weapons, shocks, or acids as **Neither-mutated biological glands** (*Galvanic*, *Biochemical*, *Venomous*), and treat Oozes strictly as predatory slime molds or industrial chemical sludge. |
+| **Excluded (Never Use)** | **Undead** *(ghosts, liches, skeletons, zombies)*, **Fiends, Celestials, Monitors, Fey, True Dragons, Elementals, Aberrations with telepathy/spells, Incorporeal creatures** | **Do not use.** There are no planes, souls-as-monsters, necromancy, teleportation spells, polymorphs, or supernatural mind control. *(Note: Spire Vampires `§2.B` and Troglodytes `§2.E` are **living biological human mutants**, not undead or magical creatures.)* |
+
+> [!IMPORTANT]
+> **Quick Strip-List for Individual Abilities:** If an otherwise usable *Monster Core* beast or construct has a single supernatural ability (such as *telepathy*, *illusory disguise*, *curse*, *dimension door*, or *golem antimagic*), **delete that ability** or swap it for one physical vector from `CreatureCodex/Templates/` (*Brute*, *Stalker*, *Juggernaut*, *Venomous*, *Biochemical*, *Galvanic*, *Pack*, or *Burrower*).
 
 ---
 
@@ -261,31 +352,47 @@ Under the **Level 10 Character Cap + Capstone Mastery** framework, **Levels 11�
 | **-1** | **Slum Cutpurse** | Humanoid | 10 | 13 | Mobs of 4–8 | Petty street crime in Slums (Wards 4–5). |
 | **-1** | **Warren Goblin Scavenger** | Aberrant Human | 12 | 14 | Swarms of 6–12 | 90% of Warrens dwellers; crude traps and scrap shivs. |
 | **0** | **Sump Crawler** | Mutant Vermin | 16 | 15 | Packs of 4–6 | Sewer and mushroom farm drainage conduits. |
-| **0** | **Spire Maintenance Drone** | Construct | 18 | 16 | Solitary or Pairs | Municipal repairs; arc-welders. |
+| **0** | **Spire Maintenance Drone** | Clockwork | 18 | 16 | Solitary or Pairs | Municipal repairs; arc-welders. |
 | **1** | **Ward Constable** | Humanoid | 20 | 16 | Patrols of 2–4 | Spire law enforcement; batons and whistle alarms. |
+| **1** | **Sump Scythe-Claw (*Velociraptor*)** | Neither-Saurian | 20 | 17 | Packs of 3–6 | Drainage-tunnel raptor; leaping talon flankers. |
 | **1** | **Timber Wolf (Rescaled)** | Natural Beast | 24 | 16 | Packs of 4–6 | Pack tactics, tripping bites. |
 | **1** | **Goblin Scrap-Boss** | Aberrant Human | 26 | 17 | Solo with minion swarm | Warrens gang leader; blowguns & traps. |
+| **2** | **Clockwork Parade Watchman (*Anim. Armor*)** | Clockwork | 24 | 17 | Pairs at manor gates | Brass-skeleton plate harness; *Construct Armor* (Hardness 9). |
+| **2** | **Badland Slasher (*Deinonychus*)** | Neither-Saurian | 32 | 18 | Pairs or packs | Fast wasteland pursuit raptor; darting bleed claws. |
 | **2** | **Syndicate Enforcer** | Humanoid | 32 | 18 | Pairs with thugs | Heavy brass knuckledusters; brutal grapples. |
 | **2** | **Neanderthal Hunter** | Aberrant Orc | 36 | 17 | Hunting parties of 3–5 | High mountain plateaus; heavy stone clubs. |
+| **3** | **Bronze Vault Automaton (*Anim. Statue*)** | Clockwork | 38 | 19 | Counting-house guard | Pressure-plate sentinel; hydraulic crushing `Grab`. |
+| **3** | **Slag-Pincer Scorpion (*Giant Scorpion*)** | Giant Arthropod | 45 | 19 | Solitary ambush | Dual pincer `Grab` + constrict & neurotoxic tail sting. |
 | **3** | **Neither-Whorl Wolf** | Neither Mutant | 48 | 19 | Packs of 3–4 | Phase-darts through neither; prized Gildrod leather. |
 | **3** | **Troglodyte Ambush-Stalker** | Aberrant Mutant | 46 | 18 | Pairs in darkness | Blind Tomb hunters; tremorsense & stench auras. |
 | **4** | **Wild Razorback Boar (Rescaled)** | Natural Beast | 70 | 20 | Solitary or small sounder | Ferocious surface charger; unstoppable momentum. |
 | **4** | **Spire Vampire Bravo** | Aberrant Human | 62 | 21 | Solo infiltrator | High society cannibal; Blood Siphon & Quickened. |
 | **4** | **Guild Master Duelist** | Humanoid | 58 | 22 | Solitary duels | Masterwork rapier (Hardness 9); Fair Steel Riposte. |
+| **5** | **Scythe-Claw Hunting Pack (*Raptor Troop*)** | Neither-Saurian | 75 | 21 | Gargantuan Troop | Swarming pack of 12+ raptors in ruined wards. |
 | **5** | **The Beast (Feral Orc)** | Aberrant Orc | 85 | 21 | Solo or apex hunter | Consumes humanoid flesh; bloody frenzy buffs. |
-| **5** | **Enforcer Clockwork Sentinel** | Construct | 80 | 22 | Guarding vaults | Hardness 8; steam vent reactions; piston cudgels. |
+| **5** | **Enforcer Clockwork Sentinel** | Clockwork | 80 | 22 | Guarding vaults | Hardness 8; steam vent reactions; piston cudgels. |
 | **5** | **Crag Sabre-Cat (Rescaled)** | Natural Beast | 88 | 23 | Solitary stalker | Stalks high terraces; lethal pounce and throat rake. |
+| **6** | **Slag-Shell Clubtail (*Ankylosaurus*)** | Neither-Saurian | 105 | 25 | Solitary armored beast | Neithercrete osteoderms; bone-crushing tail club. |
 | **6** | **King's Guard Footman** | Elite Martial | 98 | 24 | Pairs or fireteams | Distinctive royal plate; King's Pattern halberds. |
 | **6** | **Wall Merchant Veteran Retainer** | Humanoid | 92 | 24 | Escort units | Tower shields; bulwark defense for merchant charges. |
+| **7** | **Monumental Spire Caryatid (*Giant Statue*)**| Clockwork | 110 | 25 | Royal lift gates | 16-ft stone-and-brass pillar; siege-winch slams. |
 | **7** | **Grizzly Bear (Rescaled)** | **Natural Apex Beast** | **155** | **25** | **Solo Boss vs Party of 5 L5s** | **1,000 lbs of muscle/bone; Resistance 5; bone-crushing maul.** |
 | **7** | **Neither Storm Drake** | Zone Predator | 115 | 25 | Solitary or pair | Zone flyer; lightning breath cone and absorption. |
+| **8** | **Iron-Crest Ceratops (*Triceratops*)** | Neither-Saurian | 150 | 26 | Wasteland charger | Trampling charge and goring three-horned crest. |
+| **8** | **Bore-Shaft Tunnel Worm (*Juv. Cave Worm*)** | Subterranean | 155 | 26 | Deep mine borer | Tremorsense; chews solid rock and Neithercrete. |
 | **8** | **Neither-Grizzly** | **Mutant Apex Beast** | **180** | **27** | **Severe Boss vs Party of L6–L7** | **Neither-infused hide; arc-charged mauling claws.** |
 | **8** | **King's Guard Mounted Knight** | Elite Martial | 130 | 27 | Solitary champion | Royal steed; lances & charged radiant converters. |
+| **9** | **Kiln-Fired Neithercrete Hulk** | Clockwork Hulk | 165 | 28 | Siege / Vault brute | Pneumatic pile-driver fists; degrades in Aither sun. |
+| **9** | **Tombs Dread-Myriapod (*Titan Centipede*)** | Giant Arthropod | 175 | 28 | Deep Tombs terror | 40-ft armored centipede; trample & lethal venom. |
 | **9** | **King's Guard Inquisitor** | Crown Enforcer | 145 | 29 | Strike team leader | High-radiance wands; total eradication mandate. |
 | **10** | **Grizzly Bear (Solo Martial Match)** | **Benchmark** | — | — | **Single L10 Hero Required** | **Fair 1-on-1 martial test of a Level 10 Champion/Soldier.** |
+| **10** | **Cinder-Jaw Apex Tyrant (*Tyrannosaurus*)** | Neither-Saurian | 195 | 29 | Wasteland Apex Boss | Crushing jaws (*Swallow Whole*) & pinning talon. |
 | **10** | **Royal Clockwork Colossus** | Super-Construct | 185 | 30 | Citadel gates | Hardness 12; dual rotary radiant cannons. |
+| **11** | **Foundry Blast-Furnace Juggernaut** | Clockwork Titan | 210 | 31 | `PL+1` Boss vs L10 Party | Superheated boiler-gas vent & molten slag slams. |
 | **11** | **Vampire Patriarch / Matriarch** | Aberrant Mastermind | 195 | 31 | `PL+1` Boss vs L10 Party | High-society ruler; dominates thralls; rapid regeneration. |
 | **12** | **Great Mammoth / Behemoth** | Natural Mega-Fauna | 240 | 32 | `PL+2` Severe Boss vs L10 Party | Trample, massive reach, sweeps entire frontlines. |
+| **12** | **Abyssal Bore-Leviathan (*Cave Worm*)** | Subterranean Boss | 265 | 32 | `PL+2` Severe Boss vs L10 Party | Swallows frontline; collapses deep mine galleries. |
+| **13** | **Mitheral Sovereign Warden** | Era 1 Construct | 255 | 34 | `PL+3` Crucible Boss vs L10 Party | Hardness 15; self-winding flywheel & dual arc-lances. |
 | **13** | **Apex Neither Colossus** | Ancient Horror | 275 | 34 | `PL+3` Crucible Boss vs L10 Party | Atmospheric dead-zone aura; cartridge jams; massive sweep. |
 | **14** | **Deep Void Sovereign** | Abyssal Cataclysm | 320 | 36 | `PL+4` Campaign Capstone Boss | Layer 6 entity; boiling steam and cellular necrotic decay. |
 

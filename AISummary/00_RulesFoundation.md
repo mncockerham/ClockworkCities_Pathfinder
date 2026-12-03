@@ -2,11 +2,11 @@
 
 ## Base System
 - **Pathfinder Second Edition Remaster** (ORC License).
-- Core books assumed owned: *Player Core*, *Player Core 2*, *GM Core*, *Monster Core* (add others as adopted).
+- Core books assumed owned: *Player Core*, *Player Core 2*, *GM Core*, *Monster Core*, *Guns & Gears (Remastered)*, *Treasure Vault (Remastered)*.
 - These documents **do not reproduce** Pathfinder text. They reference the source and record only **changes** and **new material**.
 
 ## Citation Format
-`[Book p.###]` — e.g. `[Player Core p.42]`. Abbreviations allowed after first use: PC1, PC2, GMC, MC.
+`[Book p.###]` — e.g. `[Player Core p.42]`. Abbreviations allowed after first use: PC1, PC2, GMC, MC, G&G, TV.
 
 | Status tag | Meaning |
 |---|---|
@@ -94,7 +94,7 @@ In Clockwork Cities, **Social Class (hereditary standing, wealth, status) and Ch
 - **Independence Everywhere Else:** With that single directional exception, Social Class and Character Class are completely unrelated. Having a high Social Class does not restrict you to social classes, nor does being a martial or operative class bar you from high nobility.
 
 ## Spire Social Play & How Social Skills (`Understanding`) Work
-Spire play is intended to be predominantly social—the arena where roleplay-centric players shine—so Social Skills (`Understanding`) operate differently from standard mechanical tests (see [`Rules/02_SkillsAndFeats/Skills.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Rules/02_SkillsAndFeats/Skills.md)):
+Spire play is intended to be predominantly social—the arena where roleplay-centric players shine—so Social Skills (`Understanding`) operate differently from standard mechanical tests (see [`Rules/02_SkillsAndFeats/Skills.md`](../Rules/02_SkillsAndFeats/Skills.md)):
 - **7 Victorian 1860 Steampunk Institutional Groups & 4-Tier Specificity Spectrum:** Players choose Broad social skills from **1. Bureaucracy & University Connections**, **2. Labor Organizations**, **3. Trade Guilds & Commercial Houses**, **4. Military**, **5. Law Enforcement**, **6. Criminal Underworld**, and **7. Nobility & High Society**, then set their narrow aspect: **Broad Only (`+0`)**, **Singular Sub-Group (`+1`)**, **Specific Place (`+2`)**, or **Specific Person (`+3`)** (more specific = greater direct impact; less specific = wider range of activities). **Intentionally Open-Ended:** The listed options are examples, not a closed list—players are always free to propose new social skills/contacts and explain why they fit a category, and should never be limited by preconceived notions so long as the group could reasonably exist and be interacted with in the setting.
 - **Independent Social Advancement Track:** Separate from PF2e skill increases/feats, characters earn **Social Advancements** (`7 / 5 / 4 / 3` across Levels 1–10 by Class Social Tier, plus additional via Capstone Mastery) to either **add a new social skill at `Trained`** or **deepen an existing one** (`Trained [+2]` $\rightarrow$ `Expert [+4]` $\rightarrow$ `Master [+6]` $\rightarrow$ `Legendary [+8]`), with compressed level gates (`Lv 2–4 / Lv 5–8 / Lv 9–10`) so social specialists reach *Legendary* influence within Levels 1–10.
 - **The Storyteller's 4 Evaluation Factors & Roll-Free Specific Play:** Whenever a player uses a social skill, the Storyteller evaluates **(1) the player's standing d20 bonus**, **(2) how the player created the specific contact**, **(3) what they are asking and how well it aligns with the contact's nature**, and **(4) the risk fulfilling it causes to the person they are talking to**. **Often no roll is needed at all** when working with the **specific aspect** of a skill on an aligned, acceptable-risk request—only when the Storyteller feels **the outcome is unclear** (such as high personal risk to the contact, an out-of-character ask, or operating on the unspecific Broad level with strangers) will the Storyteller **set a Target Number (DC) and ask for a d20 roll**.
@@ -121,10 +121,14 @@ Combat encounters in Clockwork Cities are designed across three distinct gamepla
   - *The Real Storyteller Out:* When an encounter becomes unexpectedly lethal or drags, the Storyteller simply has the creature flee—ignoring cornered/raging status and treating HP as spent behind the screen.
   - *The "Act Like You Planned It" Rule:* When players use biological logic (e.g. popping a flare against lightless mine beasts to cause -2 attacks), the Storyteller immediately treats it as an intentional in-world weakness, rewarding creative thought over raw dice rolling.
 
-## Adversary Architecture: PC Classes & Creature Templates (Levels -1 to 14)
-Adversaries across Levels -1 to 14 (`PL+4` Campaign Capstone ceiling for a Level 10 party) are built rapidly without designing custom monsters from scratch:
-- **Humanoids:** Built directly using **PC Classes** (Soldiers, Pugilists, Scouts, Officers, Grey Marketeers, Chirurgeons).
-- **Fauna & Aberrants:** Built by taking unmodified baseline Pathfinder animals and adding 1 to 10 levels of **Modular Creature Templates** (`CreatureCodex/Templates/`):
+## Adversary Architecture: PC Classes, Reskinned *Monster Core* & Creature Templates (Levels -1 to 14)
+Adversaries across Levels -1 to 14 (`PL+4` Campaign Capstone ceiling for a Level 10 party) are built rapidly without designing custom monsters from scratch (`CreatureCodex/01_CreatureCodex.md`):
+- **Humanoids:** Built directly using **PC Classes** (Soldiers, Pugilists, Scouts, Officers, Grey Marketeers, Chirurgeons) and **NPC Classes** (`Classes/NPC/`).
+- **Reskinned *Monster Core* Fauna & Clockwork Constructs (Zero Magic):**
+  - *Primeval Neither-Saurians & Giant Fauna (`§3.E–F`):* Non-magical *Monster Core* Dinosaurs, Pterosaurs, Giant Arthropods, Cave Worms, and chemical/mycological Oozes dropped in 1-to-1 (`50% Disengagement Rule` applies to natural beasts).
+  - *Clockwork & NeitherTeck Creations (`§4.D–F`):* *Monster Core* Animated Objects, Animated Statues, and heavy Constructs/Effigies converted into spring-wound, steam-dampened, alchemical, or radiant-inductive machines (all magical animation, curses, and legacy golem antimagic removed; subject to Neither/Zone/Aither environmental rules and *Disable a Device* counterplay).
+  - *Strict Magic Exclusion (`§7`):* Undead (ghosts/liches/skeletons), Fiends, Celestials, Fey, True Dragons, Elementals, planar beings, and spellcasting/telepathic monsters are strictly excluded.
+- **Fauna & Aberrant Scaling:** Unmodified animals and reskinned fauna can be scaled further by adding **Modular Creature Templates** (`CreatureCodex/Templates/`):
   - **1. Brute (STR):** Muscle hypertrophy, flat damage, knockback, physical resistance, +5 to +50 ft speed.
   - **2. Stalker (DEX):** AC, Reflex, +10 to +50 ft speed, stealth, pounce, precision & bleed.
   - **3. Juggernaut (CON):** Massive HP, physical resistance, Fast Healing 2–12, Trample, stun immunity.
@@ -150,7 +154,7 @@ Because Clockwork Cities features deep institutional backing (*"Worth = who you 
   - **Druid & Primal Survival:** Removed. Replaced by the **Scout** (covering both surface Neither fog survival/outriding and subterranean excavation, tremorsense, and mine sapping).
   - **Bard & Performance Buffs:** Removed. Replaced by the **Merchant** (commercial directives, tactical financial incentives, contract enforcement, and accelerated Rogue skill mastery).
   - **Witch / Occult & Debuffs:** Removed. Replaced by the **Scholar** (forensic deduction & tactical analysis) and the **Chirurgeon** (caustic acids, debilitating toxins, and neurochemical irritants).
-- **Spells as Physical Deliverables Only:** Spells do not exist as verbal incantations, hand gestures, or mystical focus pools. Any spell-like effect that exists in the setting is an explicitly physical **Clockwork / Neither-Tech Device** (pneumatic launchers, breather tanks, arc discharge projectors, pulse capacitors) or biomedical **Concoction** (cellular stimulants, antitoxins, aerosol canisters) per [`AISummary/10_Magic.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/AISummary/10_Magic.md):
+- **Spells as Physical Deliverables Only:** Spells do not exist as verbal incantations, hand gestures, or mystical focus pools. Any spell-like effect that exists in the setting is an explicitly physical **Clockwork / Neither-Tech Device** (pneumatic launchers, breather tanks, arc discharge projectors, pulse capacitors) or biomedical **Concoction** (cellular stimulants, antitoxins, aerosol canisters) per [`AISummary/10_Magic.md`](10_Magic.md):
   - **Environmental Constraints:** Neither-tech operates at 100% in Neither, 1/2 damage/duration in the Zone, and is completely inoperable in pure Aither.
   - **Energy Distribution:** Great Spires broadcast wireless radiant power shared across the Neither by tapping Zone squalls; subterranean Dwarven/Deep One settlements use local dynamos. Portable energy relies on rechargeable Civilian cells (~1/20th density) or Spire-synthesized High-Density Military Cartridges powered by an unstable biochemical catalyst.
   - **Manufactured Science vs. Improvised Field Alchemy:** High-stability Neither creations (weapon cartridges, dynamos, long-shelf-life sera) require institutional cleanrooms and coordinated teams of professional **Clockwork Engineers** (machining containment) and **Scholars** (chemical stoichiometry). Conversely, **Chirurgeons** and demolitionists excel at intuitive field improvisation, adapting dirty, scavenged reagents on the fly to stabilize temporary minor concoctions and field explosives during daily preparation.

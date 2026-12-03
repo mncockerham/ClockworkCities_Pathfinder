@@ -477,7 +477,7 @@ def add_compact_orc_disclaimer(doc, is_bw=False):
         "Prepared for personal table use and local playtesting; does not reproduce core rulebook text. "
         "ORC Notice: Licensed under the ORC License (Library of Congress TX 9-307-067; azoralaw.com/orclicense; "
         "paizo.com/orclicense). Attribution: References ORC Licensed Material from Pathfinder Player Core, "
-        "Player Core 2, GM Core, Monster Core, and Guns & Gears (Remastered) © Paizo Inc. "
+        "Player Core 2, GM Core, Monster Core, Guns & Gears (Remastered), and Treasure Vault (Remastered) © Paizo Inc. "
         "Reserved Material: All Clockwork Cities setting lore, names, maps, and artwork are Reserved Material. "
         "Expressly Designated Licensed Material: None beyond game mechanics. "
         "Unofficial fan work; not affiliated with or endorsed by Paizo Inc. Pathfinder and associated marks are trademarks of Paizo Inc."

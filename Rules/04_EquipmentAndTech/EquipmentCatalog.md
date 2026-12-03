@@ -1,7 +1,7 @@
 # Clockwork Cities Equipment Catalog
 ## Victorian Steampunk, Mad Bomber Ordnance, Chirurgeon Biomedical & Standard Adventuring Gear
 
-- **Base System:** Pathfinder 2e Remaster `[Player Core (PC1), Player Core 2 (PC2), Guns & Gears (G&G)]`
+- **Base System:** Pathfinder 2e Remaster `[Player Core (PC1), Player Core 2 (PC2), Guns & Gears (G&G), Treasure Vault (TV)]`
 - **Location:** `Rules/04_EquipmentAndTech/EquipmentCatalog.md`
 - **Precedence:** Rules in `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, `Rules/04_EquipmentAndTech/RangedWeapons.md`, and canon in `AISummary/WorldSummary.md`.
 - **Currency System (Industrial Hard-Alloy Standard):** Official Arclean coins: **Sliver (`Sl` = 1 cp)**, **Worker (`W` = 1 sp / 10 Sl)**, **Labor (`L` = 1 gp / 100 Sl)**, **Nobel (`N` = 10 gp / 1 pp / 1,000 Sl)**, **Royal (`Roy` = 100 gp / 10 pp / 10,000 Sl)**, **Prince (`Pr` = 1,000 gp / 100 pp / 100,000 Sl)**, and **Sovereign (`Sov` = 10,000 gp / 1,000 pp / 1,000,000 Sl)**. All catalog items convert directly at **1 cp = 1 Sliver**. Standard merchants never accept Pins for listed catalog goods; Pins (`P`, 10 P = 1 Sl / 1 cp) are common for small informal transactions in slum wards and circulate in the Warrens. For average civilian ward residents, more than 200 Pins may attract attention and more than 3 Labor coins is suspect; authorized government, military, and law-enforcement funds are exempt from these expectations.
@@ -534,9 +534,9 @@ All magical potions from the ORC rules are **Biochemical concoctions** synthesiz
 
 | Standard ORC Magic Item `[PC1 / GM Core]` | Level | Clockwork Cities Secular Reskin | Setting Mechanical & Physical Function |
 |---|:---:|---|---|
-| **Healing Potion (Minor to Major)** | 1–18 | **Cellular Coagulant / Vigor Serum** | Refined Sycelium broth stimulating rapid platelet generation and cellular knit (restores Hit Points). |
+| **Healing Potion (Minor to Moderate)** | 1–10 | **Cellular Coagulant / Vigor Serum** | Refined Sycelium broth stimulating rapid platelet generation and cellular knit (restores Hit Points). |
 | **Antidote / Antiplague** | 1–10 | **Broad-Spectrum Neutralizing Tincture** | Heavy alkaline and enzyme suspension binding with organic venoms and pulmonary spores. |
-| **Elixir of Life** | 5–19 | **Adrenal Resuscitation Cocktail** | High-potency stimulant ampoule kickstarting stalled cardiovascular rhythm and oxygen uptake. |
+| **Elixir of Life** | 5–10 | **Adrenal Resuscitation Cocktail** | High-potency stimulant ampoule kickstarting stalled cardiovascular rhythm and oxygen uptake. |
 | **Cheetah’s Elixir** | 1–10 | **Cardio-Vascular Nitrous Draught** | Concentrated amphetamine and oxygenated salt syrup accelerating blood flow (+Speed bonus). |
 | **Invisibility Potion** | 8 | **Refractive Camouflage Aerosol** | Pressurized aerosol canister coating clothes and skin in translucent, light-bending chemical film. |
 | **Potion of Flying** | 8 | **Zone-Buoyant Aerial Tonic** | Volatile gaseous broth temporarily decreasing physical mass in the presence of Zone updrafts. |
@@ -546,7 +546,7 @@ All magical potions from the ORC rules are **Biochemical concoctions** synthesiz
 
 | Standard ORC Magic Item | Level | Clockwork Cities Secular Reskin | Setting Mechanical & Physical Function |
 |---|:---:|---|---|
-| **Scroll of 1st–9th Level Spell** | 1–17 | **Punched-Tape Schematic / Patent Blueprint** | Single-use encoded brass or vellum punch-tape fed into a clockwork actuator, or an exact chemical formula used to brew a single-dose reaction. Requires relevant Crafting, Medicine, or Technical skill to execute. |
+| **Scroll of 1st–5th Rank Spell** | 1–10 | **Punched-Tape Schematic / Patent Blueprint** | Single-use encoded brass or vellum punch-tape fed into a clockwork actuator, or an exact chemical formula used to brew a single-dose reaction. Requires relevant Crafting, Medicine, or Technical skill to execute. |
 
 ### E. Deployable Tactical Oddities & Utilities (Wondrous Items)
 
@@ -557,3 +557,43 @@ All magical potions from the ORC rules are **Biochemical concoctions** synthesiz
 | **Immovable Rod** | 8 | **Pneumatic High-Tension Piton Spike** | `[Mechanical]` | Spring-driven hardened tungsten anchor driving into Neithercrete or rock at the flick of a thumb switch. |
 | **Feather Token (Anchor / Tree / etc.)** | 1–4 | **Spring-Loaded Deployable Module** | `[Mechanical]` | Compressed origami-steel frame popping open instantaneously when impact triggers its release spring. |
 | **Skeleton Key** | 5 | **Articulated Pick-Comb / Lock Siphon** | `[Clandestine]` | Fine clockwork tumblers that auto-ratchet through pin tumbler configurations (+item bonus to Thievery). |
+
+---
+
+## 8. Commercial Battle Consumables & Pocket Gadgets (Noble & Merchant Combat Support)
+
+Wealthy **Nobles**, **Merchants**, and non-technical patrons frequently convert their liquid monthly spending allowances into **off-the-shelf commercial battle consumables**—mass-manufactured break-vials, spring-wound pocket gadgets, and alchemical ampoules adapted from *Treasure Vault (Remastered)* (`[TV]`), *Guns & Gears (Remastered)* (`[G&G]`), and *Player Core / Player Core 2* (`[PC1 / PC2]`).
+
+These items give high-resource, non-martial characters reliable tactical options in combat **without ever outshining dedicated Chirurgeons, Bombardiers, or Clockwork Engineers**.
+
+### Core Rules for Commercial Battle Consumables
+1. **Strictly Less Powerful Than Class Abilities:** Commercial consumables carry modest single-square or single-target effects and low fixed saving throws—never matching the scaling Class DCs, multi-square blast templates, or potent multipliers of a Chirurgeon, Bombardier Reaction Manifold, or Clockwork Engineer.
+2. **One-and-Done (Single Use Only):** Every item is **100% single-use (`1 Charge`)**. Once thrown or triggered, the ampoule shatters or its spring-mechanism vents and locks into inert scrap. None can be recharged or sustained.
+3. **1-Action Throw & Fixed Level-1 Saving Throw (`Fixed DC 13`):**
+   - **Activation:** Requires **1 free hand** holding the item and **1 Action `[one-action]` (Throw / Deploy)** to toss into a target creature's space or square within **20 feet** (**0 Active Surge AP**; **no attack roll required**, allowing low-DEX Nobles and Merchants to deploy them reliably). *(Drawing a stowed item first costs 1 Interact action as normal).*
+   - **Fixed Saving Throw DC (`DC 13` — Zero Player Stat Scaling):** Saving throws are **never** calculated from the user's level, class proficiency, or attribute modifiers. Every offensive commercial consumable uses a **Fixed DC 13**—calculated strictly as a **1st-level Trained baseline with a `+0` attribute modifier**:
+     $$\text{Fixed Consumable Save DC} = 10 + 1\text{ (Level 1)} + 2\text{ (Trained)} + 0\text{ (Attribute Mod)} = \mathbf{\text{DC } 13}$$
+4. **Physical Weight & Encumbrance:** Every consumable has an explicit **Weight (in lbs)** and **Bulk** rating—carrying crates of glass vials and brass canisters adds real physical weight.
+5. **Standard Setting Restrictions Apply:**
+   - **Environmental Physics (`AISummary/10_Magic.md`):** Neither-catalyzed chemical/galvanic vials operate at **100% in the Neither**, **½ damage/duration in the Zone**, and **fail completely in pure Aither** (purely mechanical spring/bola/foam items function anywhere).
+   - **Civil Spire Law (`World/02_WorldAndLaw.md`):** Ward Constables make **zero distinction** between military grenades and commercial offensive vials. Carrying volatile acid, fire, poison, shock, or blast consumables openly inside Civil Spire wards is illegal contraband; only harmless defensive escapes (*Pocket Smoke-Fan*, *Emergency Impact-Foam*) are tolerated in civil wards.
+   - **Downtime Reset (`ResourcesAndWealth.md §6`):** Unused stockpiles purchased above your Social Class baseline are naturally consumed, expired, or cycled out during the automatic Downtime Reset (preventing cross-adventure hoarding).
+
+### Commercial Battle Consumables & Gadgets Catalog *(Costs TBD)*
+
+| Consumable / Gadget | Cost | Weight (Bulk) | ORC Source Basis | Fixed Save (20-ft Toss, `[one-action]`) | One-and-Done Battlefield Effect |
+|---|:---:|:---:|---|---|---|
+| **Commercial Vitriol Ampoule** | — | **0.5 lb** (`L`) | *Acid Flask, Lesser* `[PC1 / TV]` | **DC 13 Reflex** | Glass break-vial splashes 1 target: **`1d6` acid** on Failure (half on Success; `+1` persistent acid on Crit Failure). |
+| **Phosphor-Pitch Vial** | — | **1.0 lb** (`L`) | *Redpitch Bomb, Lesser* `[TV]` | **DC 13 Reflex** | Sticky air-igniting pine resin on 1 target: **`1d4` fire + `1` persistent fire** on Failure (plus `Clumsy 1` for 1 round on Crit Failure). |
+| **Sulfur Fume Ampoule** | — | **0.5 lb** (`L`) | *Sulfur Bomb, Lesser* `[TV]` | **DC 13 Fortitude** | Choking yellow vapor in 1 target's space: **`1d4` poison** and **–1 status penalty to Perception & attacks** (1 round) on Failure (`Sickened 1` on Crit Failure). |
+| **Concentrated Musk Vial** | — | **0.5 lb** (`L`) | *Skunk Bomb, Lesser* `[TV]` | **DC 13 Fortitude** | Pungent synthetic gland extract on 1 target: **`Sickened 1`** on Failure (`Sickened 1 + Slowed 1` for 1 round on Crit Failure). |
+| **Spore-Blight Flask** | — | **0.5 lb** (`L`) | *Blight Bomb, Lesser* `[TV / PC2]` | **DC 13 Fortitude** | Sealed Sycelium toxin ampoule on 1 target: **`1d4` poison** on Failure (plus `1d4` persistent poison on Crit Failure). |
+| **Vulcanized Sap Tangle-Vial** | — | **1.0 lb** (`L`) | *Glue Bomb, Lesser* `[PC2 / TV]` | **DC 13 Reflex** | Rapid-curing resin splashes 1 target (`0` damage): **–10 ft status penalty to Speeds** for 1 round on Failure (`Immobilized` 1 round, Escape DC 13, on Crit Failure). |
+| **Scrap-Shrapnel Capsule** | — | **1.5 lbs** (`L`) | *Junk Bomb, Lesser* `[TV]` | **DC 13 Reflex** | Spring-wound tin packed with iron filings on 1 target: **`1d6` slashing** on Failure (plus `1` persistent bleed on Crit Failure). |
+| **Galvanic Snap-Cell** | — | **1.0 lb** (`L`) | *Bottled Lightning, Lesser* `[PC1 / TV]` | **DC 13 Reflex** | Disposable ceramic capacitor on 1 target: **`1d4` electricity** and target is **`Off-Guard`** until the start of your next turn on Failure. |
+| **Acoustic Chime-Cracker** | — | **1.0 lb** (`L`) | *Thunderstone, Lesser* `[PC1 / TV]` | **DC 13 Fortitude** | Percussion snap-cap in 1 target's space: **`1d4` sonic + `Deafened` (1 round)** on Failure *(loud report alerts Spire Constables within 300 ft)*. |
+| **Magnesium Flare Beacon** | — | **1.0 lb** (`L`) | *Flare Beacon, Lesser* `[G&G / TV]` | **DC 13 Fortitude** | Casts **20-ft bright light** for 1 round before burning out; creatures in/adjacent to target square are **`Dazzled` (1 round)** on Failure *(triggers lightless cave beast penalties)*. |
+| **Disposable Cryomister** | — | **2.0 lbs** (`L`) | *Cryomister* `[G&G / TV]` | **DC 13 Reflex** | Vents flash-freezing endothermic mist across a **10-ft square**: **`1d4` cold** on Failure and coats floor in slick ice (**difficult terrain** for 1 round; DC 13 Acrobatics to Balance). |
+| **Spring-Loaded Footman's Bolas** | — | **2.0 lbs** (`L`) | *Bolas / Snare Pod* `[PC1 / TV]` | **DC 13 Reflex** | Pre-tensioned brass-weighted cords unfurl on impact against 1 Medium or smaller target: target is knocked **`Prone`** on Failure. |
+| **Pocket Smoke-Fan Cartridge** | — | **0.5 lb** (`L`) | *Smoke Fan* `[G&G / TV]` | *None (Defensive)* | `[one-action]` handheld spring fan puffs a **5-ft cloud** of harmless parlor smoke in your square or adjacent square (**`Concealed`** for 1 round, then dissipates). *Legal in Civil Wards.* |
+| **Emergency Impact-Foam Pod** | — | **1.5 lbs** (`L`) | *Impact Foam* `[G&G / TV]` | *None (Defensive)* | `[one-action]` (or Reaction if held in hand): bursts into a thick shock-absorbing cushion in a square within 20 ft, **negating up to 25 ft of falling or knockback damage** for 1 creature before hardening into brittle scrap. *Legal in Civil Wards.* |
