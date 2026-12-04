@@ -1,6 +1,12 @@
 # Generated Exports & Binary Documents
-Output/
+# Track only stable Output/latest/ (4 Books + Primer) & Output/class_templates/ (21 Worksheets)
+# so daily dated builds (Output/dateYYYYMMDD/) do not bloat git history.
+Output/*
+!Output/latest/
+!Output/class_templates/
 *.docx
+!Output/latest/*.docx
+!Output/class_templates/*.docx
 ~$*.docx
 
 # Python bytecode, cache & virtual environments
@@ -8,4 +14,3 @@ Output/
 __pycache__/
 *.py[cod]
 *$py.class
-

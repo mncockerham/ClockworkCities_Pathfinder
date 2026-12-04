@@ -2,6 +2,16 @@
 
 This directory contains all repository automation, printable document builders, and playtest simulators, keeping `World/`, `Classes/`, `Rules/`, and `AISummary/` purely content-focused.
 
+## 0. Master DOCX Generator (`build_all.py`) — One-Command Full Build
+Runs the full DOCX build pipeline in sequence: repository hygiene check (`lint_repo.py`), all **4 Compendium Books** (`build_printable_books.py`), the **2-Page Start Here Player's Primer** (`build_players_primer.py`), and all **21 Class & Heritage Working Sheets** (`build_class_templates.py`), then syncs clean non-dated copies of the 4 books + primer into `Output/latest/` (tracked in Git alongside `Output/class_templates/`, while daily `Output/dateYYYYMMDD/` archives remain gitignored):
+
+```bash
+.venv/bin/python Tools/build_all.py                   # Full build (lint + 4 books + primer + 21 sheets + Output/latest/)
+.venv/bin/python Tools/build_all.py --bw              # Also generate minimal-ink Output/class_templates_bw/
+.venv/bin/python Tools/build_all.py --include-drafts  # Include draft rules in compendium books
+.venv/bin/python Tools/build_all.py --skip-books      # Quick rebuild of primer + 21 worksheets only
+```
+
 ## 1. Printable DOCX Book Builder (`build_printable_books.py`)
 Auto-discovers chapters from `World/`, `Classes/`, `Rules/`, and `CreatureCodex/` (skipping `_templates/` and `_drafts/` by default), inserts the Copyright, ORC License & Trademark Notice from `Tools/LEGAL_AND_ORC_NOTICE.md` on Page 2 of every book, outputs **four** print-ready Word compendiums (`Clockwork_world_YYYYMMDD.docx`, `Clockwork_classes_YYYYMMDD.docx`, `Clockwork_rules_YYYYMMDD.docx`, and `Clockwork_CreatureCodex_YYYYMMDD.docx`) into `Output/dateYYYYMMDD/`, and **automatically runs an ORC & legal compliance verification pass** on every generated `.docx` (checking required ORC Notice phrases, trademark-clean covers/headers/titles, zero pre-Remaster OGL/competitor/Golarion IP leaks, zero local `file:///` paths, and clean formatting).
 
@@ -47,14 +57,14 @@ python3 Tools/lint_repo.py --validate-sim  # Also validate all combat_sim JSON t
 python3 Tools/lint_repo.py --strict        # Fail on warnings as well as errors
 ```
 
-## 4. Class Build-Assist Workbooks (`buildassist/`)
-Generates Level 1–10 quick-reference progression and feat-menu `.docx` workbooks:
+## 5. Legacy Class Build-Assist Workbooks (`buildassist/`)
+Generates legacy Level 1–10 quick-reference progression and feat-menu `.docx` workbooks (superseded by `build_class_templates.py` above):
 
 ```bash
 python3 Tools/buildassist/generator/generate_split_workbooks.py
 python3 Tools/buildassist/generator/generate_split_workbooks.py -bw
 ```
 
-## 5. Combat Simulator & Playtest Examples (`testing/`)
+## 6. Combat Simulator & Playtest Examples (`testing/`)
 Contains `combat_sim/` balance scripts, character/creature JSON templates, and level 1–5 example character sheets. See `Tools/testing/README.md` and `Tools/testing/combat_sim/TESTING_REFERENCE.md`.
 
