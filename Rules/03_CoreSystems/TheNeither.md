@@ -169,7 +169,6 @@ Because citizens and adventurers rarely eat a 100% pure diet, **Food Shift is tr
 - If your diet over a week consists **entirely** of food one full strata away from your digestive baseline, you accrue **1.0 Food Shift**.
 - If your diet is a **mixture of proper and improper food** (for example, a human eating 50% safe Mela bread and 50% raw Sycelium mushroom scraps from the Warrens), you accrue **0.5 Food Shift**.
 - Consuming mixed scrap further away or surviving on heavily incompatible rations scales in 0.5 increments: **0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, or 5.0 Food Shift**.
-- *Legacy Note:* Historical human records referred to food origins as "Class 0 through Class 4" (using humans as the zero baseline). In modern unified mechanics, foodstuffs correspond directly to **Strata 1 through 6 origins**, with digestive impact measured strictly by the **0.5 to 5.0 shift distance** from the character's biological heritage.
 
 ### Native Dietary Baseline by Heritage:
 

@@ -10,8 +10,7 @@
 ## 1. Setting Overview
 *The master machinists, spire artificers, and mechanism engineers who tame the volatile physics of the Neither.*
 
-- **In-World Identity:** High-ranking members of the Craft Guilds in Ward 11 (Craft) and Ward 13 (Luxury), master blacksmiths, university-trained mechanists, sky-dock lift engineers, or private master machinists retained by Wall Merchants and Noble Houses. They design, calibrate, forge, and repair the complex spring-driven devices, pneumatic lifts, reinforced armors, and Neithercrete boring equipment that keep spire civilization alive.
-- **Consolidation Note (Artisan Integration):** The Clockwork Engineer fully incorporates the practical crafting, armor smithing, and material conditioning of the **Artisan**. Whether forging heavy plate in Ward 11 or tuning micro-escapements on an airship, the Engineer is the setting's definitive hardware master.
+- **In-World Identity:** High-ranking members of the Craft Guilds in Ward 11 (Craft) and Ward 13 (Luxury), master blacksmiths, university-trained mechanists, sky-dock lift engineers, or private master machinists retained by Wall Merchants and Noble Houses. They design, calibrate, forge, and repair the complex spring-driven devices, pneumatic lifts, reinforced armors, and Neithercrete boring equipment that keep spire civilization alive, serving as the setting's definitive hardware, smithing, and material-conditioning masters.
 - **Typical Social Class & Backing:** Guild Member / Master (Status 2–4), University Graduate / Professor (Status 4–6), or Wall Merchant technical retainer (Status 4–6).
 - **Physical / Scientific Explanation:** Deep understanding of gear ratios, heavy escapements, radiant power induction (harvested from the Zone), pneumatic valves, and Neither-stable metallurgy. Their "Overdrive" and "Unstable" actions reflect the razor-thin margin between peak mechanical efficiency and catastrophic gear-shearing or explosive discharge.
 
@@ -68,7 +67,6 @@
 | Level | Feats Available / Status | Base Reference | Status | Clockwork Cities Adaptation / Rationale |
 |---|---|---|---|---|
 | **1st** | Built-In Tools, Explosive Leap, Tamper | `[G&G p.21]` | **Unchanged** | Spring-assist jumps, integrated lockpicks/wrenches, sabotage mechanisms. |
-| **1st** | Prototype Companion | `[G&G p.21]` | **Removed** | Constructs removed from PC options. |
 | **2nd** | Collapse Armor, Searing Restore | `[G&G p.22]` | **Unchanged** | Rapid-folding suitplates and thermal cauterization. |
 | **2nd** | **Neither-Tech Artificer** | — | **New** | Craft basic Neither-tech and clockwork apparatuses. |
 | **2nd** | **Field Gear Conditioning (Artisan)** | — | **New** | Condition party weapons & armor during 10-min rest. |

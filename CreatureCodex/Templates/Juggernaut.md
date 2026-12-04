@@ -3,7 +3,9 @@
 - **Role:** Creature Class / Scalable Stamina & Unyielding Mass Template for Animals & Beasts
 - **Location:** `CreatureCodex/Templates/Juggernaut.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Creature Building Rules `[GM Core pp. 72–89]`
+<!-- design:start -->
 - **Design Intent:** Represents immense physical bulk, dense subcutaneous fat layers, reinforced cartilaginous skeletons, massive lung stamina, and biological tissue recovery. Purely biological durability—no magical force fields.
+<!-- design:end -->
 
 ---
 

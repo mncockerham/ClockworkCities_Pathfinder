@@ -26,14 +26,16 @@
 > Activation Points (AP) represent personal cognitive throughput, reaction timing, and sensory processing bandwidth—**AP is not environmental Neither energy and exists everywhere (in high Aither, inside Spire wards, in the Zone, and in the Neither)**. However, the *impact* of what you spend AP on is tied to the physical medium:
 > - Pure cognitive processing (Analytical Assessment, Actuarial Risk Assessment, Structural Diagnostics, and Tactical Directives) functions in **any environment**.
 > - Hardware-bound telemetry and energy fields (Arc Deflection Screens, Arc Resonators, inductive barriers) require local electromagnetic medium or Neither-Tech capacitor power to manifest their physical effects.
-> 
-> **Core Design Balance:**
+
+<!-- design:start -->
+> **Core Design Balance (Scholar AP Economy):**
 > - **Self-Investment Makes You Better, Not Dominant:** Dumping all AP into yourself (+1 to +3 AC, self-attack bonuses, Hardness bypass, Arc Deflection reactions) gives the Scholar solid survivability and respectable combat presence, transforming them from a fragile academic into a competent, slippery combatant. However, a self-focused Scholar is fundamentally **never dominant or a substitute for dedicated martials** (Soldiers, Riflemen, Pugilists possess superior base HP, master weapon proficiencies, higher damage dice, and persistent reactive feats).
 > - **Party Synergy is Where Scholars Truly Shine:** For just **+1 additional AP**, a Scholar transforms their calculations from a modest personal buff into an exponential party force-multiplier—stripping 10–15 Hardness for the entire frontline, granting +2 or +3 attack bonuses to high-damage allies, or broadcasting defensive trajectory warnings that save the party.
 > - **The Tactical Play:** Round-to-round play is defined by **how to allocate your AP pool**:
 >   - *Full Defense:* Hold 4–6 AP in reserve to guarantee multiple Arc Deflection reactions against retaliatory strikes.
 >   - *Self-Offense:* Spend 1–2 AP on personal telemetry + 3 AP on Arc Resonator discharge to fight competently on your own.
 >   - *Tactical Commander:* Invest 3–4 AP into broad party telemetry, turning the rest of your party into a lethally synchronized machine, but leaving yourself vulnerable if an enemy breaks through.
+<!-- design:end -->
 
 ---
 

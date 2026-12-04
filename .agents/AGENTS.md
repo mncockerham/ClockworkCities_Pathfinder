@@ -15,7 +15,7 @@
 - `Classes/` — **Humanoid Class Information:** `Core/` (15 PC/NPC classes), `Archetypes/`, `NPC/` (5 civilian classes), and `_templates/` (excluded from printable builds).
 - `Rules/` — **Player Rules & Equipment:** `01_CharacterCreation/`, `02_SkillsAndFeats/`, `03_CoreSystems/`, `04_EquipmentAndTech/` (includes `images/` tactical diagrams), `05_MountsAndRetainers/`, and `_drafts/` (working concepts & dev roadmaps).
 - `CreatureCodex/` — **Storyteller Adversaries, NPCs & Creature Templates:** `01_CreatureCodex.md`, `02_NPCs.md`, and `Templates/` (9 modular creature classes & adaptation flaw templates).
-- `Tools/` — Automation, printable DOCX book generator (`Tools/build_printable_books.py`), 2-page primer builder (`Tools/build_players_primer.py`), `buildassist/`, and `testing/` (`combat_sim` & playtest examples).
+- `Tools/` — Automation, printable DOCX book generator (`Tools/build_printable_books.py`, building 4 player-focused books + `Clockwork_design.docx` from `<!-- design:start/end -->` and `<!-- storyteller:start/end -->` tags), 2-page primer builder (`Tools/build_players_primer.py`), class worksheet builder (`Tools/build_class_templates.py`), linter (`Tools/lint_repo.py`), and `testing/` (`combat_sim` & playtest examples).
 - `rpg_developer/` — Human maintainer & onboarding documentation (`rpg_developer/DEVELOPER_GUIDE.md`).
 - `Output/` — Dated printable exports (e.g., `Output/dateYYYYMMDD/*.docx`).
 

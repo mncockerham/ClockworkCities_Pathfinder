@@ -113,25 +113,27 @@ When a character attempts to activate a NeitherTeck device, apparatus, or weapon
 
 ---
 
-### 3. Equipment Category Tags & Bespoke GM Item Tuning
+### 3. Equipment Category Tags
 
 Items possess standardized tags indicating their manufacturing origin, ergonomic design, and power couplings. When a character wields gear aligned with their trained discipline, they gain operational advantages (such as a **–1 or –2 AP discount** on active surges or reduced passive capacity load):
 
+<!-- storyteller:start -->
 > [!TIP]
 > **The GM's Balancing Lever (Bespoke Hardware & Tag Tuning):**
 > Modern tabletop RPGs often suffer from "catalog homogenization," where players simply purchase pre-calculated items from a book, stripping the GM of the classic tool to quietly support struggling players. In Clockwork Cities, **Tags and Custom Hardware are the GM's primary balancing lever**:
 > - If a casual or thematic player is falling behind the party's power gamers in tactical effectiveness, the GM can drop an **Uncommon custom-tagged prototype** specifically crafted with their discipline tag (`[Professional]`, `[Airships]`, `[Clandestine]`) or with an **overclocked AP/Passive discount** (e.g., –2 AP instead of –1, or a reduced passive load).
 > - Because a power gamer with a mismatched discipline tag gets zero discount from that item, the GM can hand targeted, game-changing power directly to a specific character without triggering an arms race across the rest of the party!
+<!-- storyteller:end -->
 
 | Tag | Discipline & Typical Equipment | Tactical Flavor & Synergy |
 |---|---|---|
-| `[Biochemical]` | Chirurgeons, Clockwork Rifleman / Bombardiers, Apothecaries | Auto-injectors, catalytic sera, dermal washes, caustic aerosols. Operates independent of electrical broadcast fields. |
-| `[Mechanical]` | Clockwork Engineers, Clockwork Engineers, Siphoners | Spring-wound gears, flywheel dampeners, escapement locks, pneumatic pistons. High physical durability. |
+| `[Biochemical]` | Chirurgeons, Bombardiers, Apothecaries | Auto-injectors, catalytic sera, dermal washes, caustic aerosols. Operates independent of electrical broadcast fields. |
+| `[Mechanical]` | Clockwork Engineers, Siphoners | Spring-wound gears, flywheel dampeners, escapement locks, pneumatic pistons. High physical durability. |
 | `[Military]` | Soldiers, Officers, Clockwork Riflemen | Trench breakers, heavy recoil compensators, service bayonets, ballistic linothorax. Built for rugged frontline abuse. |
-| `[Airships]` | Sailor (Air & Sea)s, Aerial Marines, Riggers | Lightweight alloys, grapple winches, high-altitude breathers, wind-cutting cutlasses. Optimized for Zone buoyancy and boarding actions. |
-| `[Professional]` | Scholars, Scholars, Dandies, Merchants | Concealed derringers, sword canes, forensic diagnostic lenses, bespoke protective silks. Easily passes Spire security checkpoints. |
-| `[Technical]` | Clockwork Engineers, Scholars, Clockwork Engineers | High-draw inductive arquebuses, portable dynamos, resonant grid receivers, complex diagnostic arrays. Demands high technical tuning. |
-| `[Clandestine]` | Survivors, Scholars, Dandies | Hidden compartments, silence baffles, disguised resonators, spring-flick wrist blades, palm-dampened needle guns. Designed to bypass security checkpoints and scanners. |
+| `[Airships]` | Sailors (Air & Sea), Aerial Marines, Riggers | Lightweight alloys, grapple winches, high-altitude breathers, wind-cutting cutlasses. Optimized for Zone buoyancy and boarding actions. |
+| `[Professional]` | Scholars, Rakes, Merchants, Nobles | Concealed derringers, sword canes, forensic diagnostic lenses, bespoke protective silks. Easily passes Spire security checkpoints. |
+| `[Technical]` | Clockwork Engineers, Scholars | High-draw inductive arquebuses, portable dynamos, resonant grid receivers, complex diagnostic arrays. Demands high technical tuning. |
+| `[Clandestine]` | Survivors, Grey Marketeers, Rakes | Hidden compartments, silence baffles, disguised resonators, spring-flick wrist blades, palm-dampened needle guns. Designed to bypass security checkpoints and scanners. |
 | `[Subterranean]` | Scouts (Deep Sappers, Tunnelers) | Tremorsense compasses, reinforced mattocks, acoustic cave-in dampeners, low-light flares. |
 | `[Outlands]` | Scouts (Outriders), Survivors | Sealed cartridge adapters, dust scrubbers, ruggedized scavenged chassis operable in zero-radiant dead zones. |
 

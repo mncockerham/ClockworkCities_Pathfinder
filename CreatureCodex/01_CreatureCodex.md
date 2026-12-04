@@ -6,6 +6,7 @@
 
 ---
 
+<!-- design:start -->
 ## 1. Encounter Philosophy & Design Principles
 
 In the Clockwork Cities setting, creatures and adversaries are not random magical aberrations pulled from planar realms. Every creature encountered is the direct result of:
@@ -19,7 +20,9 @@ Every encounter in Clockwork Cities aligns with the core tactical distribution:
 - **15% — "We Are Heroes" (Showcase / Low Risk):** Lower-threat adversaries (slum pickpockets, solitary goblins, starving tunnel rats, lone sentries). Little to no risk of death; validates player build progression and allows martial classes to demonstrate combat mastery without burning finite cartridges or auto-injectors.
 - **70% — "The Grind" (Attrition & Meaningful Peril):** Coordinated constable squads, orc surface raiders, Warren ghoul packs, wild Neither-wolves, and armed syndicate enforcers. Burns valuable resources (cartridges, shield Hit Points, medical supplies). Tactical mistakes push characters into **Critical (days of bed rest)** or **Mortal (weeks to recover)** wound thresholds.
 - **15% — "The Crucible / Boss Fights" (Lethal Extremes):** Apex mutant horrors, deep-zone monstrosities, Clockwork Colossi, high-tier Vampire patriarchs, or King's Guard extermination cadres. High risk of permanent character death, limb loss, or equipment destruction.
+<!-- design:end -->
 
+<!-- storyteller:start -->
 ### Tactical Realism, Storyteller Safety Valves & "Act Like You Planned It"
 In nature, predators and wild beasts do not throw their lives away recklessly against heavily armed humanoids:
 - **The 50% Disengagement Rule (Survival Instinct):** Unless cornered, actively defending a litter/nest, or gripped by berserk rage, **most natural animals and uncorrupted beasts will not fight to the death**. Any non-raging creature that is reduced to **50% of its base Hit Points** (bloodied) will actively search for an escape route, break line of sight, and disengage to lick its wounds and hunt easier prey.
@@ -28,6 +31,7 @@ In nature, predators and wild beasts do not throw their lives away recklessly ag
 - **Realistic Mega-Fauna Scaling:** In Clockwork Cities, physical mass and animal ferocity are dangerous: an unmutated **Grizzly Bear is a Level 7 Boss encounter** (requiring 4 to 5 Level 5 PCs working in coordinated unison, or one Level 10 martial hero solo to defeat).
 - **Cornered Beasts Fight to the Death:** If a wounded creature has its escape routes cut off, is trapped against a wall, in a pit, or pinned by weapons, its biological fight-or-flight triggers an all-out, desperate fight for survival with reckless fury.
 - **Raging & Aberrant Predators:** Creatures possessing active rage states (*Feral Adrenaline Surge*), mind-breaking Neither-rot, or starvation madness (such as The Beasts or crazed Vampires) ignore self-preservation and fight to the death.
+<!-- storyteller:end -->
 
 ---
 
@@ -196,6 +200,7 @@ Manufactured guardians, defense hulls, and legacy maintenance machines still pro
 - **Armament:** Dual rotary radiant cannons and steam-powered crushers.
 - **Mechanics:** Immune to non-magical mental effects, poison, disease, and standard bleeding. Armed with integrated High-Radiance emitters (`3d10` radiant force).
 
+<!-- design:start -->
 ### D. Universal Clockwork Conversion Rules (Turning *Monster Core* Animated Objects & Constructs into Machines)
 
 Any *Monster Core* (`[MC]`) **Animated Object**, **Animated Statue**, or **Effigy / Construct** can be dropped directly into Clockwork Cities by applying four non-magical conversion rules:
@@ -212,6 +217,7 @@ Any *Monster Core* (`[MC]`) **Animated Object**, **Animated Statue**, or **Effig
    - **Mechanical Sabotage (`Disable a Device` — 2 Actions):** Adjacent characters trained in `Thievery` or `Crafting (Clockwork)` who reach an off-guard or grappled automaton can attempt a high-DC check against its Reflex/Fortitude DC to jam an escapement (`Slowed 1`) or vent a steam valve.
 4. **Programming & IFF (Identification Friend-or-Foe):**
    - Mindless clockworks follow rigid punched-card directives: *"Attack anyone entering Vault 4 without wearing a brass House badge or speaking the daily mechanical chime tone."* Creative players who steal badges, mimic chimes, or stay off pressure plates can bypass them cleanly without combat.
+<!-- design:end -->
 
 ### E. Domestic, Industrial & Vault Automatons (Reskinned *Monster Core* Animated Objects — Levels -1 to 7)
 
@@ -267,6 +273,7 @@ The environment itself is frequently as dangerous as any predatory creature:
 
 ---
 
+<!-- design:start -->
 ## 7. *Monster Core* Reskinning & Magic-Exclusion Guide
 
 When pulling additional adversaries from *Pathfinder Monster Core* (`[MC]`), enforce the setting's **zero-supernatural-magic** rule using this three-tier filter:
@@ -279,6 +286,7 @@ When pulling additional adversaries from *Pathfinder Monster Core* (`[MC]`), enf
 
 > [!IMPORTANT]
 > **Quick Strip-List for Individual Abilities:** If an otherwise usable *Monster Core* beast or construct has a single supernatural ability (such as *telepathy*, *illusory disguise*, *curse*, *dimension door*, or *golem antimagic*), **delete that ability** or swap it for one physical vector from `CreatureCodex/Templates/` (*Brute*, *Stalker*, *Juggernaut*, *Venomous*, *Biochemical*, *Galvanic*, *Pack*, or *Burrower*).
+<!-- design:end -->
 
 ---
 
@@ -315,6 +323,7 @@ By applying one or more **Modular Enhancement Templates** (`CreatureCodex/Templa
                           └──> [Burrower (Subterranean)]: Burrow speed, tremorsense, sinkholes, drag-under
 ```
 
+<!-- storyteller:start -->
 ### Storyteller Guidelines: Flexibility, Adjustment & Lethality Cautions
 - **All Changes are Optional:** The modifiers and abilities in these templates are flexible guidelines, not rigid shackles. Storytellers should feel completely free to add, remove, or decrease abilities, or boost specific traits to make the creature fit their exact narrative and tactical goals.
 - **Creatures Weaker Than Expected Are Not a Problem:** If you err on the side of making a creature slightly too weak, it simply validates player capability and allows the heroes to feel powerful and competent.
@@ -324,13 +333,14 @@ By applying one or more **Modular Enhancement Templates** (`CreatureCodex/Templa
   - *Example (The Flare Trick):* When players face an underground, lightless predator and say: *"Hey, this creature lives in total darkness and can't stand bright light—I'm striking a magnesium signaling flare right in its face!"* 
   - Instead of flipping through rules or arguing damage, nod knowingly and narrate the triumph: *"The beast recoils violently, screeching in pain and squinting through milky cataracts. It takes a –2 circumstance penalty to all attack rolls as long as that bright flare burns."*
   - This reinforces the illusion of deep systemic planning, empowers player agency, and strongly encourages players to **think creatively in-character rather than just rolling dice**.
+<!-- storyteller:end -->
 
 ### The 8 Modular Vectors at a Glance:
 1. **The Brute (Strength / Hypertrophic Power):** Adds heavy HP, flat damage increases, physical resistance, and reckless charge feats. *(See `Brute.md`)*.
 2. **The Stalker (Dexterity / Speed & Ambush):** Adds +1 to +3 AC, exceptional Reflex, +5 to +25 ft Speed, and stacking `+1d4` to `+4d6` precision damage and persistent bleed dice. *(See `Stalker.md`)*.
 3. **The Juggernaut (Stamina / Dense Constitution):** Adds massive HP buffers (+20 to +225 HP), physical resistances, and Fast Healing 2 to 12 per round with Trample mechanics. *(See `Juggernaut.md`)*.
 4. **The Venomous (Poison / Glandular Neurotoxins):** Adds multi-stage poisons (DC 16 to DC 31) delivering Clumsy, Enfeebled, Paralysis, or Blindness via bites, quills, or skunk-style musk sprays. *(See `Venomous.md`)*.
-5. **The Biochemical (Acid / Volatile Combustion):** Mirrors Mad Bomber alchemical ordnance—pressurized caustic spit (30–70 ft), acid splash, armor-melting bile, and explosive death ruptures. *(See `Biochemical.md`)*.
+5. **The Biochemical (Acid / Volatile Combustion):** Mirrors Bombardier chemical ordnance—pressurized caustic spit (30–70 ft), acid splash, armor-melting bile, and explosive death ruptures. *(See `Biochemical.md`)*.
 6. **The Galvanic (Electrical & Dielectric Scales):** Bio-electric electrocytes delivering shock recoil against metal weapons, lightning absorption, static bursts, and cartridge-disrupting hums. *(See `Galvanic.md`)*.
 7. **The Pack (Swarm & Tactical Coordination):** Pack flanking precision, coordinated takedowns, harrying circles preventing steps, and mob pins. *(See `Pack.md`)*.
 8. **The Burrower (Subterranean & Fossorial Ambush):** Spade claws, burrowing speeds through soil and Neithercrete, precise tremorsense, collapsing sinkholes, and drag-under suffocation. *(See `Burrower.md`)*.

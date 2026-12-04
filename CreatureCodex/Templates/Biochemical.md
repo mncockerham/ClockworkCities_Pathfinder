@@ -3,13 +3,15 @@
 - **Role:** Creature Class / Scalable Caustic Acid & Chemical Gland Template for Animals & Beasts
 - **Location:** `CreatureCodex/Templates/Biochemical.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Acid & Splash Rules `[Player Core 2 p. 44 / GM Core p. 77]`
+<!-- design:start -->
 - **Design Intent:** Represents biological adaptation to volatile mineral reactions, hyper-acidic digestive gizzards, combustible gas bladders, and caustic secretions. Natural mad science evolved into living predators—grounded in chemical biology without magic.
+<!-- design:end -->
 
 ---
 
 ## 1. System Concept & Biological Realities
 
-Animals feeding in Warren drainage basins, sulfuric subterranean hot springs, or Neithercrete waste dumps evolve internal bio-catalytic systems mirroring a **Mad Bomber’s** ordnance:
+Animals feeding in Warren drainage basins, sulfuric subterranean hot springs, or Neithercrete waste dumps evolve internal bio-catalytic systems mirroring a **Bombardier’s** ordnance:
 - **Hyper-Acidic Gastric Chyme:** Gizzards capable of dissolving scrap metal and stone produce pressurized jets of digestive acid (like a bombardier beetle scaled up to predator size).
 - **Combustible Biogas Sacs:** Internal methane or sulfur bladders that can ignite upon exposure to air or through rapid glandular friction, producing thermal bursts.
 - **Natural Chemical Spray (No Supernatural Flight or Phasing):** Attacks use pressurized physical vomiting, directional glandular expulsions (like a massive bombardier beetle or skunk spray), or caustic contact slime.

@@ -3,7 +3,9 @@
 - **Role:** Creature Class / Scalable Pack Coordination & Swarm Synergy Template for Animals & Beasts
 - **Location:** `CreatureCodex/Templates/Pack.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Pack & Swarm Rules `[GM Core p. 77]`
+<!-- design:start -->
 - **Design Intent:** Represents hyper-coordinated group instincts, sensory communication, synchronized takedowns, and numerical intimidation evolved by canines, rodents, raptors, and hyenas. Purely biological pack dynamics—no hive-mind magic.
+<!-- design:end -->
 
 ---
 

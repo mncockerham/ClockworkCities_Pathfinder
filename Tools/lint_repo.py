@@ -9,8 +9,9 @@ Checks:
   3. Tab-corrupted LaTeX and unexpected control characters in Markdown
   4. Canonical spelling drift ('Aether', 'Nether') in authored content
   5. Pre-Remaster OGL / competitor / Paizo Reserved Setting leaks in book pillars
-  6. Core class parity across Classes/Core/, Tools/buildassist/, and combat_sim/
-  7. Optional combat_sim JSON template schema validation (--validate-sim)
+  6. Balanced audience tags (<!-- design:start/end --> & <!-- storyteller:start/end -->)
+  7. Core class parity across Classes/Core/ and combat_sim/
+  8. Optional combat_sim JSON template schema validation (--validate-sim)
 
 Usage:
   python Tools/lint_repo.py                 # Run all checks (parity issues = warnings)
@@ -188,21 +189,47 @@ def check_ogl_and_ip(book_files: List[Path]) -> List[str]:
     return errors
 
 
+AUDIENCE_TAG_RE = re.compile(r"<!--\s*(design|storyteller):(start|end)\s*-->", re.I)
+
+
+def check_audience_tags(files: List[Path]) -> List[str]:
+    """Ensure every <!-- design:start/end --> and <!-- storyteller:start/end --> tag is balanced."""
+    errors: List[str] = []
+    for md in files:
+        rel = md.relative_to(REPO_ROOT).as_posix()
+        text = strip_code_blocks_and_spans(md.read_text(encoding="utf-8", errors="replace"))
+        stack: List[Tuple[str, int]] = []
+        for idx, line in enumerate(text.splitlines(), 1):
+            for m in AUDIENCE_TAG_RE.finditer(line):
+                tag = m.group(1).lower()
+                kind = m.group(2).lower()
+                if kind == "start":
+                    if stack:
+                        open_tag, open_ln = stack[-1]
+                        errors.append(
+                            f"{rel}:{idx} — nested <!-- {tag}:start --> inside open <!-- {open_tag}:start --> (line {open_ln})"
+                        )
+                    stack.append((tag, idx))
+                else:
+                    if not stack:
+                        errors.append(f"{rel}:{idx} — unexpected <!-- {tag}:end --> without matching start")
+                    else:
+                        open_tag, open_ln = stack.pop()
+                        if open_tag != tag:
+                            errors.append(
+                                f"{rel}:{idx} — mismatched <!-- {tag}:end --> for <!-- {open_tag}:start --> (line {open_ln})"
+                            )
+        for open_tag, open_ln in stack:
+            errors.append(f"{rel}:{open_ln} — unclosed <!-- {open_tag}:start --> (missing <!-- {open_tag}:end -->)")
+    return errors
+
+
 def check_class_tool_parity() -> List[str]:
     warnings: List[str] = []
     core_dir = REPO_ROOT / "Classes" / "Core"
     if not core_dir.exists():
         return warnings
     core_classes = sorted(p.stem for p in core_dir.glob("*.md") if not p.stem.startswith("_"))
-
-    ba_path = REPO_ROOT / "Tools" / "buildassist" / "Clockwork_Class_Build_Progression_Lv1-10.md"
-    if ba_path.exists():
-        ba_norm = ba_path.read_text(encoding="utf-8", errors="replace").lower().replace(" ", "")
-        missing_ba = [c for c in core_classes if c.lower() not in ba_norm]
-        if missing_ba:
-            warnings.append(
-                f"Tools/buildassist/ is missing {len(missing_ba)} Core class(es): {', '.join(missing_ba)}"
-            )
 
     sim_dir = REPO_ROOT / "Tools" / "testing" / "combat_sim"
     if sim_dir.exists():
@@ -266,6 +293,7 @@ def main() -> None:
         ("Tab-corrupted LaTeX & control characters", check_latex_and_controls(all_md)),
         ("Canonical spelling (Aither / Neither)", check_spelling_drift(all_md)),
         ("Book-pillar OGL & Paizo Reserved Setting hygiene", check_ogl_and_ip(book_md)),
+        ("Balanced audience tags (design / storyteller)", check_audience_tags(all_md)),
     ]
 
     total_errors = 0
@@ -274,7 +302,7 @@ def main() -> None:
         total_errors += len(issues)
 
     parity_warnings = check_class_tool_parity()
-    print_section("Core class parity across Tools/buildassist & combat_sim", parity_warnings, kind="WARN")
+    print_section("Core class parity across Classes/Core & combat_sim", parity_warnings, kind="WARN")
     size_warnings = check_aisummary_size()
     print_section("AISummary/World/ modular brief size cap (<= 3,500 words)", size_warnings, kind="WARN")
     total_warnings = len(parity_warnings) + len(size_warnings)

@@ -122,6 +122,7 @@ $$\mathbf{\text{Base Companion HP}} = \text{Ancestry HP} + \left(6 + \text{Mount
 
 ---
 
+<!-- storyteller:start -->
 ## 5. Standalone Creature Mount Stat Blocks (For NPCs, Cavalry Squads & Encounters)
 
 When the GM fields unbonded mounts, cavalry patrols, or wild beasts, use these ready-to-run stat blocks adapted from `[Monster Core p.198]` with the Clockwork Cities atmospheric multipliers pre-calculated:
@@ -154,6 +155,7 @@ When the GM fields unbonded mounts, cavalry patrols, or wild beasts, use these r
 | **Abyssal Shadow-Wolf (Cavern Barghest)**<br>*(Large Animal — Dark Neither Wolf)* | **Lv 4** | **AC 21**<br>Fort +12, Ref +12, Will +9 | **120 HP** *(2.4×50)* | **40 ft**, Climb 15 ft | **Bone-Shearing Jaws** `+13` (**`3d8+6 P`** + Knockdown/Grab) | **War-Trained; Darkvision & Scent 60 ft:** Never bolts; fights to the death.<br>**Throat-Clamp `[one-action]`:** After hitting a prone or flanked foe with Jaws, Grabs target and silences speech.<br>**Mist Pounce `[two-actions]`:** Stride + Hide in Neither fog + Jaws Strike (`+1d6` precision). |
 | **Subterranean Great Cave-Ram**<br>*(Large Animal — Dark Neither)* | **Lv 3** | **AC 19** *(21 w/ Mail Barding)*<br>Fort +12, Ref +8, Will +7 | **108 HP** *(2.4×45)* | **35 ft**, Climb 20 ft | **Siege Horn** `+11` (**`3d8+6 B`** + Push 5 ft) | **War-Trained; Darkvision & Tremorsense 15 ft:** Never bolts; fights to the death.<br>**Skull-Splitter Charge `[two-actions]`:** Stride twice + Horn Strike; target must pass DC 20 Fort save or be knocked **Prone** and **Stunned 1**. |
 | **Abyssal Monitor Lizard (Megalania)**<br>*(Large Animal — Dark Neither)* | **Lv 4** | **AC 20**<br>Fort +13, Ref +10, Will +8 | **144 HP** *(2.4×60)* | **35 ft**, Climb 25 ft, Swim 25 ft | **Serrated Jaws** `+13` (**`3d8+6 P`** + Grab)<br>**Tail** `+11` (**`3d6+6 B`**) | **War-Trained & Cavern Crawler:** Never bolts; fights to the death; climbs sheer rock walls and ceilings without checks.<br>**Death Roll `[one-action]`:** While grabbing a foe, deals **`3d8+6 B`** and knocks **Prone**. |
+<!-- storyteller:end -->
 
 ---
 

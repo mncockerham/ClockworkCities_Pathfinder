@@ -21,7 +21,7 @@
 ---
 
 ## 2. Core Class Features
-*At baseline, Dandy class features match the Pathfinder 2e Remaster Swashbuckler [Player Core 2 p.176–180] 1-to-1.*
+*At baseline, Rake class features match the Pathfinder 2e Remaster Swashbuckler [Player Core 2 p.176–180] 1-to-1.*
 
 ### Rake Advancement (Levels 1–10 + Capstone Mastery)
 *Reference: Table 3–14: Swashbuckler Advancement [Player Core 2 p.178]*
@@ -87,19 +87,19 @@
 ---
 
 ## 4. Spells & Apparatus (If Applicable)
-*Not applicable.* The Dandy is a non-magical martial combatant who relies on speed, fencing technique, charisma, and social poise.
+*Not applicable.* The Rake is a non-magical martial combatant who relies on speed, fencing technique, charisma, and social poise.
 
 ---
 
 ## 5. Multiclass Archetype (Dedication)
-*Characters of other classes can gain training in the Dandy (Swashbuckler) archetype [Player Core 2 p.220].*
+*Characters of other classes can gain training in the Rake (Swashbuckler) archetype [Player Core 2 p.220].*
 
-- **Dandy Dedication (Feat 2):** `[Player Core 2 p.220]`  
+- **Rake Dedication (Feat 2):** `[Player Core 2 p.220]`  
   - **Prerequisites:** Dexterity 14 (+2), Charisma 14 (+2).
   - **Benefits:** Trained in Acrobatics and your chosen style skill; gain Panache class feature and access to basic Panache generation actions.
 - **Basic Finisher (Feat 4):** Gain the Confident Finisher action `[Player Core 2 p.220]`.
 - **Basic Flair (Feat 4):** Gain a 1st- or 2nd-level Rake feat `[Player Core 2 p.220]`.
-- **Dandy's Resiliency (Feat 4):** Gain 3 additional HP for each Dandy archetype feat taken `[Player Core 2 p.220]`.
+- **Rake's Resiliency (Feat 4):** Gain 3 additional HP for each Rake archetype feat taken `[Player Core 2 p.220]`.
 - **Advanced Flair (Feat 6):** Gain a Rake feat up to half your character level `[Player Core 2 p.220]`.
 - **Vivacious Stepper (Feat 8):** Gain Vivacious Speed bonus (+5 ft, or +10 ft with Panache) `[Player Core 2 p.220]`.
 - **Evasive Swashbuckler (Capstone Feat):** Gain the Evasion class feature (Reflex to Master) `[Player Core 2 p.220]`.

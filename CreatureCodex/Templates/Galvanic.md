@@ -3,7 +3,9 @@
 - **Role:** Creature Class / Scalable Bio-Electrical & Dielectric Template for Animals & Beasts
 - **Location:** `CreatureCodex/Templates/Galvanic.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Electricity Rules `[GM Core p. 77]`
+<!-- design:start -->
 - **Design Intent:** Represents biological electrocytes, dielectric scales/fur, atmospheric static retention, and bio-electric shocks evolved from living near the Zone or Neither lightning grounds. Grounded in organic electro-physiology (like electric eels and torpedo rays)—no magical spells.
+<!-- design:end -->
 
 ---
 

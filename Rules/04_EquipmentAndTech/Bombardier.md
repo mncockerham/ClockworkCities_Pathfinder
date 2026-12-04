@@ -147,6 +147,7 @@ The sheer destructive potential of high-grade clockwork munitions imposes dracon
     - Devices unclaimed after 48 hours without prior extension are confiscated into military bulk storage or remitted to the crown armory.
 
 ---
+<!-- storyteller:start -->
 ### Storyteller Guidance: Long Expeditions & In-World Solutions
 - **Tension vs. Long-Term Play:** The 5-reload reservoir limit and workshop casing requirements exist to drive tactical tension and resource management within an expedition arc—**never to render a Bombardier permanently useless or unplayable** during extended multi-month journeys into unknown lands.
 - **Reasonable Field Discoveries:** When an adventure keeps players far from home for extended periods, reasonable Storytellers will introduce in-world replenishment opportunities:
@@ -155,6 +156,7 @@ The sheer destructive potential of high-grade clockwork munitions imposes dracon
   - A captured supply wagon or airship cache.
   - Discovering a rumored hidden or experimental forward military recharge rig.
 - The Storyteller may place sensible narrative limits on what specific compounds can be recharged abroad, but should always ensure the player has the basic means to keep their class functional.
+<!-- storyteller:end -->
 
 ---
 

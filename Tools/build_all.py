@@ -4,16 +4,17 @@ Clockwork Cities — Master Printable DOCX Generator
 
 Runs the complete Clockwork Cities DOCX build pipeline in one command:
   1. Repository hygiene linter        (Tools/lint_repo.py)
-  2. 4 Printable Compendium Books     (Tools/build_printable_books.py)
+  2. 5 Printable Compendium Books     (Tools/build_printable_books.py)
        - Clockwork_world_<date>.docx
        - Clockwork_classes_<date>.docx
        - Clockwork_rules_<date>.docx
        - Clockwork_CreatureCodex_<date>.docx
+       - Clockwork_design_<date>.docx
   3. 2-Page Start Here Player's Primer (Tools/build_players_primer.py)
        - Clockwork_StartHere_PlayersPrimer_<date>.docx
   4. 21 Modular Class & Heritage Sheets (Tools/build_class_templates.py)
        - Output/class_templates/ (4 Heritages, 15 Core Classes, 2 Generic Booklets)
-  5. Syncs the 5 non-dated current releases into Output/latest/ for clean Git tracking.
+  5. Syncs the 6 non-dated current releases into Output/latest/ for clean Git tracking.
 
 Usage:
   python Tools/build_all.py                    # Full build + sync Output/latest/
@@ -69,6 +70,7 @@ def sync_latest(date_str: str) -> List[Path]:
         (f"Clockwork_classes_{date_str}.docx", "Clockwork_classes.docx"),
         (f"Clockwork_rules_{date_str}.docx", "Clockwork_rules.docx"),
         (f"Clockwork_CreatureCodex_{date_str}.docx", "Clockwork_CreatureCodex.docx"),
+        (f"Clockwork_design_{date_str}.docx", "Clockwork_design.docx"),
         (f"Clockwork_StartHere_PlayersPrimer_{date_str}.docx", "Clockwork_StartHere_PlayersPrimer.docx"),
     ]
     copied: List[Path] = []
@@ -121,7 +123,7 @@ def main() -> int:
         cmd = [py, str(TOOLS_DIR / "build_printable_books.py"), "--date", args.date]
         if args.include_drafts:
             cmd.append("--include-drafts")
-        steps.append(("4 Printable Compendium Books", cmd))
+        steps.append(("5 Printable Compendium Books", cmd))
 
     if not args.skip_primer:
         steps.append(

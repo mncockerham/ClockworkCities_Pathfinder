@@ -1,16 +1,23 @@
 """
 Clockwork Cities — Printable DOCX Compendium Builder
 
-Generates four print-ready Word (.docx) books from the repository layout:
-  1. Clockwork_world_YYYYMMDD.docx         (from World/)
-  2. Clockwork_classes_YYYYMMDD.docx       (from Classes/)
-  3. Clockwork_rules_YYYYMMDD.docx         (from Rules/)
-  4. Clockwork_CreatureCodex_YYYYMMDD.docx (from CreatureCodex/)
+Generates five print-ready Word (.docx) books from the repository layout:
+  1. Clockwork_world_YYYYMMDD.docx         (from World/ — Player-facing)
+  2. Clockwork_classes_YYYYMMDD.docx       (from Classes/Core & Archetypes — Player-facing)
+  3. Clockwork_rules_YYYYMMDD.docx         (from Rules/ — Player-facing)
+  4. Clockwork_CreatureCodex_YYYYMMDD.docx (from CreatureCodex/ — Fauna, Adversaries & Templates)
+  5. Clockwork_design_YYYYMMDD.docx        (Extracted Design & Storyteller blocks + Rare Heritages + NPC Classes)
+
+Audience Tagging in Markdown:
+  Wrap Design-only or Storyteller-only blocks in HTML comments:
+    <!-- design:start --> ... <!-- design:end -->
+    <!-- storyteller:start --> ... <!-- storyteller:end -->
+  Tagged blocks are stripped from the 4 core books and compiled automatically into Clockwork_design.docx.
 
 Usage:
-  python Tools/build_printable_books.py                         # Build all 4 books into Output/dateYYYYMMDD/
+  python Tools/build_printable_books.py                         # Build all 5 books into Output/dateYYYYMMDD/
   python Tools/build_printable_books.py --book world            # Rebuild only Clockwork_world_YYYYMMDD.docx
-  python Tools/build_printable_books.py --book codex            # Rebuild only Clockwork_CreatureCodex_YYYYMMDD.docx
+  python Tools/build_printable_books.py --book design           # Rebuild only Clockwork_design_YYYYMMDD.docx
   python Tools/build_printable_books.py --date 20261202         # Specify output subfolder date
   python Tools/build_printable_books.py --include-drafts        # Also include Rules/_drafts/edges.md
 """
@@ -117,8 +124,105 @@ def order_with_priority(
     )
 
 
+# ---------------------------------------------------------------------------
+# AUDIENCE TAG EXTRACTION & FILTERING (<!-- design:start/end --> & <!-- storyteller:start/end -->)
+# ---------------------------------------------------------------------------
+TAG_BLOCK_RE = re.compile(
+    r"<!--\s*(design|storyteller):start\s*-->(.*?)<!--\s*\1:end\s*-->",
+    re.DOTALL | re.IGNORECASE,
+)
+TAG_MARKER_ONLY_RE = re.compile(
+    r"<!--\s*(?:design|storyteller):(?:start|end)\s*-->",
+    re.IGNORECASE,
+)
+
+
+def strip_tagged_blocks(md_text: str) -> str:
+    """Remove all <!-- design:start/end --> and <!-- storyteller:start/end --> blocks for player books."""
+    cleaned = TAG_BLOCK_RE.sub("", md_text)
+    cleaned = TAG_MARKER_ONLY_RE.sub("", cleaned)
+    # Collapse consecutive horizontal rules or excess blank lines left behind by removed blocks
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned)
+    cleaned = re.sub(r"(?:\n---\s*){2,}", "\n---", cleaned)
+    return cleaned.strip() + "\n"
+
+
+def unwrap_tagged_blocks(md_text: str) -> str:
+    """Keep tagged block contents while stripping only the HTML comment markers."""
+    cleaned = TAG_MARKER_ONLY_RE.sub("", md_text)
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned)
+    return cleaned.strip() + "\n"
+
+
+def extract_tagged_blocks(md_text: str, tag: str) -> List[str]:
+    """Return all inner Markdown blocks matching the given tag ('design' or 'storyteller')."""
+    blocks: List[str] = []
+    for m in TAG_BLOCK_RE.finditer(md_text):
+        if m.group(1).lower() == tag.lower():
+            body = m.group(2).strip()
+            if body:
+                blocks.append(body)
+    return blocks
+
+
+def _shift_headings(md_block: str, min_level: int = 3) -> str:
+    """Ensure extracted headings sit cleanly beneath a chapter's H1/H2 source headings."""
+    out_lines: List[str] = []
+    in_fence = False
+    for line in md_block.splitlines():
+        st = line.lstrip()
+        if st.startswith("```") or st.startswith("~~~"):
+            in_fence = not in_fence
+            out_lines.append(line)
+            continue
+        if not in_fence:
+            m = re.match(r"^(#{1,6})(\s+.+)$", line)
+            if m:
+                new_lvl = min(6, max(min_level, len(m.group(1)) + 1))
+                out_lines.append("#" * new_lvl + m.group(2))
+                continue
+        out_lines.append(line)
+    return "\n".join(out_lines)
+
+
+def build_extracted_chapters(
+    pillar_sources: List[Tuple[str, List[Tuple[Path, str]]]],
+    tag: str,
+    prefix: str,
+) -> List[Tuple[Path, str, str]]:
+    """Compile extracted tagged blocks grouped by source pillar into virtual Design/Storyteller chapters."""
+    chapters: List[Tuple[Path, str, str]] = []
+    for pillar_label, files in pillar_sources:
+        sections: List[str] = []
+        anchor_path: Optional[Path] = None
+        for md_path, ch_title in files:
+            raw = md_path.read_text(encoding="utf-8", errors="replace")
+            blocks = extract_tagged_blocks(raw, tag)
+            if not blocks:
+                continue
+            if anchor_path is None:
+                anchor_path = md_path
+            rel = md_path.relative_to(REPO_ROOT).as_posix()
+            sec_parts = [f"## From: {ch_title}", f"*Source: `{rel}`*", ""]
+            for b in blocks:
+                sec_parts.append(_shift_headings(b, min_level=3))
+                sec_parts.append("")
+            sections.append("\n".join(sec_parts).strip())
+        if sections and anchor_path is not None:
+            ch_title = f"{prefix}: {pillar_label}"
+            full_md = f"# {ch_title}\n\n" + "\n\n---\n\n".join(sections) + "\n"
+            chapters.append((anchor_path, ch_title, full_md))
+    return chapters
+
+
+def unpack_chapter(entry: Tuple[Any, ...]) -> Tuple[Path, str, Optional[str]]:
+    if len(entry) == 3:
+        return entry[0], entry[1], entry[2]
+    return entry[0], entry[1], None
+
+
 def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, Any]]:
-    # --- 1. WORLD ---
+    # --- 1. WORLD (Player-Facing) ---
     world_files = discover_md_files(REPO_ROOT / "World", recursive=False)
     world_parts = []
     # Group World files into clean narrative parts while auto-picking up any new World/*.md files
@@ -157,38 +261,40 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
             w_extra,
         ))
 
-    # --- 2. CLASSES ---
+    # --- 2. CLASSES (Player-Facing Core Classes & Archetypes; NPC Classes -> Design Book) ---
     cls_root = REPO_ROOT / "Classes"
+    core_class_files = discover_md_files(cls_root / "Core")
+    archetype_files = order_with_priority(
+        discover_md_files(cls_root / "Archetypes"),
+        ["ArchetypeCatalog.md"],
+    )
+    npc_class_files = discover_md_files(cls_root / "NPC")
     class_parts = [
         (
             "Part I",
             "Core Character Classes",
-            "Full character classes adapted for PCs, key NPCs, and major adversaries across the Spires and Wastes.",
-            discover_md_files(cls_root / "Core"),
+            "Fifteen playable character classes (Levels 1–10 + Capstone Mastery) built for Spire intrigue and Outland survival.",
+            core_class_files,
         ),
         (
             "Part II",
             "Archetypes & Specializations",
             "Multiclassing guidance, archetype integration, and specialized engineering paths.",
-            order_with_priority(
-                discover_md_files(cls_root / "Archetypes"),
-                ["ArchetypeCatalog.md"],
-            ),
-        ),
-        (
-            "Part III",
-            "NPC Civilian & Support Classes",
-            "Background civilian, trade, labor, professional, and maritime classes representing everyday Spire life.",
-            discover_md_files(cls_root / "NPC"),
+            archetype_files,
         ),
     ]
     class_parts = [p for p in class_parts if p[3]]
 
-    # --- 3. RULES ---
+    # --- 3. RULES (Player-Facing; Primer has its own DOCX; Rare Heritages -> Design Book) ---
     rules_root = REPO_ROOT / "Rules"
+    all_p1 = discover_md_files(rules_root / "01_CharacterCreation")
+    rare_heritage_files = [x for x in all_p1 if x[0].name.lower() == "rareheritages.md"]
     p1_files = order_with_priority(
-        discover_md_files(rules_root / "01_CharacterCreation"),
-        ["00_StartHere_PlayersPrimer.md", "createacharacter.md", "AncestriesAndHeritages.md", "RareHeritages.md"],
+        [
+            x for x in all_p1
+            if x[0].name.lower() not in ("00_starthere_playersprimer.md", "rareheritages.md")
+        ],
+        ["createacharacter.md", "AncestriesAndHeritages.md"],
     )
     if include_drafts:
         edges_p = rules_root / "_drafts" / "edges.md"
@@ -197,7 +303,7 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
 
     p2_files = order_with_priority(
         discover_md_files(rules_root / "02_SkillsAndFeats"),
-        ["Skills.md", "MasterSkillsReference.md", "feats.md"],
+        ["Skills.md", "feats.md"],
     )
     p3_files = order_with_priority(
         discover_md_files(rules_root / "03_CoreSystems"),
@@ -230,13 +336,13 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
         (
             "Part I",
             "Character Creation & Biological Heritages",
-            "Start-here primer, step-by-step character creation, human physiological adaptations, and rare heritages.",
+            "Step-by-step character creation and the six biological human heritages.",
             p1_files,
         ),
         (
             "Part II",
             "Skills, Understanding & Feats",
-            "Modified skills, social Understanding mechanics, and the master feats reference.",
+            "Modified skills, social Understanding & Obligation mechanics, and the master feats reference.",
             p2_files,
         ),
         (
@@ -260,7 +366,7 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
     ]
     rules_parts = [p for p in rules_parts if p[3]]
 
-    # --- 4. CREATURE CODEX (GM ADVERSARIES, NPCS & MODULAR TEMPLATES) ---
+    # --- 4. CREATURE CODEX (Fauna, Adversaries & Modular Templates) ---
     codex_root = REPO_ROOT / "CreatureCodex"
     codex_main = order_with_priority(
         discover_md_files(codex_root, recursive=False),
@@ -270,8 +376,8 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
     codex_parts = [
         (
             "Part I",
-            "Creature Codex, Adversaries & NPC Rules",
-            "Encounter philosophy (15/70/15), aberrant human sub-types, wasteland fauna, automatons, hazards, adversary tier matrix, and NPC rules.",
+            "Creature Codex, Fauna & Adversaries",
+            "Aberrant human sub-types, wasteland fauna, automatons, hazards, adversary tier matrix, and NPC tags.",
             codex_main,
         ),
         (
@@ -283,27 +389,69 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
     ]
     codex_parts = [p for p in codex_parts if p[3]]
 
+    # --- 5. DESIGN & STORYTELLER COMPENDIUM (Extracted Tags + Rare Heritages + NPC Classes) ---
+    all_pillar_sources = [
+        ("World & Setting", world_files),
+        ("Classes & Archetypes", core_class_files + archetype_files),
+        ("Core Rules & Equipment", p1_files + p2_files + p3_files + p4_files + p5_files),
+        ("Creature Codex & Templates", codex_main + codex_templates),
+    ]
+    design_chapters = build_extracted_chapters(all_pillar_sources, "design", "Design Notes")
+    storyteller_chapters = build_extracted_chapters(all_pillar_sources, "storyteller", "Storyteller Guidance")
+
+    design_parts: List[Tuple[str, str, str, List[Any]]] = []
+    if design_chapters:
+        design_parts.append((
+            "Part I",
+            "Design Philosophy, Balancing & Conversion Notes",
+            "System design intent, mathematical balance notes, ORC item/monster reskinning tables, and conversion filters extracted from the core books.",
+            design_chapters,
+        ))
+    if storyteller_chapters:
+        design_parts.append((
+            "Part II",
+            "Storyteller Guidance, Adjudication & Safety Valves",
+            "Table adjudication notes, GM balancing levers, encounter safety valves, standalone mount stat blocks, and NPC talents extracted from the core books.",
+            storyteller_chapters,
+        ))
+    if rare_heritage_files:
+        design_parts.append((
+            "Part III",
+            "Storyteller-Gated Rare Heritages",
+            "Optional aberrant and outcast heritages (Goblin, Vampire, Beast, Neanderthal) requiring explicit Storyteller approval.",
+            rare_heritage_files,
+        ))
+    if npc_class_files:
+        design_parts.append((
+            "Part IV",
+            "Civilian NPC & Support Classes",
+            "Five deliberately lower-powered civilian classes (Commoner, Craftsman, Laborer, Professional, Sailor) for fleshing out Spire life.",
+            npc_class_files,
+        ))
+
     return {
         "world": {
             "filename": "Clockwork_world.docx",
             "title": "Clockwork Cities: World & Setting Guide",
             "subtitle": "History, Geopolitics, Social Order, Law & The Capital Spire of New Avalon",
             "description": (
-                "A complete player and storyteller reference to the world of Clockwork Cities — "
+                "A player-facing reference to the world of Clockwork Cities — "
                 "covering the Nine Great Eras of History, the Kingdom of Arclean and neighboring powers, "
                 "the 0–100 Social Class hierarchy, municipal law, and the fifteen wards of New Avalon."
             ),
+            "strip_audience_tags": True,
             "parts": world_parts,
         },
         "classes": {
             "filename": "Clockwork_classes.docx",
-            "title": "Clockwork Cities: Classes & Archetypes",
-            "subtitle": "Core Character Classes, Archetypes & Civilian NPC Classes",
+            "title": "Clockwork Cities: Player Classes & Archetypes",
+            "subtitle": "Fifteen Core Character Classes & Secular Archetypes (Levels 1–10 + Capstone Mastery)",
             "description": (
-                "The complete humanoid class compendium for Clockwork Cities — featuring all fifteen core "
-                "character classes (Levels 1–10 + Capstone Mastery), specialized archetypes, and five "
-                "civilian NPC support classes."
+                "The player-facing character class compendium for Clockwork Cities — featuring all fifteen core "
+                "playable classes (Levels 1–10 + Capstone Mastery) and secular archetypes. Civilian NPC classes "
+                "and design notes are housed in Clockwork_design.docx."
             ),
+            "strip_audience_tags": True,
             "parts": class_parts,
         },
         "rules": {
@@ -312,22 +460,36 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
             "subtitle": "Character Creation, Heritages, Skills, Feats, Healing, The Neither, Equipment, NeitherTeck, Mounts & Retainers",
             "description": (
                 "All player-facing mechanical rules for Clockwork Cities (ORC Remaster ruleset): "
-                "start-here primer, character creation, biological heritages, skills and Understanding, feats, "
+                "character creation, biological heritages, skills and Understanding, feats, "
                 "wound thresholds, atmospheric exposure, wealth, equipment catalogs, NeitherTeck, firearms, "
                 "ordnance, mounts, and retainers."
             ),
+            "strip_audience_tags": True,
             "parts": rules_parts,
         },
         "codex": {
             "filename": "Clockwork_CreatureCodex.docx",
             "title": "Clockwork Cities: Creature Codex & Adversaries",
-            "subtitle": "Fauna, Aberrants, Automatons, NPCs, Adversary Matrix & Modular Creature Templates",
+            "subtitle": "Fauna, Aberrants, Automatons, Adversary Matrix & Modular Creature Templates",
             "description": (
-                "The Storyteller's complete guide to encounters, fauna, aberrant human sub-types, Clockwork "
-                "automatons, Spire NPCs, environmental hazards, the Levels -1 to 14 Adversary Tier Matrix, "
-                "and nine modular creature enhancement and adaptation templates."
+                "A streamlined bestiary and adversary reference covering aberrant human sub-types, Neither-mutated "
+                "fauna, Clockwork automatons, Spire factions, environmental hazards, the Levels -1 to 14 Adversary "
+                "Tier Matrix, and nine modular creature enhancement and adaptation templates."
             ),
+            "strip_audience_tags": True,
             "parts": codex_parts,
+        },
+        "design": {
+            "filename": "Clockwork_design.docx",
+            "title": "Clockwork Cities: Design & Storyteller Compendium",
+            "subtitle": "System Design Philosophy, Storyteller Guidance, Rare Heritages & Civilian NPC Classes",
+            "description": (
+                "The consolidated Designer and Storyteller companion for Clockwork Cities — collecting all tagged "
+                "design rationale, ORC conversion indexes, GM balancing levers, safety valves, standalone encounter "
+                "stat blocks, Storyteller-gated Rare Heritages, and the five Civilian NPC classes."
+            ),
+            "strip_audience_tags": False,
+            "parts": design_parts,
         },
     }
 
@@ -357,6 +519,18 @@ def parse_svg_size(svg_path: Path) -> Tuple[int, int]:
     w_s = re.sub(r"[^0-9.]", "", root.attrib.get("width", "800"))
     h_s = re.sub(r"[^0-9.]", "", root.attrib.get("height", "600"))
     return max(1, int(round(float(w_s or 800)))), max(1, int(round(float(h_s or 600))))
+
+
+def optimize_raster_png(png_path: Path) -> None:
+    """Quantize large vector-rasterized PNG maps to 256-color palette PNGs (~5-8x smaller, crisp text)."""
+    if not png_path.exists() or png_path.stat().st_size < 150_000:
+        return
+    with Image.open(png_path) as im:
+        if im.mode == "P":
+            return
+        rgb = im.convert("RGB")
+        quant = rgb.quantize(colors=256, method=Image.Quantize.FASTOCTREE)
+        quant.save(png_path, format="PNG", optimize=True)
 
 
 def render_svg_to_png(svg_path: Path, browser: Path) -> Tuple[Path, int, int]:
@@ -391,7 +565,10 @@ def render_svg_to_png(svg_path: Path, browser: Path) -> Tuple[Path, int, int]:
             raise RuntimeError(
                 f"Failed to rasterize {svg_path.name}: rc={res.returncode}, stderr={res.stderr[:300]}"
             )
+        optimize_raster_png(out_png)
         print(f"  [SVG->PNG] {svg_path.name} ({w}x{h} @ {scale}x -> {out_png.stat().st_size:,} bytes)")
+    else:
+        optimize_raster_png(out_png)
     return out_png, w, h
 
 
@@ -1008,7 +1185,7 @@ def add_cover_page(doc: docx.Document, book: Dict[str, Any], date_label: str) ->
 
         p1 = c1.paragraphs[0]
         p1.paragraph_format.space_after = Pt(0)
-        ch_names = "  •  ".join(title for _, title in chapters)
+        ch_names = "  •  ".join(unpack_chapter(ch)[1] for ch in chapters)
         r1 = p1.add_run(ch_names)
         r1.font.size = Pt(8.8)
         r1.font.color.rgb = RGB_BODY
@@ -1130,7 +1307,8 @@ def add_toc_page(doc: docx.Document, book: Dict[str, Any]) -> None:
         rp1.font.size = Pt(10.5)
         rp1.font.bold = True
         rp1.font.color.rgb = RGB_BRASS
-        for _path, ch_title in chapters:
+        for ch_entry in chapters:
+            _path, ch_title, _override = unpack_chapter(ch_entry)
             pc = doc.add_paragraph()
             pc.paragraph_format.left_indent = Inches(0.25)
             pc.paragraph_format.space_before = Pt(0)
@@ -1206,7 +1384,8 @@ def add_part_divider(
     rlh.font.bold = True
     rlh.font.color.rgb = RGB_MUTED
 
-    for _path, ch_title in chapters:
+    for ch_entry in chapters:
+        _path, ch_title, _override = unpack_chapter(ch_entry)
         pc = doc.add_paragraph()
         pc.alignment = WD_ALIGN_PARAGRAPH.CENTER
         pc.paragraph_format.space_before = Pt(1)
@@ -1228,11 +1407,22 @@ class MarkdownDocxRenderer:
         )
         self.stats = {"chapters": 0, "tables": 0, "images": 0, "callouts": 0, "code_blocks": 0}
 
-    def render_chapter(self, md_path: Path, chapter_num: int, display_title: str) -> None:
+    def render_chapter(
+        self,
+        md_path: Path,
+        chapter_num: int,
+        display_title: str,
+        override_raw: Optional[str] = None,
+        strip_audience_tags: bool = True,
+    ) -> None:
         self.doc.add_page_break()
         self.stats["chapters"] += 1
 
-        raw = md_path.read_text(encoding="utf-8", errors="replace")
+        if override_raw is not None:
+            raw = override_raw
+        else:
+            raw = md_path.read_text(encoding="utf-8", errors="replace")
+            raw = strip_tagged_blocks(raw) if strip_audience_tags else unwrap_tagged_blocks(raw)
         cleaned = preprocess_markdown(raw)
         tokens = self.md_parser(cleaned)
 
@@ -1952,7 +2142,7 @@ def main() -> None:
     )
     parser.add_argument(
         "--book",
-        choices=["all", "world", "classes", "rules", "codex"],
+        choices=["all", "world", "classes", "rules", "codex", "design"],
         default="all",
         help="Which book(s) to build (default: all).",
     )
@@ -1977,9 +2167,9 @@ def main() -> None:
         date_label = args.date
 
     manifests = build_book_manifests(include_drafts=args.include_drafts)
-    targets = ["world", "classes", "rules", "codex"] if args.book == "all" else [args.book]
+    targets = ["world", "classes", "rules", "codex", "design"] if args.book == "all" else [args.book]
 
-    print("Pre-rendering SVG maps and diagrams to high-DPI PNGs...")
+    print("Pre-rendering SVG maps and diagrams to optimized high-DPI PNGs...")
     svg_map = prerender_all_svgs()
     print(f"[OK] {len(svg_map)} SVG assets ready.\n")
 
@@ -1995,11 +2185,19 @@ def main() -> None:
         add_legal_notice_page(doc, renderer)
         add_toc_page(doc, book)
 
+        strip_tags = bool(book.get("strip_audience_tags", True))
         chapter_num = 1
         for part_num, part_title, part_desc, chapters in book["parts"]:
             add_part_divider(doc, part_num, part_title, part_desc, chapters)
-            for md_path, display_title in chapters:
-                renderer.render_chapter(md_path, chapter_num, display_title)
+            for ch_entry in chapters:
+                md_path, display_title, override_raw = unpack_chapter(ch_entry)
+                renderer.render_chapter(
+                    md_path,
+                    chapter_num,
+                    display_title,
+                    override_raw=override_raw,
+                    strip_audience_tags=strip_tags,
+                )
                 chapter_num += 1
 
         out_path = out_dir / dated_filename

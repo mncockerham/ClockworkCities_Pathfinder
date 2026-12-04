@@ -3,7 +3,9 @@
 - **Role:** Creature Class / Scalable Glandular Poison Template for Animals & Beasts
 - **Location:** `CreatureCodex/Templates/Venomous.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Affliction & Poison Rules `[Player Core p. 446 / GM Core p. 77]`
+<!-- design:start -->
 - **Design Intent:** Represents specialized natural venom glands, grooved teeth/claws, barbed defensive spines, and pressurized skunk-style musk sprays. Grounded in biological toxins—no magical curses.
+<!-- design:end -->
 
 ---
 

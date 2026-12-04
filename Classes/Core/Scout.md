@@ -75,10 +75,10 @@
 ### Feat Overview by Level
 | Level | Feats Available | Base Reference | Status | Notes / Subterranean Additions |
 |---|---|---|---|---|
-| **1st** | Crossbow Ace, Hunted Shot, Monster Hunter, Snare Hopping, Twin Takedown, **Tunnel Sapper** | `[PC1 p.157–158 / New]` | **Modified** | *Animal Companion* removed (moved to `WarRider`). Heavy crossbow drill, rapid double-shots, and **Tunnel Sapper** (ignore improvised penalty on mining tools; picks and mattocks gain Fatal d10). |
+| **1st** | Crossbow Ace, Hunted Shot, Monster Hunter, Snare Hopping, Twin Takedown, **Tunnel Sapper** | `[PC1 p.157–158 / New]` | **Modified** | Heavy crossbow drill, rapid double-shots, and **Tunnel Sapper** (ignore improvised penalty on mining tools; picks and mattocks gain Fatal d10). |
 | **2nd** | Hunter's Aim, Quick Draw, Monster Crafting, Shared Prey, **Structural Acoustic Ear** | `[PC1 p.158–159 / New]` | **Expanded** | Precision targeting, team scouting signals, and listening to rock stress lines (+2 vs cave-in / collapse hazards). |
-| **4th** | Disrupt Prey, Far Shot, Running Reload, Scout's Warning, Snare Specialist, **Cave-In Shorer** | `[PC1 p.159–160 / New]` | **Modified** | *Companion's Defense* removed. Mobile skirmishing, covering fire, extra snares, and hastily bracing weak mine tunnels or creating deadfalls as an action. |
-| **6th** | Master Monster Hunter, Quick Snares, Skirmish Strike, Swift Tracker | `[PC1 p.160–161]` | **Modified** | *Additional Companion* removed. High-speed tracking through Neither wastes or deep mine shafts. |
+| **4th** | Disrupt Prey, Far Shot, Running Reload, Scout's Warning, Snare Specialist, **Cave-In Shorer** | `[PC1 p.159–160 / New]` | **Modified** | Mobile skirmishing, covering fire, extra snares, and hastily bracing weak mine tunnels or creating deadfalls as an action. |
+| **6th** | Master Monster Hunter, Quick Snares, Skirmish Strike, Swift Tracker | `[PC1 p.160–161]` | **Unchanged** | High-speed tracking through Neither wastes or deep mine shafts. |
 | **8th** | Blind-Fight, Dead Eye, Hazard Finder, Powerful Snares, **Subterranean Tremorsense** | `[PC1 p.161–162 / New]` | **Expanded** | Fog navigation, tripwires, perimeter snares, and imprecise Tremorsense 30 ft while touching solid stone/bedrock. |
 | **10th** | Camouflage, Penetrating Shot, Target of Opportunity, Warden's Step | `[PC1 p.162–163]` | **Unchanged** | Perfect concealment in fog, darkness, and urban rubble. |
 | **Capstone *(was 12th)*** | Distant Shores, Double Prey, Side by Side, **Fault-Line Strike** | `[PC1 p.163–164 / New]` | **Expanded** | Multi-target scouting and striking an enemy's structural fault line to bypass physical hardness and damage resistances. |

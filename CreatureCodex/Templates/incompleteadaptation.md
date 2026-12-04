@@ -3,7 +3,9 @@
 - **Role:** Creature Flaw / De-buff Template for Maladapted, SICK, or Displaced Fauna & Aberrants
 - **Location:** `CreatureCodex/Templates/incompleteadaptation.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) Condition Rules `[Player Core p. 442]`
+<!-- design:start -->
 - **Design Intent:** Represents animals, beasts, or aberrant humanoids struggling to adapt to a foreign Neither density (or suffering from Neither starvation/poisoning). Instead of complex granular debuffs, Storytellers can quickly apply stat/damage penalties and select thematic biological malfunctions.
+<!-- design:end -->
 
 ---
 
@@ -58,6 +60,7 @@ To give maladapted creatures distinct tactical behaviors and narrative personali
 
 ---
 
+<!-- storyteller:start -->
 ## 4. Narrative Tactical Encounters (Storyteller Advice)
 
 Maladapted creatures provide rich storytelling and dynamic, multi-stage combat:
@@ -70,4 +73,5 @@ While you shouldn't hand out free victories every single time, **whenever player
   - **Do NOT** scramble through notes or argue about whether flares deal damage.
   - **DO** smile knowingly, nod, and immediately weave it into the narration: *"The beast shudders violently at the sudden blinding glare, hissing in agony and squinting through milky cataracts. It takes a –2 circumstance penalty on all attack rolls as long as the flare persists."*
 - **Why This Matters:** It makes the Storyteller look prepared, completely in control of the world's deep ecological logic, and most importantly: **it powerfully rewards players for thinking creatively and engaging with the setting instead of just passively rolling dice**.
+<!-- storyteller:end -->
 

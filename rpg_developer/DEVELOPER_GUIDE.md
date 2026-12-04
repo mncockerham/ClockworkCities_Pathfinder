@@ -46,19 +46,19 @@ ClockworkCities_Pathfinder/
 │   └── _templates/              # Blank ClassTemplate.md (ignored by printable book builds)
 │
 ├── Rules/                       # PILLAR 4: Rules Book -> Clockwork_rules_YYYYMMDD.docx
-│   ├── 01_CharacterCreation/    # StartHere Primer, Chargen, Ancestries & Heritages, Rare Heritages
-│   ├── 02_SkillsAndFeats/       # Skills, Master Skills Reference, Master Feats Reference
+│   ├── 01_CharacterCreation/    # StartHere Primer, Chargen, Ancestries & Heritages, Rare Heritages (-> Design book)
+│   ├── 02_SkillsAndFeats/       # Skills & Understanding, Master Feats Reference
 │   ├── 03_CoreSystems/          # Healing & Wounds, The Neither, Social/Corruption rules, Wealth
 │   ├── 04_EquipmentAndTech/     # Equipment Catalog, Social Tiers 1–7, Firearms, NeitherTeck/, Bombardier + images/
 │   ├── 05_MountsAndRetainers/   # Player Mounts, Clockwork Horses & Retainers
 │   └── _drafts/                 # Brainstorms (edges.md) & dev trackers (skipped by default builds)
 │
-├── CreatureCodex/               # PILLAR 5: GM Adversary Book -> Clockwork_CreatureCodex_YYYYMMDD.docx
-│   ├── 01_CreatureCodex.md      # Encounter philosophy, aberrant sub-types, fauna, automatons, Tier Matrix
-│   ├── 02_NPCs.md               # Storyteller NPC rules, Civilized/Protected tags, morale
+├── CreatureCodex/               # PILLAR 5: Creature Codex -> Clockwork_CreatureCodex_YYYYMMDD.docx
+│   ├── 01_CreatureCodex.md      # Aberrant sub-types, fauna, automatons, Tier Matrix
+│   ├── 02_NPCs.md               # NPC tags (Civilized/Protected), morale & conditioning
 │   └── Templates/               # 9 modular creature classes & adaptation flaw templates
 │
-├── Tools/                       # Printable DOCX builders, buildassist workbooks, combat_sim & examples
+├── Tools/                       # Printable DOCX builders, class worksheet generator, linter, combat_sim & examples
 ├── Output/                      # Dated printable DOCX exports (gitignored)
 └── SourceDocuments/             # READ-ONLY original/legacy reference docs (NEVER edit or reuse mechanics)
 ```
@@ -97,7 +97,7 @@ ClockworkCities_Pathfinder/
 3. **Cross-file sync checklist when changing class mechanics:**
    - Did you add or change **Social Skills (`Understanding`)**? Keep `Rules/02_SkillsAndFeats/Skills.md` in sync.
    - Did you add new **Class Feats**? Mirror them in `Rules/02_SkillsAndFeats/feats.md` if tracked there.
-   - Did you change **Level 1–10 progressions or combat math**? Consider updating `Tools/buildassist/` workbooks and testing balance in `Tools/testing/combat_sim/`.
+   - Did you change **Level 1–10 progressions or combat math**? Rebuild worksheets (`Tools/build_class_templates.py`) and test balance in `Tools/testing/combat_sim/`.
 4. **Rebuild just the Classes book:**
    ```powershell
    python Tools/build_printable_books.py --book classes
@@ -124,33 +124,34 @@ ClockworkCities_Pathfinder/
 All scripts live in `Tools/`. Run commands from the **repository root** in PowerShell.
 
 ### Printable DOCX Compendium Builder (`Tools/build_printable_books.py`)
-Auto-discovers all chapters from `World/`, `Classes/`, and `Rules/`, pre-renders all SVG maps/diagrams to high-DPI PNGs using headless Chrome/Edge, converts LaTeX formulas and GitHub alert callouts cleanly, and writes three Word books into `Output/dateYYYYMMDD/`:
+Auto-discovers chapters from `World/`, `Classes/`, `Rules/`, and `CreatureCodex/`, pre-renders SVG maps/diagrams to optimized high-DPI PNGs using headless Chrome/Edge, strips tagged Design & Storyteller sections from the 4 player-focused books into `Clockwork_design_YYYYMMDD.docx`, converts LaTeX formulas and GitHub alert callouts cleanly, and writes five Word books into `Output/dateYYYYMMDD/`:
 
-```powershell
-# Build all four books into Output/date<TODAY>/:
+```bash
+# Build all five books into Output/date<TODAY>/:
 python Tools/build_printable_books.py
 
-# Rebuild only one pillar after editing it:
+# Rebuild only one book after editing it:
 python Tools/build_printable_books.py --book world
 python Tools/build_printable_books.py --book classes
 python Tools/build_printable_books.py --book rules
 python Tools/build_printable_books.py --book codex
+python Tools/build_printable_books.py --book design
 
 # Build into a specific dated folder, and optionally include Rules/_drafts/edges.md:
-python Tools/build_printable_books.py --date 20261202 --include-drafts
+python Tools/build_printable_books.py --date 20261204 --include-drafts
 ```
 
 > **Word Table of Contents Tip:** When you open a newly generated `.docx` in Microsoft Word, click **Yes** if prompted to update fields (or right-click the Table of Contents → **Update Field** → **Update entire table**) so Word computes exact page numbers for your printer.
 
 **Environment prerequisites** (if setting up on a new machine):
-- Python 3.11+ with `python-docx`, `mistune`, and `Pillow` (`pip install python-docx mistune pillow`)
+- Python 3.11+ with `requirements.txt` (`pip install -r requirements.txt`)
 - Google Chrome or Microsoft Edge installed (used automatically in headless mode to render SVGs cleanly)
 
-### Class Build-Assist Workbooks (`Tools/buildassist/`)
-Generates Level 1–10 quick-reference progression and feat-menu `.docx` sheets (color and minimal-ink B&W):
-```powershell
-python Tools/buildassist/generator/generate_split_workbooks.py
-python Tools/buildassist/generator/generate_split_workbooks.py -bw
+### Class & Heritage Working Sheets (`Tools/build_class_templates.py`)
+Generates 21 fillable Level 1–10 working sheets (color into `Output/class_templates/`, minimal-ink B&W into `Output/class_templates_bw/`):
+```bash
+python Tools/build_class_templates.py
+python Tools/build_class_templates.py --bw
 ```
 
 ### Combat Simulator & Balance Validation (`Tools/testing/combat_sim/`)
@@ -203,8 +204,7 @@ Keep these core rules front-of-mind when writing new material or reviewing AI-dr
    - Remember: `AISummary/` is the AI's long-term memory across months of breaks. If a decision only lives in a 500-line chapter and isn't noted in `AISummary/`, a future session may overlook it.
 4. **Watch out for known cross-file pairs that can drift:**
    - `World/03_SocialClasses.md` (narrative society & 0–100 ladder) ↔ `Rules/03_CoreSystems/SocialClassAndCorruptionRules.md` (status upkeep & mechanics). Keep lore in `World/` and mechanics in `Rules/`.
-   - `Rules/02_SkillsAndFeats/Skills.md` ↔ `Rules/02_SkillsAndFeats/MasterSkillsReference.md`.
-   - `Classes/Core/*.md` ↔ `Tools/buildassist/` workbooks & `Tools/testing/combat_sim/templates/`.
+   - `Classes/Core/*.md` ↔ `Rules/02_SkillsAndFeats/Skills.md`, `Rules/02_SkillsAndFeats/feats.md`, and `Tools/testing/combat_sim/templates/`.
 
 ---
 
@@ -227,6 +227,10 @@ Following these simple habits ensures `Tools/build_printable_books.py` always re
   > **Rule Name:** Explanation text here.
   ```
   Supported tags: `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]`.
+- **Audience Tags (Player Books vs. `Clockwork_design.docx`):**
+  - Wrap Design rationale, conversion filters, or balance notes in `<!-- design:start -->` ... `<!-- design:end -->`.
+  - Wrap Storyteller adjudication notes, GM safety valves, or encounter stat blocks in `<!-- storyteller:start -->` ... `<!-- storyteller:end -->`.
+  - `Tools/build_printable_books.py` excludes tagged blocks from the 4 player-focused books and compiles them into `Clockwork_design.docx`; `Tools/lint_repo.py` verifies all tags are balanced.
 - **Diagrams & Maps:**
   - Prefer `.svg` files with an explicit `viewBox="0 0 W H"` attribute so the builder scales maps (wide) and small tactical templates (compact) accurately.
   - Place images in the local `images/` directory right beside the `.md` file that uses them (`World/images/` or `Rules/04_EquipmentAndTech/images/`).
@@ -236,9 +240,9 @@ Following these simple habits ensures `Tools/build_printable_books.py` always re
 ## 8. Git, Versioning & Pre-Break Checklist
 
 ### How Git Is Configured Here
-- `.gitignore` intentionally ignores `Output/`, `*.docx`, `~$*.docx`, and `__pycache__/`.
-- **Why:** Markdown files and Python scripts diff cleanly in Git; generated Word `.docx` files are large binaries that can be regenerated anytime from Markdown via `Tools/build_printable_books.py`.
-- All newly generated `.docx` files include a `_YYYYMMDD` date suffix (e.g., `Output/date20261202/Clockwork_rules_20261202.docx`) so printed/shared playtest copies are always self-dated on your local drive / OneDrive without bloating Git history.
+- `.gitignore` ignores dated build archives (`Output/dateYYYYMMDD/`), B&W worksheet builds (`Output/class_templates_bw/`), Word lock files (`~$*.docx`), local environments/caches (`.venv/`, `__pycache__/`), and OS metadata (`.DS_Store`), while tracking only the stable releases in `Output/latest/` and `Output/class_templates/`.
+- **Why:** Markdown files and Python scripts diff cleanly in Git across machines (Windows and macOS); tracking only the non-dated `Output/latest/` and `Output/class_templates/` copies lets any machine pull ready-to-print documents without bloating Git history with daily binary snapshots.
+- All dated `.docx` builds include a `_YYYYMMDD` date suffix (e.g., `Output/date20261202/Clockwork_rules_20261202.docx`) so printed or shared playtest copies are always self-dated locally without bloating Git history.
 
 ### 5-Minute Checklist Before Taking a Multi-Month Break
 1. **Park half-finished work** in `Rules/_drafts/` (or mark sections clearly as `Draft`).

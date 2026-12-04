@@ -271,8 +271,10 @@ Players should never be blocked simply because they lack an Understanding entry 
 - *Example:* If the party needs to access the sky-dock cranes but nobody has *Understanding: Sky-Dock Crane Operators*, a character with *Understanding: Law Enforcement (13th Ward Constable Precinct)* might visit their friendly constable contact (often **without needing a roll**) to ask who runs the cranes, which operators take payoffs, or who owes a debt.
 - This creates an organic, player-driven chain of favors and introductions—less direct and slightly slower than having the focus outright, but grounded entirely in the PCs' existing network.
 
+<!-- storyteller:start -->
 - **Storyteller Note on Environmental Scope:**
   If an adventure or campaign arc unexpectedly shifts into wards, cities, or wild frontier outposts outside of what the players could reasonably have anticipated during character creation, **Storytellers should freely allow appropriate retrofits or adjustments** to player Understanding entries to ensure every PC remains connected to the active environment.
+<!-- storyteller:end -->
 
 #### Using Social Skills in Neighboring Kingdoms (`Feydial` & `Derdore`) & Beyond
 Because neighboring kingdoms like **Feydial** (Ireland and Wales) and **Derdore** (Southern England and Northern France)—as well as the kingdoms of mainland Europe—share the same general Spire social structure as **Arclean**:
@@ -387,7 +389,10 @@ Obligations are **narrative and roleplay rewards**, earned through player decisi
   - *Individual Obligations:* Tied to a single PC who established the personal bond (e.g., an officer who saved an old war comrade, or a surgeon who cured an orphan).
   - *Party-Wide Obligations:* Held collectively by the adventuring group (e.g., a grateful district magistrate whose ward the party protected from a Neither surge). Any party member may call upon a party Obligation with the group's consent.
 - **Starting Character Baseline (No Starting Degradable Resources):**
-  - **No class starts with inherent Obligations at 1st level.** Because Obligation is a consumable, degrading resource, classes should not have their base power budget tied to burning down a finite starting pool. (This design choice may be revisited later if specific social classes like the Merchant or Rake prove to need additional non-combat leverage).
+  - **No class starts with inherent Obligations at 1st level.**
+<!-- design:start -->
+- **Design Rationale (No Starting Obligations):** Because Obligation is a consumable, degrading resource, classes do not have their base power budget tied to burning down a finite starting pool. (This design choice may be revisited later if specific social classes like the Merchant or Rake prove to need additional non-combat leverage.)
+<!-- design:end -->
 
 ### Obligation Tiers
 

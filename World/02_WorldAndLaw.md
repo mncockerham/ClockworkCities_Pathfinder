@@ -637,12 +637,12 @@ While **Social Skills (`Understanding`)** are permanent, long-term roleplay aids
     - **With an `Obligation` (`Johnathan Treible`):* *"Johnathan Treible owes me big—he will smuggle us into the Warrens off-book, and it won't cost a thing."*
 - **Consumption & Step-Down:** Calling in an Obligation at its maximum held tier discharges it completely; calling it in 1 tier below steps the Obligation down by 1 tier; calling it in 2+ tiers below functions as a sustained weekly courtesy without reducing the tier.
 
-| Obligation Tier | Level Name *(Legacy Alias)* | What You Can Force Them to Do | Legal / Personal Risk to the NPC |
+| Obligation Tier | Level Name | What You Can Force Them to Do | Legal / Personal Risk to the NPC |
 |:---:|---|---|---|
-| **Tier 1** | **Trivial** *(Friend)* | Minor courtesies, common gossip, unsealing low-level records, or setting up an entry-level meeting with a clerk. | None. Standard social courtesy. |
-| **Tier 2** | **Favor** *(Boon)* | Legal actions that do **not** violate their career or self-interest (granting an audience, fast-tracking a permit, non-public records). | None. Routine administrative discretion. |
+| **Tier 1** | **Trivial** | Minor courtesies, common gossip, unsealing low-level records, or setting up an entry-level meeting with a clerk. | None. Standard social courtesy. |
+| **Tier 2** | **Favor** | Legal actions that do **not** violate their career or self-interest (granting an audience, fast-tracking a permit, non-public records). | None. Routine administrative discretion. |
 | **Tier 3** | **Debt** | Serious financial, legal, or career-risking actions (loaning funds without collateral, "misplacing" an audit file, overlooking a cargo crate). | Moderate. Contact risks reprimand, fine, or demotion if caught. |
-| **Tier 4** | **Risk** *(Obligation)* | Willing to **break the law** or face substantial danger (smuggling past an armed checkpoint, forging Spire passes, destroying evidence). | High. Contact risks imprisonment, job loss, or penal mining if exposed. |
+| **Tier 4** | **Risk** | Willing to **break the law** or face substantial danger (smuggling past an armed checkpoint, forging Spire passes, destroying evidence). | High. Contact risks imprisonment, job loss, or penal mining if exposed. |
 | **Tier 5** | **Life Debt** | The NPC owes you their life, their child's life, or salvation from utter ruin; compelled to **willingly risk death** or extreme peril to repay the debt. | Extreme. Discovery can mean public execution or total loss of family standing. |
 
 ### Redeeming Favors: Opportunity Actions vs. Downtime Preparation

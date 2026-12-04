@@ -56,7 +56,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 CLASSES_CORE_DIR = REPO_ROOT / "Classes" / "Core"
 ANCESTRIES_MD = REPO_ROOT / "Rules" / "01_CharacterCreation" / "AncestriesAndHeritages.md"
 FEATS_MD = REPO_ROOT / "Rules" / "02_SkillsAndFeats" / "feats.md"
-SKILLS_REF_MD = REPO_ROOT / "Rules" / "02_SkillsAndFeats" / "MasterSkillsReference.md"
+SKILLS_REF_MD = REPO_ROOT / "Rules" / "02_SkillsAndFeats" / "Skills.md"
 RESOURCES_MD = REPO_ROOT / "Rules" / "03_CoreSystems" / "ResourcesAndWealth.md"
 ARCHETYPES_MD = REPO_ROOT / "Classes" / "Archetypes" / "ArchetypeCatalog.md"
 
@@ -1367,7 +1367,7 @@ def build_generic_skills_and_understanding(out_dir: Path, pal: Dict[str, Any]) -
     add_compact_table(doc, ["Rule", "Details"], bg_rows, [1.30, 6.40], pal, font_pt=6.9, pad_v=13, bold_cols=(0,))
 
     add_section_bar(doc, "2. Master Core Skills Roster (Check Rank: T / E / M / L)", pal, space_before=2.5)
-    _, sk_rows = extract_first_table_after(sk_text, r"^##\s+2\.\s+Standard Skills Master Roster")
+    _, sk_rows = extract_first_table_after(sk_text, r"^##\s+Master Skills Roster")
     formatted_sk = []
     for r in sk_rows:
         if len(r) >= 3:
@@ -1421,9 +1421,7 @@ def build_generic_skills_and_understanding(out_dir: Path, pal: Dict[str, Any]) -
     add_compact_table(doc, ["#", "Broad / Narrow Group", "Specificity", "Rank", "Named Contacts / Notes"], blank_u, [0.30, 2.05, 1.35, 1.10, 2.90], pal, font_pt=7.1, pad_v=16, bold_cols=(0,), center_cols=(0, 2, 3))
 
     add_section_bar(doc, "4. The 7 Institutional Understanding Sectors (Reference Examples)", pal, space_before=3.0)
-    sec4_u = split_section(sk_text, r"^##\s+4\.\s+Social Skills & Understanding")
-    tbl_lines = [ln for ln in sec4_u.splitlines() if ln.strip().startswith("|")]
-    _, u_rows = parse_md_table(tbl_lines)
+    _, u_rows = extract_first_table_after(sk_text, r"^##\s+4\.\s+Social Skills & Understanding")
     clean_u = []
     for r in u_rows:
         if len(r) >= 3:

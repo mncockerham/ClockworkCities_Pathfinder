@@ -141,20 +141,16 @@ While instant mid-combat surgery remains impossible, the Chirurgeon possesses th
 ---
 
 ## 3. Class Feats
-*Mutagen and Familiar feats are completely **Removed**.*
+*Available Alchemist feats focused on restorative elixirs, antidotes, acids, and poisons (mutagen, bomber, and familiar feats are excluded).*
 
 ### Feat Status & Adaptations
 | Level | Feats Available / Status | Base Reference | Status | Clockwork Cities Adaptation / Rationale |
 |---|---|---|---|---|
-| **1st** | Alchemical Familiar | `[PC2 p.54]` | **Removed** | No homunculi/familiars in setting. |
-| **1st** | Quick Bomber, Far Lobber | `[PC2 p.54]` | **Removed** | Reserved for Mad Bomber. |
-| **1st** | subtle delivery, alchemical crafting | `[PC2 p.54]` | **Unchanged** | Blowgun/injector delivery and crafting baseline. |
-| **2nd** | Revivifying Mutagen | `[PC2 p.55]` | **Removed** | Mutagens removed from setting. |
-| **2nd** | Poison Weapon, Demolition Charge | `[PC2 p.55]` | **Modified** | Poison Weapon: **Unchanged**; Demolition Charge: **Removed** (Mad Bomber only). |
+| **1st** | Subtle Delivery, Alchemical Crafting | `[PC2 p.54]` | **Unchanged** | Blowgun/injector delivery and crafting baseline. |
+| **2nd** | Poison Weapon | `[PC2 p.55]` | **Unchanged** | Coat a weapon or syringe in an active toxin or solvent. |
 | **4th** | Healing Vapor | `[PC2 p.56]` | **Unchanged** | Aerosolize an elixir of life / healing tonic into an area burst. |
 | **4th** | Efficient Alchemy, Tenacious Toxins | `[PC2 p.56]` | **Unchanged** | Faster batch preparation and persistent poison damage. |
-| **6th** | Combine Elixirs | `[PC2 p.56]` | **Modified** | Combine two curative, antidote, or poison effects into a single dose. Mutagens cannot be included. |
-| **6th** | Collar of the Shifting Ape | `[PC2 p.56]` | **Removed** | Mutagen-based; removed. |
+| **6th** | Combine Elixirs | `[PC2 p.56]` | **Modified** | Combine two curative, antidote, or poison effects into a single dose. |
 | **8th** | Perpetually Infused, Sticky Poison | `[PC2 p.57]` | **Unchanged** | Unlimited low-tier curative/acid vials; weapon poison lasts multiple strikes. |
 | **10th** | Merciful Elixir | `[PC2 p.58]` | **Unchanged** | Healing concoctions remove conditions (clumsy, enfeebled, stupefied, paralyzed). |
 | **Capstone *(was 12th)*** | Invigorating Elixir, Uncanny Chemist | `[PC2 p.59]` | **Unchanged** | Grants temporary metabolic stamina and emergency preparation. |

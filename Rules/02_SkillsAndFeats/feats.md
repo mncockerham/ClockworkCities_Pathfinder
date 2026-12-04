@@ -1,4 +1,4 @@
-# Master Feats Reference — Ancestry, Class, Archetype & NPC Feats
+# Master Feats Reference — Ancestry, Class & Archetype Feats
 
 - **Base System:** Pathfinder 2e Remaster (ORC) `[Player Core, Player Core 2, Guns & Gears]`
 - **Status:** **Master Reference Index (New / Modified / Removed)**
@@ -271,7 +271,7 @@ General feats are gained at **3rd and 7th level** (plus via Capstone Mastery), a
 
 ### C. Skill Feats — Victorian Steampunk & Wild West Reference (`[Player Core p.252–265]`, `[Player Core 2 p.160–165]`)
 
-Per *Skills & Social Contacts* and *Master Skills Reference*, all Skill Feats must obey **Real-World Physical & Psychological Plausibility**. High-level (Master/Legendary) feats that produce physics-defying or supernatural effects in base Pathfinder are either **Removed** or **Modified** to require Victorian steampunk gear, surgical tools, or grounded human grit.
+Per *Skills & Social Contacts*, all Skill Feats must obey **Real-World Physical & Psychological Plausibility**. High-level (Master/Legendary) feats that produce physics-defying or supernatural effects in base Pathfinder are either excluded or **Modified** to require Victorian steampunk gear, surgical tools, or grounded human grit.
 
 #### 1. Acrobatics, Athletics & Stealth (Physical & Infiltration Skills)
 | Skill | Level | Feat Name | Status / Citation | Victorian Steampunk & Wild West Adaptation |
@@ -370,7 +370,7 @@ Per *Skills & Social Contacts* and *Master Skills Reference*, all Skill Feats mu
 | **Society** | **1** | **Read Lips** | `Unchanged` `[PC1 p.262]` | **Opera-Glass Espionage:** Read lips across a noisy ballroom, foundry floor, or through a spyglass. |
 | **Society** | **1** | **Sign Language** | `Unchanged` `[PC1 p.263]` | Fluent in silent hand-signs (including *Deep Sign* and *Foundry Finger-Argot*). |
 | **Society** | **1** | **Streetwise** | `Unchanged` `[PC1 p.264]` | **Pulse of the Wards:** Use Society instead of Diplomacy to Gather Information, and Recall Knowledge on local street gangs, precinct watch habits, and black markets. |
-| **Society** | **2** | **Connections / Criminal Connections** | `Modified` `[PC1 p.254]` / `[PC2 p.160]` | **Expanding Your Understanding Network:** Grants a +2 circumstance bonus when leveraging a **Broad Understanding** entry (*Master Skills Reference* §4) to arrange a meeting, secure a permit, or find a fence in an unfamiliar ward. |
+| **Society** | **2** | **Connections / Criminal Connections** | `Modified` `[PC1 p.254]` / `[PC2 p.160]` | **Expanding Your Understanding Network:** Grants a +2 circumstance bonus when leveraging a **Broad Understanding** entry (*Skills* §4) to arrange a meeting, secure a permit, or find a fence in an unfamiliar ward. |
 | **Society** | **7** | **Biographical Eye** | `Unchanged` `[PC2 p.160]` | **Sherlockian Deduction:** Deduce a stranger's profession, social class tier, and home ward after 1 minute of observing their boots, callouses, and coat cut. |
 | **Survival** | **1** | **Experienced Tracker** | `Unchanged` `[PC1 p.256]` | Track at full Speed across outland moors, cavern dust, or Warrens mud at a –5 penalty (no penalty at Master). |
 | **Survival** | **1** | **Forager** | `Modified` `[PC1 p.256]` | **Strata-Safe Foraging:** Automatically find safe, uncontaminated water and native food for yourself and 4 allies in your chosen Survival stratum (`Aither`, `The Zone`, `Upper Neither`, `Lower Neither`, `Subterranean`, or `The Deep`). |
@@ -571,6 +571,7 @@ Every core class offers a standard Pathfinder 2e Remaster Multiclass Dedication 
 
 ---
 
+<!-- storyteller:start -->
 ## 7. NPC Class Talents & Flavor Feats
 
 *Designed for civilian/support NPCs (tuned a few levels weaker than PC classes). GMs may assign 1–2 of these talents to customize individual townsfolk, workers, or crewmen.*
@@ -593,4 +594,5 @@ Every core class offers a standard Pathfinder 2e Remaster Multiclass Dedication 
 | **Professional** | **Forensic Auditor / Lecturer** | Spot embezzlement in 10 minutes; 1-minute lecture grants ally +1 circumstance to next Recall Knowledge. |
 | **Professional** | **Diplomatic Immunity / Panic & Cower** | Arresting/striking without warrant causes Infamy +2; `[reaction]` drop Prone for Lesser Cover vs. ranged attacks. |
 | **Sailor** | **Ship-Bound Conditioning** | *Deck Panache*, *Opportune Deck Riposte*, *Cat Fall (50 ft)*, and *Deck Command Aura* function **only while aboard or boarding a vessel**. |
+<!-- storyteller:end -->
 

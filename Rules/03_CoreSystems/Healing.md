@@ -47,6 +47,7 @@ A character’s maximum Hit Points are divided into three tiers based on their *
 
 To eliminate spreadsheet accounting and condition lookups during active combat initiative, wound tiers and penalties are tracked **exclusively outside of combat**. During an encounter, players track only two running numbers: **Lethal Damage** and **Nonlethal Damage**.
 
+<!-- storyteller:start -->
 > [!NOTE]
 > **Storyteller Guidance: The Price of Running (Health Level Assistance)**
 > As a Storyteller, **expect to—and always be available to—recalculate health levels with and for your players after every fight and before every fight**.
@@ -54,6 +55,7 @@ To eliminate spreadsheet accounting and condition lookups during active combat i
 > - *After combat:* The ST proactively walks the table through: *"Drop your nonlethal, tell me what remaining damage you took, and let us step it down through your Regular, Critical, and Mortal tiers together and note any penalties."*
 > - *Before combat:* The ST prompts: *"Quick pre-fight check—did anyone drink an elixir or bandage up during rest? Let us lock in your new Available HP box before initiative."*
 > Providing this active, patient guidance keeps the table moving fast, eliminates bookkeeping anxiety, and lets players focus on the gritty tactical story.
+<!-- storyteller:end -->
 
 ### 1. Character Sheet Layout (Three Health Tiers)
 On the character sheet, maximum and current values are recorded for the three baseline health tiers:

@@ -26,15 +26,17 @@ However, high level or class competence does not inherently mean someone has bee
 
 These tags represent individuals who have led relatively sheltered lives, isolated from extreme physical hardship, mortal peril, or lethal violence. 
 
+<!-- storyteller:start -->
 > [!NOTE]
 > **Storyteller Baseline & Narrative Flexibility:**
 > The limitations detailed below represent the **common restrictions** on Civilized and Protected NPCs. They exist to allow high-level, masterfully skilled individuals (such as master surgeons, chief accountants, or political theorists) to inhabit the world with credible high-tier skill bonuses without inadvertently turning them into high-HP, combat-deadly juggernauts. 
 > 
 > However, **these are guidelines, not rigid dogmas**. If it serves the story, Storytellers are explicitly encouraged to customize or limit how many of these restrictions apply to any given NPC depending on their personal narrative arc, secret background, or specific role in an encounter.
+<!-- storyteller:end -->
 
 - **Distribution & Environment:**
   - **Inside Spires & Cities:** The vast majority of citizens fall into one of these two categories, depending on their background and line of work. For example, a laborer who has spent their entire adult life cultivating indoor fungus farms in a controlled, enclosed city ward almost always possesses one or both of these tags.
-  - **Profession Discrepancies:** Soldiers, constabulary enforcers, and street toughs seldom carry these tags even within a Spire. Conversely, Scholars, Artisans, Dandies, and clerical bureaucrats frequently carry them.
+  - **Profession Discrepancies:** Soldiers, constabulary enforcers, and street toughs seldom carry these tags even within a Spire. Conversely, Scholars, Clockwork Engineers, Rakes, and clerical bureaucrats frequently carry them.
   - **Outside Spires & Cities:** These tags are exceptionally rare outside of cities or among professions whose work regularly exposes them to the Neither fog, rail outriding, subterranean excavation, or wilderness borders.
 
 #### Tag Definitions & Mechanics
@@ -68,6 +70,7 @@ These tags represent individuals who have led relatively sheltered lives, isolat
     - **Fragile Fortitude:** Their wound thresholds and recovery checks against mortal bleeding or infectious exposure suffer a –2 penalty unless treated immediately in a sterile, indoor environment.
     - **Entitled Authority:** Against creatures of equal or lower Social Standing who operate within the same legal or corporate hierarchy, a Protected NPC gains a +1 circumstance bonus to Coerce or Command, relying on institutional power and retinues to enforce compliance.
 
+<!-- storyteller:start -->
 ### Storyteller / GM Discretion & Individual Dedication
 The restrictions outlined for both **Civilized** and **Protected** NPCs provide a baseline for portraying sheltered populations realistically in a high-lethality, steampunk world. However, **Storytellers may freely adjust or relax these restrictions**—allowing more attribute boosts or higher Hit Points—whenever an NPC's specific narrative arc, secret training, or dramatic importance to the story warrants it.
 
@@ -75,6 +78,7 @@ The restrictions outlined for both **Civilized** and **Protected** NPCs provide 
 > These tags vary heavily by person, personal grit, and dedication rather than pedigree alone. For instance, consider twin siblings born to nobility who received identical arms training:
 > - If the first twin threw tantrums whenever they lost and their instructors were pressured to coddle and protect them, they inevitably develop with the **[Protected]** tag.
 > - If the other twin—despite being equally spoiled and wealthy—insisted on rigorous, honest sparring and pushed through bruising defeats, they might use the **standard rules** for leveling, attribute boosts, and Hit Points.
+<!-- storyteller:end -->
 
 ### Shedding Tags & Seasoning Through Adversity
 The **[Civilized]** and **[Protected]** tags are **not permanent biological conditions**. When sheltered people are thrust into genuine danger, forced to endure prolonged hardship, or actively choose to face trial without their safety nets, they can gradually outgrow these limitations:
@@ -85,14 +89,16 @@ The **[Civilized]** and **[Protected]** tags are **not permanent biological cond
   - They gain standard class Hit Points plus Constitution bonuses on subsequent level-ups (and at GM discretion, may retroactively or incrementally recover lost Hit Point maximums through intense physical conditioning downtime).
   - They gain access to standard physical and combat grit feats.
 
+<!-- design:start -->
 ## NPC Framework & Design Principles
 - **Mundane & Technical Competencies:** Rather than spellcaster levels or supernatural spell-like abilities, specialized NPCs wield Neither-tech weaponry, chemical grenades, surgical injectables, or command auras.
 - **Social Class & Standing:** An NPC's social standing heavily determines their access to military-grade cartridges, civil immunity, legal recourse, and authority across wards.
 - **Creature & Humanoid Roles:**
-  - *Civilian / Working Class:* Craftsmen, Clockwork Engineers, Scholars, Miners, and factory hands with specialized skill mastery and tool proficiency.
+  - *Civilian / Working Class:* Craftsmen, Clockwork Engineers, Scholars, Laborers, and factory hands with specialized skill mastery and tool proficiency.
   - *Enforcers & Guards:* Constables, Officers, and Ward Militia utilizing gunpowder firearms, shields, and crowd-control tactics.
   - *Underworld & Fringe:* Scavengers, Survivors, and Bombardiers operating in lower wards and Neither-side borders.
-  - *High Society & Oligarchs:* Rakes / Dandies, Nobles, and Merchants leveraging hirelings, legal retainers, and deep purse reserves.
+  - *High Society & Oligarchs:* Rakes, Nobles, and Merchants leveraging hirelings, legal retainers, and deep purse reserves.
+<!-- design:end -->
 
 ## Dedicated Civilian NPC Classes
 To quickly populate spires, courts, markets, and factories with believable everyday citizens without using complex PC class chassis, the following dedicated civilian NPC classes are available in [`Classes/NPC/`](../Classes/NPC):
@@ -100,7 +106,7 @@ To quickly populate spires, courts, markets, and factories with believable every
 - **[Professional](../Classes/NPC/Professional.md):** Educated specialists (barristers/advocates, accountants, university teachers, diplomats). High mental saves, legal/forensic mastery, bureaucratic shielding, and fragile combat profiles.
 - **[Commoner / Burgher](../Classes/NPC/Commoner.md):** Urban commercial baseline (tavern keepers, stall shopkeepers, innkeepers, domestic servants). High Will, rumor gathering, and counter-cover defense.
 - **[Sailor (Air & Sea)](../Classes/NPC/Sailor.md):** Ship and airship crew, riggers, deckhands, and vessel skippers. Mobile acrobats and kinetics aboard rolling decks and aerial riggings, with dedicated piloting actions and deck conditionings.
-- **[Craftsman / Artisan Apprentice](../Classes/NPC/Craftsman.md):** Guild rank-and-file (blacksmith strikers, tanners, carpenters, bricklayers). Everyday repairs, forge/vat resistances, and trade tool strikes without the heroic NeitherTeck masterworks of PC Artisans.
+- **[Craftsman / Artisan Apprentice](../Classes/NPC/Craftsman.md):** Guild rank-and-file (blacksmith strikers, tanners, carpenters, bricklayers). Everyday repairs, forge/vat resistances, and trade tool strikes without the heroic NeitherTeck masterworks of PC Clockwork Engineers.
 - **Tool AP Discount:** Each civilian NPC class possesses a 1-point AP discount on tools matching their registered daily trade.
 
 ---
