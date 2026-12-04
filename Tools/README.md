@@ -29,7 +29,16 @@ python Tools/build_players_primer.py
 python Tools/build_players_primer.py --date 20261202
 ```
 
-## 3. Repository Health & Hygiene Linter (`lint_repo.py`)
+## 3. Printable Class & Heritage Working Sheets (`build_class_templates.py`)
+Auto-parses `Classes/Core/*.md`, `Rules/01_CharacterCreation/AncestriesAndHeritages.md`, `Rules/02_SkillsAndFeats/feats.md`, `MasterSkillsReference.md`, and `ArchetypeCatalog.md` to generate **21 fillable `.docx` working sheets** into `Output/class_templates/` (4 Heritage Feat sheets, 15 2-page Class Build Worksheets with Attribute Boost grids and Class Feat menus, plus 2 shared Generic Feats/Edges and Skills/Understanding booklets):
+
+```bash
+python3 Tools/build_class_templates.py                 # Build all 21 DOCX sheets (light-tint color)
+python3 Tools/build_class_templates.py --bw            # Minimal-ink B&W print edition (Output/class_templates_bw/)
+python3 Tools/build_class_templates.py --class Soldier # Rebuild a single class worksheet
+```
+
+## 4. Repository Health & Hygiene Linter (`lint_repo.py`)
 Fast, zero-dependency verification script for checking broken relative Markdown links, hardcoded `file:///` username leaks, tab-corrupted LaTeX, canonical spelling drift (`Aither`/`Neither`), pre-Remaster OGL/IP leaks, and tool/class parity:
 
 ```bash
