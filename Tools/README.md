@@ -29,14 +29,23 @@ python Tools/build_players_primer.py
 python Tools/build_players_primer.py --date 20261202
 ```
 
-## 3. Class Build-Assist Workbooks (`buildassist/`)
-Generates Level 1–10 quick-reference progression and feat-menu `.docx` workbooks:
+## 3. Repository Health & Hygiene Linter (`lint_repo.py`)
+Fast, zero-dependency verification script for checking broken relative Markdown links, hardcoded `file:///` username leaks, tab-corrupted LaTeX, canonical spelling drift (`Aither`/`Neither`), pre-Remaster OGL/IP leaks, and tool/class parity:
 
-```powershell
-python Tools/buildassist/generator/generate_split_workbooks.py
-python Tools/buildassist/generator/generate_split_workbooks.py -bw
+```bash
+python3 Tools/lint_repo.py                 # Standard check (parity drift = warning)
+python3 Tools/lint_repo.py --validate-sim  # Also validate all combat_sim JSON templates
+python3 Tools/lint_repo.py --strict        # Fail on warnings as well as errors
 ```
 
-## 3. Combat Simulator & Playtest Examples (`testing/`)
+## 4. Class Build-Assist Workbooks (`buildassist/`)
+Generates Level 1–10 quick-reference progression and feat-menu `.docx` workbooks:
+
+```bash
+python3 Tools/buildassist/generator/generate_split_workbooks.py
+python3 Tools/buildassist/generator/generate_split_workbooks.py -bw
+```
+
+## 5. Combat Simulator & Playtest Examples (`testing/`)
 Contains `combat_sim/` balance scripts, character/creature JSON templates, and level 1–5 example character sheets. See `Tools/testing/README.md` and `Tools/testing/combat_sim/TESTING_REFERENCE.md`.
 

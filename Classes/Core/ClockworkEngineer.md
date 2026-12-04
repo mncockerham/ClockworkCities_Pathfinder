@@ -60,7 +60,7 @@
 - **Autonomous Overdrive Fire (Free Trigger 1/Round):** At the start of your turn, the turret tracks the nearest hostile target within 60 feet and fires an autonomous volley:
   - *Outlands / Neither / Radiant:* Fires heavy ballistics or flechette darts (1d20 + Crafting Attack Bonus, dealing 1d8 + INT physical damage at Lv 1–4, 2d8 + INT at Lv 5+).
   - *Civil Spire Municipal Compliance:* Automatically cycles into concealed non-lethal pneumatic dart mode (1d4 + INT damage), remaining legal under Ward Constable inspection.
-- **Deflective Rigging:** The reinforced backplate and shock-absorber gimbal grant a **+1 circumstance bonus to AC** and provide a buffer of **Temporary Hit Points equal to  	imes \text{Level}$** at the start of each combat encounter.
+- **Deflective Rigging:** The reinforced backplate and shock-absorber gimbal grant a **+1 circumstance bonus to AC** and provide a buffer of **Temporary Hit Points equal to $2 \times \text{Level}$** at the start of each combat encounter.
 
 ## 3. Class Feats
 

@@ -8,11 +8,11 @@
   "ref": 17,
   "will": 17,
   "speed": 20,
-  "max_ap": 8,
-  "status": 2,
+  "max_ap": 1,
+  "status": 35,
   "civil_spire_legal": false,
   "civil_ac_penalty": -5,
-  "unarmed_damage_dice": "2d4",
+  "unarmed_damage_dice": "1d4",
   "unarmed_bonus": 18,
   "unarmed_flat_dmg": 5,
   "unarmed_traits": [
@@ -40,7 +40,7 @@
     {
       "name": "Master Broadsword",
       "attack_bonus": 22,
-      "damage_dice": "3d8",
+      "damage_dice": "2d8",
       "flat_damage": 5,
       "damage_type": "S",
       "range": 0,
@@ -60,5 +60,6 @@
     "shield_hardness": 10,
     "shield_hp": 45,
     "shield_raised_ac_bonus": 2
-  }
+  },
+  "entity_type": "pc"
 }

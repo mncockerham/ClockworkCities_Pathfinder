@@ -1,0 +1,148 @@
+{
+  "name": "ClockworkEngineer (Lv10 Capstone)",
+  "archetype": "ClockworkEngineer",
+  "level": 10,
+  "hp": 118,
+  "ac": 31,
+  "fort": 19,
+  "ref": 20,
+  "will": 19,
+  "speed": 25,
+  "max_ap": 12,
+  "status": 38,
+  "civil_spire_legal": false,
+  "civil_ac_penalty": -3,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 14,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile",
+    "nonlethal"
+  ],
+  "weapons": [
+    {
+      "name": "Inductive Arc Projector (High)",
+      "attack_bonus": 21,
+      "damage_dice": "3d12",
+      "flat_damage": 9,
+      "damage_type": "Electricity",
+      "range": 60,
+      "ap_cost": 2,
+      "traits": [
+        "radiant",
+        "deadly_d10"
+      ],
+      "allowed_environments": [
+        "high_radiant"
+      ]
+    },
+    {
+      "name": "Inductive Arc Projector (Low)",
+      "attack_bonus": 21,
+      "damage_dice": "3d8",
+      "flat_damage": 8,
+      "damage_type": "Electricity",
+      "range": 40,
+      "ap_cost": 2,
+      "traits": [
+        "radiant"
+      ],
+      "allowed_environments": [
+        "low_radiant"
+      ]
+    },
+    {
+      "name": "Heavy Neither Carbine (Cartridge)",
+      "attack_bonus": 21,
+      "damage_dice": "3d8",
+      "flat_damage": 8,
+      "damage_type": "P",
+      "range": 60,
+      "ap_cost": 0,
+      "traits": [
+        "cartridge",
+        "fatal_d10"
+      ],
+      "ammo_capacity": 6,
+      "reload_actions": 1,
+      "allowed_environments": [
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Cartridge Arc Pistol",
+      "attack_bonus": 20,
+      "damage_dice": "3d6",
+      "flat_damage": 7,
+      "damage_type": "P/Electricity",
+      "range": 30,
+      "ap_cost": 0,
+      "traits": [
+        "cartridge",
+        "fatal_d10"
+      ],
+      "ammo_capacity": 6,
+      "reload_actions": 1,
+      "allowed_environments": [
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Heavy Wrench",
+      "attack_bonus": 17,
+      "damage_dice": "3d6",
+      "flat_damage": 5,
+      "damage_type": "B",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "shove"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Pocket Utility Knife",
+      "attack_bonus": 17,
+      "damage_dice": "1d4",
+      "flat_damage": 5,
+      "damage_type": "P/S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile"
+      ],
+      "allowed_environments": [
+        "civil_spire"
+      ]
+    }
+  ],
+  "abilities": {
+    "radiant_barrier": true,
+    "barrier_temp_hp_high": 15,
+    "barrier_temp_hp_low": 8,
+    "arc_deflection_screen": true,
+    "deflection_ap_cost": 2,
+    "deflection_ac_bonus": 3,
+    "combat_backpack": true,
+    "backpack_temp_hp": 20,
+    "backpack_turret_bonus": 18,
+    "backpack_turret_dice": "3d8",
+    "backpack_turret_flat": 4,
+    "start_combat_temp_hp": 25,
+    "ignore_physical_resistance": 5
+  },
+  "entity_type": "pc",
+  "capstone_milestones": 4,
+  "capstone_features": [
+    "Veteran Defensive Polish (Medium Armor Expert)",
+    "Relic Calibration: Era 1 Overdrive Core (+2 AP)",
+    "Capstone: Deflective Mesh + Boost Modulation",
+    "Guild Master Charter"
+  ]
+}

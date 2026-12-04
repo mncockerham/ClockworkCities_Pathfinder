@@ -1,0 +1,129 @@
+{
+  "name": "Scholar (Lv10 Capstone)",
+  "archetype": "Scholar",
+  "level": 10,
+  "hp": 108,
+  "ac": 28,
+  "fort": 17,
+  "ref": 18,
+  "will": 21,
+  "speed": 25,
+  "max_ap": 10,
+  "status": 55,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 14,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile",
+    "nonlethal"
+  ],
+  "weapons": [
+    {
+      "name": "High Radiant Arc Resonator",
+      "attack_bonus": 21,
+      "damage_dice": "3d12",
+      "flat_damage": 11,
+      "damage_type": "Electricity",
+      "range": 80,
+      "ap_cost": 2,
+      "traits": [
+        "radiant",
+        "deadly_d10"
+      ],
+      "allowed_environments": [
+        "high_radiant"
+      ]
+    },
+    {
+      "name": "Low Radiant Arc Resonator",
+      "attack_bonus": 21,
+      "damage_dice": "3d8",
+      "flat_damage": 8,
+      "damage_type": "Electricity",
+      "range": 60,
+      "ap_cost": 2,
+      "traits": [
+        "radiant",
+        "deadly_d10"
+      ],
+      "allowed_environments": [
+        "low_radiant"
+      ]
+    },
+    {
+      "name": "Technical Cartridge Sidearm",
+      "attack_bonus": 20,
+      "damage_dice": "3d8",
+      "flat_damage": 7,
+      "damage_type": "P",
+      "range": 40,
+      "ap_cost": 0,
+      "traits": [
+        "cartridge",
+        "fatal_d10"
+      ],
+      "ammo_capacity": 6,
+      "reload_actions": 1,
+      "allowed_environments": [
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Scholastic Stave / Cane",
+      "attack_bonus": 16,
+      "damage_dice": "3d6",
+      "flat_damage": 5,
+      "damage_type": "B",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "finesse"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Academic Penknife",
+      "attack_bonus": 16,
+      "damage_dice": "1d4",
+      "flat_damage": 5,
+      "damage_type": "P/S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile",
+        "finesse"
+      ],
+      "allowed_environments": [
+        "civil_spire"
+      ]
+    }
+  ],
+  "abilities": {
+    "radiant_barrier": true,
+    "barrier_temp_hp_high": 30,
+    "barrier_temp_hp_low": 14,
+    "arc_deflection_screen": true,
+    "deflection_ap_cost": 2,
+    "deflection_ac_bonus": 3,
+    "calculated_strike": true,
+    "calculated_strike_dice": "3d6",
+    "calculated_strike_ap_cost": 1,
+    "ignore_physical_resistance": 10,
+    "start_combat_temp_hp": 15
+  },
+  "entity_type": "pc",
+  "capstone_milestones": 4,
+  "capstone_features": [
+    "Veteran Defensive Polish",
+    "Relic Calibration: Era 1 Analytical Telemetry Core (+2 AP)",
+    "Capstone: Structural Weakness Bypass (10 Res)",
+    "Collegium Fellow Chair"
+  ]
+}

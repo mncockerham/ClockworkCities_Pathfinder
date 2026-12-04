@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -42,6 +43,12 @@ LEGAL_NOTICE_PATH = REPO_ROOT / "Tools" / "LEGAL_AND_ORC_NOTICE.md"
 PNG_CACHE_DIR = Path(tempfile.gettempdir()) / "clockwork_cities_svg_cache"
 
 CHROME_PATHS = [
+    # macOS
+    Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"),
+    Path("/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"),
+    Path("/Applications/Chromium.app/Contents/MacOS/Chromium"),
+    Path("/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"),
+    # Windows
     Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
     Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
 ]
@@ -332,6 +339,10 @@ def find_browser() -> Path:
     for p in CHROME_PATHS:
         if p.exists():
             return p
+    for cmd in ("google-chrome", "chromium", "chromium-browser", "microsoft-edge"):
+        found = shutil.which(cmd)
+        if found:
+            return Path(found)
     raise RuntimeError("Neither Chrome nor Edge found for SVG rasterization.")
 
 
@@ -1822,16 +1833,31 @@ FORBIDDEN_OGL_AND_IP_PATTERNS = {
     "OGL 'Attack of Opportunity' (use 'Reactive Strike')": re.compile(r"\battack of opportunity\b", re.I),
     "OGL 'Bag of Holding' (use 'Spacious Pouch')": re.compile(r"\bbag of holding\b", re.I),
     "OGL 'Magic Missile' (use 'Force Barrage')": re.compile(r"\bmagic missile\b", re.I),
+    "OGL Alignment (removed in Remaster)": re.compile(
+        r"\b(?:lawful|chaotic)\s+(?:good|evil|neutral)\b|\bneutral\s+(?:good|evil)\b", re.I
+    ),
+    "OGL 'Ability Score(s)' (use 'Attribute(s)')": re.compile(r"\bability scores?\b", re.I),
+    "OGL 'Spell School' (removed in Remaster)": re.compile(r"\bspell schools?\b", re.I),
+    "OGL Legacy Spell Names ('True Strike' / 'Produce Flame' / 'Magic Weapon')": re.compile(
+        r"\b(?:true strike|produce flame|magic weapon)\b", re.I
+    ),
+    "OGL/Legacy Ancestries ('Drow' / 'Aasimar' / 'Tiefling' / 'Fetchling')": re.compile(
+        r"\b(?:drow|aasimar|tiefling|fetchling)\b", re.I
+    ),
     "Competitor trademark ('D&D' / 'Dungeons & Dragons')": re.compile(r"\b(?:D&D|Dungeons\s*&\s*Dragons)\b", re.I),
     "Paizo Reserved Setting ('Golarion' / 'Absalom' / deities)": re.compile(
         r"\b(Golarion|Absalom|Abadar|Iomedae|Pharasma|Sarenrae|Asmodeus|Desna|Torag|Calistria)\b", re.I
     ),
-    "Hardcoded local file URI (username leak)": re.compile(r"file:///c:/Users/", re.I),
+    "Hardcoded local file URI (username leak)": re.compile(r"file:///(?:[a-z]:/Users/|Users/|home/)", re.I),
     "Unneeded 'Clockwork [Cities] Pathfinder' branding": re.compile(r"\bClockwork\s+(?:Cities\s+)?Pathfinder\b", re.I),
 }
 
 FORMATTING_PATTERNS = {
     "Raw LaTeX command": re.compile(r"\\(text|textbf|mathbf|frac|tfrac|lfloor|rfloor|lceil|rceil|times|le|ge|begin|end)\b"),
+    "Tab-corrupted LaTeX (e.g. '\\t' in \\text/\\times)": re.compile(
+        r"(?:^|[^a-zA-Z\\])(?:ext\{|imes\b|ceil\$|floor\$|rac\{)|\t"
+    ),
+    "Unrendered $ math delimiter": re.compile(r"\$"),
     "Raw $$ delimiter": re.compile(r"\$\$"),
     "Raw HTML <br>": re.compile(r"<br\s*/?>", re.I),
     "Raw GitHub [!ALERT] tag": re.compile(r"\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]"),

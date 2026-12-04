@@ -8,8 +8,8 @@
   "ref": 10,
   "will": 10,
   "speed": 20,
-  "max_ap": 6,
-  "status": 2,
+  "max_ap": 2,
+  "status": 30,
   "civil_spire_legal": false,
   "civil_ac_penalty": -5,
   "unarmed_damage_dice": "1d4",
@@ -38,14 +38,17 @@
       ]
     },
     {
-      "name": "Heavy Wrench / Club (Civil)",
+      "name": "Utility Knife (Civil 1d4)",
       "attack_bonus": 13,
-      "damage_dice": "2d6",
+      "damage_dice": "1d4",
       "flat_damage": 4,
-      "damage_type": "B",
+      "damage_type": "P",
       "range": 0,
       "ap_cost": 0,
-      "traits": [],
+      "traits": [
+        "agile",
+        "versatile_s"
+      ],
       "allowed_environments": [
         "civil_spire"
       ]
@@ -66,5 +69,6 @@
       "ref_bonus": 0,
       "will_bonus": 0
     }
-  }
+  },
+  "entity_type": "pc"
 }

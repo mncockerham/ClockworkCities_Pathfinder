@@ -1,0 +1,72 @@
+{
+  "name": "Warren Goblin Scrap-Boss (Lv1)",
+  "archetype": "WarrenGoblin",
+  "entity_type": "creature",
+  "level": 1,
+  "hp": 26,
+  "ac": 17,
+  "fort": 6,
+  "ref": 9,
+  "will": 5,
+  "perception": 6,
+  "speed": 25,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 8,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Scrap Cleaver",
+      "attack_bonus": 8,
+      "damage_dice": "1d6",
+      "flat_damage": 3,
+      "damage_type": "S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    },
+    {
+      "name": "Sycelium Neurotoxin Blowgun",
+      "attack_bonus": 0,
+      "damage_dice": "1d6",
+      "flat_damage": 2,
+      "damage_type": "Poison",
+      "range": 30,
+      "ap_cost": 0,
+      "traits": [
+        "poison"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ],
+      "save_type": "fort",
+      "save_dc": 15,
+      "save_damage_dice": "1d6",
+      "save_flat_damage": 2,
+      "action_cost": 2,
+      "cooldown_rounds": 2
+    }
+  ],
+  "abilities": {
+    "flee_at_50_hp": true
+  }
+}

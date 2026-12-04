@@ -8,8 +8,8 @@
   "ref": 13,
   "will": 11,
   "speed": 30,
-  "max_ap": 5,
-  "status": 7,
+  "max_ap": 1,
+  "status": 72,
   "civil_spire_legal": false,
   "civil_ac_penalty": -4,
   "unarmed_damage_dice": "1d4",
@@ -82,5 +82,6 @@
     "retainer_attack": 6,
     "retainer_damage_dice": "1d6",
     "retainer_flat_damage": 2
-  }
+  },
+  "entity_type": "pc"
 }

@@ -1,0 +1,67 @@
+{
+  "name": "Syndicate Enforcer (Lv2)",
+  "archetype": "SyndicateEnforcer",
+  "entity_type": "creature",
+  "level": 2,
+  "hp": 32,
+  "ac": 18,
+  "fort": 9,
+  "ref": 8,
+  "will": 6,
+  "perception": 7,
+  "speed": 25,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 10,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Brass Knuckledusters",
+      "attack_bonus": 10,
+      "damage_dice": "1d6",
+      "flat_damage": 4,
+      "damage_type": "B",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    },
+    {
+      "name": "Utility Knife (Civil 1d4)",
+      "attack_bonus": 10,
+      "damage_dice": "1d4",
+      "flat_damage": 4,
+      "damage_type": "P",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile",
+        "finesse"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "abilities": {
+    "damage_resistance_physical": 2
+  }
+}

@@ -8,8 +8,8 @@
   "ref": 21,
   "will": 17,
   "speed": 25,
-  "max_ap": 9,
-  "status": 2,
+  "max_ap": 5,
+  "status": 32,
   "civil_spire_legal": false,
   "civil_ac_penalty": -3,
   "unarmed_damage_dice": "1d4",
@@ -23,7 +23,7 @@
     {
       "name": "Service Rifle (Radiant High)",
       "attack_bonus": 21,
-      "damage_dice": "3d10",
+      "damage_dice": "2d10",
       "flat_damage": 5,
       "damage_type": "P/Electricity",
       "range": 120,
@@ -39,7 +39,7 @@
     {
       "name": "Service Rifle (Radiant Low)",
       "attack_bonus": 21,
-      "damage_dice": "3d8",
+      "damage_dice": "2d8",
       "flat_damage": 4,
       "damage_type": "P/Electricity",
       "range": 90,
@@ -55,7 +55,7 @@
     {
       "name": "Service Rifle (Neither-Tech Cartridge)",
       "attack_bonus": 23,
-      "damage_dice": "3d8",
+      "damage_dice": "2d8",
       "flat_damage": 4,
       "damage_type": "P",
       "range": 100,
@@ -116,5 +116,6 @@
     "cartridge_precision": true,
     "precision_dice": "2d6",
     "min_range_ft": 15
-  }
+  },
+  "entity_type": "pc"
 }

@@ -75,7 +75,7 @@ While instant mid-combat surgery remains impossible, the Chirurgeon possesses th
   - Patients are **not required to be bedridden**. They can perform standard camp maintenance, light wagon travel, reading, research, cooking, and light watch shifts.
   - They **cannot engage in combat ("fight or flight"), sprinting, heavy lifting, forced marching, or hard manual excavation labor**.
 - **Environmental Shift Limit (Total Shift $\le 2.0$):**
-  - Cellular regeneration requires a survivable biological environment. Convalescent healing **only functions if the patient's Total Environmental Shift Score ($	ext{Air Shift} + 	ext{Food Shift}$) is 2.0 or lower**. In hostile or foreign strata with Total Shift $> 2.0$, environmental toxicity blocks natural cellular healing until cleaner air or proper nourishment is reached.
+  - Cellular regeneration requires a survivable biological environment. Convalescent healing **only functions if the patient's Total Environmental Shift Score ($\text{Air Shift} + \text{Food Shift}$) is 2.0 or lower**. In hostile or foreign strata with Total Shift $> 2.0$, environmental toxicity blocks natural cellular healing until cleaner air or proper nourishment is reached.
 - **Chirurgeon Archetype / Field Medic Scaling:**
   - Non-Chirurgeons who take the Chirurgeon Dedication / Archetype possess this ability, but roll **1d4 per point of INT modifier** (instead of 1d6).
 

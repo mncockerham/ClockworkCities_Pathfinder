@@ -8,8 +8,8 @@
   "ref": 8,
   "will": 8,
   "speed": 20,
-  "max_ap": 6,
-  "status": 2,
+  "max_ap": 0,
+  "status": 30,
   "civil_spire_legal": false,
   "civil_ac_penalty": -5,
   "unarmed_damage_dice": "1d4",
@@ -23,7 +23,7 @@
     {
       "name": "Master Broadsword",
       "attack_bonus": 12,
-      "damage_dice": "2d8",
+      "damage_dice": "1d8",
       "flat_damage": 3,
       "damage_type": "S",
       "range": 0,
@@ -41,7 +41,7 @@
     {
       "name": "Service Crossbow (Closing Volley)",
       "attack_bonus": 11,
-      "damage_dice": "2d10",
+      "damage_dice": "1d10",
       "flat_damage": 2,
       "damage_type": "P",
       "range": 120,
@@ -77,5 +77,6 @@
     "shield_hardness": 7,
     "shield_hp": 30,
     "shield_raised_ac_bonus": 2
-  }
+  },
+  "entity_type": "pc"
 }

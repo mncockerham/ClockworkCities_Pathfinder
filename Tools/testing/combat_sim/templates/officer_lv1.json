@@ -2,14 +2,14 @@
   "name": "Officer (Lv1)",
   "archetype": "Officer",
   "level": 1,
-  "hp": 18,
+  "hp": 20,
   "ac": 16,
   "fort": 7,
   "ref": 5,
   "will": 7,
   "speed": 25,
-  "max_ap": 4,
-  "status": 3,
+  "max_ap": 1,
+  "status": 45,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -82,5 +82,6 @@
     "retainer_attack": 4,
     "retainer_damage_dice": "1d8",
     "retainer_flat_damage": 1
-  }
+  },
+  "entity_type": "pc"
 }

@@ -8,8 +8,8 @@
   "ref": 6,
   "will": 7,
   "speed": 25,
-  "max_ap": 5,
-  "status": 2,
+  "max_ap": 6,
+  "status": 38,
   "civil_spire_legal": false,
   "civil_ac_penalty": -3,
   "unarmed_damage_dice": "1d4",
@@ -134,5 +134,6 @@
     "backpack_turret_bonus": 7,
     "backpack_turret_dice": "1d8",
     "backpack_turret_flat": 3
-  }
+  },
+  "entity_type": "pc"
 }

@@ -11,12 +11,12 @@ This directory validates the math, mechanics, equipment progression, and operati
 
 | Category | Tactical Role / Niche | Representative Class | Character Name | File Reference |
 |---|---|---|---|---|
-| **Cat 1: Civil Spire Masters** | Unarmored parlor brawling & dueling | **Pugilist** | *Marcus "Ironjaw" Flint* | [`01_PC_Pugilist_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/01_PC_Pugilist_Lv1_Lv5.md) |
-| **Cat 2: High Radiant Specialists** | Wireless grid energy & barrier siege | **Clockwork Engineer** | *Theron Vane* | [`02_PC_ClockworkEngineer_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/02_PC_ClockworkEngineer_Lv1_Lv5.md) |
-| **Cat 3: Low Radiant Specialists** | Airship deck firing & mid-range guns | **Clockwork Rifleman** | *Sergeant Donald Kroll* | [`03_PC_ClockworkRifleman_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/03_PC_ClockworkRifleman_Lv1_Lv5.md) |
-| **Cat 4: The Neither / Outland** | Gridless wilderness, bows & raw steel | **Scout** | *Rowan Thorne* | [`04_PC_Scout_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/04_PC_Scout_Lv1_Lv5.md) |
-| **Cat 5: Broad Generalists** | Versatile heavy arms across all settings | **Soldier** | *Corbin Hall* | [`05_PC_Soldier_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/05_PC_Soldier_Lv1_Lv5.md) |
-| **Cat 6: Influence Classes** | 70/30 soft power, commerce & retainers | **Merchant** | *Aldous Sterling* | [`06_PC_Merchant_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/06_PC_Merchant_Lv1_Lv5.md) |
+| **Cat 1: Civil Spire Masters** | Unarmored parlor brawling & dueling | **Pugilist** | *Marcus "Ironjaw" Flint* | [`01_PC_Pugilist_Lv1_Lv5.md`](01_PC_Pugilist_Lv1_Lv5.md) |
+| **Cat 2: High Radiant Specialists** | Wireless grid energy & barrier siege | **Clockwork Engineer** | *Theron Vane* | [`02_PC_ClockworkEngineer_Lv1_Lv5.md`](02_PC_ClockworkEngineer_Lv1_Lv5.md) |
+| **Cat 3: Low Radiant Specialists** | Airship deck firing & mid-range guns | **Clockwork Rifleman** | *Sergeant Donald Kroll* | [`03_PC_ClockworkRifleman_Lv1_Lv5.md`](03_PC_ClockworkRifleman_Lv1_Lv5.md) |
+| **Cat 4: The Neither / Outland** | Gridless wilderness, bows & raw steel | **Scout** | *Rowan Thorne* | [`04_PC_Scout_Lv1_Lv5.md`](04_PC_Scout_Lv1_Lv5.md) |
+| **Cat 5: Broad Generalists** | Versatile heavy arms across all settings | **Soldier** | *Corbin Hall* | [`05_PC_Soldier_Lv1_Lv5.md`](05_PC_Soldier_Lv1_Lv5.md) |
+| **Cat 6: Influence Classes** | 70/30 soft power, commerce & retainers | **Merchant** | *Aldous Sterling* | [`06_PC_Merchant_Lv1_Lv5.md`](06_PC_Merchant_Lv1_Lv5.md) |
 
 ---
 
@@ -24,15 +24,15 @@ This directory validates the math, mechanics, equipment progression, and operati
 
 | NPC Class | In-World Role | Key Features | File Reference |
 |---|---|---|---|
-| **Laborer** | Slum hauler, factory hand, miner | Heavy Hauler, Improvised Tool d6, Fortitude Expert | [`07_NPC_Laborer_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/07_NPC_Laborer_Lv1_Lv5.md) |
-| **Professional** | Barrister, accountant, teacher | Bureaucratic Shield, Lore Mastery, Will Expert | [`08_NPC_Professional_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/08_NPC_Professional_Lv1_Lv5.md) |
-| **Commoner** | Tavern keeper, shopkeeper, servant | Ward Gossip Network, Call the Watch, Cover bonus | [`09_NPC_Commoner_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/09_NPC_Commoner_Lv1_Lv5.md) |
-| **Craftsman** | Blacksmith apprentice, carpenter, tanner | Workshop Maintenance, Lye/Sledge strike, Resilient | [`10_NPC_Craftsman_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/10_NPC_Craftsman_Lv1_Lv5.md) |
-| **Noble (Civilian)** | Estate heir, salon dilettante, patron | Aristocratic Privilege, Retinue Call, Salon Fencing | [`11_NPC_Noble_Lv1_Lv5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/11_NPC_Noble_Lv1_Lv5.md) |
+| **Laborer** | Slum hauler, factory hand, miner | Heavy Hauler, Improvised Tool d6, Fortitude Expert | [`07_NPC_Laborer_Lv1_Lv5.md`](07_NPC_Laborer_Lv1_Lv5.md) |
+| **Professional** | Barrister, accountant, teacher | Bureaucratic Shield, Lore Mastery, Will Expert | [`08_NPC_Professional_Lv1_Lv5.md`](08_NPC_Professional_Lv1_Lv5.md) |
+| **Commoner** | Tavern keeper, shopkeeper, servant | Ward Gossip Network, Call the Watch, Cover bonus | [`09_NPC_Commoner_Lv1_Lv5.md`](09_NPC_Commoner_Lv1_Lv5.md) |
+| **Craftsman** | Blacksmith apprentice, carpenter, tanner | Workshop Maintenance, Lye/Sledge strike, Resilient | [`10_NPC_Craftsman_Lv1_Lv5.md`](10_NPC_Craftsman_Lv1_Lv5.md) |
+| **Noble (Civilian)** | Estate heir, salon dilettante, patron | Aristocratic Privilege, Retinue Call, Salon Fencing | [`11_NPC_Noble_Lv1_Lv5.md`](11_NPC_Noble_Lv1_Lv5.md) |
 
 ---
 
 ## Civilian-Template Level 5 PCs
 
 Detailed comparative sheet showing the 6 Level 5 PC builds adjusted with the **Civilian Background / Protected Status Template** (incorporating everyday trade skills, social standing modifiers, and adjusted resilience):
-- Located at: [`12_Civilian_PCs_Level5.md`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/CharacterExmples20261028/12_Civilian_PCs_Level5.md)
+- Located at: [`12_Civilian_PCs_Level5.md`](12_Civilian_PCs_Level5.md)

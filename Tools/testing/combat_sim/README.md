@@ -90,5 +90,5 @@ Character files live in this directory. You can add or modify any character:
 }
 ```
 
-For in-depth testing methodology, exotic creature save mechanics, Neither-tech pulse defense rules, and benchmark survival baselines, see [TESTING_REFERENCE.md](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/combat_sim/TESTING_REFERENCE.md).
+For in-depth testing methodology, exotic creature save mechanics, Neither-tech pulse defense rules, and benchmark survival baselines, see [TESTING_REFERENCE.md](TESTING_REFERENCE.md).
 

@@ -1,0 +1,46 @@
+{
+  "name": "Cinder-Jaw Apex Tyrant \u2014 T-Rex (Lv10)",
+  "archetype": "CinderJawTyrant",
+  "entity_type": "creature",
+  "level": 10,
+  "hp": 195,
+  "ac": 29,
+  "fort": 22,
+  "ref": 17,
+  "will": 16,
+  "perception": 18,
+  "speed": 40,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": false,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 22,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Crushing Apex Jaws",
+      "attack_bonus": 22,
+      "damage_dice": "3d12",
+      "flat_damage": 12,
+      "damage_type": "P",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "deadly_d12"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "abilities": {
+    "damage_resistance_physical": 5
+  }
+}

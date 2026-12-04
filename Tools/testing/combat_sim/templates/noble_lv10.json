@@ -8,8 +8,8 @@
   "ref": 18,
   "will": 21,
   "speed": 25,
-  "max_ap": 8,
-  "status": 6,
+  "max_ap": 5,
+  "status": 70,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -23,7 +23,7 @@
     {
       "name": "Ancestral Fair Steel Rapier (Outlands)",
       "attack_bonus": 20,
-      "damage_dice": "3d6",
+      "damage_dice": "2d6",
       "flat_damage": 5,
       "damage_type": "P",
       "range": 0,
@@ -59,7 +59,7 @@
     {
       "name": "Elven Dueling Pistol",
       "attack_bonus": 17,
-      "damage_dice": "3d8",
+      "damage_dice": "2d8",
       "flat_damage": 3,
       "damage_type": "P",
       "range": 40,
@@ -85,5 +85,6 @@
     "retainer_damage_dice": "2d8",
     "retainer_flat_damage": 3,
     "social_authority_bonus": 5
-  }
+  },
+  "entity_type": "pc"
 }

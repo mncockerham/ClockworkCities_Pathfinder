@@ -8,38 +8,71 @@
   "ref": 20,
   "will": 17,
   "speed": 25,
-  "max_ap": 8,
-  "status": 2,
+  "max_ap": 1,
+  "status": 30,
   "civil_spire_legal": false,
   "civil_ac_penalty": -3,
-  "unarmed_damage_dice": "2d4",
+  "unarmed_damage_dice": "1d4",
   "unarmed_bonus": 18,
   "unarmed_flat_dmg": 3,
-  "unarmed_traits": ["agile", "nonlethal"],
+  "unarmed_traits": [
+    "agile",
+    "nonlethal"
+  ],
   "weapons": [
     {
-      "name": "+2 Greater Striking Composite Longbow",
+      "name": "+2 Striking Composite Longbow",
       "attack_bonus": 22,
-      "damage_dice": "3d8",
+      "damage_dice": "2d8",
       "flat_damage": 6,
       "damage_type": "P",
       "range": 100,
       "ap_cost": 0,
-      "traits": ["deadly_d10", "propulsive"],
-      "allowed_environments": ["high_radiant", "low_radiant", "the_neither"]
+      "traits": [
+        "deadly_d10",
+        "propulsive"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
     },
     {
       "name": "Shortsword (Backup Melee)",
       "attack_bonus": 20,
-      "damage_dice": "3d6",
+      "damage_dice": "2d6",
       "flat_damage": 4,
       "damage_type": "P/S",
       "range": 0,
       "ap_cost": 0,
-      "traits": ["agile", "finesse"],
-      "allowed_environments": ["civil_spire", "high_radiant", "low_radiant", "the_neither"]
+      "traits": [
+        "agile",
+        "finesse"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Utility Knife (Civil 1d4)",
+      "attack_bonus": 18,
+      "damage_dice": "1d4",
+      "flat_damage": 3,
+      "damage_type": "P",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile",
+        "versatile_s"
+      ],
+      "allowed_environments": [
+        "civil_spire"
+      ]
     }
   ],
-  "abilities": {}
+  "abilities": {},
+  "entity_type": "pc"
 }
-

@@ -8,8 +8,8 @@
   "ref": 6,
   "will": 6,
   "speed": 25,
-  "max_ap": 3,
-  "status": 3,
+  "max_ap": 5,
+  "status": 48,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -64,5 +64,6 @@
   "outland_abilities": {
     "temp_hp": 8,
     "damage_resistance_physical": 4
-  }
+  },
+  "entity_type": "pc"
 }

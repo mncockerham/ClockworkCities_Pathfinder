@@ -2,7 +2,7 @@
 
 - Goal: convert the Clockwork Cities setting to a heavily modified Pathfinder Core rule set.
 - Current Focus: Healing & Wound Thresholds (`AISummary/20_Healing.md`), Equipment systems (`Rules/04_EquipmentAndTech/`), and Class & Adversary Frameworks (`Classes/`).
-- Primary reference: `AISummary/WorldSummary.md`. Start here for all design work; only open `SourceDocuments/` when exact wording or detail is needed.
+- Primary reference: `AISummary/WorldSummary.md` (master router to the 6 focused setting briefs in `AISummary/World/`). Always load `AISummary/World/01_CorePhilosophy.md` plus only the specific topic file(s) needed for the current task; only open `SourceDocuments/` when exact wording or detail is needed.
 - `SourceDocuments/` = guidance only. `SourceDocuments/OlderIdeas/` = legacy reference; do NOT edit or delete, do NOT reuse its mechanics.
 - All mechanics from source docs are discarded; world facts (money, social class, wealth/status, exposure, humanity types) stay canon.
 - Base system: Pathfinder 2e Remaster (ORC). Never reproduce PF text; cite `[Book p.#]` and document only changes/new material. Conventions in `AISummary/00_RulesFoundation.md`.

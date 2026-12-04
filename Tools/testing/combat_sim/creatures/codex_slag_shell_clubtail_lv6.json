@@ -1,0 +1,47 @@
+{
+  "name": "Slag-Shell Clubtail \u2014 Ankylosaurus (Lv6)",
+  "archetype": "SlagShellClubtail",
+  "entity_type": "creature",
+  "level": 6,
+  "hp": 105,
+  "ac": 25,
+  "fort": 17,
+  "ref": 11,
+  "will": 11,
+  "perception": 13,
+  "speed": 25,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": false,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 16,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Neithercrete Tail Club",
+      "attack_bonus": 16,
+      "damage_dice": "2d10",
+      "flat_damage": 9,
+      "damage_type": "B",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "shove"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "abilities": {
+    "damage_resistance_physical": 6,
+    "flee_at_50_hp": true
+  }
+}

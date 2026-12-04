@@ -1,0 +1,79 @@
+{
+  "name": "Chirurgeon (Lv10 Capstone)",
+  "archetype": "Chirurgeon",
+  "level": 10,
+  "hp": 108,
+  "ac": 29,
+  "fort": 20,
+  "ref": 20,
+  "will": 20,
+  "speed": 25,
+  "max_ap": 10,
+  "status": 48,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 15,
+  "unarmed_flat_dmg": 3,
+  "unarmed_traits": [
+    "agile",
+    "nonlethal"
+  ],
+  "weapons": [
+    {
+      "name": "Surgical Scalpel / Lancet (Civil 1d4)",
+      "attack_bonus": 19,
+      "damage_dice": "1d4",
+      "flat_damage": 6,
+      "damage_type": "P/S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile",
+        "finesse",
+        "deadly_d8"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    },
+    {
+      "name": "Corrosive Acid Phial",
+      "attack_bonus": 18,
+      "damage_dice": "3d6",
+      "flat_damage": 8,
+      "damage_type": "Acid",
+      "range": 30,
+      "ap_cost": 0,
+      "traits": [
+        "bomb"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "abilities": {
+    "fast_healing": 6,
+    "start_combat_temp_hp": 15
+  },
+  "outland_abilities": {
+    "temp_hp": 50,
+    "damage_resistance_physical": 10
+  },
+  "entity_type": "pc",
+  "capstone_milestones": 4,
+  "capstone_features": [
+    "Veteran Defensive Polish (Unarmored Expert)",
+    "Relic Surgical Rig (+2 AP)",
+    "Capstone: Galvanic Ward Surge",
+    "Institutional Medical Mastery"
+  ]
+}

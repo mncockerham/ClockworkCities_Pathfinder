@@ -1,0 +1,89 @@
+{
+  "name": "Scout (Lv10 Capstone)",
+  "archetype": "Scout",
+  "level": 10,
+  "hp": 138,
+  "ac": 31,
+  "fort": 19,
+  "ref": 22,
+  "will": 20,
+  "speed": 30,
+  "max_ap": 4,
+  "status": 18,
+  "civil_spire_legal": false,
+  "civil_ac_penalty": -4,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 19,
+  "unarmed_flat_dmg": 6,
+  "unarmed_traits": [
+    "agile",
+    "nonlethal"
+  ],
+  "weapons": [
+    {
+      "name": "Composite Longbow",
+      "attack_bonus": 23,
+      "damage_dice": "3d8",
+      "flat_damage": 7,
+      "damage_type": "P",
+      "range": 100,
+      "ap_cost": 0,
+      "traits": [
+        "deadly_d10",
+        "propulsive"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Hunting Shortsword",
+      "attack_bonus": 21,
+      "damage_dice": "3d6",
+      "flat_damage": 7,
+      "damage_type": "P/S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile",
+        "finesse"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Utility Skinning Knife (Civil 1d4)",
+      "attack_bonus": 21,
+      "damage_dice": "1d4",
+      "flat_damage": 6,
+      "damage_type": "P/S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile",
+        "finesse"
+      ],
+      "allowed_environments": [
+        "civil_spire"
+      ]
+    }
+  ],
+  "abilities": {
+    "damage_resistance_physical": 1,
+    "ignore_physical_resistance": 5,
+    "rapid_twin_shot": true
+  },
+  "entity_type": "pc",
+  "capstone_milestones": 4,
+  "capstone_features": [
+    "Veteran Defensive Polish (Armor Expert)",
+    "Capstone: Apex Outland Hunter (+2 Atk, Twin Shot)",
+    "Relic Calibration: Mitheral-Limb Warbow",
+    "Frontier Ranger Charter"
+  ]
+}

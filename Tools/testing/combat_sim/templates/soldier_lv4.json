@@ -8,8 +8,8 @@
   "ref": 9,
   "will": 9,
   "speed": 20,
-  "max_ap": 6,
-  "status": 2,
+  "max_ap": 0,
+  "status": 30,
   "civil_spire_legal": false,
   "civil_ac_penalty": -5,
   "unarmed_damage_dice": "1d4",
@@ -77,5 +77,6 @@
     "shield_hardness": 7,
     "shield_hp": 30,
     "shield_raised_ac_bonus": 2
-  }
+  },
+  "entity_type": "pc"
 }

@@ -1,0 +1,71 @@
+{
+  "name": "Deep Void Sovereign (Lv14 PL+4 Cataclysm)",
+  "archetype": "DeepVoidSovereign",
+  "entity_type": "creature",
+  "level": 14,
+  "hp": 320,
+  "ac": 36,
+  "fort": 28,
+  "ref": 22,
+  "will": 25,
+  "perception": 23,
+  "speed": 35,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": false,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 29,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Abyssal Tendril Crush",
+      "attack_bonus": 29,
+      "damage_dice": "3d12",
+      "flat_damage": 17,
+      "damage_type": "B",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "deadly_d12"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    },
+    {
+      "name": "Boiling Steam & Necrotic Surge",
+      "attack_bonus": 0,
+      "damage_dice": "7d10",
+      "flat_damage": 12,
+      "damage_type": "Fire",
+      "range": 50,
+      "ap_cost": 0,
+      "traits": [
+        "neither"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ],
+      "save_type": "fort",
+      "save_dc": 35,
+      "save_damage_dice": "7d10",
+      "save_flat_damage": 12,
+      "action_cost": 2,
+      "cooldown_rounds": 2
+    }
+  ],
+  "abilities": {
+    "damage_resistance_physical": 12,
+    "fast_healing": 12
+  }
+}

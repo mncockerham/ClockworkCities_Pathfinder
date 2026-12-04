@@ -1,0 +1,50 @@
+{
+  "name": "Spire Vampire Enforcer (Lv7)",
+  "archetype": "SpireVampire",
+  "entity_type": "creature",
+  "level": 7,
+  "hp": 115,
+  "ac": 25,
+  "fort": 14,
+  "ref": 18,
+  "will": 16,
+  "perception": 14,
+  "speed": 35,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 18,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Vampiric Claws (Blood Siphon)",
+      "attack_bonus": 18,
+      "damage_dice": "2d8",
+      "flat_damage": 8,
+      "damage_type": "S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile",
+        "finesse"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "abilities": {
+    "quickened_strike": true,
+    "blood_siphon_heal": 7,
+    "fast_healing": 5
+  }
+}

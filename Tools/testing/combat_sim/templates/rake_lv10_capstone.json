@@ -1,0 +1,125 @@
+{
+  "name": "Rake (Lv10 Capstone)",
+  "archetype": "Rake",
+  "level": 10,
+  "hp": 128,
+  "ac": 31,
+  "fort": 18,
+  "ref": 21,
+  "will": 20,
+  "speed": 30,
+  "max_ap": 1,
+  "status": 66,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 16,
+  "unarmed_flat_dmg": 3,
+  "unarmed_traits": [
+    "agile",
+    "nonlethal"
+  ],
+  "weapons": [
+    {
+      "name": "Fair Steel Salon Rapier (Civil 1d6)",
+      "attack_bonus": 23,
+      "damage_dice": "1d6",
+      "flat_damage": 11,
+      "damage_type": "P",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "deadly_d8",
+        "disarm",
+        "finesse"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Dueling Pistol",
+      "attack_bonus": 19,
+      "damage_dice": "3d8",
+      "flat_damage": 6,
+      "damage_type": "P",
+      "range": 40,
+      "ap_cost": 0,
+      "traits": [
+        "cartridge",
+        "fatal_d10",
+        "concealed"
+      ],
+      "ammo_capacity": 1,
+      "reload_actions": 1,
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
+    }
+  ],
+  "abilities": {
+    "quickened_strike": true
+  },
+  "outland_ac": 33,
+  "outland_weapons": [
+    {
+      "name": "Niracrest Dueling Rapier (+1 Striking)",
+      "attack_bonus": 24,
+      "damage_dice": "3d6",
+      "flat_damage": 14,
+      "damage_type": "P",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "deadly_d8",
+        "disarm",
+        "finesse"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    },
+    {
+      "name": "Combat Repeating Pistol (Mag 6)",
+      "attack_bonus": 22,
+      "damage_dice": "3d8",
+      "flat_damage": 9,
+      "damage_type": "P",
+      "range": 40,
+      "ap_cost": 0,
+      "traits": [
+        "cartridge",
+        "fatal_d10"
+      ],
+      "ammo_capacity": 6,
+      "reload_actions": 1,
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "outland_abilities": {
+    "shield_block": true,
+    "shield_hp": 40,
+    "shield_hardness": 10
+  },
+  "entity_type": "pc",
+  "capstone_milestones": 4,
+  "capstone_features": [
+    "Veteran Defensive Polish (Light Armor Expert)",
+    "Capstone: Duelist's Flourish (Quickened Strike)",
+    "Relic Calibration: Masterwork Salon Blade",
+    "High Society Infamy"
+  ]
+}

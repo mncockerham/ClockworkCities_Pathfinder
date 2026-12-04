@@ -1,0 +1,45 @@
+{
+  "name": "Ward Constable (Lv1)",
+  "archetype": "WardConstable",
+  "entity_type": "creature",
+  "level": 1,
+  "hp": 20,
+  "ac": 16,
+  "fort": 7,
+  "ref": 6,
+  "will": 6,
+  "perception": 6,
+  "speed": 25,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 8,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Spire Duty Baton",
+      "attack_bonus": 8,
+      "damage_dice": "1d6",
+      "flat_damage": 3,
+      "damage_type": "B",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "nonlethal"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "abilities": {}
+}

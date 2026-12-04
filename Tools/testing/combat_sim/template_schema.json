@@ -32,11 +32,28 @@
       "type": "string",
       "description": "Class or creature category identifier (e.g., 'Pugilist', 'Soldier', 'BruteBear')"
     },
+    "entity_type": {
+      "type": "string",
+      "enum": ["pc", "npc", "creature"],
+      "description": "Actor category (PC/NPC capped at Level 10 + Capstone Mastery; Creatures/Adversaries capped at Level 14 under E10)"
+    },
     "level": {
       "type": "integer",
       "minimum": 1,
-      "maximum": 20,
-      "description": "Target character or creature level"
+      "maximum": 14,
+      "description": "Target character level (1-10 for PC/NPC under E10) or creature/adversary level (1-14, PL+4 Campaign Cataclysm cap)"
+    },
+    "capstone_milestones": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6,
+      "default": 0,
+      "description": "Horizontal Capstone Mastery milestones earned at Level 10 (only valid when level == 10)"
+    },
+    "capstone_features": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Selected E10 Capstone Mastery advancements (Capstone Feats, Veteran Defensive Polish, Masterwork/Relic Calibration, Institutional Mastery)"
     },
     "hp": {
       "type": "integer",
@@ -73,8 +90,8 @@
     "status": {
       "type": "integer",
       "minimum": 0,
-      "maximum": 7,
-      "description": "Civic Social Status tier (0=Warrens, 2=Guild/Military, 6=Wall Merchant/Noble)"
+      "maximum": 100,
+      "description": "Civic Social Status on the canonical 0-100 scale (legacy 0-7 values remain accepted)"
     },
     "civil_spire_legal": {
       "type": "boolean",
@@ -157,6 +174,20 @@
       "description": "Active and passive tactical features",
       "properties": {
         "flurry_of_blows": { "type": "boolean", "description": "2 unarmed strikes for 1 action (Pugilist)" },
+        "rapid_twin_shot": { "type": "boolean", "description": "1 action for 2 ranged bow/repeating-crossbow strikes (Marksman Rapid Twin-Shaft)" },
+        "reduced_bow_map": { "type": "integer", "minimum": 0, "maximum": 2, "description": "MAP reduction step for Reload 0 bows (1 => -4/-8 Longbowman Creed; 2 => -3/-6 Lv9+ Elastic Cam Momentum)" },
+        "ignore_physical_resistance": { "type": "integer", "minimum": 0, "description": "Physical resistance / Hardness bypassed on strikes (Tempered Bodkin / Armor-Punching Windlass / Tusk-Breaker)" },
+        "bonded_mount": {
+          "type": "object",
+          "description": "WarRider bonded war-mount stats active outside civil_spire (independent HP pool, Instinctive Spur strike, Cavalcade Charge bonus)"
+        },
+        "construct_armor_hardness": { "type": "integer", "minimum": 0, "description": "Clockwork Construct Armor Hardness while >50% HP (halves and drops AC by 2 at <=50% HP)" },
+        "fast_healing": { "type": "integer", "minimum": 0, "description": "HP regenerated at start of each turn (Juggernaut / Vampire Patriarch / Sovereign Warden)" },
+        "quickened_strike": { "type": "boolean", "description": "Gains +1 extra action per turn (4 actions total; e.g. Spire Vampire)" },
+        "cognitive_frenzy": { "type": "boolean", "description": "Below 50% HP: +2 attack bonus, -2 AC (The Beast)" },
+        "flee_at_50_hp": { "type": "boolean", "description": "50% Disengagement Rule: natural beast flees combat when reduced to <=50% HP" },
+        "damage_immunity_electricity": { "type": "boolean", "description": "Immune to Electricity damage (Neither Storm Drake)" },
+        "blood_siphon_heal": { "type": "integer", "minimum": 0, "description": "HP healed on successful melee hit (Spire Vampire Blood Siphon)" },
         "damage_resistance_physical": { "type": "integer", "minimum": 0, "description": "Flat reduction against all physical kinetic damage (Pugilist, Brute, Heavy armor)" },
         "radiant_barrier": { "type": "boolean", "description": "Generates wireless inductive force shield" },
         "barrier_temp_hp_high": { "type": "integer", "description": "Temporary HP granted in High Radiant zones" },

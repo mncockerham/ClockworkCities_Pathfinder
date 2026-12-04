@@ -15,7 +15,7 @@
 This repository holds a **heavily modified Pathfinder 2e Remaster (ORC)** conversion of the **Clockwork Cities** setting. We **never reproduce Pathfinder rulebook text**—we cite `[Book p.#]` and document only what is **New, Modified, Replaced, or Removed**.
 
 ### Your First 4 Files to Skim When Returning
-1. **[AISummary/WorldSummary.md](../AISummary/WorldSummary.md)** — Fast compressed refresher on the entire setting canon (Aither, Neither, Zone, 6 Humanity types, currency, 0–100 social hierarchy, Arclean, New Avalon).
+1. **[AISummary/WorldSummary.md](../AISummary/WorldSummary.md)** — Lightweight routing index to the 6 focused setting briefs in `AISummary/World/` (`01_CorePhilosophy.md`, `02_History.md`, `03_CurrentPolitics.md`, `04_SpireStructureAndLaws.md`, `05_WorldOutsideTheSpire.md`, `06_SocialStatus.md`).
 2. **[AISummary/00_RulesFoundation.md](../AISummary/00_RulesFoundation.md)** — Core design philosophy, PF2e citation rules, Spire weapon laws, social `Understanding` principles, and the 3-tier decision hierarchy.
 3. **[AISummary/ActivePriorityQueue.md](../AISummary/ActivePriorityQueue.md)** — Whatever open design problems were actively being worked on before your break.
 4. **[Rules/_drafts/FocusAndDevelopment.md](../Rules/_drafts/FocusAndDevelopment.md)** — Longer-term development roadmap and pending playtest items.
@@ -81,7 +81,7 @@ ClockworkCities_Pathfinder/
 1. **Editing existing lore:** Open the relevant file (`01_History.md` through `04_NewAvalon.md`). Keep the tone descriptive—explain *how the Spire, kingdoms, law, and social classes work in-world*, leaving dice math and DCs to `Rules/`.
 2. **Adding a new setting chapter:** Name it with the next numeric prefix (e.g., `World/05_ArconaSpire.md` or `World/05_NeighboringKingdoms.md`). The printable book builder will automatically discover and include it in `Clockwork_world.docx`.
 3. **Adding maps or schematics:** Put SVG/PNG files in `World/images/` and reference them with a relative path: `![Map Caption](images/my_map.svg)`.
-4. **Sync AI canon:** If you change a core world fact (a city, ruler, currency detail, or historical date), update the matching section in `AISummary/WorldSummary.md`.
+4. **Sync AI canon:** If you change a core world fact (a city, ruler, currency detail, or historical date), update the matching topic file in `AISummary/World/` (indexed in `AISummary/WorldSummary.md`).
 5. **Rebuild just the World book:**
    ```powershell
    python Tools/build_printable_books.py --book world
@@ -109,7 +109,7 @@ ClockworkCities_Pathfinder/
    - `02_SkillsAndFeats/` — Skills, Understanding, Feats
    - `03_CoreSystems/` — Healing/Wounds, The Neither, Social Status/Corruption rules, Wealth/Currency
    - `04_EquipmentAndTech/` — Equipment Catalog, Social Tier gear, Ranged Weapons, NeitherTeck, Bombardier (put tactical SVGs in `Rules/04_EquipmentAndTech/images/`)
-   - `05_AdversariesAndAllies/` — Mounts, Retainers, NPCs, Creature Codex
+   - `05_MountsAndRetainers/` — Mounts, Clockwork Horses, and Retainers *(adversaries, NPCs, and creature templates live in `CreatureCodex/`)*
 2. **Use `Rules/_drafts/` as your sandbox:** Put experimental mechanics (like `edges.md`) in `Rules/_drafts/` while iterating. Once a rule is locked in as canon, move it into `01_`–`05_` so it automatically enters standard printable builds.
 3. **Sync AI canon:** If you revise core healing math, magic/NeitherTeck rules, or class environments, update `AISummary/20_Healing.md`, `AISummary/10_Magic.md`, `AISummary/30_ClassEnvironments.md`, or `AISummary/00_RulesFoundation.md`.
 4. **Rebuild just the Rules book:**

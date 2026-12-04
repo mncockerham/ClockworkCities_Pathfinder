@@ -8,8 +8,8 @@
   "ref": 11,
   "will": 13,
   "speed": 25,
-  "max_ap": 6,
-  "status": 6,
+  "max_ap": 3,
+  "status": 82,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -83,7 +83,7 @@
     {
       "name": "Pistol Cane",
       "attack_bonus": 10,
-      "damage_dice": "1d8",
+      "damage_dice": "2d8",
       "flat_damage": 1,
       "damage_type": "P",
       "range": 30,
@@ -110,5 +110,6 @@
     "retainer_damage_dice": "1d8",
     "retainer_flat_damage": 2,
     "bombardier_throw_bonus": 7
-  }
+  },
+  "entity_type": "pc"
 }

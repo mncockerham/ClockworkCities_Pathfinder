@@ -8,8 +8,8 @@
   "ref": 13,
   "will": 10,
   "speed": 35,
-  "max_ap": 8,
-  "status": 0,
+  "max_ap": 0,
+  "status": 10,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "2d6",
@@ -105,5 +105,6 @@
         "wilderness"
       ]
     }
-  ]
+  ],
+  "entity_type": "pc"
 }

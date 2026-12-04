@@ -8,8 +8,8 @@
   "ref": 5,
   "will": 8,
   "speed": 25,
-  "max_ap": 6,
-  "status": 4,
+  "max_ap": 5,
+  "status": 55,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -27,7 +27,7 @@
       "flat_damage": 3,
       "damage_type": "Electricity",
       "range": 80,
-      "ap_cost": 3,
+      "ap_cost": 2,
       "traits": [
         "radiant",
         "deadly_d10"
@@ -43,7 +43,7 @@
       "flat_damage": 2,
       "damage_type": "Electricity",
       "range": 60,
-      "ap_cost": 3,
+      "ap_cost": 2,
       "traits": [
         "radiant",
         "deadly_d10"
@@ -115,5 +115,6 @@
     "calculated_strike": true,
     "calculated_strike_dice": "1d6",
     "calculated_strike_ap_cost": 1
-  }
+  },
+  "entity_type": "pc"
 }

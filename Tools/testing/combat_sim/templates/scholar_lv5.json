@@ -8,8 +8,8 @@
   "ref": 10,
   "will": 14,
   "speed": 25,
-  "max_ap": 10,
-  "status": 4,
+  "max_ap": 6,
+  "status": 55,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -27,7 +27,7 @@
       "flat_damage": 5,
       "damage_type": "Electricity",
       "range": 80,
-      "ap_cost": 3,
+      "ap_cost": 2,
       "traits": [
         "radiant",
         "deadly_d10"
@@ -43,7 +43,7 @@
       "flat_damage": 3,
       "damage_type": "Electricity",
       "range": 60,
-      "ap_cost": 3,
+      "ap_cost": 2,
       "traits": [
         "radiant",
         "deadly_d10"
@@ -74,7 +74,7 @@
     {
       "name": "Scholastic Stave / Cane",
       "attack_bonus": 9,
-      "damage_dice": "1d6",
+      "damage_dice": "2d6",
       "flat_damage": 1,
       "damage_type": "B",
       "range": 0,
@@ -115,5 +115,6 @@
     "calculated_strike": true,
     "calculated_strike_dice": "2d6",
     "calculated_strike_ap_cost": 1
-  }
+  },
+  "entity_type": "pc"
 }

@@ -1,0 +1,70 @@
+{
+  "name": "Troglodyte Ambush-Stalker (Lv3)",
+  "archetype": "Troglodyte",
+  "entity_type": "creature",
+  "level": 3,
+  "hp": 46,
+  "ac": 18,
+  "fort": 10,
+  "ref": 10,
+  "will": 7,
+  "perception": 9,
+  "speed": 25,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": false,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 11,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Rending Claws",
+      "attack_bonus": 11,
+      "damage_dice": "1d8",
+      "flat_damage": 5,
+      "damage_type": "S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    },
+    {
+      "name": "Nauseating Stench Musk",
+      "attack_bonus": 0,
+      "damage_dice": "2d6",
+      "flat_damage": 3,
+      "damage_type": "Poison",
+      "range": 15,
+      "ap_cost": 0,
+      "traits": [
+        "poison"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ],
+      "save_type": "fort",
+      "save_dc": 18,
+      "save_damage_dice": "2d6",
+      "save_flat_damage": 3,
+      "action_cost": 2,
+      "cooldown_rounds": 2
+    }
+  ],
+  "abilities": {
+    "damage_resistance_physical": 2
+  }
+}

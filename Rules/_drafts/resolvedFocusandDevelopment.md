@@ -71,7 +71,7 @@
 ## 2. Class Divisions & Role Resolutions
 
 ### A. Clockwork Engineer vs. Artisan Division [RESOLVED]
-- **References:** [`Classes/Core/ClockworkEngineer.md`](../../Classes/Core/ClockworkEngineer.md), [`Classes/Artisan.md`](../../Classes/Artisan.md)
+- **References:** [`Classes/Core/ClockworkEngineer.md`](../../Classes/Core/ClockworkEngineer.md) *(absorbs former `Classes/Artisan.md`)*
 - **Resolution:**
   - **Artisan (Logistical Backbone):** Specializes in **Passive Loadout Capacity**, institutional manufacturing, party-wide equipment conditioning (+1 to +3 non-magical bonuses), structural vulnerability exploitation, and mundane tradecraft. Flagged with a player advisory noting its downtime/support focus.
   - **Clockwork Engineer (Combat Overclocker):** Specializes in **Active Surge prototype overclocks**, unstable mechanical innovations (Armor or Weapon), Overdrive burst damage, and high-risk field discharges.
@@ -81,7 +81,7 @@
 - **Resolution:** Established the Survivor as the premier master of **Stealth, Thievery (lockpicking), and Deception** in Spires and urban centers. Added *Urban Infiltration Mastery* (+1 circumstance bonus to lockpicking, hiding, and impersonation in civil settlements) and synergy with `[Clandestine]` and `[Professional]` tags.
 
 ### C. Chirurgeon & Mad Bomber: Core Ability AP Autonomy & Spire Volatile Solution Law [RESOLVED]
-- **References:** [`Classes/Core/Chirurgeon.md`](../../Classes/Core/Chirurgeon.md), [`Classes/MadBomber.md`](../../Classes/MadBomber.md), [`World/02_WorldAndLaw.md`](../../World/02_WorldAndLaw.md)
+- **References:** [`Classes/Core/Chirurgeon.md`](../../Classes/Core/Chirurgeon.md), [`Rules/04_EquipmentAndTech/Bombardier.md`](../04_EquipmentAndTech/Bombardier.md) *(replaces former `Classes/MadBomber.md`)*, [`World/02_WorldAndLaw.md`](../../World/02_WorldAndLaw.md)
 - **Resolution:**
   - **0-AP Autonomy:** All personal class features, quick concoctions, field vials, medical sera, auto-injectors, demolition charges, and infused bombs cost **0 Active Surge AP** for the creator. AP costs apply only when handing items to untrained allies or when operating external energy/clockwork tech.
   - **Spire Law on Volatile Solutions (Civil Balance):** Ward Constables and authorities make **no distinction** between normal items and the improvised concoctions of Mad Bombers or Chirurgeons. In the Spires, a Chirurgeon may legally carry **pre-made healing items** (and safe medical precursors that **can only make healing items**). Carrying volatile offensive solutions (acids, poisons, or precursors that can synthesize them) is a severe violation treated **just as harshly as carrying a live grenade**.

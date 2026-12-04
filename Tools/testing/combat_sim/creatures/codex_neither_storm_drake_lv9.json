@@ -1,0 +1,70 @@
+{
+  "name": "Elder Storm Drake \u2014 Zone Skimmer (Lv9)",
+  "archetype": "NeitherStormDrake",
+  "entity_type": "creature",
+  "level": 9,
+  "hp": 155,
+  "ac": 28,
+  "fort": 18,
+  "ref": 21,
+  "will": 16,
+  "perception": 17,
+  "speed": 50,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": false,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 0,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Arc Discharge Breath (40-ft Cone)",
+      "attack_bonus": 0,
+      "damage_dice": "6d12",
+      "flat_damage": 6,
+      "damage_type": "Electricity",
+      "range": 40,
+      "ap_cost": 0,
+      "traits": [
+        "electricity"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ],
+      "save_type": "ref",
+      "save_dc": 27,
+      "save_damage_dice": "6d12",
+      "save_flat_damage": 6,
+      "action_cost": 2,
+      "cooldown_rounds": 2
+    },
+    {
+      "name": "Dielectric Fangs",
+      "attack_bonus": 21,
+      "damage_dice": "2d12",
+      "flat_damage": 9,
+      "damage_type": "P",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "deadly_d10"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "abilities": {
+    "damage_immunity_electricity": true
+  }
+}

@@ -8,8 +8,8 @@
   "ref": 9,
   "will": 11,
   "speed": 25,
-  "max_ap": 6,
-  "status": 6,
+  "max_ap": 2,
+  "status": 82,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -47,7 +47,7 @@
     {
       "name": "Fair Steel Spire Dueling Rapier (Outlands)",
       "attack_bonus": 10,
-      "damage_dice": "2d6",
+      "damage_dice": "1d6",
       "flat_damage": 2,
       "damage_type": "P",
       "range": 0,
@@ -110,5 +110,6 @@
     "retainer_damage_dice": "1d8",
     "retainer_flat_damage": 2,
     "bombardier_throw_bonus": 7
-  }
+  },
+  "entity_type": "pc"
 }

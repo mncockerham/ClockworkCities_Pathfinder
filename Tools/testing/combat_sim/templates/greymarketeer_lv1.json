@@ -8,8 +8,8 @@
   "ref": 8,
   "will": 7,
   "speed": 25,
-  "max_ap": 4,
-  "status": 3,
+  "max_ap": 2,
+  "status": 25,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -95,5 +95,6 @@
     "arc_deflection_screen": true,
     "deflection_ap_cost": 2,
     "deflection_ac_bonus": 3
-  }
+  },
+  "entity_type": "pc"
 }

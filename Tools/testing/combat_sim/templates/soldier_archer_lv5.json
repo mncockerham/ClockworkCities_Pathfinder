@@ -8,14 +8,17 @@
   "ref": 13,
   "will": 10,
   "speed": 25,
-  "max_ap": 6,
-  "status": 2,
+  "max_ap": 0,
+  "status": 30,
   "civil_spire_legal": false,
   "civil_ac_penalty": -3,
   "unarmed_damage_dice": "1d4",
   "unarmed_bonus": 11,
   "unarmed_flat_dmg": 2,
-  "unarmed_traits": ["agile", "nonlethal"],
+  "unarmed_traits": [
+    "agile",
+    "nonlethal"
+  ],
   "weapons": [
     {
       "name": "Master Composite Longbow",
@@ -25,8 +28,15 @@
       "damage_type": "P",
       "range": 100,
       "ap_cost": 0,
-      "traits": ["deadly_d10", "propulsive"],
-      "allowed_environments": ["high_radiant", "low_radiant", "the_neither"]
+      "traits": [
+        "deadly_d10",
+        "propulsive"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
     },
     {
       "name": "Shortsword (Backup Melee)",
@@ -36,10 +46,33 @@
       "damage_type": "P/S",
       "range": 0,
       "ap_cost": 0,
-      "traits": ["agile", "finesse"],
-      "allowed_environments": ["civil_spire", "high_radiant", "low_radiant", "the_neither"]
+      "traits": [
+        "agile",
+        "finesse"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither"
+      ]
+    },
+    {
+      "name": "Utility Knife (Civil 1d4)",
+      "attack_bonus": 11,
+      "damage_dice": "1d4",
+      "flat_damage": 2,
+      "damage_type": "P",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "agile",
+        "versatile_s"
+      ],
+      "allowed_environments": [
+        "civil_spire"
+      ]
     }
   ],
-  "abilities": {}
+  "abilities": {},
+  "entity_type": "pc"
 }
-

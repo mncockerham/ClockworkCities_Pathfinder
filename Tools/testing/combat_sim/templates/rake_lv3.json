@@ -8,8 +8,8 @@
   "ref": 12,
   "will": 9,
   "speed": 30,
-  "max_ap": 5,
-  "status": 5,
+  "max_ap": 0,
+  "status": 66,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -43,7 +43,7 @@
     {
       "name": "Dueling Pistol",
       "attack_bonus": 8,
-      "damage_dice": "2d8",
+      "damage_dice": "1d8",
       "flat_damage": 1,
       "damage_type": "P",
       "range": 40,
@@ -68,7 +68,7 @@
     {
       "name": "Niracrest Dueling Rapier (+1 Striking)",
       "attack_bonus": 12,
-      "damage_dice": "2d6",
+      "damage_dice": "1d6",
       "flat_damage": 6,
       "damage_type": "P",
       "range": 0,
@@ -79,7 +79,6 @@
         "finesse"
       ],
       "allowed_environments": [
-        "civil_spire",
         "high_radiant",
         "low_radiant",
         "the_neither",
@@ -89,7 +88,7 @@
     {
       "name": "Combat Repeating Pistol (Mag 6)",
       "attack_bonus": 11,
-      "damage_dice": "2d8",
+      "damage_dice": "1d8",
       "flat_damage": 3,
       "damage_type": "P",
       "range": 40,
@@ -112,5 +111,6 @@
     "shield_block": true,
     "shield_hp": 25,
     "shield_hardness": 6
-  }
+  },
+  "entity_type": "pc"
 }

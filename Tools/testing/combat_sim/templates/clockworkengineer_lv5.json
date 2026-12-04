@@ -8,8 +8,8 @@
   "ref": 11,
   "will": 12,
   "speed": 25,
-  "max_ap": 9,
-  "status": 2,
+  "max_ap": 7,
+  "status": 38,
   "civil_spire_legal": false,
   "civil_ac_penalty": -3,
   "unarmed_damage_dice": "1d4",
@@ -92,7 +92,7 @@
     {
       "name": "Heavy Wrench",
       "attack_bonus": 9,
-      "damage_dice": "1d6",
+      "damage_dice": "2d6",
       "flat_damage": 1,
       "damage_type": "B",
       "range": 0,
@@ -134,5 +134,6 @@
     "backpack_turret_bonus": 12,
     "backpack_turret_dice": "2d8",
     "backpack_turret_flat": 4
-  }
+  },
+  "entity_type": "pc"
 }

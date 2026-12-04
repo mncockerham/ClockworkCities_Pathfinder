@@ -75,7 +75,7 @@ In Spire society, full-time retainers (personal bodyguards, stewards, valets, ca
 Domestic household servants (chambermaids, cooks, scullery staff, laundry maids, footmen, and household valets) can be hired by **anyone with the money to employ them** (merchants, academics, professionals, and nobles alike). 
 
 Like retainers, their social standing reflects the household they serve:
-- **The -30 Formula (Floor: Status 16):** A domestic household servant operates at **$	ext{Employer's Status} - 30$**, but their status **will never drop below Status 16 (Freeman / Freewoman Baseline)** so long as they are employed:
+- **The -30 Formula (Floor: Status 16):** A domestic household servant operates at **$\text{Employer's Status} - 30$**, but their status **will never drop below Status 16 (Freeman / Freewoman Baseline)** so long as they are employed:
   - *Employed by a Freeman / Craftsman (Employer Status 25–40):* Operates at the **floor of Status 16** (respected free domestic worker).
   - *Employed by a Standard Merchant (Employer Status 50):* Operates at **Status 20** (recognized commercial household staff).
   - *Employed by a Lesser Noble (Employer Status 60):* Operates at **Status 30** (treated with the standing of a junior clerk or shopkeeper).

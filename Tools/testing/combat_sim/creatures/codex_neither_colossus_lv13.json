@@ -1,0 +1,71 @@
+{
+  "name": "Apex Neither Colossus (Lv13 PL+3 Boss)",
+  "archetype": "NeitherColossus",
+  "entity_type": "creature",
+  "level": 13,
+  "hp": 275,
+  "ac": 34,
+  "fort": 27,
+  "ref": 19,
+  "will": 21,
+  "perception": 22,
+  "speed": 30,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": false,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 27,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Ground-Shaking Slam",
+      "attack_bonus": 27,
+      "damage_dice": "3d12",
+      "flat_damage": 15,
+      "damage_type": "B",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "shove"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    },
+    {
+      "name": "Atmospheric Dead-Zone Pulse",
+      "attack_bonus": 0,
+      "damage_dice": "6d10",
+      "flat_damage": 10,
+      "damage_type": "Acid",
+      "range": 45,
+      "ap_cost": 0,
+      "traits": [
+        "neither"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ],
+      "save_type": "fort",
+      "save_dc": 33,
+      "save_damage_dice": "6d10",
+      "save_flat_damage": 10,
+      "action_cost": 2,
+      "cooldown_rounds": 2
+    }
+  ],
+  "abilities": {
+    "damage_resistance_physical": 10,
+    "fast_healing": 10
+  }
+}

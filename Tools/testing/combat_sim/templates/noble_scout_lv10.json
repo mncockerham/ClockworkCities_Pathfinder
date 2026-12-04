@@ -8,8 +8,8 @@
   "ref": 20,
   "will": 18,
   "speed": 30,
-  "max_ap": 8,
-  "status": 7,
+  "max_ap": 3,
+  "status": 72,
   "civil_spire_legal": false,
   "civil_ac_penalty": -4,
   "unarmed_damage_dice": "1d4",
@@ -40,7 +40,7 @@
     {
       "name": "Composite Longbow",
       "attack_bonus": 21,
-      "damage_dice": "3d8",
+      "damage_dice": "2d8",
       "flat_damage": 4,
       "damage_type": "P",
       "range": 100,
@@ -58,7 +58,7 @@
     {
       "name": "Hunting Shortsword",
       "attack_bonus": 19,
-      "damage_dice": "3d6",
+      "damage_dice": "2d6",
       "flat_damage": 4,
       "damage_type": "P/S",
       "range": 0,
@@ -82,5 +82,6 @@
     "retainer_attack": 8,
     "retainer_damage_dice": "1d6",
     "retainer_flat_damage": 2
-  }
+  },
+  "entity_type": "pc"
 }

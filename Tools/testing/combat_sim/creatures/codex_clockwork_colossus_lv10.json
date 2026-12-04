@@ -1,0 +1,63 @@
+{
+  "name": "Royal Clockwork Colossus (Lv10)",
+  "archetype": "RoyalClockworkColossus",
+  "entity_type": "creature",
+  "level": 10,
+  "hp": 185,
+  "ac": 30,
+  "fort": 23,
+  "ref": 16,
+  "will": 17,
+  "perception": 18,
+  "speed": 25,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 22,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Steam Crusher Fist",
+      "attack_bonus": 22,
+      "damage_dice": "3d10",
+      "flat_damage": 12,
+      "damage_type": "B",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "shove"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    },
+    {
+      "name": "Dual Rotary Radiant Cannons",
+      "attack_bonus": 21,
+      "damage_dice": "3d10",
+      "flat_damage": 8,
+      "damage_type": "Electricity",
+      "range": 60,
+      "ap_cost": 0,
+      "traits": [
+        "radiant"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant"
+      ]
+    }
+  ],
+  "abilities": {
+    "construct_armor_hardness": 12
+  }
+}

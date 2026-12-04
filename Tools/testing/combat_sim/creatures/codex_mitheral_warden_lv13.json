@@ -1,0 +1,64 @@
+{
+  "name": "Mitheral Sovereign Warden (Lv13 PL+3 Boss)",
+  "archetype": "MitheralWarden",
+  "entity_type": "creature",
+  "level": 13,
+  "hp": 255,
+  "ac": 34,
+  "fort": 26,
+  "ref": 20,
+  "will": 21,
+  "perception": 22,
+  "speed": 25,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 27,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Sovereign Arc-Lance Emitter",
+      "attack_bonus": 27,
+      "damage_dice": "3d12",
+      "flat_damage": 13,
+      "damage_type": "Electricity",
+      "range": 60,
+      "ap_cost": 0,
+      "traits": [
+        "radiant"
+      ],
+      "allowed_environments": [
+        "high_radiant",
+        "low_radiant"
+      ]
+    },
+    {
+      "name": "Mitheral Siege Halberd",
+      "attack_bonus": 27,
+      "damage_dice": "3d12",
+      "flat_damage": 14,
+      "damage_type": "S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "deadly_d12"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "abilities": {
+    "construct_armor_hardness": 15,
+    "fast_healing": 10
+  }
+}

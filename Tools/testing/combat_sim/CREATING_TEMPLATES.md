@@ -17,7 +17,7 @@ This guide details how to build, scale, and update character and creature JSON t
 
 ## 2. Core Template Structure & Math Guidelines
 
-Every template must validate against [`template_schema.json`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/combat_sim/template_schema.json).
+Every template must validate against [`template_schema.json`](template_schema.json).
 
 ### A. Health & Trauma Bands
 $$\text{Hit Points} = \text{Ancestry Base (8)} + (\text{Class Base HP} \times \text{Level}) + (\text{Con Mod} \times \text{Level})$$
@@ -117,7 +117,7 @@ Include any relevant abilities in the `"abilities"` block:
 ## 5. Automated Bulk Generation
 
 To add a new class or re-tune existing classes across Levels 1, 5, and 10:
-1. Open [`generate_all_templates.py`](file:///c:/Users/mncoc/OneDrive/Documents/Git/ClockworkCities_Pathfinder/Tools/testing/combat_sim/generate_all_templates.py).
+1. Open [`generate_all_templates.py`](generate_all_templates.py).
 2. Add or modify the class definition in `CLASS_SPECS`.
 3. Run:
    ```powershell

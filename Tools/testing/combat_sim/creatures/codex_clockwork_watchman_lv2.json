@@ -1,0 +1,47 @@
+{
+  "name": "Clockwork Parade Watchman (Lv2)",
+  "archetype": "ClockworkWatchman",
+  "entity_type": "creature",
+  "level": 2,
+  "hp": 28,
+  "ac": 17,
+  "fort": 9,
+  "ref": 6,
+  "will": 6,
+  "perception": 7,
+  "speed": 20,
+  "max_ap": 0,
+  "status": 0,
+  "civil_spire_legal": true,
+  "civil_ac_penalty": 0,
+  "unarmed_damage_dice": "1d4",
+  "unarmed_bonus": 10,
+  "unarmed_flat_dmg": 2,
+  "unarmed_traits": [
+    "agile"
+  ],
+  "weapons": [
+    {
+      "name": "Spring-Loaded Halberd",
+      "attack_bonus": 10,
+      "damage_dice": "1d10",
+      "flat_damage": 4,
+      "damage_type": "S",
+      "range": 0,
+      "ap_cost": 0,
+      "traits": [
+        "versatile_p"
+      ],
+      "allowed_environments": [
+        "civil_spire",
+        "high_radiant",
+        "low_radiant",
+        "the_neither",
+        "wilderness"
+      ]
+    }
+  ],
+  "abilities": {
+    "construct_armor_hardness": 6
+  }
+}
