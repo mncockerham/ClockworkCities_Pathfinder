@@ -256,8 +256,8 @@ Standard `+2 Potency` and `Striking` enhancements represent apex guild metallurg
 - **Mitheral Metal (Weapons & Plating):** An extraordinarily rare, lightweight ore found only in the deepest, most dangerous subterranean shafts. Significantly lighter and tougher than standard steel, Mitheral holds an astonishing, self-truing razor edge that cleaves through armor without dulling.
 - **Mitheral Weave (Clothing & Padded Armor):** Masterwork garments interlinked with spun Mitheral filament. Worn by high nobility, royal investigators, and elite duelists; feather-light yet capable of halting high-caliber lead rounds and rapier thrusts.
 
-#### Tier 3 to Tier 5 (+3 to +5 Legendary Enhancement)
-At legendary levels of enhancement (`+3` and beyond), materials cease to follow standardized guild trade names. They bear **diverse regional, historical, and geological names** depending on their origin:
+#### Relic Tier (+2 Greater Striking / Item Lv 11–12 Bespoke Masterworks)
+At the out-of-store Relic ceiling (**Item Levels 11–12** under the E10 + Capstone cap), masterwork materials cease to follow standardized guild trade names. They bear **diverse regional, historical, and geological names** depending on their origin:
 - Ancient pre-collapse alloys recovered from Era 1 ruins (e.g., *Adamantine-Neither composites, Tempered Aegis-Steel*).
 - Deep-abyss crystalline carapaces harvested from Level 6 abyssal leviathans.
 - Meteoritic sky-iron captured from Zone lightning-struck aerolites.

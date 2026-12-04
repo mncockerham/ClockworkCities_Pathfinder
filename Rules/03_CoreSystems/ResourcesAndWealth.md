@@ -91,17 +91,17 @@ Every character's access to equipment, consumables, and discretionary coin is go
 | Social Class Bracket | Status Range | 1) Equipment Budget | 2) Monthly Spending | 3) Equipment Slots | 4) Consumable Slots | Typical Baseline Gear Benchmark |
 |---|:---:|:---:|:---:|:---:|:---:|---|
 | **Non-Citizen / Warrens Outcast** | $\le 0$ | **8 gp** *(8 L)* | **1 gp** *(1 L)* | **2** | **0** | Leather (`2 gp`) + bow, club, or axe (`1–3 gp`) |
-| **Penal / Bondsman / Indentured** | 1–5 | **8 gp** *(8 L)* | **1 gp** *(1 L)* | **2** | **0** | Basic work/penal tools + padded coat |
-| **Unskilled Physical Labor** | 6–10 | **12 gp** *(1 N, 2 L)* | **2 gp** *(2 L)* | **3** | **0** | Leather + melee weapon + standard crossbow |
-| **Trusted Laborers** | 11–15 | **16 gp** *(1 N, 6 L)* | **4 gp** *(4 L)* | **3** | **1** | Studded vest + melee OR 1 scrap/service pistol (`12 gp`) |
-| **Apprentices & Enlisted Recruits** | 21–25 | **20 gp** *(2 N)* | **5 gp** *(5 L)* | **3** | **1** | Service breastplate (`8 gp`) + crossbow or sidearm |
-| **Freemen / Freewomen** | 16–20 | **25 gp** *(2 N, 5 L)* | **8 gp** *(8 L)* | **3** | **1** | Breastplate + Neither pistol/rifle (`12–14 gp`) |
+| **Penal / Bondsman / Indentured** | 1–10 | **8 gp** *(8 L)* | **1 gp** *(1 L)* | **2** | **0** | Basic work/penal tools + padded coat |
+| **Unskilled Physical Labor** | 6–18 | **12 gp** *(1 N, 2 L)* | **2 gp** *(2 L)* | **3** | **0** | Leather + melee weapon + standard crossbow |
+| **Trusted Laborers** | 11–24 | **16 gp** *(1 N, 6 L)* | **4 gp** *(4 L)* | **3** | **1** | Studded vest + melee OR 1 scrap/service pistol (`12 gp`) |
+| **Apprentices & Enlisted Recruits** | 21–33 | **20 gp** *(2 N)* | **5 gp** *(5 L)* | **3** | **1** | Service breastplate (`8 gp`) + crossbow or sidearm |
+| **Freemen / Freewomen** | 16–30 | **25 gp** *(2 N, 5 L)* | **8 gp** *(8 L)* | **3** | **1** | Breastplate + Neither pistol/rifle (`12–14 gp`) |
 | **Guild Craftsmen & Artisans** | 26–55 | **30 gp** *(3 N)* | **10 gp** *(1 N)* | **3** | **1** | Masterwork tools + rifle/pistol + breather mask |
 | **Military & Constabulary** | 26–65 | **35 gp** *(3 N, 5 L)* | **8 gp** *(8 L)* | **3** | **1** | Service Arc Rifle (`14 gp`) + Breastplate + Shield/Sidearm |
 | **Academia & University** | 45–70 | **35 gp** *(3 N, 5 L)* | **12 gp** *(1 N, 2 L)* | **3** | **2** | Hazard/diagnostic gear + 2 chemical/medical consumables |
 | **Standard Merchants** | 30–70 | **35 gp** *(3 N, 5 L)* | **18 gp** *(1 N, 8 L)* | **3** | **2** | Fine mundane kit + cash for 2 battle consumables |
-| **Lesser Nobility (Working Gentry)** | 55–60 | **45 gp** *(4 N, 5 L)* | **20 gp** *(2 N)* | **3** | **2** | Either 1 `+1 Niracrest` blade (`36 gp`) OR full mundane kit |
-| **Standard Nobility (Landed Peers)** | 65–75 | **60 gp** *(6 N)* | **35 gp** *(3 N, 5 L)* | **3** | **3** | 1 `+1 Niracrest` rapier/pistol (`37–50 gp`) + light armor |
+| **Lesser Nobility (Working Gentry)** | 55–68 | **45 gp** *(4 N, 5 L)* | **20 gp** *(2 N)* | **3** | **2** | Either 1 `+1 Niracrest` blade (`36 gp`) OR full mundane kit |
+| **Standard Nobility (Landed Peers)** | 65–80 | **60 gp** *(6 N)* | **35 gp** *(3 N, 5 L)* | **3** | **3** | 1 `+1 Niracrest` rapier/pistol (`37–50 gp`) + light armor |
 | **Wall Merchants** | 80–90 | **75 gp** *(7 N, 5 L)* | **60 gp** *(6 N)* | **3** | **4** | 1 `+1 Niracrest` firearm + hazmat/coat; 4 consumables |
 | **Great House Nobles** | 85–95 | **80 gp** *(8 N)* | **75 gp** *(7 N, 5 L)* | **3** | **4** | Full Plate (`30 gp`) + 1 `+1 Niracrest` weapon; 4 consumables |
 

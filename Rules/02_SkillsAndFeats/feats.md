@@ -67,12 +67,11 @@
 | **9** | **Hardy Traveler** | `Unchanged` `[PC1 p.48]` | **Outland Trail Boss:** +10-ft status bonus to overland travel Speed and +10 to Bulk encumbrance/maximum limits during long marches. |
 | **9** | **Incredible Improvisation** | `Unchanged` `[PC1 p.48]` | *Prerequisite: Clever Improviser.* 1/day gain a +4 circumstance bonus to an untrained skill check. |
 | **9** | **Multitalented** | `Modified` `[PC1 p.48]` | **Cross-Guild Career:** Gain a 2nd-level Multiclass Dedication feat (`[ArchetypeCatalog.md]`), ignoring its attribute prerequisites if you are a Half-Elf or blurred-heritage Human. |
-| **13** | **Pinnacle of Human Grit** | `New` | 1/day when reduced to 0 HP, drop to 1 HP instead and gain a +10-ft status bonus to Speed for 1 round. |
-| **13** | **Polymath Apprentice** | `New` | Gain trained proficiency in 3 skills of your choice, or improve 2 skills from trained to expert. |
-| **13** | **Bounce Back** | `Modified` `[PC1 p.48]` | **Adrenaline Second Wind:** 1/day when you regain consciousness from 0 HP, you do not suffer the post-knockout initiative penalty and immediately clear 1 step of nonlethal disorientation (`[Healing.md §6]`). |
-| **13** | **Stubborn Persistence** | `Unchanged` `[PC1 p.48]` | **Relentless Marshal:** Flat DC 15 check to ignore becoming *Fatigued* after forced marches, night watches, or long shifts. |
-| **13** | **Unconventional Expertise** | `Unchanged` `[PC1 p.49]` | *Prerequisite: Unconventional Weaponry.* Advance your chosen unconventional weapon to Expert/Master matching your primary class weapon proficiency. |
-| **17** | **Heroic Presence** `[one-action]` | `Modified` `[PC1 p.49]` | **Rally the Posse:** *(Non-magical leadership)* 1/day grant up to 10 allies within 30 feet Temporary HP equal to your Level + CHA mod and a +2 status bonus to Will saves vs. fear for 1 minute. |
+| **Capstone *(was 13)*** | **Pinnacle of Human Grit** | `New` | 1/day when reduced to 0 HP, drop to 1 HP instead and gain a +10-ft status bonus to Speed for 1 round. |
+| **Capstone *(was 13)*** | **Polymath Apprentice** | `New` | Gain trained proficiency in 3 skills of your choice, or improve 2 skills from trained to expert. |
+| **Capstone *(was 13)*** | **Bounce Back** | `Modified` `[PC1 p.48]` | **Adrenaline Second Wind:** 1/day when you regain consciousness from 0 HP, you do not suffer the post-knockout initiative penalty and immediately clear 1 step of nonlethal disorientation (`[Healing.md §6]`). |
+| **Capstone *(was 13)*** | **Stubborn Persistence** | `Unchanged` `[PC1 p.48]` | **Relentless Marshal:** Flat DC 15 check to ignore becoming *Fatigued* after forced marches, night watches, or long shifts. |
+| **Capstone *(was 13)*** | **Unconventional Expertise** | `Unchanged` `[PC1 p.49]` | *Prerequisite: Unconventional Weaponry.* Advance your chosen unconventional weapon to Expert/Master matching your primary class weapon proficiency. |
 
 ---
 
@@ -104,10 +103,9 @@
 | **9** | **Deep-Vein Acclimation** | `New` | Work in subterranean caverns and The Deep for up to 2 weeks without heat exhaustion or pressure sickness. |
 | **9** | **Death's Drums** | `Modified` `[PC1 p.56]` | **Pain-Driven Fury:** When you are carrying an active **Critical or Mortal Wound** (`[Healing.md]`) or taking persistent bleed/fire damage, you gain a **+2 status bonus to Fortitude saves**. |
 | **9** | **Undying Ferocity** | `Unchanged` `[PC1 p.56]` | *Prerequisite: Orc Ferocity.* When you trigger *Orc Ferocity*, you also gain Temporary Hit Points equal to your Character Level. |
-| **13** | **Neither-Storm Navigator** | `New` | *(Shared with Half-Elf)* When guiding a group or vehicle through a Neither Storm, reduce effective storm intensity by 1 level. |
-| **13** | **Unstoppable Bulk** | `New` | Gain physical Resistance 3 against bludgeoning and slashing damage. |
-| **13** | **Incredible Ferocity** | `Unchanged` `[PC1 p.56]` | *Prerequisite: Orc Ferocity.* You can use *Orc Ferocity* once per hour instead of once per day. |
-| **17** | **Rampaging Ferocity** `[free-action]` | `Unchanged` `[PC1 p.57]` | *Prerequisite: Orc Ferocity.* When you trigger *Orc Ferocity*, immediately make a single melee Strike or Stride as a free action. |
+| **Capstone *(was 13)*** | **Neither-Storm Navigator** | `New` | *(Shared with Half-Elf)* When guiding a group or vehicle through a Neither Storm, reduce effective storm intensity by 1 level. |
+| **Capstone *(was 13)*** | **Unstoppable Bulk** | `New` | Gain physical Resistance 3 against bludgeoning and slashing damage. |
+| **Capstone *(was 13)*** | **Incredible Ferocity** | `Unchanged` `[PC1 p.56]` | *Prerequisite: Orc Ferocity.* You can use *Orc Ferocity* once per hour instead of once per day. |
 
 ---
 
@@ -130,8 +128,8 @@
 | **9** | **Zone Lightning Attunement** | `New` | When targeted by or taking electricity damage, your next melee or ranged Strike within 1 round deals +1d6 electricity damage. |
 | **9** | **Feather-Step Descent** | `New` | Treat all falls as 20 feet shorter. |
 | **9** | **Pinch Time / Hyper-Focus** | `Modified` `[PC1 p.59]` | **Adrenaline Time-Dilation:** *(Non-magical reflex surge)* 1/day become *Quickened* for 1 round (extra action can be used to Stride, Step, Balance, or Interact with airship rigging/reloads). |
-| **13** | **Neither-Storm Navigator** | `New` | *(Shared with Orc)* Reduce effective Neither Storm intensity by 1 level when navigating an airship or leading a party. |
-| **13** | **High-Altitude Mastery** | `New` | Operate in high Aither or deep Zone indefinitely without suffering hypoxia or cold exposure. |
+| **Capstone *(was 13)*** | **Neither-Storm Navigator** | `New` | *(Shared with Orc)* Reduce effective Neither Storm intensity by 1 level when navigating an airship or leading a party. |
+| **Capstone *(was 13)*** | **High-Altitude Mastery** | `New` | Operate in high Aither or deep Zone indefinitely without suffering hypoxia or cold exposure. |
 
 ---
 
@@ -158,11 +156,10 @@
 | **9** | **Pike & Hammer Drill** | `New` | Trained in martial hammers and picks; strikes with hammers and picks gain the *Backswing* trait. |
 | **9** | **Mountain's Stoutness** | `Modified` `[PC1 p.40]` | **Iron Ribcage:** Increases maximum Hit Points by your **Character Level** (stacks with *Toughness* to expand your **3-Step Wound Thresholds** per `[Healing.md §2]`), and increases your Biological Death Threshold by $+0.5 \times \text{Step}$. |
 | **9** | **Stonewalker** | `Replaced` `[PC1 p.40]` | **Structural Stress Reader:** *(Replaces magical *Meld into Stone*)* By spending 1 minute inspecting a tunnel or Spire foundation, you determine the exact thickness of walls, locate hollow chambers up to 30 ft behind stone, and identify the exact load-bearing point to place a demolition charge. |
-| **13** | **Unyielding Stone** `[reaction]` | `New` | Plant footing as a reaction to completely negate forced movement or remain standing when knocked prone. |
-| **13** | **Deep-Vein Master** | `New` | Navigate pitch-black tunnels and labyrinthine mines without mapping; never lose sense of depth or direction underground. |
-| **13** | **March the Mines** | `Modified` `[PC1 p.41]` | **Subterranean Shortcut Guide:** *(Non-magical pathfinding)* When leading a party through subterranean mines, Warrens tunnels, or mountain passes, double your party's overland travel speed and leave zero tracks. |
-| **13** | **Telluric Power** | `Unchanged` `[PC1 p.41]` | **Grounded Kinetic Impact:** Deal +1 circumstance bonus to damage per weapon damage die on melee Strikes when both you and the target are standing on the same stone, earth, or Neithercrete surface. |
-| **17** | **Stonewall** `[reaction]` | `Modified` `[PC1 p.41]` | **Brace for Impact:** *(Physical bracing, not petrification)* 1/day as a reaction when hit by a physical strike or blast, lock your stance and armor joints to gain **Resistance 15 to all physical damage** and immunity to forced movement until the start of your next turn (Slowed 1 for 1 round). |
+| **Capstone *(was 13)*** | **Unyielding Stone** `[reaction]` | `New` | Plant footing as a reaction to completely negate forced movement or remain standing when knocked prone. |
+| **Capstone *(was 13)*** | **Deep-Vein Master** | `New` | Navigate pitch-black tunnels and labyrinthine mines without mapping; never lose sense of depth or direction underground. |
+| **Capstone *(was 13)*** | **March the Mines** | `Modified` `[PC1 p.41]` | **Subterranean Shortcut Guide:** *(Non-magical pathfinding)* When leading a party through subterranean mines, Warrens tunnels, or mountain passes, double your party's overland travel speed and leave zero tracks. |
+| **Capstone *(was 13)*** | **Telluric Power** | `Unchanged` `[PC1 p.41]` | **Grounded Kinetic Impact:** Deal +1 circumstance bonus to damage per weapon damage die on melee Strikes when both you and the target are standing on the same stone, earth, or Neithercrete surface. |
 
 ---
 
@@ -185,16 +182,16 @@
 | **High Elf** | **9** | **Calculated Breather Reserve** | `New` | Sealed breather apparatuses and air tanks last twice as long in contaminated Neither environments. |
 | **High Elf** | **9** | **Elf Step** `[one-action]` | `Unchanged` `[PC1 p.44]` | **Fencing Footwork:** Step 5 feet twice in a single action to slip out of melee reach or flank in a duel. |
 | **High Elf** | **9** | **Expert Longevity** | `Unchanged` `[PC1 p.44]` | *Prerequisite: Ancestral Longevity.* Upgrade your daily archive study skill to **Expert** proficiency. |
-| **High Elf** | **13** | **Pure Bloodline Memory / Universal Longevity** | `Modified` `[PC1 p.44]` | 1/day attempt any Knowledge, Crafting, or Medicine check at Master proficiency, and swap your *Longevity* trained/expert skills with 10 minutes of reference review. |
-| **High Elf** | **13** | **Avenge Ally** `[one-action]` | `Unchanged` `[PC1 p.44]` | **Honor Duel Retribution:** When within 30 ft of an unconscious/dying ally, make a Strike with a fortune roll (roll twice and take the higher result) against the foe who downed them. |
+| **High Elf** | **Capstone *(was 13)*** | **Pure Bloodline Memory / Universal Longevity** | `Modified` `[PC1 p.44]` | 1/day attempt any Knowledge, Crafting, or Medicine check at Master proficiency, and swap your *Longevity* trained/expert skills with 10 minutes of reference review. |
+| **High Elf** | **Capstone *(was 13)*** | **Avenge Ally** `[one-action]` | `Unchanged` `[PC1 p.44]` | **Honor Duel Retribution:** When within 30 ft of an unconscious/dying ally, make a Strike with a fortune roll (roll twice and take the higher result) against the foe who downed them. |
 | **Deep One** | **1** | **Thermal Shunt** | `New` | Ignore environmental heat up to 140°F (boiler rooms, smelting crucibles, geothermal vents) without protective gear. |
 | **Deep One** | **1** | **Spore Inhaler** | `New` | Complete immunity to fungal respiratory infections. |
 | **Deep One** | **5** | **Enzyme Resistance** | `New` | +2 circumstance bonus on saves against biological diseases, venoms, and necrotic fungal infections. |
 | **Deep One** | **5** | **Bioluminescent Gland** | `New` | Emit dim bioluminescent light in a 10-foot radius at will. |
 | **Deep One** | **9** | **Caustic Blood** | `New` | Adjacent foes that deal slashing or piercing damage to you take acid damage equal to $\lfloor \text{Level}/2 \rfloor$. |
 | **Deep One** | **9** | **Geothermal Fortitude** | `New` | +2 circumstance bonus on Fortitude saves vs. poisons and exhaustion; require only 4 hours of sleep per day. |
-| **Deep One** | **13** | **Volcanic Tolerance** | `New` | Fire Resistance increases to equal your full level; can submerge bare hands in molten metal/boiling sulfur for 1 round harmlessly. |
-| **Deep One** | **13** | **Void Acclimation** | `New` | Survive extreme deep-earth atmospheric pressures and toxic subterranean gases. |
+| **Deep One** | **Capstone *(was 13)*** | **Volcanic Tolerance** | `New` | Fire Resistance increases to equal your full level; can submerge bare hands in molten metal/boiling sulfur for 1 round harmlessly. |
+| **Deep One** | **Capstone *(was 13)*** | **Void Acclimation** | `New` | Survive extreme deep-earth atmospheric pressures and toxic subterranean gases. |
 
 ---
 
@@ -206,7 +203,7 @@ Purchased during Step 2 of character creation using your **12 Edge Point Budget*
 |---|---|:---:|---|
 | **Combat & Tactical** | **Armor / Weapon Step-Up** | **3 pts** | Step up 1 armor tier (e.g., Light $\rightarrow$ Medium $\rightarrow$ Heavy) or Simple $\rightarrow$ Martial weapons. **Caps at Expert proficiency.** |
 | **Combat & Tactical** | **Master Mastery Upgrade** | **5 pts** | *Requires native Expert class chassis.* Allows a weapon or armor category that natively caps at Expert to scale to **Master** at high level. |
-| **Combat & Tactical** | **AP Battery Surge** | **4 pts** | Gain **+1 Base AP at Level 1**, plus an additional **+1 AP at Levels 5 and 15** (+3 AP total at Lv 15+). |
+| **Combat & Tactical** | **AP Battery Surge** | **4 pts** | Gain **+1 Base AP at Level 1**, plus an additional **+1 AP at Levels 5 and 10** (+3 AP total at Lv 10). |
 | **Combat & Tactical** | **Hardened Combat Frame** | **2 pts** | Gain **+1 flat Hit Point per character level**, OR gain a bonus physical general feat (*Diehard* or *Toughness*). |
 | **Physiological (Center)** | **Iron-Gut & Natural Poison Immunity** | **2 pts** | **Outcome Step-Up:** Treat any Success on a save against natural poisons, venoms, or toxic fungal spores as a **Critical Success**. |
 | **Physiological (Center)** | **Neither-Conditioned Lungs** | **2 pts** | Gain **3 Fortune Rerolls between full rests** on saves against Neither sickness, atmospheric shock, or suffocating dust. |
@@ -230,7 +227,7 @@ Purchased during Step 2 of character creation using your **12 Edge Point Budget*
 
 ## 4. General Feats — Victorian Steampunk & Wild West Reference (`[Player Core]`, `[Player Core 2]`)
 
-General feats are gained at **3rd level and every 4 levels thereafter (3, 7, 11, 15, 19)**, as well as at 1st level via the Human *Adaptive Resilience* feature or the 2-Point *Bonus 1st-Level General Feat* Edge (`[edges.md]`).
+General feats are gained at **3rd and 7th level** (plus via Capstone Mastery), as well as at 1st level via the Human *Adaptive Resilience* feature or the 2-Point *Bonus 1st-Level General Feat* Edge (`[edges.md]`).
 
 > [!NOTE]
 > **Overlap with Character Creation Edges (`[edges.md]`):**
@@ -240,15 +237,15 @@ General feats are gained at **3rd level and every 4 levels thereafter (3, 7, 11,
 | Feat Name | Source Citation | Status | Victorian Steampunk & Wild West Setting Adaptation / Notes |
 |---|---|:---:|---|
 | **Adopted Ancestry** | `[PC1 p.252]` | `Modified` | **Fostered Across Strata:** Represents being raised in an enclave or ward dominated by a different human biological adaptation (e.g., a Strata 3 Human raised in a Strata 5 Dwarven deep-mine clan or aboard a Strata 2 Half-Elf Zone airship). Grants access to **cultural/training** ancestry feats of that heritage, but **cannot grant biological/physiological feats** (such as *Cellular Density*, *Thermal Shunt*, or *Expanded Adaptability*). |
-| **Armor Proficiency** | `[PC1 p.253]` | `Unchanged` | Militia drill, frontier marshal conditioning, or pressurized hazmat suit training. Become Trained in light, medium, or heavy armor (advances to Expert at Lv 13 if already Trained). |
+| **Armor Proficiency** | `[PC1 p.253]` | `Unchanged` | Militia drill, frontier marshal conditioning, or pressurized hazmat suit training. Become Trained in light, medium, or heavy armor (advances to Expert via Capstone Mastery if already Trained). |
 | **Breath Control** | `[PC1 p.254]` | `Unchanged` | **Sump & Gas Discipline:** Essential for deep-shaft miners, boiler-room stokers, and trench soldiers holding their breath against toxic Neither fog pockets, chlorine leaks, or coal-smoke backdrafts (hold breath $25\times$ longer; +1 circumstance bonus to saves vs. inhaled threats). |
-| **Canny Acumen** | `[PC1 p.254]` | `Unchanged` | **Gunslinger's Hair-Trigger / Veteran's Instinct:** Honed frontier reflexes or iron nerve; raises Perception or one saving throw (Fortitude, Reflex, or Will) to Expert (and Master at Lv 17). |
+| **Canny Acumen** | `[PC1 p.254]` | `Unchanged` | **Gunslinger's Hair-Trigger / Veteran's Instinct:** Honed frontier reflexes or iron nerve; raises Perception or one saving throw (Fortitude, Reflex, or Will) to Expert (and Master via Capstone Mastery). |
 | **Diehard** | `[PC1 p.256]` | `Modified` | **Frontier Grit:** Adapted to the deterministic Bleed-Out Clock (`[Healing.md §7]`): increases your **Biological Death Threshold** from $2 \times \text{Step}$ to **$2.5 \times \text{Step}$** in negative lethal HP before permanent death occurs. |
 | **Fast Recovery** | `[PC1 p.256]` | `Modified` | **Sanatorium Constitution:** Regain double regular Damage HP from overnight rest (`[Healing.md §4.B]`), and improve recovery saves against industrial toxins, spoiled rations, and frontier virulent diseases. *(Does not bypass the $\text{Level}+\text{CON}$ Trauma Ceiling while carrying unhealed Critical/Mortal wounds).* |
 | **Feather Step** | `[PC1 p.256]` | `Unchanged` | **Parlor & Gravel Footwork:** Step into difficult terrain (shattered glass, loose mine scree, muddy frontier boardwalks, or crowded salon floors) without slowing down. |
 | **Fleet** | `[PC1 p.256]` | `Unchanged` | **Outrider & Rooftop Runner:** +5-foot status bonus to Speed—vital for sprinting between cover in Wild West street shootouts or chasing targets across Spire catwalks. |
 | **Incredible Initiative** | `[PC1 p.257]` | `Unchanged` | **High-Noon Quick Draw:** +2 circumstance bonus to Initiative rolls; the classic staple for salon pistol duelists, Clockwork Riflemen, and bounty hunters. |
-| **Formation Drill** | `[Soldier.md]` | `New` | **Frontline Trench & Militia Drill:** You have trained in close-order infantry formations alongside enlisted regulars. You count as a **Formation Ally** for the **[Soldier](../../Classes/Core/Soldier.md)**'s *Formation Fighting* feature. Whenever you are within **10 feet** of a Soldier or another ally with *Formation Drill*, you gain a **+1 circumstance bonus to melee damage rolls and to saving throws and DCs against Fear, Shove, Trip, and Grapple**, and while you are **adjacent (within 5 feet)** to a Soldier or *Formation Drill* ally, **you cannot be Flanked** (unless both of you are flanked simultaneously). *(Only the Soldier class scales the damage/save bonus to +2 at Lv 7 and +3 at Lv 15).* |
+| **Formation Drill** | `[Soldier.md]` | `New` | **Frontline Trench & Militia Drill:** You have trained in close-order infantry formations alongside enlisted regulars. You count as a **Formation Ally** for the **[Soldier](../../Classes/Core/Soldier.md)**'s *Formation Fighting* feature. Whenever you are within **10 feet** of a Soldier or another ally with *Formation Drill*, you gain a **+1 circumstance bonus to melee damage rolls and to saving throws and DCs against Fear, Shove, Trip, and Grapple**, and while you are **adjacent (within 5 feet)** to a Soldier or *Formation Drill* ally, **you cannot be Flanked** (unless both of you are flanked simultaneously). *(Only the Soldier class scales the damage/save bonus to +2 at Lv 7 and +3 via Capstone Mastery).* |
 | **Pet** | `[PC1 p.261]` | `Modified` | **Working Animal:** A mundane domesticated animal (e.g., a Warrens rat-terrier, a miner's canary/ferret for gas detection, or a carrier pigeon). *Strictly mundane behavior; no telepathic link or supernatural senses.* |
 | **Hireling Manager** | `[PC2 p.162]` | `Unchanged` | **Foreman & Valet Oversight:** +2 circumstance bonus when directing civilian porters, survey hands, or domestic servants; coordinates smoothly with the Retainer system (`[retainers.md]`). |
 | **Prescient Planner** | `[PC1 p.261]` / `[PC2 p.163]` | `Unchanged` | **Expedition Quartermaster:** Pull packed mundane frontier or industrial gear (rope, pitons, flares, spare wrench, oil flask) from your rucksack via 1 minute of rummaging. *(Cannot procure restricted Spire contraband, military Neither cartridges, or Reaction Manifold chemicals).* |
@@ -261,7 +258,7 @@ General feats are gained at **3rd level and every 4 levels thereafter (3, 7, 11,
 
 ---
 
-### B. Higher-Level Non-Skill General Feats (Levels 3, 7, 11 & 19)
+### B. Higher-Level Non-Skill General Feats (Levels 3, 7 & Capstone)
 | Level | Feat Name | Source Citation | Status | Victorian Steampunk & Wild West Setting Adaptation / Notes |
 |:---:|---|---|:---:|---|
 | **3** | **Ancestral Paragon** | `[PC1 p.252]` | `Unchanged` | Gain an additional 1st-level ancestry feat from the Universal list or your chosen Biological Heritage list. |
@@ -272,10 +269,9 @@ General feats are gained at **3rd level and every 4 levels thereafter (3, 7, 11,
 | **7** | **Expeditious Search** | `[PC1 p.256]` | `Unchanged` | **Rapid Contraband Sweep:** Search rooms and cargo bays in half the normal time (quarter time at Master Perception). |
 | **7** | **Prescient Consumable** | `[PC1 p.261]` / `[PC2 p.163]` | `Modified` | **Backup Pocket Flask:** Extend *Prescient Planner* to pull out common, legal consumables (antitoxins, bandages, flares, mundane rations). **Restriction:** Cannot produce high-density Military Weapon Cartridges, active converter modules, or volatile Bombardier salts. |
 | **7** | **Supertaster** | `[PC2 p.165]` | `Unchanged` | **Apothecary's Palate / Poison Taster:** Instantly detect trace arsenic, cyanide, spoiled Mela, or fungal neurotoxins in food and drink before swallowing (+2 circumstance bonus to Perception and Fortitude saves vs. ingested poisons). |
-| **11** | **A Home in Every Port** | `[PC1 p.252]` | `Unchanged` | **Rail-Line & Sky-Dock Hospitality:** Find free lodging and discreet shelter in any Spire ward, coastal harbor, or frontier mining boomtown for 24 hours via old acquaintances. |
-| **11** | **Caravan Leader** | `[PC2 p.160]` | `Unchanged` | **Wagon-Train Boss:** Expand *Pick Up the Pace* to cover up to 30 allies/retainers/pack-hands, granting the group a +1 circumstance bonus to Fortitude saves against forced marches and environmental exposure. |
-| **11** | **Incredible Investiture** | `[PC1 p.257]` | `Replaced` | **Overclocked Harness Mounting:** *(Replaces magical investiture)* Rigorous ergonomic balancing and custom counterweights increase your **Passive Loadout Capacity** (`[NeitherTeckRules.md §2.A]`) by **+2 Passive Points** for wearing continuous protective/environmental gear. |
-| **19** | **True Perception** | `[PC1 p.265]` | `Modified` | **Master Detective's Eye:** *(Requires Legendary Perception; replaces magical *Truesight*)* You have an uncanny, Sherlockian eye for physical incongruities. You automatically roll a check to spot physical disguises, optical refraction illusions, hidden mechanical tripwires, and concealed compartments within 60 feet without needing to actively Seek. |
+| **Capstone *(was 11)*** | **A Home in Every Port** | `[PC1 p.252]` | `Unchanged` | **Rail-Line & Sky-Dock Hospitality:** Find free lodging and discreet shelter in any Spire ward, coastal harbor, or frontier mining boomtown for 24 hours via old acquaintances. |
+| **Capstone *(was 11)*** | **Caravan Leader** | `[PC2 p.160]` | `Unchanged` | **Wagon-Train Boss:** Expand *Pick Up the Pace* to cover up to 30 allies/retainers/pack-hands, granting the group a +1 circumstance bonus to Fortitude saves against forced marches and environmental exposure. |
+| **Capstone *(was 11)*** | **Incredible Investiture** | `[PC1 p.257]` | `Replaced` | **Overclocked Harness Mounting:** *(Replaces magical investiture)* Rigorous ergonomic balancing and custom counterweights increase your **Passive Loadout Capacity** (`[NeitherTeckRules.md §2.A]`) by **+2 Passive Points** for wearing continuous protective/environmental gear. |
 
 ---
 
@@ -301,14 +297,14 @@ Per [`Skills.md`](Skills.md) and [`MasterSkillsReference.md`](MasterSkillsRefere
 | **Athletics** | **2** | **Rapid Mantel** | `Unchanged` `[PC1 p.262]` | **Ledge Haul:** Pull yourself onto a balcony, train flatbed, or airship rail in a single fluid motion (can use Reflex to grab an edge when falling). |
 | **Athletics** | **7** | **Quick Climb / Quick Swim** | `Unchanged` `[PC1 p.261]` | Climb or Swim at rapid speeds during boarding actions or flooded shaft escapes. |
 | **Athletics** | **7** | **Wall Jump** | `Unchanged` `[PC1 p.265]` | **Alleyway Parkour:** Kick off a brick tenement wall or iron pillar at the end of a jump to leap a second time. |
-| **Athletics** | **15** | **Cloud Jump** | `Modified` `[PC1 p.254]` | **Pneumatic Piston-Vault:** *(Physical plausibility rule per `[Skills.md §1]`)* Barehanded human muscle increases Long Jump distance by **+10 feet**. To triple your Long Jump distance across 40+ foot street gaps, you must wear a **Pneumatic Jump-Harness or Spring-Heeled Greaves**. (*Water Sprint* is **Removed**). |
+| **Athletics** | **Capstone** | **Cloud Jump** | `Modified` `[PC1 p.254]` | **Pneumatic Piston-Vault:** *(Physical plausibility rule per `[Skills.md §1]`)* Barehanded human muscle increases Long Jump distance by **+10 feet**. To triple your Long Jump distance across 40+ foot street gaps, you must wear a **Pneumatic Jump-Harness or Spring-Heeled Greaves**. (*Water Sprint* is **Removed**). |
 | **Stealth** | **1** | **Experienced Smuggler** | `Unchanged` `[PC1 p.256]` | **Contraband Concealment:** Hide small pistols, bootleg converter cells, or documents on your person against customs inspectors (passive Stealth DC = $10 + \text{Stealth}$; +20 at Legendary). |
 | **Stealth** | **1** | **Terrain Stalker** | `Modified` `[PC1 p.264]` | Choose **Urban Rubble** (Warrens/ruins), **Thick Fog/Steam** (Lower Neither/boiler wards), or **Underbrush** (frontier scrub) to Sneak without a check when staying 10+ ft from foes. |
 | **Stealth** | **2** | **Quiet Allies** | `Unchanged` `[PC1 p.262]` | **Infiltration Point-Man:** Roll one Stealth check for the whole posse when sneaking past sentries using Follow the Expert. |
 | **Stealth** | **2** | **Shadow Mark** | `Unchanged` `[PC2 p.164]` | **Pinkerton Tail:** Tail a suspect through crowded Spire markets or frontier streets while giving them a –2 penalty to spot you. |
 | **Stealth** | **7** | **Foil Senses** | `Unchanged` `[PC1 p.256]` | **Thermal & Acoustic Discipline:** Mask your footsteps, body heat, and scent against subterranean tremorsense, guard hounds, and acoustic sensors. |
 | **Stealth** | **7** | **Swift Sneak** | `Unchanged` `[PC1 p.264]` | Move at full Speed while Sneaking between cover, shadows, or steam vents. |
-| **Stealth** | **15** | **Legendary Sneak** | `Modified` `[PC1 p.259]` | **Ghost of the Rookeries:** You are always sneaking at full Speed without exploration penalties. **Setting Rule (`[Skills.md §2]`):** You still require **plausible physical cover, dim light, crowd distraction, or smoke/fog** to Hide and Sneak; you cannot become invisible in an empty, brightly lit room. |
+| **Stealth** | **Capstone** | **Legendary Sneak** | `Modified` `[PC1 p.259]` | **Ghost of the Rookeries:** You are always sneaking at full Speed without exploration penalties. **Setting Rule (`[Skills.md §2]`):** You still require **plausible physical cover, dim light, crowd distraction, or smoke/fog** to Hide and Sneak; you cannot become invisible in an empty, brightly lit room. |
 
 ---
 
@@ -322,7 +318,7 @@ Per [`Skills.md`](Skills.md) and [`MasterSkillsReference.md`](MasterSkillsRefere
 | **Medicine** | **2** | **Continual Recovery** | `Unchanged` `[PC1 p.254]` | **Field Hospital Shift:** Reduce the cooldown between Treat Wounds checks on a patient from 1 hour to **10 minutes**. |
 | **Medicine** | **2** | **Ward Medic** | `Unchanged` `[PC1 p.265]` | **Triage Tent Surgeon:** Treat up to 2 patients simultaneously during a 10-minute Treat Wounds or First Aid window (4 at Master, 8 at Legendary). |
 | **Medicine** | **7** | **Advanced First Aid** | `Unchanged` `[PC2 p.160]` | Use Administer First Aid to reduce *Frightened* or *Sickened* values by 2 instead of only stopping bleeding. |
-| **Medicine** | **15** | **Legendary Medic** | `Modified` `[PC1 p.258]` | **Master Sanatorium Surgery:** Spend 1 hour with a clinical surgical kit to cure a virulent disease, restore sight/hearing lost to trauma, remove the *Drained* condition, or remove **1d4 points of a lingering Critical Wound** (`[Healing.md §5]`) 1/day. |
+| **Medicine** | **Capstone** | **Legendary Medic** | `Modified` `[PC1 p.258]` | **Master Sanatorium Surgery:** Spend 1 hour with a clinical surgical kit to cure a virulent disease, restore sight/hearing lost to trauma, remove the *Drained* condition, or remove **1d4 points of a lingering Critical Wound** (`[Healing.md §5]`) 1/day. |
 | **Crafting** | **1** | **Alchemical Crafting** | `Modified` `[PC1 p.252]` | **Apothecary & Industrial Chemistry:** Craft mundane acids, antitoxins, smokesticks, flares, and surgical stimulants (Mutagens remain **Removed**). |
 | **Crafting** | **1** | **Quick Repair** | `Unchanged` `[PC1 p.262]` | **Rapid Mechanist:** Repair a damaged item or shield in 1 minute (3 actions at Master, 1 action at Legendary). |
 | **Crafting** | **1** | **Snare Crafting** | `Unchanged` `[PC1 p.263]` | **Tripwire & Booby-Trap Rigging:** Rig spring-loaded wire snares, shrapnel mines, and flare-alarms along frontier trails or Warrens doorways. |
@@ -331,10 +327,10 @@ Per [`Skills.md`](Skills.md) and [`MasterSkillsReference.md`](MasterSkillsRefere
 | **Crafting** | **2** | **Magical Crafting** | `Replaced` `[PC1 p.259]` | **NeitherTeck & Converter Crafting:** *(Replaces Magical Crafting)* Allows you to manufacture and upgrade **NeitherTeck Weapons**, **Radiant/Chemical Cartridges**, and **Passive/Active Harness Modules** (`[NeitherTeckRules.md]`). |
 | **Crafting** | **7** | **Impeccable Crafting** | `Unchanged` `[PC1 p.257]` | *Prerequisite: Specialty Crafting.* Whenever you roll a Success on a Crafting check in your chosen trade, you get a **Critical Success** instead. |
 | **Crafting** | **7** | **Inventor** | `Unchanged` `[PC1 p.258]` | **Reverse-Engineering & Blueprinting:** Use Crafting to draft schematics and formulas for common items from scratch without needing to buy an existing patent. |
-| **Crafting** | **15** | **Craft Anything** | `Modified` `[PC1 p.254]` | **Master Prototype Fabrication:** Bypass institutional patent registries or special workshop prerequisites (though you must still supply physical raw materials such as *Niracrest* alloy or refined Neither crystals). |
+| **Crafting** | **Capstone** | **Craft Anything** | `Modified` `[PC1 p.254]` | **Master Prototype Fabrication:** Bypass institutional patent registries or special workshop prerequisites (though you must still supply physical raw materials such as *Niracrest* alloy or refined Neither crystals). |
 | **Clockwork Tech** | **1** | **Arcane Sense** | `Replaced` `[PC1 p.252]` | **Resonance & Current Sense:** *(Replaces Arcane Sense)* By listening to sub-audible hums, ozone smell, and inductive static, you can detect active NeitherTeck converters, live power conduits, and primed Reaction Manifolds within 30 feet as an exploration activity. |
 | **Clockwork Tech** | **1** | **Recognize Spell** `[reaction]` | `Replaced` `[PC1 p.262]` | **Identify Payload & Mechanism:** `[reaction]` When an enemy primes a **Bombardier** Reaction Manifold or triggers a clockwork gadget, automatically identify the exact chemical payload or mechanical function (granting +1 circumstance to your save/AC at Master). |
-| **Clockwork Tech** | **15** | **Unified Theory** | `Modified` `[PC1 p.265]` | **Unified Engineering Theory:** Use **Clockwork Technology** in place of *Crafting*, *Neither Adaptations*, or *Mycology* for Recall Knowledge and device troubleshooting checks. |
+| **Clockwork Tech** | **Capstone** | **Unified Theory** | `Modified` `[PC1 p.265]` | **Unified Engineering Theory:** Use **Clockwork Technology** in place of *Crafting*, *Neither Adaptations*, or *Mycology* for Recall Knowledge and device troubleshooting checks. |
 | **Mycology / Nature** | **1** | **Natural Medicine** | `Modified` `[PC1 p.260]` | **Spore-Poultice & Herbal Triage:** Use **Mycology** (with subterranean mold/penicillin extracts) or **Aither Nature** (with clean highland herbs) instead of Medicine to Treat Wounds (+2 circumstance bonus when in your native wilderness or sump). |
 | **Mycology / Nature** | **1** | **Train Animal** | `Unchanged` `[PC1 p.264]` | **Wrangler & Hound-Master:** Teach working commands to frontier horses, pack mules, rat-terriers, or guard mastiffs. |
 | **Neither Adaptations** | **1** | **Oddity Identification** | `Replaced` `[PC1 p.260]` | **Mutation & Shift Diagnostics:** +2 circumstance bonus to **Neither Adaptations** checks to identify biological shift sickness, atmospheric storm surges, or the anatomical weaknesses of Neither-mutated abominations. |
@@ -361,7 +357,7 @@ Per [`Skills.md`](Skills.md) and [`MasterSkillsReference.md`](MasterSkillsRefere
 | **Diplomacy** | **2** | **No Cause for Alarm** `[three-actions]` | `Unchanged` `[PC2 p.163]` | **Keep Calm & Carry On:** Roll Diplomacy against the Will DC of allies within 30 ft to reduce their *Frightened* condition values. |
 | **Diplomacy** | **7** | **Evangelize** `[one-action]` | `Modified` `[PC2 p.161]` | **Union & Civic Rhetoric:** Deliver a booming ideological, legal, or philosophical rebuttal (Diplomacy vs. Will DC); on a success, the target is *Stupefied 2* for 1 round as their train of thought is derailed. |
 | **Diplomacy** | **7** | **Shameless Request** | `Unchanged` `[PC1 p.263]` | **Brazen Negotiator:** Reduce the DC increase for making unreasonable or audacious requests, and never suffer a Critical Failure on a Request. |
-| **Diplomacy** | **15** | **Legendary Negotiation** `[three-actions]` | `Unchanged` `[PC1 p.258]` | **High-Noon Parley:** Call an immediate cease-fire in the middle of a firefight to force a negotiation check (at a –5 penalty). |
+| **Diplomacy** | **Capstone** | **Legendary Negotiation** `[three-actions]` | `Unchanged` `[PC1 p.258]` | **High-Noon Parley:** Call an immediate cease-fire in the middle of a firefight to force a negotiation check (at a –5 penalty). |
 | **Intimidation** | **1** | **Group Coercion** | `Unchanged` `[PC1 p.257]` | Coerce up to 2 targets simultaneously (4 at Expert, 10 at Master, 25 at Legendary). |
 | **Intimidation** | **1** | **Intimidating Glare** | `Unchanged` `[PC1 p.258]` | **Cold-Eyed Stare:** Demoralize loses the *Auditory* trait and gains the *Visual* trait; you do not take a –4 penalty when you do not share a language. |
 | **Intimidation** | **1** | **Quick Coercion** | `Unchanged` `[PC1 p.261]` | **Shakedown:** Coerce a target in 1 round of conversation instead of 1 minute. |
@@ -370,7 +366,7 @@ Per [`Skills.md`](Skills.md) and [`MasterSkillsReference.md`](MasterSkillsRefere
 | **Intimidation** | **2** | **Terrifying Resistance** | `Replaced` `[PC1 p.264]` | **Staredown Grit:** *(Replaces anti-spell bonus)* When you succeed at Demoralizing a foe, you gain a **+1 circumstance bonus to AC and saving throws** against that foe's attacks and abilities for 24 hours. |
 | **Intimidation** | **7** | **Battle Cry** `[free-action]` | `Unchanged` `[PC1 p.253]` | **Showdown Shout:** When you roll Initiative, Demoralize one visible foe as a free action (at Legendary, you can also draw a weapon as part of the same reaction). |
 | **Intimidation** | **7** | **Terrified Retreat** | `Unchanged` `[PC1 p.264]` | When you critically succeed at Demoralizing a foe of lower level than you, the target is also *Fleeing* for 1 round. |
-| **Intimidation** | **15** | **Scare to Death** `[one-action]` | `Modified` `[PC1 p.263]` | **Heart-Stopping Draw:** *(Non-magical panic)* Fix a foe within 30 ft with a lethal gunslinger's stare or menace (Intimidation vs. Will DC). On a Critical Success, the target must pass a Fortitude save or **collapse *Unconscious* for 1 minute from acute vagal shock/fainting** (or *Fleeing* + *Frightened 3* on a success). |
+| **Intimidation** | **Capstone** | **Scare to Death** `[one-action]` | `Modified` `[PC1 p.263]` | **Heart-Stopping Draw:** *(Non-magical panic)* Fix a foe within 30 ft with a lethal gunslinger's stare or menace (Intimidation vs. Will DC). On a Critical Success, the target must pass a Fortitude save or **collapse *Unconscious* for 1 minute from acute vagal shock/fainting** (or *Fleeing* + *Frightened 3* on a success). |
 | **Performance** | **1** | **Fascinating Performance** | `Unchanged` `[PC1 p.256]` | **Music-Hall & Saloon Spotlight:** Perform to leave observers *Fascinated* for 1 round (useful for covering an ally picking a pocket or planting a bug). |
 | **Performance** | **1** | **Impressive Performance** | `Unchanged` `[PC1 p.257]` | Use Performance instead of Diplomacy to Make an Impression. |
 | **Performance** | **1** | **Virtuosic Performer** | `Unchanged` `[PC1 p.265]` | +1 circumstance bonus (+2 at Master) in one chosen art (*Oratory/Rhetoric*, *Strings/Piano*, *Acting/Mimicry*, or *Singing*). |
@@ -390,7 +386,7 @@ Per [`Skills.md`](Skills.md) and [`MasterSkillsReference.md`](MasterSkillsRefere
 | **Thievery** | **1** | **Subtle Theft** | `Unchanged` `[PC1 p.264]` | Observers take a –2 circumstance penalty to Perception to notice your Palm an Object or Steal checks. |
 | **Thievery** | **2** | **Wary Disarmament** | `Unchanged` `[PC1 p.265]` | **Bomb-Squad Caution:** +2 circumstance bonus to AC and saving throws if you trigger a mechanical trap or pneumatic lock while attempting to Disable a Device. |
 | **Thievery** | **7** | **Quick Unlock** | `Unchanged` `[PC1 p.262]` | Pick a Lock in **1 action** `[one-action]` instead of 2 actions. |
-| **Thievery** | **15** | **Legendary Thief** | `Modified` `[PC1 p.259]` | **Master Safecracker:** Crack multi-tumbler bank vaults and pneumatic time-locks in a fraction of normal time, or spend 1 minute of close distraction to unbuckle a target's holster/bandolier. *(Cannot strip worn plate armor off an active combatant mid-fight).* |
+| **Thievery** | **Capstone** | **Legendary Thief** | `Modified` `[PC1 p.259]` | **Master Safecracker:** Crack multi-tumbler bank vaults and pneumatic time-locks in a fraction of normal time, or spend 1 minute of close distraction to unbuckle a target's holster/bandolier. *(Cannot strip worn plate armor off an active combatant mid-fight).* |
 
 ---
 
@@ -449,7 +445,6 @@ Standard Pathfinder 2e Remaster class feats apply at baseline (`[Unchanged]`) ex
   - **Urban Infiltration Mastery — Lv 1 `[New]`:** +1 circumstance bonus to Stealth (Hide/Sneak), Thievery (Pick a Lock), and Deception (Lie/Impersonate) or Athletics (Climb urban masonry) within a Spire or settlement.
   - **Minor Magic (Tech Rig) — Feat 2 `[Modified]`:** Reflavored as a basic utility gizmo or pocket concoction.
   - **Poison Weapon (Chemical) — Feat 4 `[Modified]`:** Apply a chemical solvent, spore paste, or Neither residue to a weapon/ammo (`[one-action]`) to deal 1d4 persistent chemical/acid damage on the next hit.
-  - **Dispelling Slice — Feat 16 `[Modified]`:** Shears mechanical linkages or neutralizes chemical charges instead of dispelling magic.
 
 #### 5. Scout (`[Scout.md]`)
 - **Base Feats:** Ranger `[Player Core p.157–167]` adopted 1-to-1, except all *Animal Companion* feats are **Removed** (moved exclusively to `WarRider.md`).
@@ -461,7 +456,7 @@ Standard Pathfinder 2e Remaster class feats apply at baseline (`[Unchanged]`) ex
   - **Structural Acoustic Ear — Feat 2 `[New]`:** Listen to rock stress lines; gain a +2 circumstance bonus to Perception and saves against cave-ins and structural collapse hazards.
   - **Cave-In Shorer — Feat 4 `[New]`:** Hastily brace weak mine tunnels or trigger localized rock deadfalls as an action.
   - **Subterranean Tremorsense — Feat 8 `[New]`:** Gain imprecise **Tremorsense 30 feet** while touching solid stone or bedrock.
-  - **Fault-Line Strike — Feat 12 `[New]`:** Strike an enemy's or construct's structural fault line to bypass physical Hardness and damage resistances.
+  - **Fault-Line Strike — Capstone Feat `[New]`:** Strike an enemy's or construct's structural fault line to bypass physical Hardness and damage resistances.
 
 #### 6. Officer (`[Officer.md]`, `[Clockwork_Class_Feats_Menu_Lv1-10.md]`)
 - **Base Feats:** Champion `[Player Core 2 p.25–35]` with divine/religious elements replaced by secular **Command Mandates** (*King's Guard Commission*, *Constabulary Command*, *Military Field Command*).
@@ -469,7 +464,6 @@ Standard Pathfinder 2e Remaster class feats apply at baseline (`[Unchanged]`) ex
   - **Officer's Reaction (Vanguard Intercept) — Lv 1 `[Modified]`:** When an enemy within 15 ft hits an ally, reduce damage by $2 + \text{Level}$ and grant a 5-ft step, retributive strike, or *Enfeebled 2* per Mandate.
   - **Hold the Line — Feat 2 `[New]`:** When you hit with a Reactive Strike or intercept reaction, reduce the triggering enemy's Speed by 10 feet until the start of its next turn.
   - **Tactical Focus Strike — Feat 6 `[Modified]`:** Secular replacement for *Smite*.
-  - **Indomitable Bastion — Feat 20 `[Replaced]`:** Replaces *Celestial Form*; grants permanent physical Resistance 5 to all physical damage and constant tactical awareness.
 
 #### 7. Clockwork Engineer (`[ClockworkEngineer.md]`, `[Clockwork_Class_Feats_Menu_Lv1-10.md]`)
 - **Base Feats:** Inventor `[Guns & Gears p.21–28]` with **Construct Innovations/Companions Removed**. Incorporates **Artisan** smithing and material conditioning.
@@ -487,25 +481,25 @@ Standard Pathfinder 2e Remaster class feats apply at baseline (`[Unchanged]`) ex
 #### 8. Clockwork Rifleman (`[ClockworkRifleman.md]`, `[Clockwork_Class_Feats_Menu_Lv1-10.md]`)
 - **Base Feats:** Gunslinger `[Guns & Gears p.112–122]` adopted 1-to-1, applying universally to traditional Elven gunpowder firearms, crossbows, and Spire NeitherTeck energy weapons.
 - **Custom / Modified Features & Feats:**
-  - **Singular Neither Efficiency — Lv 1 `[New]`:** Reduces the Active Surge AP cost to fire any NeitherTeck ranged weapon (cartridge or radiant) by **–1 AP at Lv 1, –2 AP at Lv 6, –3 AP at Lv 12, and –4 AP at Lv 18** (minimum 1 AP), and waives enhancement tier AP escalation.
+  - **Singular Neither Efficiency — Lv 1 `[New]`:** Reduces the Active Surge AP cost to fire any NeitherTeck ranged weapon (cartridge or radiant) by **–1 AP at Lv 1, –2 AP at Lv 6, and –3 AP at Lv 10** (minimum 1 AP), and waives enhancement tier AP escalation.
   - **Munitions Crafting — Lv 1 `[Modified]`:** Craft both traditional gunpowder shot (for Aither) and Neither-stable chemical cartridges, tracer rounds, armor-piercing slugs, and pneumatic ammo.
 
 #### 8B. Marksman (`[Marksman.md]`) — Dedicated Tier 0 (0-AP) Bow & Crossbow Class
-- **Base Feats:** Composite of Fighter (Archer) `[PC1 p.140–147]`, Ranger `[PC1 p.157–167]`, Archer Archetype `[PC2 p.196]`, and Crossbow Gunslinger `[G&G p.112–122]`. **100% 0-AP class** (**Tier 0 Lowest AP: +0 Base AP at Lv 1, +1 at Lv 10 & 20**).
+- **Base Feats:** Composite of Fighter (Archer) `[PC1 p.140–147]`, Ranger `[PC1 p.157–167]`, Archer Archetype `[PC2 p.196]`, and Crossbow Gunslinger `[G&G p.112–122]`. **100% 0-AP class** (**Tier 0 Lowest AP: +0 Base AP at Lv 1, +1 at Lv 10**).
 - **Core Class Features (0 AP):**
   - **Expert $\rightarrow$ Master (Lv 5)** proficiency in all Simple, Martial, and Advanced **Bows and Crossbows** (10 HP/level).
   - **Tension & Draw Mastery — Lv 1 `[New]`:** +1 / +2 / +3 circumstance bonus to damage with all Bows and Crossbows; treats Advanced Bows/Crossbows (Repeating Crossbows, Compound Greatbows) as Martial.
   - **Marksman's Creed — Lv 1 `[New]`:** Choose **1) Creed of the Longbowman** (free *Point-Blank Shot* + reduced MAP –4/–8 on bows), **2) Creed of the Arbalist** (+1 damage die step + *Propulsive* on all crossbows, plus *Ratchet Crank Reload* `[one-action]`), or **3) Creed of the Warrens Skirmisher** (+1d6 to +3d6 ambush precision + *Skirmisher's Reload* `[one-action]` with Stealth).
   - **Fletcher's Craft — Lv 1 `[New]`:** Daily batch of $4 + \lfloor \text{Level}/2 \rfloor$ free **Mechanical Trick Arrows/Bolts** (*Serrated Broadhead*, *Tempered Bodkin*, *Barbed Pinning Shaft*, *Weighted Blunt*, *Grappling-Spool Bolt*, *Whistling/Flare Shaft*) at 0 AP.
-- **Custom & Key Feats (0 AP):** *Rapid Twin-Shaft* (Lv 1, 2 bow shots for 1 action), *Crossbow Crack Shot* (Lv 1), *Expanded Quiver* (Lv 1), *Far Shot* (Lv 2), *Double Shot* & *Parting Shot* (Lv 4), *Winch-Reel Takedown* (Lv 4), *Triple Shot* & *Sniper's Aim* (Lv 6), *Mobile Shot Stance* & *Shaft Split* (Lv 8), *Debilitating Shot* & *Penetrating Shot* (Lv 10), *Incredible Ricochet* (Lv 12), *Unobstructed Shot* (Lv 14), *Impossible Volley* (Lv 18).
+- **Custom & Key Feats (0 AP):** *Rapid Twin-Shaft* (Lv 1, 2 bow shots for 1 action), *Crossbow Crack Shot* (Lv 1), *Expanded Quiver* (Lv 1), *Far Shot* (Lv 2), *Double Shot* & *Parting Shot* (Lv 4), *Winch-Reel Takedown* (Lv 4), *Triple Shot* & *Sniper's Aim* (Lv 6), *Mobile Shot Stance* & *Shaft Split* (Lv 8), *Debilitating Shot* & *Penetrating Shot* (Lv 10), *Incredible Ricochet* (Capstone), *Unobstructed Shot* (Capstone).
 
 #### 8C. WarRider / Spire Cavalier (`[WarRider.md]`) — Dedicated Tier 0 (0-AP) Mounted Combat Class
-- **Base Feats:** Composite of Cavalier Archetype `[PC2 p.202–203]`, Beastmaster `[PC2 p.199–200]`, Fighter `[PC1 p.140–147]`, and Champion (Steed) `[PC2 p.25–35]`. **100% 0-AP class** (**Tier 0 Lowest AP: +0 Base AP at Lv 1, +1 at Lv 10 & 20**). Known as **Cavalier / Royal Dragoon** in the Great Spires and **WarRider / Outrider / Beast-Rider** on the frontier and in Savage Orc warbands.
+- **Base Feats:** Composite of Cavalier Archetype `[PC2 p.202–203]`, Beastmaster `[PC2 p.199–200]`, Fighter `[PC1 p.140–147]`, and Champion (Steed) `[PC2 p.25–35]`. **100% 0-AP class** (**Tier 0 Lowest AP: +0 Base AP at Lv 1, +1 at Lv 10**). Known as **Cavalier / Royal Dragoon** in the Great Spires and **WarRider / Outrider / Beast-Rider** on the frontier and in Savage Orc warbands.
 - **Core Class Features (0 AP):**
-  - **Bonded War-Mount — Lv 1 `[New]`:** Free scaling Animal Companion mount (*Spire Warhorse*, *Highland Crag-Pony*, *Outland Badlands Stallion*, *Deep-Basin Night-Stallion*, *Neither-Hardened Dire Boar / Titan-Boar*, *Wasteland Dire-Wolf / Abyssal Shadow-Wolf*, *Subterranean Cave-Ram*, or *Abyssal Monitor Lizard*; see `[mounts.md]`) with **Instinctive Spur** (1 free Stride/Step even when uncommanded), progressing free of feat cost to Mature (Lv 4), Nimble/Savage (Lv 8), Specialized (Lv 14), and Apex 2nd Specialization (Lv 17).
+  - **Bonded War-Mount — Lv 1 `[New]`:** Free scaling Animal Companion mount (*Spire Warhorse*, *Highland Crag-Pony*, *Outland Badlands Stallion*, *Deep-Basin Night-Stallion*, *Neither-Hardened Dire Boar / Titan-Boar*, *Wasteland Dire-Wolf / Abyssal Shadow-Wolf*, *Subterranean Cave-Ram*, or *Abyssal Monitor Lizard*; see `[mounts.md]`) with **Instinctive Spur** (1 free Stride/Step even when uncommanded), progressing free of feat cost to Mature (Lv 4), Nimble/Savage (Lv 8), and Specialized (Capstone).
   - **Saddleborn Reflexes — Lv 1 `[New]`:** Overrides PF2e `[PC1 p.430]` worse-Reflex penalty; rider and mount both use the **higher** of their two Reflex modifiers against area effects while mounted.
   - **Rider's Doctrine — Lv 1 `[New]`:** Grants **Expert $\rightarrow$ Master (Lv 5)** weapon proficiency while mounted in Doctrine weapons: **1) Doctrine of the Spire Cavalier** (Heavy Armor, Heavy Barding, *Shield Block*, *Mounted Shield*, 1-handed polearms with *Jousting d8*), **2) Doctrine of the Outland Outrider** (ignore 1st range increment while mounted + *Galloping Reload* `[one-action]`), or **3) Doctrine of the Warband Beast-Rider** (*Uncoupled First Bite/Gore* [mount's first Strike each round does NOT share MAP with rider!] + *Mounted Pack Flanking*).
-- **Custom & Key Feats (0 AP):** *Quick Mount* (Lv 1), *Iron-Tusk Shunt [Boar Rider]* (Lv 1), *Wolf-Pack Loping Pounce [Wolf Rider]* (Lv 1), *Defend Mount* (Lv 2), *Bristle-Back Saddle Harness [Boar Rider]* (Lv 2), *Blood-Scent Howl [Wolf Rider]* (Lv 2), *Rider's Banner* (Lv 4), *Barding Conditioning* (Lv 4), *Tusk-Breaker Line Smash [Boar Rider]* (Lv 4), *Jaw-Lock Drag & Maul [Wolf Rider]* (Lv 4), *Trampling Hooves / Tusks* (Lv 6), *Unstoppable Pig-Iron Juggernaut [Boar Rider]* (Lv 6), *Unseat* (Lv 8), *Synchronized Wolf-Pack Kill-Circle [Wolf Rider]* (Lv 8), *Fierce Mount Reaction* (Lv 10), *Goring Skewers* (Lv 12), *Legendary Rider* (Lv 16), *Thunderous Cavalry Sweep* (Lv 18).
+- **Custom & Key Feats (0 AP):** *Quick Mount* (Lv 1), *Iron-Tusk Shunt [Boar Rider]* (Lv 1), *Wolf-Pack Loping Pounce [Wolf Rider]* (Lv 1), *Defend Mount* (Lv 2), *Bristle-Back Saddle Harness [Boar Rider]* (Lv 2), *Blood-Scent Howl [Wolf Rider]* (Lv 2), *Rider's Banner* (Lv 4), *Barding Conditioning* (Lv 4), *Tusk-Breaker Line Smash [Boar Rider]* (Lv 4), *Jaw-Lock Drag & Maul [Wolf Rider]* (Lv 4), *Trampling Hooves / Tusks* (Lv 6), *Unstoppable Pig-Iron Juggernaut [Boar Rider]* (Lv 6), *Unseat* (Lv 8), *Synchronized Wolf-Pack Kill-Circle [Wolf Rider]* (Lv 8), *Fierce Mount Reaction* (Lv 10), *Goring Skewers* (Capstone), *Side by Side* (Capstone), *Shared Resolve* (Capstone).
 
 #### 9. Chirurgeon (`[Chirurgeon.md]`, `[Clockwork_Class_Feats_Menu_Lv1-10.md]`)
 - **Base Feats:** Alchemist `[Player Core 2 p.54–61]` restricted strictly to **Healing, Antidote, Acid, Poison, and Stimulant** items. **Removed:** All *Mutagen* feats (*Revivifying Mutagen*, *Collar of the Shifting Ape*) and *Alchemical Familiar* are completely **Removed**.
@@ -539,13 +533,9 @@ Standard Pathfinder 2e Remaster class feats apply at baseline (`[Unchanged]`) ex
 | **8** | **Stress-Point Demolition** | `[two-actions]` | Strike an inanimate object, barrier, or structure: automatically hit and bypass all Hardness up to your level. |
 | **10** | **Actuarial Certainty** | `[one-action]` | If your *Analytical Assessment* d20 roll is below 10, spend 1 action to discard it and redirect momentum. |
 | **10** | **Civic Authority** | Passive | Access restricted city archives, municipal council hearings, and sealed court records without bribery or warrants. |
-| **12** | **NeitherTeck Master Calibration** | Passive | *Prerequisite: Advanced Calibration.* Permanently increases per-round AP pool by **+2 AP**. |
-| **14** | **Coordinated Stratagem** | `[two-actions]` (3 AP) | You and up to 3 allies within 30 ft immediately Stride up to half Speed without triggering reactions from analyzed foes. |
-| **14** | **Systemic Collapse** | `[two-actions]` (3 AP) | Strike a vital nexus; on hit, target must pass a Fortitude save vs. Class DC or be *Paralyzed* / *Immobilized* for 1 round. |
-| **18** | **NeitherTeck Supreme Calibration** | Passive | *Prerequisite: Master Calibration.* Permanently increases per-round AP pool by **+2 AP**. |
-| **18** | **Universal Polymath** | Passive | Master in all Lore skills; 1 free Recall Knowledge check at the start of every combat round. |
-| **18** | **Master Plan** | `[three-actions]` (1/Day) | For 1 hour toward a planned objective, party critical failures on attacks, saves, or skills become regular failures. |
-| **20** | **Total Analytical Supremacy** | Free | At the start of every round, gain 1 free action and **2 free AP** usable for *Analytical Assessment*, Recall Knowledge, or *Tactical Instruction*. |
+| **Capstone *(was 12)*** | **NeitherTeck Master Calibration** | Passive | *Prerequisite: Advanced Calibration.* Permanently increases per-round AP pool by **+2 AP**. |
+| **Capstone *(was 14)*** | **Coordinated Stratagem** | `[two-actions]` (3 AP) | You and up to 3 allies within 30 ft immediately Stride up to half Speed without triggering reactions from analyzed foes. |
+| **Capstone *(was 14)*** | **Systemic Collapse** | `[two-actions]` (3 AP) | Strike a vital nexus; on hit, target must pass a Fortitude save vs. Class DC or be *Paralyzed* / *Immobilized* for 1 round. |
 
 ---
 
@@ -560,33 +550,30 @@ Standard Pathfinder 2e Remaster class feats apply at baseline (`[Unchanged]`) ex
 | **6** | • **Aristocratic Disdain** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Monopoly Charter** *(30% Merchant tariffs)* | • **Foreclosure Threat** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Smuggler Partnership** *(30% bypass tariffs)* | • **Vicious Intimidation** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Smuggler's Manifest** *(30% airship smuggling)* |
 | **8** | • **University Chairmanship** *(Lab/archive access)* | • **Know-It-All & Harmonize** *(Dual Directives)* | • **Illicit Cartridge Siphon** *(Armory cells)* |
 | **10** | • **Sovereign Intercession** *(Free ally from court)* | • **Quick Negotiation** *(1-action parley/aid)* | • **Alleyway Ambush** *(Allied surprise strike)* |
-| **12** | • **Royal Ammunition Dispensation** *(Checkpoint pass)* | • **Privy Council Backing** *(30% freeze rivals)* | • **Crown Court Fixer** *(30% erase felony records)* |
-| **14** | • **Imperial Mandate** *(Grant ally reaction Strike)* | • **Haste Clause** *(Grant ally Quickened)* | • **Mob Riot Trigger** *(Incite slum/dock riot)* |
-| **16** | • **Shadow Patronage** *(30% bankroll syndicate)* | • **Courageous Onslaught** *(Bodyguard Stride+Strike)* | • **Underworld Monopoly** *(Corner ward contraband)* |
-| **20** | • **Crown Kingmaker** *(Veto taxes/crown aldermen)* | • **Corporate Monopolist** *(Global trade command)* | • **Shadow Monarch** *(Undisputed Spire don)* |
+| **Capstone *(was 12)*** | • **Royal Ammunition Dispensation** *(Checkpoint pass)* | • **Privy Council Backing** *(30% freeze rivals)* | • **Crown Court Fixer** *(30% erase felony records)* |
+| **Capstone *(was 14)*** | • **Imperial Mandate** *(Grant ally reaction Strike)* | • **Haste Clause** *(Grant ally Quickened)* | • **Mob Riot Trigger** *(Incite slum/dock riot)* |
 
 ---
 
 ## 6. Multiclass & Setting Archetype Feats (`[ArchetypeCatalog.md]`)
 
 ### A. NeitherTeck Specialist Archetype (`[NeitherTeckSpecialist.md]`)
-*Allows any class to expand their round-by-round Activation Point (AP) capacity. Calibration feats at Lv 8, 12, and 18 cannot be stacked with base class calibration feats.*
+*Allows any class to expand their round-by-round Activation Point (AP) capacity. Calibration feats at Lv 8 and Capstone cannot be stacked with base class calibration feats.*
 
 | Level | Feat Name | Prerequisites | Benefit |
 |:---:|---|---|---|
 | **4** | **NeitherTeck Specialist Dedication** | INT +1 or Trained in Crafting | Permanently increases per-round AP pool by **+1 AP**; become Trained in Crafting (or a Lore skill). |
 | **8** | **NeitherTeck Advanced Calibration** | *Dedication* (or *NeitherTeck Tuning*) | Permanently increases per-round AP pool by **+2 AP** (max 1 purchase across build). |
-| **12** | **NeitherTeck Master Calibration** | *Advanced Calibration* | Permanently increases per-round AP pool by **+2 AP** (max 1 purchase across build). |
-| **18** | **NeitherTeck Supreme Calibration** | *Master Calibration* | Permanently increases per-round AP pool by **+2 AP** (max 1 purchase across build). |
+| **Capstone** | **NeitherTeck Master Calibration** | *Advanced Calibration* | Permanently increases per-round AP pool by **+2 AP** (max 1 purchase across build). |
 
 ### B. Aeronaut Dedication (`[Sailor.md]`)
 - **Aeronaut Dedication — Feat 2:** Gain trained proficiency in *Airship Lore* or *Sailing Lore*. While aboard a vessel, gain a +1 circumstance bonus to Acrobatics and Athletics checks, and unlock the *Evasive Trim & Heel* (`[two-actions]`, +2 ship AC/Reflex) and *Broadside Battery Cadence* (`[one-action]`, +2 ship siege attack or bypass 5 Hardness) ship actions.
 
 ### C. Core Multiclass Dedications (Feat 2 — All 14 Classes)
-Every core class offers a standard Pathfinder 2e Remaster Multiclass Dedication at **2nd Level** (with *Basic Maneuver/Trick/Flair* at Lv 4, *Resiliency* [+3 HP per archetype feat] at Lv 4, *Advanced Maneuver* at Lv 6, and *Expert Proficiency* at Lv 12–14):
+Every core class offers a standard Pathfinder 2e Remaster Multiclass Dedication at **2nd Level** (with *Basic Maneuver/Trick/Flair* at Lv 4, *Resiliency* [+3 HP per archetype feat] at Lv 4, *Advanced Maneuver* at Lv 6, and *Expert Proficiency* via Capstone Mastery):
 - **Martial Dedications:** *Soldier Dedication* (`[Soldier.md]`), *Marksman Dedication* (`[Marksman.md]` — scales all Bows/Crossbows and grants *Point-Blank Shot* or *Ratchet Crank Reload*), *WarRider / Cavalier Dedication* (`[WarRider.md]` — grants Bonded War-Mount, *Saddleborn Reflexes*, and *Instinctive Spur* at Lv 4), *Pugilist Dedication* (`[Pugilist.md]`), *Dandy / Rake Dedication* (`[Rake.md]`), *Survivor Dedication* (`[Survivor.md]`), *Scout Dedication* (`[Scout.md]`), *Officer Dedication* (`[Officer.md]`), *Clockwork Rifleman Dedication* (`[ClockworkRifleman.md]`).
 - **Technical & Medical Dedications:** *Clockwork Engineer Dedication* (`[ClockworkEngineer.md]`), *Field Medic / Chirurgeon Dedication* (`[Chirurgeon.md]` — rolls 1d4/INT for Active Convalescence), *Scholar Dedication* (`[Scholar.md]`).
-- **Influence Dedications:** *Noble Dedication* (`[Noble.md]`), *Merchant Dedication* (`[Merchant.md]`), *Grey Marketeer Dedication* (`[GreyMarketeer.md]`). Taking an Influence Dedication unlocks **Track C Bombardier** access at Feat 4/6 (Trained, Tier 1 Manifold) and Feat 12 (Expert, Tier 2 Manifold).
+- **Influence Dedications:** *Noble Dedication* (`[Noble.md]`), *Merchant Dedication* (`[Merchant.md]`), *Grey Marketeer Dedication* (`[GreyMarketeer.md]`). Taking an Influence Dedication unlocks **Track C Bombardier** access at Feat 4/6 (Trained, Tier 1 Manifold) and Feat 8 or Capstone (Expert, Tier 2 Manifold).
 
 ---
 

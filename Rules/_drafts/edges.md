@@ -32,16 +32,16 @@ $$\text{Cost} = \left\lceil \frac{\text{Lowest Status in Bracket}}{10} \right\rc
 | Social Class & Category | Status Range | Lowest Status | Base Cost | Surcharge / Reason | **Final Edge Cost** | Points Left (out of 12) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Non-Citizen / Warrens Outcast** | $\le 0$ | 0 | 0 | — | **0 Points** | **12 Remaining** |
-| **Physical Labor (Unskilled / Zero Trust)** | 6–10 | 6 | 1 | — | **1 Point** | **11 Remaining** |
-| **Trusted Laborers** | 11–15 | 11 | 2 | — | **2 Points** | **10 Remaining** |
-| **Freemen / Freewomen (Unaffiliated)** | 16–20 | 16 | 2 | **High income, zero guild/family obligations** | **5 Points** | **7 Remaining** |
-| **Apprentices & Enlisted Recruits** | 21–25 | 21 | 3 | — | **3 Points** | **9 Remaining** |
+| **Physical Labor (Unskilled / Zero Trust)** | 6–18 | 6 | 1 | — | **1 Point** | **11 Remaining** |
+| **Trusted Laborers** | 11–24 | 11 | 2 | — | **2 Points** | **10 Remaining** |
+| **Freemen / Freewomen (Unaffiliated)** | 16–30 | 16 | 2 | **High income, zero guild/family obligations** | **5 Points** | **7 Remaining** |
+| **Apprentices & Enlisted Recruits** | 21–33 | 21 | 3 | — | **3 Points** | **9 Remaining** |
 | **Guild Craftsmen & Artisans** | 26–55 | 26 | 3 | — | **3 Points** | **9 Remaining** |
 | **Military & Constabulary Regulars** | 26–65 | 26 | 3 | — | **3 Points** | **9 Remaining** |
 | **Standard Merchants** | 30–70 | 30 | 3 | — | **3 Points** | **9 Remaining** |
 | **Academia & University Collegium** | 45–70 | 45 | 5 | — | **5 Points** | **7 Remaining** |
-| **Lesser Nobility (Working Gentry)** | 55–60 | 55 | 6 | **Working gentry; no sword rights** | **6 Points** | **6 Remaining** |
-| **Standard Nobility (Landed Peers)** | 65–75 | 65 | 7 | **+1 Sword Rights (Dueling Blade)** | **8 Points** | **4 Remaining** |
+| **Lesser Nobility (Working Gentry)** | 55–68 | 55 | 6 | **Working gentry; no sword rights** | **6 Points** | **6 Remaining** |
+| **Standard Nobility (Landed Peers)** | 65–80 | 65 | 7 | **+1 Sword Rights (Dueling Blade)** | **8 Points** | **4 Remaining** |
 | **Wall Merchants** | 80–90 | 80 | 8 | **+1 Sword Rights & Retainers** | **9 Points** | **3 Remaining** |
 | **Great House Nobles** | 85–95 | 85 | 9 | **+1 Sword Rights & Retainers** | **10 Points** | **2 Remaining** |
 
@@ -67,7 +67,7 @@ $$\text{Cost} = \left\lceil \frac{\text{Lowest Status in Bracket}}{10} \right\rc
   - For martial specialists who want to push their combat discipline to the supreme apex: if your class chassis natively progresses to **Expert** in a weapon category or armor type, this 5-point purchase allows that proficiency to advance to **Master** at the appropriate high level (matching dedicated Soldiers).
   - **Caps at Master:** Unlocks the maximum Master tier for classes that already have the prerequisite Expert chassis.
 - **AP Battery Surge (4 Points):**
-  - Gain **+1 Base AP** at Level 1, plus an additional **+1 AP** at Levels 5 and 15. Massively enhances NeitherTeck and radiant firing rates, allowing non-technical classes to operate devices without starving their action economy.
+  - Gain **+1 Base AP** at Level 1, plus an additional **+1 AP** at Levels 5 and 10 (+3 AP total at Lv 10). Massively enhances NeitherTeck and radiant firing rates, allowing non-technical classes to operate devices without starving their action economy.
 - **Hardened Combat Frame (2 Points):**
   - Gain +1 flat Hit Point per character level, or gain a bonus physical general feat (such as *Diehard* or *Toughness*).
 
@@ -127,7 +127,7 @@ $$\text{Cost} = \left\lceil \frac{\text{Lowest Status in Bracket}}{10} \right\rc
 
 > [!IMPORTANT]
 > **Avoid Front-Loaded, Flat Numbers with Diminishing Returns:**
-> In d20 systems, flat bonuses (like a flat "+1 to Fortitude saves" or "+2 to a skill") are powerful at Level 1 but become mathematically irrelevant and forgotten by Level 10–15. Conversely, unlocking **capabilities, proficiencies, action economy, and scaling dice** maintains tremendous value across a character's entire career (Levels 1 to 20).
+> In d20 systems, flat bonuses (like a flat "+1 to Fortitude saves" or "+2 to a skill") are powerful at Level 1 but lose impact by Level 8–10. Conversely, unlocking **capabilities, proficiencies, action economy, and scaling dice** maintains tremendous value across a character's entire career (Levels 1 to 10 and Capstone Mastery).
 
 ### D. Social Standing & Patronage Edges
 - **Social Patron (2 Points — Merchant / Lesser-to-Middle Noble Backing):**
@@ -205,4 +205,4 @@ $$\text{Cost} = \left\lceil \frac{\text{Lowest Status in Bracket}}{10} \right\rc
 1. **Calibration of Point Costs:**
    - Does a 1-Point-per-Status-Tier model with a +1 Retainer surcharge feel balanced against 3-point armor step-ups, 4-point AP surges, and 5-point Master upgrades during actual character generation?
 2. **AP Surge Stacking:**
-   - Ensure the +1 AP Battery Surge (at Lv 1, 5, 15) integrates cleanly with Tier 0 and Tier 1 class AP ceilings.
+   - Ensure the +1 AP Battery Surge (at Lv 1, 5, 10) integrates cleanly with Tier 0 and Tier 1 class AP ceilings.

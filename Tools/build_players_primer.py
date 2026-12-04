@@ -329,11 +329,11 @@ def build_primer(date_str: str) -> Path:
 
     card_header(c_left, "3. Social Class & Standing (0–100 Scale)")
     add_bullet(c_left, "Worth = Who You Represent:", "Unaffiliated people are legally vulnerable. Track Social Class (0–100) + faction Standing (−99 to +99).", font_pt=7.5)
-    add_bullet(c_left, "≤0–5 Non-Citizens / Warrens / Penal:", "No vote; barter/Pins or bonded labor.", font_pt=7.5)
-    add_bullet(c_left, "6–25 Free Workers & Apprentices:", "Unskilled labor (6–15), Freemen (16–20), Apprentices (21–25).", font_pt=7.5)
+    add_bullet(c_left, "≤0–10 Non-Citizens / Warrens / Penal:", "No vote; barter/Pins, convicts (1–5), or respected indentured (6–10).", font_pt=7.5)
+    add_bullet(c_left, "6–33 Free Workers & Apprentices:", "Overlapping 10–15 pt bands: Unskilled (6–18), Trusted (11–24), Freemen (16–30), Apprentices (21–33).", font_pt=7.5)
     add_bullet(c_left, "26–70 Middle Institutions:", "Guilds (26–55), Military/Constabulary (26–65), University (45–70).", font_pt=7.5)
     add_bullet(c_left, "30–70 & 80–90 Merchants:", "Standard Merchants (30–70) vs. Wall Merchants (80–90; airship fleets, sword rights, retainers). 10-pt gap at 71–79.", font_pt=7.5)
-    add_bullet(c_left, "55–95 Nobility & 96–100 Crown:", "Lesser Nobles (55–60; must work, NO sword rights), Standard (65–75), Great Houses (85–95), King Macelus (100).", font_pt=7.5)
+    add_bullet(c_left, "55–95 Nobility & 96–100 Crown:", "Lesser Nobles (55–68; must work, NO sword rights), Standard (65–80), Great Houses (85–95), King Macelus (100).", font_pt=7.5)
     add_bullet(c_left, "Class Independence:", "Any Social Class may play ANY Character Class (only Noble & Merchant classes require matching Status). One backstory sentence is enough.", font_pt=7.5)
     add_bullet(c_left, "Ward Entry & The Brutal Fall:", "Enter upper wards via a qualifying companion (Sponsorship) or Summons. Unpaid debts or crime cause instant eviction—no grace period.", font_pt=7.5, space_after=0.5)
 

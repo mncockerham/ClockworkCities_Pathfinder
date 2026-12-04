@@ -41,9 +41,9 @@ Holding high social status provides undeniable physical and social access, but d
 
 ### Sword Rights: Firm Law & Custom (No Workarounds)
 In Spire jurisprudence, the division of **Sword Rights** is absolute:
-- **Firm Law & Custom (Zero Loopholes):** Custom and Spire statutes are rigid and unwavering. There are **no clever legal workarounds, special registry loopholes, or backdoor exceptions**:
-  - **Lesser Nobility (Status 55-60):** Do **NOT** have sword rights under any circumstances. They cannot carry dueling blades (rapiers, smallswords, court sabers) in public wards.
-  - **Standard Nobility (Status 65-75), Wall Merchants (80-90), and Great Houses (85-95):** Hold full legal sword rights and the recognized right to open-carry dueling swords in public wards.
+- **Firm Law & Custom (Zero Loopholes):** Custom and Spire statutes are rigid and unwavering. There are **no clever legal workarounds, special registry loopholes, or backdoor exceptions**—Sword Rights belong strictly to legal title/class, never merely to raw Status score:
+  - **Lesser Nobility (Status 55–68):** Do **NOT** have sword rights under any circumstances—even if a prestigious ward governor or magistrate reaches Status 65–68 and overlaps the lower edge of Standard Nobility. They cannot carry dueling blades (rapiers, smallswords, court sabers) in public wards.
+  - **Standard Nobility (Status 65–80), Wall Merchants (80–90), and Great Houses (85–95):** Hold full legal sword rights and the recognized right to open-carry dueling swords in public wards.
 - **No Compromise on Class Prerogatives:** Lesser nobles who attempt to carry a dueling blade by buying honorary military titles, claiming civil magistrate exemptions, or inventing novel pretexts will have the weapon confiscated on the spot and face public censure from the King's Guard. Class privileges are jealously guarded by the higher nobility, and the Crown permits no blurring of these lines.
 
 ### Social Status Follows the Family & Household
@@ -137,21 +137,23 @@ Because institutional backing anchors status, leaving a service or guild alters 
 
 ## 3. The 0–100 Social Class Hierarchy
 
+Social class is **not purely linear**: each social class (and each rank band within major institutions) spans a **10 to 15 point range** with intentional overlap across neighboring strata. While the overall societal order does not change, personal reputation, reliability, and prosperity create overlap at the margins—the most respected **Unskilled Physical Laborer (`18`)** carries slightly more standing than the least respected **Freeman (`16`)**, a veteran **Trusted Laborer (`24`)** outranks a raw **Apprentice/Recruit (`21`)**, and a premier **Lesser Noble** municipal governor (`68`) holds greater daily social weight than an impoverished **Standard Noble** baron (`65`), even though legal privileges (votes, Sword Rights) stay strictly bound to legal class and title.
+
 ```
 [  <= 0  ] Non-Citizens (Warrens Outcasts, Unregistered Migrants, Outlaws)
-[  1 - 5 ] Levels of Restraint & Penal Bondage
-[  6 - 10] Physical Labor (Unskilled / Zero Trust)
-[ 11 - 15] Trusted Laborers (Physical Responsibility & Cargo Trust)
-[ 16 - 20] Freemen & Freewomen (Skilled, but Unaffiliated)
-[ 21 - 25] Apprentices & Enlisted Military Recruits
+[  1 - 10] Levels of Restraint & Penal Bondage (Convicts 1–5; Respected Indentured 6–10)
+[  6 - 18] Physical Labor (Unskilled — Ditch Diggers 6–12 to Veteran Work-Gang Leads 13–18)
+[ 11 - 24] Trusted Laborers (Dock Stevedores, Boiler Stokers, Master Riggers)
+[ 16 - 30] Freemen & Freewomen (Skilled, Unaffiliated — Struggling 16 to Prosperous 30)
+[ 21 - 33] Apprentices & Enlisted Military Recruits (First-Year 21 to Senior 33)
 ─────────────────────────── [ OVERLAPPING SECTORS ] ───────────────────────────
 [ 26 - 55] Guild Craftsmen & Artisans
 [ 26 - 65] Military & Constabulary Career Ladder
 [ 30 - 70] Standard Merchants (Shopkeeper to Large Merchant House Factor)
-           [ 10-POINT INSTITUTIONAL GAP: 71–79 ]
+           [ 10-POINT MERCHANT INSTITUTIONAL GAP: 71–79 ]
 [ 45 - 70] Academia & University Collegium
-[ 55 - 60] Lesser Nobility (Country Gentry & Minor Hereditary Titles)
-[ 65 - 75] Standard Nobility (Landed Barons, Shire Lords & Viscounts)
+[ 55 - 68] Lesser Nobility (Working Gentry, Governors & Magistrates — No Sword Rights)
+[ 65 - 80] Standard Nobility (Landed Barons, Shire Lords & Viscounts — Sword Rights)
 [ 80 - 90] Wall Merchants (Ultra-Wealth Dynasties & Sky-Shipping Barons)
 [ 85 - 95] Great House Nobles (Scions, Heirs & Patriarchs/Matriarchs)
 ───────────────────────────── [ THE APEX: 96–100 ] ────────────────────────────
@@ -164,7 +166,7 @@ Because institutional backing anchors status, leaving a service or guild alters 
 
 ---
 
-### Tier I: Non-Citizens & Penal Restraint ($\le 0$ to 5)
+### Tier I: Non-Citizens & Penal Restraint ($\le 0$ to 10)
 
 | Status | Station & Classification | Legal Standing & Setting Realities |
 | :---: | :--- | :--- |
@@ -173,44 +175,43 @@ Because institutional backing anchors status, leaving a service or guild alters 
 | **2** | **Long-Term Prisoner** | Multi-year penal sentences under armed guard; civil rights suspended during sentence. |
 | **3** | **Short-Term Prisoner** | Municipal sentences of 1 year or less; debtor workhouse terms, pending discharge. |
 | **4** | **Bondsman** | Adjudicated employer or court bond; legally restricted to assigned labor until debt or restitution is worked off. |
-| **5** | **Indentured Servant** | Contractual service under a recognized master or workshop; defined terms with standard food/lodging leading to recognized citizenship upon completion. |
+| **5–10** | **Indentured Servant** | Contractual service under a recognized master, guild workshop, or respectable household; defined terms with standard food/lodging leading to recognized citizenship upon completion. Common foundry/workhouse indentures sit at **5**, while trusted contractual servants in prosperous workshops or noble/merchant households reach **6–10**, overlapping the bottom edge of Unskilled Physical Labor. |
 
 ---
 
-### Tier II: Working Free Citizens (6 to 25)
+### Tier II: Working Free Citizens (6 to 33, Overlapping Ranges)
 
 | Status | Station & Classification | Legal Standing & Setting Realities |
 | :---: | :--- | :--- |
-| **6–10** | **Physical Labor (Unskilled / Zero Trust)** | Pure brute muscle with no sensitive trust: ditch diggers, rubble movers, scrap carriers, field weeders, basic hand-carters. Full free citizen status, but minimum civil leverage. |
-| **11–15** | **Trusted Laborers** | Labor requiring tool familiarity, machinery care, or personal reliability: dock stevedores/cargo haulers, high-pressure boiler stokers, warehouse inventory movers, Spire cable riggers. |
-| **16–20** | **Freemen / Freewomen (Unaffiliated)** | Skilled individuals (carpenters, independent smiths, seamstresses, freelance mechanics, caravan teamsters) who **lack guild or house backing**. Respected for competence, but legally exposed without an institution. |
-| **21–25** | **Apprentices & Recruits** | Registered trade guild apprentices (clockmakers, masons, apothecaries) and enlisted recruits in the Crown Army or Ward Watch. **Formal institutional backing officially begins here.** |
+| **6–18** | **Physical Labor (Unskilled / Zero Trust)** | Pure brute muscle with no sensitive trust: ditch diggers, rubble movers, scrap carriers, field weeders, basic hand-carters (`6–12`), rising to veteran, reliable work-gang leads and heavy haulers (`13–18`). Full free citizen status; the most respected unskilled laborers (`16–18`) match or slightly exceed the least respected unaffiliated Freemen (`16`). |
+| **11–24** | **Trusted Laborers** | Labor requiring tool familiarity, machinery care, or personal reliability: dock stevedores/cargo haulers, high-pressure boiler stokers, warehouse inventory movers, Spire cable riggers. Entry hands (`11–18`) overlap Unskilled Labor, while veteran head stevedores and boiler chiefs (`19–24`) overlap Freemen and newly enlisted Apprentices/Recruits. |
+| **16–30** | **Freemen / Freewomen (Unaffiliated)** | Skilled individuals (carpenters, independent smiths, seamstresses, freelance mechanics, caravan teamsters) who **lack guild or house backing**. Struggling or disreputable freelancers (`16–18`) sit at or slightly below the most respected Unskilled Laborers, while prosperous, locally renowned independent tradesfolk (`25–30`) overlap Apprentices/Recruits and entry Guild Journeymen/Shopkeepers. |
+| **21–33** | **Apprentices & Recruits** | Registered trade guild apprentices (clockmakers, masons, apothecaries) and enlisted recruits in the Crown Army or Ward Watch. **Formal institutional backing officially begins here.** First-year apprentices and raw recruits (`21–26`) sit below veteran Trusted Laborers and thriving Freemen, while final-year master's apprentices and senior recruits (`27–33`) overlap newly licensed Journeymen and Beat Constables. |
 
 ---
 
 ### Tier III: Overlapping Middle Institutions (26 to 70)
 
 #### 1. Guild Craftsmen & Artisans (Floor 26 — Ceiling 55)
-*Craft status is permanent once earned; craftsmen always retain their status.*
-- **26–32:** Registered Guild Journeyman (licensed craftsperson, full livery voting rights).
-- **33–42:** Senior Craftsman / Workshop Foreman (operates an authorized shop, trains apprentices).
-- **43–50:** Master Craftsman / Guild Warden (recognized master artisan, technical patent holder).
-- **51–55:** Grand Guildmaster (commands an entire trade livery company within a Ward).
+*Craft status is permanent once earned; craftsmen always retain their status. Rank bands overlap by 5–7 points:*
+- **26–38:** Registered Guild Journeyman (licensed craftsperson, full livery voting rights).
+- **33–45:** Senior Craftsman / Workshop Foreman (operates an authorized shop, trains apprentices).
+- **40–52:** Master Craftsman / Guild Warden (recognized master artisan, technical patent holder).
+- **45–55:** Grand Guildmaster (commands an entire trade livery company within a Ward).
 
 #### 2. Military & Constabulary Career Ladder (Floor 26 — Ceiling 65)
-*Active service standing; drops -10 points upon honorable retirement.*
-- **26–32:** Military Regular / Beat Constable (completed recruit training, authorized service sidearm).
-- **33–40:** Corporal / Sergeant / Watch Sergeant (squad command, precinct gate authority).
-- **41–50:** Commissioned Lieutenant / Precinct Inspector (ward investigatory lead, garrison command).
-- **51–58:** Army Captain / Constabulary Commander (commands fortified redoubts, garrison forts, or ward watch).
-- **59–65:** Colonel / Fortress Commandant / King's Guard Senior Officer (regimental command; prestige equals lesser and middle nobility).
+*Active service standing; drops -10 points upon honorable retirement. Rank bands overlap:*
+- **26–38:** Military Regular / Beat Constable (completed recruit training, authorized service sidearm).
+- **33–45:** Corporal / Sergeant / Watch Sergeant (squad command, precinct gate authority).
+- **40–52:** Commissioned Lieutenant / Precinct Inspector (ward investigatory lead, garrison command).
+- **48–60:** Army Captain / Constabulary Commander (commands fortified redoubts, garrison forts, or ward watch).
+- **55–65:** Colonel / Fortress Commandant / King's Guard Senior Officer (regimental command; prestige equals lesser and middle nobility).
 
 #### 3. Academia & University Collegium (Floor 45 — Ceiling 70)
-*Transitions into civil office or drops -10 points upon emeritus retirement.*
-- **45–50:** University Graduate / Licensed Solicitor / Sanatorium Resident Physician.
-- **51–58:** Senior Academic Fellow / Crown Magistrate / Hospital Chief of Surgery.
-- **59–65:** Collegium Chair / Assize Circuit Judge / Research Director.
-- **66–70:** Chancellor of the University Collegium / Crown Chief Inquisitor.
+*Transitions into civil office or drops -10 points upon emeritus retirement. Rank bands overlap:*
+- **45–56:** University Graduate / Licensed Solicitor / Sanatorium Resident Physician.
+- **51–63:** Senior Academic Fellow / Crown Magistrate / Hospital Chief of Surgery.
+- **58–70:** Collegium Chair / Assize Circuit Judge / Research Director / Chancellor of the University Collegium.
 
 ---
 
@@ -219,14 +220,13 @@ Because institutional backing anchors status, leaving a service or guild alters 
 There are two completely distinct categories of Merchants separated by an unbridgeable **10-Point Institutional Gap (Status 71–79)**:
 
 #### 1. Standard Merchants (Floor 30 — Ceiling 70)
-*Covers all standard commercial trade, from small stalls to multi-vessel trading operations:*
+*Covers all standard commercial trade, from small stalls to multi-vessel trading operations, with overlapping 15-point rank bands:*
 
 | Status | Mercantile Role & Assets Owned | Economic Scope & Reach |
 | :---: | :--- | :--- |
-| **30–38** | **Corner Shopkeeper & Rug Merchant** | Operates a small retail stall, street-corner carpet shop, or small trade counter. Modest liquid capital. |
-| **39–48** | **Innkeeper & Town Trader** | Owns a permanent municipal inn, a neighborhood tavern, a livery stable, or a small freight wagon line. |
-| **49–58** | **Wholesale Factor & Warehouse Owner** | Operates significant warehouse storage, intermediate supply contracts, or regional river/caravan freight lines. |
-| **59–70** | **Shipmaster & Merchant House Factor** | Owns and operates **their own functional airship or sea cargo vessel**; directs a licensed commercial house and holds local import supply contracts. |
+| **30–45** | **Corner Shopkeeper & Rug Merchant** | Operates a small retail stall, street-corner carpet shop, or small trade counter. Modest liquid capital; overlaps thriving Freemen at `30`. |
+| **42–57** | **Innkeeper, Town Trader & Wholesale Factor** | Owns a permanent municipal inn, neighborhood tavern, livery stable, warehouse storage, or regional river/caravan freight line. |
+| **55–70** | **Shipmaster & Merchant House Factor** | Owns and operates **their own functional airship or sea cargo vessel**; directs a licensed commercial house and holds local import supply contracts. |
 
 > [!IMPORTANT]
 > **The 10-Point Institutional Gap (Status 71 to 79):**
@@ -237,17 +237,16 @@ There are two completely distinct categories of Merchants separated by an unbrid
 
 | Status | Station & Dynasty Scope | Economic & Political Authority |
 | :---: | :--- | :--- |
-| **80–84** | **Wall Merchant Junior Scion & House Factor** | Member of a recognized Wall Merchant family; oversees major Spire shipping yards and regional commodity monopolies. |
-| **85–89** | **Wall Merchant Dynasty Partner** | Direct partner in a Wall Merchant firm; commands multi-spire airship fleets, finances Great Noble estates, and holds Crown mining leases. |
-| **90** | **Wall Merchant Leaders** | The undisputed robber barons of the skies, commanding financial reserves that rival sovereign kingdoms. |
+| **80–85** | **Wall Merchant Junior Scion & House Factor** | Member of a recognized Wall Merchant family; oversees major Spire shipping yards and regional commodity monopolies. |
+| **84–90** | **Wall Merchant Dynasty Partner & Leader** | Direct partner or ruling robber baron of a Wall Merchant firm; commands multi-spire airship fleets, finances Great Noble estates, and holds Crown mining leases, overlapping Great House Nobles (`85–90`). |
 
 ---
 
 ### Tier V: Nobility Ladder (Lesser, Standard & Great House Nobles)
 
-Nobles hold ancient blood prestige and crown land stewardship, structured into three clear brackets:
+Nobles hold ancient blood prestige and crown land stewardship, structured into three overlapping brackets:
 
-#### 1. Lesser Nobility (Status 55 to 60)
+#### 1. Lesser Nobility (Status 55 to 68)
 *Nobles who must work for a living—not by choice, but out of financial and family necessity:*
 
 Lesser nobles are the working executive arm of the aristocracy. Unlike standard landed peers who live off rents and leisure, **lesser nobles must work an active profession to maintain their lifestyle and standing**:
@@ -257,24 +256,23 @@ Lesser nobles are the working executive arm of the aristocracy. Unlike standard 
 
 | Status | Noble Rank & Estate Scope | Societal Privileges & Authority |
 | :---: | :--- | :--- |
-| **55–60** | **Lesser Noble (Working Gentry & Appointees)** | Working noble executives: municipal ward governors, magistrates, estate bailiffs, and holding managers assigned by Great Houses to collect rents. They carry recognized aristocratic blood, but do NOT have sword rights (open sword carry is reserved for Standard Nobility Status 65+, Wall Merchants, and commissioned military/guard officers). They must work an active post to support their household. |
+| **55–68** | **Lesser Noble (Working Gentry & Appointees)** | Working noble executives: impoverished rural gentry (`55–58`), estate bailiffs and rent collectors (`58–63`), up to prestigious municipal ward governors and senior magistrates (`64–68`). Highly respected Lesser Nobles overlap low-standing Standard Nobles (`65–68`), **but do NOT hold sword rights under any circumstances** (open sword carry is strictly reserved for Standard Nobility peerage, Wall Merchants, Great Houses, and commissioned military/guard officers). |
 
-#### 2. Standard Nobility (Status 65 to 75)
+#### 2. Standard Nobility (Status 65 to 80)
 *Landed peers, barons, viscounts, and shire lords managing major crown agricultural territories or Spire residential districts:*
 
 | Status | Noble Rank & Estate Scope | Societal Privileges & Authority |
 | :---: | :--- | :--- |
-| **65–70** | **Landed Barons & Spire Landlords** | Managing landlords overseeing whole municipal Spire residential circles or productive rural shires; commands local retainers. |
-| **71–75** | **Viscounts & Senior Landed Peers** | Senior provincial landlords and historical court peers; holds significant tax collection charters and high court voting privileges. |
+| **65–74** | **Landed Barons & Spire Landlords** | Managing landlords overseeing whole municipal Spire residential circles or productive rural shires; commands local retainers and holds hereditary sword rights. Impoverished minor barons (`65–68`) can be outshone socially by eminent Lesser Noble governors, yet retain their legal peerage sword rights. |
+| **71–80** | **Viscounts & Senior Landed Peers** | Senior provincial landlords and historical court peers; holds significant tax collection charters and high court voting privileges, with the most eminent Viscounts (`80`) matching entry Wall Merchant scions. |
 
 #### 3. Great House Nobles (Floor 85 — Ceiling 95)
-*The dynastic bloodlines of the 25 Great Noble Houses of Arclean—stewards of the Spires and provincial lands, sitting strictly above Wall Merchants (80–90):*
+*The dynastic bloodlines of the 25 Great Noble Houses of Arclean—stewards of the Spires and provincial lands, overlapping and sitting above Wall Merchants (80–90):*
 
 | Status | Great House Rank | Societal Privileges & Sovereign Authority |
 | :---: | :--- | :--- |
-| **85–88** | **Great House Cadets & Scions** | Recognized family bloodlines and scions of the 25 Great Houses. Commands instant court deference; sits above junior Wall Merchants. |
-| **89–94** | **Great House Heirs & Inner Council** | Direct heirs and council stewards of the 25 Great Houses. Governs Spire sectors and historical family regiments. |
-| **95** | **Great House Leaders / Senior Patriarchs** | The ruling leaders and senior patriarchs/matriarchs of the premier Great Houses. |
+| **85–91** | **Great House Cadets & Scions** | Recognized family bloodlines and scions of the 25 Great Houses. Commands instant court deference; overlaps senior Wall Merchants (`85–90`). |
+| **89–95** | **Great House Heirs, Inner Council & Patriarchs** | Direct heirs, council stewards, and senior patriarchs/matriarchs of the 25 Great Houses. Governs Spire sectors and historical family regiments. |
 
 ---
 

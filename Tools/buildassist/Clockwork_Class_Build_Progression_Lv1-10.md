@@ -26,7 +26,7 @@
 - **Squad Role:** Frontline Anchor / Chokepoint Defender
 - **Key Attribute:** Strength or Dexterity | **Hit Points:** 10 + CON mod per level
 - **Perception:** Expert (Master at Lv 9) | **Saving Throws:** Fortitude: Expert, Reflex: Expert, Will: Trained (Expert at Lv 3)
-- **Armor:** Trained in all armor and shields. Expert at Lv 11. | **Weapons:** Expert in simple and martial weapons. Master at Lv 5.
+- **Armor:** Trained in all armor and shields. Capstone: Expert. | **Weapons:** Expert in simple and martial weapons. Master at Lv 5.
 - **Skills:** Trained in Athletics or Acrobatics, plus 3 + INT mod additional skills.
 - **Social Advancement:** Tier 4 Track (5 advancements). Base: 2 Auto + 1 Class + CHA.
 
@@ -56,8 +56,8 @@
 - **Base Chassis:** Rogue [Player Core p.168] (Player Core [p.168-181])
 - **Squad Role:** Deadly Skirmisher / Evasive Finisher / Urban Scavenger
 - **Key Attribute:** Dexterity (or Strength / Charisma / Intelligence) | **Hit Points:** 8 + CON mod per level
-- **Perception:** Expert (Master at Lv 7, Legendary at Lv 13) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Expert (Master at Lv 7), Will: Expert (Master at Lv 17)
-- **Armor:** Trained in light armor and unarmored defense. Expert at Lv 13. | **Weapons:** Trained in simple weapons, rapiers, sap, shortbow, shortsword. Expert at Lv 5.
+- **Perception:** Expert (Master at Lv 7) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Expert (Master at Lv 7), Will: Expert (Capstone)
+- **Armor:** Trained in light armor and unarmored defense. Capstone: Expert. | **Weapons:** Trained in simple weapons, rapiers, sap, shortbow, shortsword. Expert at Lv 5.
 - **Skills:** Trained in Stealth or Thievery, plus 7 + INT mod additional skills (Skill increase EVERY level).
 - **Social Advancement:** Tier 3 Track (6 advancements). Base: 2 Auto + 2 Class + CHA.
 
@@ -87,8 +87,8 @@
 - **Base Chassis:** Monk [Player Core 2 p.140] (Player Core 2 [p.140-155])
 - **Squad Role:** Heavy Frontline Brawler / Maneuver Disruptor
 - **Key Attribute:** Strength or Dexterity | **Hit Points:** 10 + CON mod per level
-- **Perception:** Trained (Expert at Lv 5, Master at Lv 15) | **Saving Throws:** Expert in Fortitude, Reflex, and Will saves (All 3 start Expert!).
-- **Armor:** Expert in unarmored defense (Master at Lv 13, Legendary at Lv 17). | **Weapons:** Trained in unarmed attacks and monk weapons. Expert at Lv 5.
+- **Perception:** Trained (Expert at Lv 5) | **Saving Throws:** Expert in Fortitude, Reflex, and Will saves (All 3 start Expert!).
+- **Armor:** Expert in unarmored defense (Capstone). | **Weapons:** Trained in unarmed attacks and monk weapons. Expert at Lv 5.
 - **Skills:** Trained in Athletics or Acrobatics, plus 4 + INT mod additional skills.
 - **Social Advancement:** Tier 4 Track (5 advancements). Base: 2 Auto + 1 Class + CHA.
 
@@ -118,8 +118,8 @@
 - **Base Chassis:** Swashbuckler [Player Core 2 p.176] (Player Core 2 [p.176-191])
 - **Squad Role:** Mobile Duelist / High-AC Skirmisher / Panache Flanker
 - **Key Attribute:** Dexterity | **Hit Points:** 10 + CON mod per level
-- **Perception:** Expert (Master at Lv 11) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Expert (Master at Lv 7), Will: Expert (Master at Lv 15)
-- **Armor:** Trained in light armor and unarmored defense. Expert at Lv 13. | **Weapons:** Trained in simple, martial, and agile/finesse weapons. Expert at Lv 5.
+- **Perception:** Expert (Capstone) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Expert (Master at Lv 7), Will: Expert (Capstone)
+- **Armor:** Trained in light armor and unarmored defense. Capstone: Expert. | **Weapons:** Trained in simple, martial, and agile/finesse weapons. Expert at Lv 5.
 - **Skills:** Trained in Acrobatics, Style skill, plus 4 + INT mod additional skills.
 - **Social Advancement:** Tier 2 Track (10 advancements). Base: 2 Auto + 3 Class + CHA.
 
@@ -149,8 +149,8 @@
 - **Base Chassis:** Champion [Player Core 2 p.18] (Player Core 2 [p.18-35])
 - **Squad Role:** Tactical Commander / Line Anchor / Vanguard Aegis
 - **Key Attribute:** Strength or Dexterity | **Hit Points:** 10 + CON mod per level
-- **Perception:** Trained (Expert at Lv 11) | **Saving Throws:** Fortitude: Expert, Reflex: Trained (Expert at Lv 9), Will: Expert (Master at Lv 11)
-- **Armor:** Trained in all armor and shields. Expert at Lv 7, Master at Lv 13. | **Weapons:** Trained in simple and martial weapons. Expert at Lv 5.
+- **Perception:** Trained (Capstone) | **Saving Throws:** Fortitude: Expert, Reflex: Trained (Expert at Lv 9), Will: Expert (Capstone)
+- **Armor:** Trained in all armor and shields. Expert at Lv 7. | **Weapons:** Trained in simple and martial weapons. Expert at Lv 5.
 - **Skills:** Trained in Warfare Lore, Athletics or Diplomacy, plus 3 + INT mod additional skills.
 - **Social Advancement:** Tier 3 Track (6 advancements). Base: 2 Auto + 2 Class + CHA.
 
@@ -180,8 +180,8 @@
 - **Base Chassis:** Inventor [Guns & Gears p.14] (Guns & Gears [p.14-29])
 - **Squad Role:** Defensive Mesh Frontliner / Shoulder Turret / Construct Master
 - **Key Attribute:** Intelligence | **Hit Points:** 8 + CON mod per level
-- **Perception:** Trained (Expert at Lv 7, Master at Lv 15) | **Saving Throws:** Fortitude: Expert, Reflex: Trained (Expert at Lv 9), Will: Expert (Master at Lv 17)
-- **Armor:** Trained in light and medium armor. Expert at Lv 13. | **Weapons:** Trained in simple and martial weapons. Expert at Lv 5.
+- **Perception:** Trained (Expert at Lv 7) | **Saving Throws:** Fortitude: Expert, Reflex: Trained (Expert at Lv 9), Will: Expert (Capstone)
+- **Armor:** Trained in light and medium armor. Capstone: Expert. | **Weapons:** Trained in simple and martial weapons. Expert at Lv 5.
 - **Skills:** Trained in Crafting, plus 3 + INT mod additional skills.
 - **Social Advancement:** Tier 4 Track (5 advancements). Base: 2 Auto + 1 Class + CHA.
 
@@ -211,8 +211,8 @@
 - **Base Chassis:** Gunslinger [Guns & Gears p.106] (Guns & Gears [p.106-121])
 - **Squad Role:** Long-Range Sniper / Overwatch Artillery / Ballistic Slayer
 - **Key Attribute:** Dexterity | **Hit Points:** 8 + CON mod per level
-- **Perception:** Expert (Master at Lv 7, Legendary at Lv 13) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Expert (Master at Lv 7), Will: Trained (Expert at Lv 3)
-- **Armor:** Trained in light armor and unarmored defense. Expert at Lv 13. | **Weapons:** Expert in simple and martial firearms and crossbows. Master at Lv 5, Legendary at Lv 13.
+- **Perception:** Expert (Master at Lv 7) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Expert (Master at Lv 7), Will: Trained (Expert at Lv 3)
+- **Armor:** Trained in light armor and unarmored defense. Capstone: Expert. | **Weapons:** Expert in simple and martial firearms and crossbows. Master at Lv 5.
 - **Skills:** Trained in Acrobatics or Crafting, plus 3 + INT mod additional skills.
 - **Social Advancement:** Tier 4 Track (5 advancements). Base: 2 Auto + 1 Class + CHA.
 
@@ -242,8 +242,8 @@
 - **Base Chassis:** Ranger [Player Core p.152] (Player Core [p.152-167])
 - **Squad Role:** Wilderness Tracker / Range Recon / Ambush Specialist
 - **Key Attribute:** Dexterity or Strength | **Hit Points:** 10 + CON mod per level
-- **Perception:** Expert (Master at Lv 7, Legendary at Lv 15) | **Saving Throws:** Fortitude: Expert, Reflex: Expert, Will: Trained (Expert at Lv 3)
-- **Armor:** Trained in light and medium armor. Expert at Lv 13. | **Weapons:** Trained in simple and martial weapons. Expert at Lv 5.
+- **Perception:** Expert (Master at Lv 7) | **Saving Throws:** Fortitude: Expert, Reflex: Expert, Will: Trained (Expert at Lv 3)
+- **Armor:** Trained in light and medium armor. Capstone: Expert. | **Weapons:** Trained in simple and martial weapons. Expert at Lv 5.
 - **Skills:** Trained in Nature or Survival, plus 4 + INT mod additional skills.
 - **Social Advancement:** Tier 4 Track (5 advancements). Base: 2 Auto + 1 Class + CHA.
 
@@ -273,8 +273,8 @@
 - **Base Chassis:** Modified Bard [Player Core p.94] (Player Core [p.94-105] / Clockwork Cities Rules)
 - **Squad Role:** High Influence / Retainer Wall / Court Authority
 - **Key Attribute:** Charisma | **Hit Points:** 8 + CON mod per level
-- **Perception:** Expert (Master at Lv 11) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Trained (Expert at Lv 11), Will: Expert (Master at Lv 7)
-- **Armor:** Trained in light armor and unarmored defense (plus rapier/dueling blade exemption). | **Weapons:** Trained in simple weapons, rapiers, shortswords, dueling canes. Expert at Lv 11.
+- **Perception:** Expert (Capstone) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Trained (Capstone), Will: Expert (Master at Lv 7)
+- **Armor:** Trained in light armor and unarmored defense (plus rapier/dueling blade exemption). | **Weapons:** Trained in simple weapons, rapiers, shortswords, dueling canes. Capstone: Expert.
 - **Skills:** Trained in Society, Diplomacy, plus 4 + INT mod additional skills.
 - **Social Advancement:** Tier 1 Track (13 advancements). Base: 2 Auto + 4 Class + CHA.
 
@@ -304,8 +304,8 @@
 - **Base Chassis:** Modified Bard [Player Core p.94] (Player Core [p.94-105] / Clockwork Cities Rules)
 - **Squad Role:** Financial Leverage / Factor Networks / Mercenary Bodyguards
 - **Key Attribute:** Charisma or Intelligence | **Hit Points:** 8 + CON mod per level
-- **Perception:** Expert (Master at Lv 11) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Trained (Expert at Lv 11), Will: Expert (Master at Lv 7)
-- **Armor:** Trained in light armor and unarmored defense. | **Weapons:** Trained in simple weapons, light crossbows, heavy canes. Expert at Lv 11.
+- **Perception:** Expert (Capstone) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Trained (Capstone), Will: Expert (Master at Lv 7)
+- **Armor:** Trained in light armor and unarmored defense. | **Weapons:** Trained in simple weapons, light crossbows, heavy canes. Capstone: Expert.
 - **Skills:** Trained in Society, Deception, Accounting Lore, plus 4 + INT mod additional skills.
 - **Social Advancement:** Tier 1 Track (13 advancements). Base: 2 Auto + 4 Class + CHA.
 
@@ -336,7 +336,7 @@
 - **Squad Role:** Underworld Broker / Smuggler / Black-Market Infiltrator
 - **Key Attribute:** Charisma or Dexterity | **Hit Points:** 8 + CON mod per level
 - **Perception:** Expert (Master at Lv 9) | **Saving Throws:** Fortitude: Trained (Expert at Lv 9), Reflex: Expert (Master at Lv 7), Will: Expert (Master at Lv 9)
-- **Armor:** Trained in light armor and unarmored defense. Expert at Lv 13. | **Weapons:** Trained in simple weapons, hand crossbows, concealed daggers. Expert at Lv 9.
+- **Armor:** Trained in light armor and unarmored defense. Capstone: Expert. | **Weapons:** Trained in simple weapons, hand crossbows, concealed daggers. Expert at Lv 9.
 - **Skills:** Trained in Deception, Stealth, Underworld Lore, plus 5 + INT mod additional skills.
 - **Social Advancement:** Tier 2 Track (10 advancements). Base: 2 Auto + 3 Class + CHA.
 
@@ -366,8 +366,8 @@
 - **Base Chassis:** Alchemist (Chirurgeon) [Player Core 2 p.44] (Player Core 2 [p.44-59] / AISummary/20_Healing.md)
 - **Squad Role:** Triage Field Medic / Drone Protector / Convalescence Doctor
 - **Key Attribute:** Intelligence | **Hit Points:** 8 + CON mod per level (53 HP at Lv 5)
-- **Perception:** Trained (Expert at Lv 9) | **Saving Throws:** Fortitude: Expert (Master at Lv 15), Reflex: Trained (Expert at Lv 7), Will: Expert (Master at Lv 11)
-- **Armor:** Trained in light armor and unarmored defense. Expert at Lv 13. | **Weapons:** Trained in simple weapons, scalpels, surgical saws, injector pistols. Expert at Lv 11.
+- **Perception:** Trained (Expert at Lv 9) | **Saving Throws:** Fortitude: Expert (Capstone), Reflex: Trained (Expert at Lv 7), Will: Expert (Capstone)
+- **Armor:** Trained in light armor and unarmored defense. Capstone: Expert. | **Weapons:** Trained in simple weapons, scalpels, surgical saws, injector pistols. Capstone: Expert.
 - **Skills:** Trained in Medicine, Crafting, Academia Lore, plus 4 + INT mod additional skills.
 - **Social Advancement:** Tier 3 Track (6 advancements). Base: 2 Auto + 2 Class + CHA.
 
@@ -397,8 +397,8 @@
 - **Base Chassis:** Modified Investigator [Player Core 2 p.40] (Player Core 2 [p.40-55] / Classes/Core/Scholar.md)
 - **Squad Role:** Predictive Tactical Buffer / Actuarial AC Evasion / Ballistic Calculus
 - **Key Attribute:** Intelligence | **Hit Points:** 8 + CON mod per level (53 HP at Lv 5)
-- **Perception:** Expert (Master at Lv 9, Legendary at Lv 17) | **Saving Throws:** Fortitude: Trained (Expert at Lv 11), Reflex: Trained (Expert at Lv 7), Will: Expert (Master at Lv 5)
-- **Armor:** Trained in light armor and unarmored defense. Expert at Lv 13. | **Weapons:** Trained in simple weapons, rapiers, shortswords, canes. Expert at Lv 5.
+- **Perception:** Expert (Master at Lv 9) | **Saving Throws:** Fortitude: Trained (Capstone), Reflex: Trained (Expert at Lv 7), Will: Expert (Master at Lv 5)
+- **Armor:** Trained in light armor and unarmored defense. Capstone: Expert. | **Weapons:** Trained in simple weapons, rapiers, shortswords, canes. Expert at Lv 5.
 - **Skills:** Trained in Society, Academia Lore, plus 5 + INT mod additional skills (Skill increase EVERY level).
 - **Social Advancement:** Tier 2 Track (10 advancements). Base: 2 Auto + 3 Class + CHA.
 

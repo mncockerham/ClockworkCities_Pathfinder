@@ -22,27 +22,29 @@ Social class and residence are related, but they are not the same. A person's we
 
 ### Status Tiers & Standing (The 0–100 Scale)
 
-Social standing is tracked on the canonical **0–100 Social Class Hierarchy** ([SocialClasses.md]), with a character's internal faction reputation represented by **Standing (-99 to +99)** within their sponsoring institution:
+Social standing is tracked on the canonical **0–100 Social Class Hierarchy** ([SocialClasses.md]), with a character's internal faction reputation represented by **Standing (-99 to +99)** within their sponsoring institution.
+
+Social class is **not purely linear**: each social class (and each sub-rank within major institutions) spans a **10 to 15 point range** that overlaps neighboring strata. While the overall social order does not change, personal reputation, reliability, household stability, and prosperity create real overlap at the margins—for example, the most respected **Unskilled Physical Laborer (Status 18)** holds slightly *more* daily standing than the least respected **Freeman (Status 16)**, and a prestigious **Lesser Noble** municipal governor (**Status 68**) carries more social weight than an impoverished backwater **Standard Noble** baron (**Status 65**). Hard legal prerogatives—such as voting weight, guild charters, and **Sword Rights**—remain tied to legal class and title rather than raw Status score alone.
 
 | Status Range | Social Category | Typical Social Roles | Voting Weight | Housing & Lifestyle Standard |
 |:---:|---|---|:---:|---|
 | **$\le 0$** | **Non-Citizens & Warrens** | Slum-dwellers, escaped debtors, goblins, outcasts | 0 | Subsistence: barter, scarce Pins, vat-work flophouse bunk |
-| **1–5** | **Penal Restraint** | Hard labor convicts, debtor workhouse bondsmen, indentured servants | 0 | Barracks cell, workhouse bunk, guarded compound |
-| **6–10** | **Physical Labor (Unskilled)** | Ditch diggers, rubble movers, field weeders, scrap haulers | 1/10 | Tenement flophouse in Lower Industrial Wards |
-| **11–15** | **Trusted Laborers** | Dock stevedores, high-pressure boiler stokers, warehouse inventory movers | 1/10 | Modest shared tenement flat in Worker Wards |
-| **16–20** | **Freemen / Freewomen** | Independent skilled carpenters, seamstresses, teamsters (unaffiliated) | 1/4 | Private rented room/flat in Ward 11 or lower wards |
-| **21–25** | **Apprentices & Recruits** | Registered trade guild apprentices, enlisted military recruits | 1/4 | Guild apprentice hall or military barracks quarters |
-| **26–55** | **Guild Craftsmen & Artisans** | Licensed journeymen (26–32), shop foremen (33–42), master artisans (43–50), grand guildmasters (51–55) | 1/2 | Guild livery lodgings or private Ward 11 flats |
-| **26–65** | **Military & Constabulary** | Beat constables/privates (26–32), sergeants (33–40), lieutenants/inspectors (41–50), commanders (51–58), colonels (59–65) | 1/2 to 1 | Precinct quarters, officer apartments, or subsidized military housing |
-| **30–70** | **Standard Merchants** | Small shopkeepers (30–40), factors/warehouse owners (41–55), merchant house directors (56–70) | 1 | Comfortable townhouse in Commercial Wards |
-| **45–70** | **Academia & University** | Graduate fellows/solicitors (45–50), senior fellows/magistrates (51–58), collegium chairs/assize judges (59–70) | 1 (BA+) | Faculty apartments in University Ward |
-| **55–60** | **Lesser Nobility** | Working gentry, ward rent collectors, municipal governors, magistrates (*no sword rights*) | 2 | Gentry townhouse or ward administration manor |
-| **65–75** | **Standard Nobility** | Landed barons, viscounts, hereditary peers (*holds sword rights*) | Direct Petition | Private manicured manors in Noble Wards |
+| **1–10** | **Penal Restraint** | Hard labor convicts & court bondsmen (1–5), contractual indentured servants in respected workshops/households (6–10) | 0 | Barracks cell, workhouse bunk, guarded compound, or master's attic quarters |
+| **6–18** | **Physical Labor (Unskilled)** | Ditch diggers, rubble movers, field weeders, scrap haulers (6–12); veteran work-gang leads & reliable heavy haulers (13–18) | 1/10 | Tenement flophouse or modest shared room in Lower Industrial Wards |
+| **11–24** | **Trusted Laborers** | Dock stevedores, high-pressure boiler stokers, warehouse inventory movers, senior riggers & boiler chiefs | 1/10 | Modest shared tenement flat or small family room in Worker Wards |
+| **16–30** | **Freemen / Freewomen** | Independent skilled carpenters, seamstresses, teamsters (unaffiliated)—from struggling freelancers (16) to prosperous independent tradesfolk (30) | 1/4 | Private rented room/flat in Ward 11 or lower wards |
+| **21–33** | **Apprentices & Recruits** | Registered trade guild apprentices & raw enlisted recruits (21–26); senior final-year apprentices & decorated senior recruits (27–33) | 1/4 | Guild apprentice hall or military barracks quarters |
+| **26–55** | **Guild Craftsmen & Artisans** | Licensed journeymen (26–38), shop foremen (33–45), master artisans (40–52), grand guildmasters (45–55) | 1/2 | Guild livery lodgings or private Ward 11 flats |
+| **26–65** | **Military & Constabulary** | Beat constables/privates (26–38), sergeants (33–45), lieutenants/inspectors (40–52), captains/commanders (48–60), colonels (55–65) | 1/2 to 1 | Precinct quarters, officer apartments, or subsidized military housing |
+| **30–70** | **Standard Merchants** | Small shopkeepers (30–45), innkeepers/factors/warehouse owners (42–57), shipmasters/merchant house directors (55–70) | 1 | Comfortable townhouse in Commercial Wards |
+| **45–70** | **Academia & University** | Graduate fellows/solicitors (45–56), senior fellows/magistrates (51–63), collegium chairs/assize judges/chancellors (58–70) | 1 (BA+) | Faculty apartments in University Ward |
+| **55–68** | **Lesser Nobility** | Working gentry, ward rent collectors, municipal governors, crown magistrates (*no sword rights, even at 65–68*) | 2 | Gentry townhouse or ward administration manor |
+| **65–80** | **Standard Nobility** | Landed barons, shire lords, viscounts, hereditary peers (*holds sword rights by peerage title*) | Direct Petition | Private manicured manors in Noble Wards |
 | **80–90** | **Wall Merchants** | Concession barons, airship fleet magnates, sovereign financiers (*sword rights & retainers*) | Privy Voice | Fortified luxury high-Aither estates in Wards 13 & 14 |
-| **85–95** | **Great House Nobles** | Scions (85–90) & Patriarchs (91–95) of the 25 Great Houses (*sword rights & retainers*) | Privy Seat | Ancestral Great House estates in Summit Wards |
+| **85–95** | **Great House Nobles** | Cadets & scions (85–91) and heirs & patriarchs (89–95) of the 25 Great Houses (*sword rights & retainers*) | Privy Seat | Ancestral Great House estates in Summit Wards |
 | **96–100** | **Sovereign Apex** | Royal Ministries (96), Great House Heads (97), Royal Backup Lines (98), Royal Family (99), The King (100) | Sovereign Decree | The Royal Palace, Spire Summit |
 
-*(Note: There is an intentional 10-point institutional gap between Standard Merchants at 70 and Wall Merchants at 80).*
+*(Note: There is an intentional 10-point institutional gap between Standard Merchants capped at 70 and Wall Merchants starting at 80).*
 
 ### Parental Conferred Status & Lineage
 - **Baseline Lineage:** For the vast majority of citizens (laborers, freemen, craftsmen, soldiers, junior merchants, academics), children start at the **exact same rank as their parents**.
@@ -68,9 +70,9 @@ While falling in Spire society is swift and unforgiving, **permanently rising in
 - **Talking vs. Extracting Information:** Having access and conversing is **vastly different from extracting genuine information**. High-ranking peers guard sensitive secrets, trade numbers, and court conspiracies closely; extracting actionable intel still requires leveraging **Understanding, real-person contacts, reciprocal favors, or social maneuvers**.
 
 ### Sword Rights: Firm Law & Custom (No Workarounds)
-- **Zero Loopholes:** Law and custom regarding Sword Rights are completely firm. **No workarounds exist.**
-  - **Lesser Nobility (Status 55–60):** Do **NOT** possess sword rights under any legal theory, post, or pretext.
-  - **Standard Nobility (Status 65–75), Wall Merchants (80–90), and Great Houses (85–95):** Possess full legal sword rights and authorization to open-carry dueling blades in public wards.
+- **Zero Loopholes:** Law and custom regarding Sword Rights are completely firm. **No workarounds exist.** Sword rights are bound strictly to legal title/class, never merely to raw Status score.
+  - **Lesser Nobility (Status 55–68):** Do **NOT** possess sword rights under any legal theory, post, or pretext—even when a prestigious municipal governor or magistrate reaches Status 65–68 and overlaps the lower edge of Standard Nobility.
+  - **Standard Nobility (Status 65–80), Wall Merchants (80–90), and Great Houses (85–95):** Possess full legal sword rights and authorization to open-carry dueling blades in public wards.
   - Any attempt by lesser nobility or unentitled merchants to carry dueling swords via honorary commissions or legal dodges results in immediate weapon confiscation and punitive fines by the King's Guard.
 
 ### Status Mechanics & Upkeep
@@ -81,7 +83,7 @@ While falling in Spire society is swift and unforgiving, **permanently rising in
   - **Noble & Merchant Ability Loss & Forfeiture of Sword Rights:**
     - **Nobles (Mandatory Status 55+):** Must maintain Noble status. If stripped of rank, disowned, bankrupted, or demoted below Status 55, they retain combat feats and skills, but suffer:
       1. **Immediate Loss of 3/4 (75%) Connections:** 75% of high-society patrons, court contacts, and council favors refuse audience. The **player chooses which 1/4 (25%) remains loyal**.
-      2. **Revocation of Legal Sword Rights:** If falling below Status 65 (Standard Nobility threshold), their **legal right to openly carry a dueling sword (rapier/smallsword) in public wards is revoked immediately**. Constables will confiscate the weapon or arrest them.
+      2. **Revocation of Legal Sword Rights:** If stripped of Standard Nobility rank or falling below Status 65 (Standard Nobility threshold), their **legal right to openly carry a dueling sword (rapier/smallsword) in public wards is revoked immediately**. Constables will confiscate the weapon or arrest them.
       3. **Suspension of Sovereign Features:** Writs, high-status directives, and noble retinues become dormant until status is reclaimed.
     - **Merchants (Mandatory Status 30+ / Wall Merchant 80+):** Must maintain solvency and guild standing. If defaulted, blacklisted, or bankrupted below Status 30 (or below 80 for Wall Merchants), they retain basic feats, but suffer:
       1. **Immediate Loss of 3/4 (75%) Commercial Connections:** 75% of trade credits, warehouse lines, and guild favors freeze. The **player chooses which 1/4 (25%) remains loyal**.

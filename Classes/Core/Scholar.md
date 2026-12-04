@@ -67,7 +67,7 @@
 - **Skills:** Trained in Society, Academia Lore, your Academic Specialty Lore, plus 5 + Intelligence modifier additional skills.
 - **Bombardier Progression (Delayed Track):** Scholars can unlock and advance the Bombardier combat skill for Reaction Manifolds on a delayed progression: Trained at 2nd level, Expert at 5th level, and Master at 9th level (DC = 10 + Level + Prof + Int mod). Receiving training grants a Reaction Manifold for free.
   - **Academic Mastery:** You gain a Skill Increase and a Skill Feat at **every level** (2nd through 10th). At 3rd and 7th levels, you gain an additional Lore skill increase.
-- **Attacks:** Trained in simple weapons, rapiers, shortswords, canes/clubs, crossbows, and light Neither cartridge pistols. Improves to Expert at 5th level, Master at 17th level.
+- **Attacks:** Trained in simple weapons, rapiers, shortswords, canes/clubs, crossbows, and light Neither cartridge pistols. Improves to Expert at 5th level, Master via Capstone Mastery.
 - **Defenses:** Trained in light armor and unarmored defense. Can improve to Expert via Capstone Veteran Defensive Polish.
 - **Class Resource Modifiers (`ResourcesAndWealth.md §2`):** Modifies your Social Class resource baseline by **+5 gp Equipment Budget**, **+25% Monthly Spending**, **+1 Equipment Slot**, and **+1 Consumable Slot**, funding analytical instruments, academic stipends, and punched-tape/chemical consumables.
 - **Starting Social Skills (`Understanding`) & Social Advancement:**
@@ -75,7 +75,7 @@
   - **2 Automatic Broad Entries:** Choose 2 from **Bureaucracy & University Connections** (*University Collegium & Natural Philosophy*, *Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*, *Zone & Radiant Grid Authorities*, or *Sanatoriums, Chirurgery & Public Health*).
   - **Selectable Starting Broad Groups:** Choose your `3 + CHA Mod` entries from **Bureaucracy & University Connections**, **Trade Guilds & Commercial Houses** (*Neither-Tech & Cartridge Factors*, *Alchemists, Apothecaries & Spore-Brewers*, *Merchant Houses & Counting Houses*), **Nobility & High Society** (*High-Society Salons & Patronage*, *Foreign Embassies & Sky-Dock Enclaves*, *Lesser & Middle Noble Houses*), or **Law Enforcement** (*Courts/Magistrates*, *The King's Guard*).
   - **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific college/ministry/bureau), **3) Specific Place** (`+2`, single ward/court/observatory), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).
-  - **Tier 2 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–10 (**every even level: `2, 4, 6, 8, 10`**, plus more via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 6+, **Legendary** at Lv 10+; max 2 Legendary entries). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 7+, **Legendary** at Lv 15+; max 2 Legendary entries). May swap up to **3** entries per level-up.
+  - **Tier 2 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–10 (**every even level: `2, 4, 6, 8, 10`**, plus more via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 6+, **Legendary** at Lv 10+; max 2 Legendary entries). May swap up to **3** entries per level-up.
 
 ---
 
@@ -133,7 +133,7 @@ You use intellect and empirical observation rather than brute muscle or instinct
 - **Analytical Assessment ([one-action]):** Once per round, assess an observed enemy within 60 feet (equivalent to *Devise a Stratagem* [Player Core 2 p.42]).
   - **Personal Execution (1 AP):** Spend 1 AP to feed sensory telemetry into your cognitive models and roll a d20. You can substitute this d20 roll for your attack roll if you strike that target this turn. When making this attack, you can use your **Intelligence modifier** instead of Strength or Dexterity for the attack roll.
   - **Party Target Designation (+1 AP more / 2 AP total):** In addition to substituting your own roll, you transmit the target's predictive movement lock to your allies. The next ally who attacks that target before your next turn gains a **+1 circumstance bonus** (improving to **+2 at Lv 5**, and **+3 at Lv 10**) to their attack roll.
-- **Calculated Strike:** If your strike hits a target you evaluated with *Analytical Assessment*, you deal an additional **1d6 precision damage** (increasing to 2d6 at 5th, 3d6 at 11th, and 4d6 at 17th level) by placing your strike precisely where anatomy or structure is compromised.
+- **Calculated Strike:** If your strike hits a target you evaluated with *Analytical Assessment*, you deal an additional **1d6 precision damage** (increasing to 2d6 at 5th, 3d6 at 9th, and 4d6 via Capstone Mastery) by placing your strike precisely where anatomy or structure is compromised.
 
 ---
 

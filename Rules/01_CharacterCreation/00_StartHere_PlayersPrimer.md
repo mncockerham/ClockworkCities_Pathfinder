@@ -27,11 +27,11 @@ All six "peoples" are **one human species** biologically mutated to thrive in th
 
 ### 3. Social Class & Standing (The 0–100 Scale)
 In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0–100`) and internal faction reputation (**Standing** `-99` to `+99`) govern legal rights, ward access, and lifestyle:
-- **≤ 0–5 (Non-Citizens, Warrens & Penal):** No vote, subsistence/barter or bonded labor.
-- **6–25 (Laborers, Freemen & Apprentices):** Working free citizens (Wards 1–11).
+- **≤ 0–10 (Non-Citizens, Warrens & Penal):** No vote, subsistence/barter, convicts (`1–5`), or respected indentured (`6–10`).
+- **6–33 (Laborers, Freemen & Apprentices, Overlapping 10–15 pt Bands):** Unskilled Labor (`6–18`), Trusted Labor (`11–24`), Freemen (`16–30`), Apprentices/Recruits (`21–33`)—top Unskilled (`18`) exceeds bottom Freeman (`16`).
 - **26–70 (Guilds `26–55`, Military/Constabulary `26–65`, University `45–70`):** Institutional careers & civic rank.
 - **30–70 & 80–90 (Standard Merchants vs. Wall Merchants):** Shopkeepers/factors (`30–70`) vs. skyship-fleet robber barons (`80–90`; sword rights & retainers). *(10-pt institutional gap at `71–79`).*
-- **55–95 (Lesser `55–60`, Standard `65–75`, Great House Nobles `85–95`):** Lesser Nobles work for a living (*no sword rights*); Standard & Great House Nobles hold sword rights and retainers. **96–100:** Sovereign Apex & King Macelus Wilheart.
+- **55–95 (Lesser `55–68`, Standard `65–80`, Great House Nobles `85–95`):** Lesser Nobles work for a living (*no sword rights, even at `65–68`*); Standard & Great House Nobles hold sword rights and retainers. **96–100:** Sovereign Apex & King Macelus Wilheart.
 - **Key Social Rules:**
   - **Social Class ≠ Character Class:** Any social class can play any character class (*only* the **Noble** and **Merchant** classes require matching Social Status). One believable backstory sentence is always enough—no gatekeeping essays.
   - **Ward Sponsorship:** Lower-status characters may enter upper wards freely alongside a companion whose Status meets that ward's threshold (if tolls are paid) or with a formal Summons.

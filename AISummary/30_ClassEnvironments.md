@@ -108,7 +108,7 @@ Retainers commanded by Social Status or Influence classes (**Noble**, **Merchant
 1. **Never Primary Defense or Offense:** Retainers were never meant to be the primary combat engine of any class. They do **not** take independent initiative turns, do **not** absorb 50% passive damage, and do **not** replace martial PCs.
 2. **Two Tracks (Status vs. Class):**
    - **Social Status Track:** Base Nobles/Merchants get 1 Retainer (all levels); Greater Nobles/Wall Merchants get 1 at Lv 1, 2nd at Lv 5. Retainer Level = $\lceil \text{PC Level} / 4 \rceil$ (min 1).
-   - **Influence Class Track (Noble, Merchant, Grey Marketeer):** Start with **2 Retainers** at Lv 1; gain +1 Retainer at **Levels 5, 10, 15, and 20** (max 6). Retainer Level = $\lceil \text{PC Level} / 2 \rceil$ (min 1).
+   - **Influence Class Track (Noble, Merchant, Grey Marketeer):** Start with **2 Retainers** at Lv 1; gain +1 Retainer at **Levels 5 and 10** (4 at Lv 10; up to 6 via Capstone Mastery). Retainer Level = $\lceil \text{PC Level} / 2 \rceil$ (min 1).
 3. **Four Operating Types:**
    - *Type 1 (Spire Servants & Guards):* Urban domestics/experts (`[Civilized]`) and bodyguards (short sword carry permitted for Nobles/Wall Merchants). Loyal to the House, not PC.
    - *Type 2 (The Civilized Wild):* Rural tenantry and guards outside Spire proper. Loyal to the House.

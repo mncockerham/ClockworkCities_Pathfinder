@@ -3,7 +3,8 @@ Output/
 *.docx
 ~$*.docx
 
-# Python bytecode & cache
+# Python bytecode, cache & virtual environments
+.venv/
 __pycache__/
 *.py[cod]
 *$py.class

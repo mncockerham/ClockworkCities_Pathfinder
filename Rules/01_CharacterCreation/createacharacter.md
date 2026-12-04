@@ -24,12 +24,12 @@ Follow these 7 steps in order for the smoothest character creation experience:
 > [!WARNING]
 > **The Mandatory Class Status Restrictions: Noble & Merchant Only**
 > Across the entire game, **only the Noble and Merchant character classes have mandatory social class prerequisites and loss-of-ability penalties**. All other classes (Soldier, Scout, Clockwork Engineer, Scholar, Chirurgeon, Clockwork Rifleman, Bombardier, Pugilist, Rake, Survivor, Officer) can be played freely across any social stratum from Status $\le 0$ to 95 without losing class abilities or features.
-> - **Noble (Mandatory Floor Status 55+):** Must start at Status 55–60 (Lesser Noble) or higher. If a Noble's status falls below this threshold during play, they retain general combat feats, but **immediately lose 3/4 (75%) of their high-society contacts and council favors** (the player chooses the 25% that remain loyal). If their status falls below Status 65, **they immediately forfeit their legal sword rights** (openly carrying a dueling blade in public becomes an arrestable crime).
+> - **Noble (Mandatory Floor Status 55+):** Must start at Status 55–68 (Lesser Noble) or higher. If a Noble's status falls below this threshold during play, they retain general combat feats, but **immediately lose 3/4 (75%) of their high-society contacts and council favors** (the player chooses the 25% that remain loyal). If stripped of Standard Nobility rank or falling below Status 65, **they immediately forfeit their legal sword rights** (openly carrying a dueling blade in public becomes an arrestable crime).
 > - **Merchant (Mandatory Floor Status 30+ / Wall Merchant Floor 80+):** Must start at Status 30–70 (Standard Merchant) or Status 80–90 (Wall Merchant). If a Merchant falls below Status 30 (bankruptcy/blacklisting), they retain combat feats, but **immediately lose 3/4 (75%) of their trade credit, supplier networks, and commercial connections** (the player chooses the 25% that remain loyal). If a Wall Merchant falls below Status 80, **they immediately forfeit both their legal sword rights and the right to field armed corporate retainers** in Spire wards.
 > - **Grey Marketeer (Enterprise Scope, Not a Status Restriction):** The Grey Marketeer does not have a hard status minimum (they can start at Status $\le 0$), but their clientele is bounded: your personal status cannot be **more than 3 class tiers lower** than the target social bracket of your primary clientele:
 >   - *Selling to Standard Merchants (Status 30–70):* Minimum **Status $\le 0$ (Non-Citizen / Warrens Outcast)**.
->   - *Selling to Lesser Nobles (Status 55–60):* Minimum **Status 6–10 (Physical Labor)**.
->   - *Selling to Standard Nobles (Status 65–75):* Minimum **Status 21–25 (Apprentices / Recruits)**.
+>   - *Selling to Lesser Nobles (Status 55–68):* Minimum **Status 6–18 (Physical Labor)**.
+>   - *Selling to Standard Nobles (Status 65–80):* Minimum **Status 21–33 (Apprentices / Recruits)**.
 >   - *Selling to Wall Merchants (Status 80–90) & Great Houses (Status 85–95):* Minimum **Status 30+ (Established Merchant / Master Broker)**.
 
 ---
@@ -49,21 +49,21 @@ Every character starts with **12 Edge Points** (`[edges.md]`). Spend them now:
    - Through **parental lineage** (starting at the same rank as your parents, or just below them if the parent is an organizational/dynasty leader), **marriage, or formal adoption**, characters can hold any social status they purchase. If you are not born, adopted, or married into a recognized house, firm, or guild, you need only provide a simple 1-sentence in-world explanation for how you hold that rank.
    - **Dormant Higher Status & Player Control of Restoration:** A character **can buy a higher social status than the station they currently inhabit** (e.g. purchasing Noble or Wall Merchant status while currently living in the Warrens as a disowned heir). Reclaiming lost or dormant status that was paid for is **vastly easier than climbing unearned ranks**, and **the player retains total control over how and when their character reclaims their proper status** during the campaign.
    - **Non-Citizen / Warrens Outcast ($\le 0$):** 0 Points (12 pts remaining)
-   - **Physical Labor (Unskilled / Zero Trust, Status 6–10):** 1 Point (11 pts remaining)
-   - **Trusted Laborer (Status 11–15):** 2 Points (10 pts remaining)
-   - **Freeman / Freewoman (Unaffiliated, Status 16–20):** 5 Points (7 pts remaining — *high income, no guild/feudal obligations*)
-   - **Apprentice / Military Recruit (Status 21–25):** 3 Points (9 pts remaining)
+   - **Physical Labor (Unskilled / Zero Trust, Status 6–18):** 1 Point (11 pts remaining)
+   - **Trusted Laborer (Status 11–24):** 2 Points (10 pts remaining)
+   - **Freeman / Freewoman (Unaffiliated, Status 16–30):** 5 Points (7 pts remaining — *high income, no guild/feudal obligations*)
+   - **Apprentice / Military Recruit (Status 21–33):** 3 Points (9 pts remaining)
    - **Guild Craftsman / Artisan (Status 26–55):** 3 Points (9 pts remaining)
    - **Military Regular / Beat Constable (Status 26–65):** 3 Points (9 pts remaining)
    - **Standard Merchant (Status 30–70):** 3 Points (9 pts remaining)
    - **Academia / University Collegium (Status 45–70):** 5 Points (7 pts remaining)
-   - **Lesser Nobility (Working Gentry, Status 55–60):** 6 Points (6 pts remaining — *no sword rights*)
-   - **Standard Nobility (Landed Peers, Status 65–75):** 8 Points (4 pts remaining — *includes sword rights*)
+   - **Lesser Nobility (Working Gentry, Status 55–68):** 6 Points (6 pts remaining — *no sword rights*)
+   - **Standard Nobility (Landed Peers, Status 65–80):** 8 Points (4 pts remaining — *includes sword rights*)
    - **Wall Merchant (Status 80–90):** 9 Points (3 pts remaining — *includes sword rights & retainers*)
    - **Great House Noble (Status 85–95):** 10 Points (2 pts remaining — *includes sword rights & retainers*)
 
 2. **Spend Remaining Points on Personal Edges (Single-Purchase Only):**
-   - **Tactical Edges:** Armor Step-Up (3 pts, max Expert), AP Battery Surge (4 pts: +1 AP at Lv 1, 5, 15), Hardened Frame (+HP / Diehard, 2 pts).
+   - **Tactical Edges:** Armor Step-Up (3 pts, max Expert), AP Battery Surge (4 pts: +1 AP at Lv 1, 5, 10), Hardened Frame (+HP / Diehard, 2 pts).
    - **Heritage / Biological Edges:** Iron-Gut Poison Immunity (2 pts), Neither-Conditioned Lungs (3 rerolls vs Neither, 2 pts), Attribute Boost (+1 to STR/DEX/CON, 4 pts), Workhorse Bulk (1 pt), Half-Elf Static/Rigging traits (1–2 pts), Dwarf Stone Anchor/Sapper traits (1–3 pts).
    - **Practical Edges:** Extra Trained Skill (1 pt), Bonus 1st-Level Feat (2 pts), Jury-Rigger (2 pts), Street Anonymity (1 pt).
 

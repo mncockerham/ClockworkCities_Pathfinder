@@ -14,7 +14,7 @@
 This archetype allows any class to open up high-end NeitherTeck operations. 
 - **Dedication at 4th Level:** Grants an immediate **+1 Activation Point (AP)** boost to your round-by-round capacity and opens access to specialized tuning feats.
 - **Access to Higher Calibration Feats:** Grants access to the **8th-level and Capstone** calibration feats shared with Artisans and Scholars.
-- **Unique Purchase Constraint:** Feats sharing the same calibration tier (*NeitherTeck Advanced Calibration*, *Master Calibration*, *Supreme Calibration*) can **only be purchased once** across a character's entire build (taking it via your base class prevents taking it via this archetype, and vice versa).
+- **Unique Purchase Constraint:** Feats sharing the same calibration tier (*NeitherTeck Advanced Calibration*, *Master Calibration*) can **only be purchased once** across a character's entire build (taking it via your base class prevents taking it via this archetype, and vice versa).
 
 ---
 
@@ -39,7 +39,7 @@ This archetype allows any class to open up high-end NeitherTeck operations.
 ---
 
 ### Capstone Mastery Feat (Post-Level 10)
-#### NeitherTeck Master Calibration — Feat 12
+#### NeitherTeck Master Calibration — Capstone Feat
 - **Traits:** Archetype
 - **Prerequisites:** *NeitherTeck Advanced Calibration*.
 - **Benefit:** Your technical fine-tuning reaches master tolerances, effortlessly buffering back-EMF spikes and pressure surges during high-stress maneuvers. Your per-round Activation Point (AP) pool permanently increases by **+2 AP**.
