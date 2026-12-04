@@ -14,3 +14,6 @@ Output/*
 __pycache__/
 *.py[cod]
 *$py.class
+
+# macOS Finder metadata
+.DS_Store
