@@ -26,7 +26,7 @@ All six "peoples" are **one human species** biologically mutated to thrive in th
 | **6** | **The Deep / The Mist** *(5,000–12,000 ft)* | **Deep Ones** | Boiling >100°F steam caverns & ancient fungal redoubts. Extreme pressure & heat. |
 
 ### 3. Social Class & Standing (The 0–100 Scale)
-In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0–100`) and internal faction reputation (**Standing** `-99` to `+99`) govern legal rights, ward access, and lifestyle:
+In Spire civilization, **"Worth = Who You Represent and Those Who Judge You."** Social Class (Status `0–100`) and internal faction reputation (**Standing** `-99` to `+99`) govern legal rights, ward access, and lifestyle:
 - **≤ 0–10 (Non-Citizens, Warrens & Penal):** No vote, subsistence/barter, convicts (`1–5`), or respected indentured (`6–10`).
 - **6–33 (Laborers, Freemen & Apprentices, Overlapping 10–15 pt Bands):** Unskilled Labor (`6–18`), Trusted Labor (`11–24`), Freemen (`16–30`), Apprentices/Recruits (`21–33`)—top Unskilled (`18`) exceeds bottom Freeman (`16`).
 - **26–70 (Guilds `26–55`, Military/Constabulary `26–65`, University `45–70`):** Institutional careers & civic rank.
@@ -71,14 +71,13 @@ In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0�
 - **Air Shift (`0–5`):** Integer layer distance from your Heritage's native Stratum.
 - **Food Shift (`0.0–5.0` in `0.5` steps):** Dietary distance from native foods. *(Deep Water Fish is universally safe for Types 1–4.)*
 
-| Total Shift | Effect Summary | Mitigation & Recovery |
+| Total Shift | Healing Rate & Cellular Stress | Mitigation & Recovery |
 |:---:|---|---|
-| **0.0** | Equilibrium (normal rest & healing). | **Neithercrete shelter:** −1 Air Shift (deep vault −2). |
-| **0.5 – 1.0** | Mild imbalance (rest takes +50% time, −1 Fort vs. disease). | **Sealed Respirator:** −1 Air Shift (up to 8 hrs). |
-| **1.5 – 2.0** | Clumsy 1 or Enfeebled 1; resting HP halved. | **Storms:** −1 intensity per 100 ft underground (0 at 300 ft). |
-| **2.5 – 3.0** | Clumsy 1, Enfeebled 1, Stupefied 1. | **Unified Recovery:** 1 week stabilization in native air/diet + **1 week per Shift point** recovered. |
-| **3.5 – 4.0** | Drained 1, Stupefied 2; weekly Fort save vs. Neither Sickness; healing −75%. | |
-| **4.5+** | Drained 2, Doomed 1; healing halted; 3 months = permanent Aberrant Drift. | |
+| **0.0 – 1.5** | **100% normal healing** (equilibrium / minor drift). | **Neithercrete shelter:** −1 Air Shift (deep vault −2). |
+| **2.0 – 3.5** | **50% healing rate** (natural recovery takes 2× as long). | **Sealed Respirator:** −1 Air Shift (up to 8 hrs). |
+| **4.0 – 5.0** | **25% healing rate** (severe cellular stress). | **Storms:** −1 intensity per 100 ft underground (0 at 300 ft). |
+| **5.5 – 6.0** | **0% natural healing + `(1d8 + 5)` necrosis dmg/day** (starts 24 hrs after exposure). | **Physical/Mental Drift:** Sustained Air Shift adds *Clumsy/Enfeebled/Drained*; Food adds *Stupefied*. |
+| **6.5+** | **0% natural healing + `(3d8 + 10)` collapse dmg/day** (starts 24 hrs after exposure). | **Recovery:** 7-day stabilization in native air/diet, then **−1 condition value per week** (and 3 shift-damage HP/wk). |
 
 ### 3. Social Play: `Understanding` vs. `Obligation`
 - **7 Institutional Spheres:** (1) Bureaucracy & University, (2) Labor Organizations, (3) Trade Guilds & Commercial Houses, (4) Military, (5) Law Enforcement, (6) Criminal Underworld, (7) Nobility & High Society. *(Open-ended—propose any reasonable group!)*
@@ -90,7 +89,7 @@ In Spire civilization, **"Worth = Who You Represent."** Social Class (Status `0�
 ### 4. NeitherTeck, Cartridges & Active Surge AP
 - **Operating Environments:**
   - **Saturated Grid (Spire Walls, Warrens, ≤50 ft of Dynamo):** Unlimited power via attuned converters; tech classes & heavy rigs dominate.
-  - **Low-Radiant Frontier / Wilderness:** Finite military cartridges rule (`Small`: Reload 1, 3–9 shots; `Medium`: Reload 2, 3–6 rifle; `Large`: Reload 3, 3 heavy). No Spire recharge in Orc wilds!
+  - **Low-Radiant Frontier / Wilderness:** Finite military cartridges rule (`Small`: Reload 1, 3–9 shots; `Medium`: Reload 2, 3–15 rifle/slide; `Large`: Reload 3, 3 heavy). No Spire recharge in Orc wilds!
   - **The Zone:** Half damage/range/duration. **Pure Aither:** NeitherTeck completely dead; gunpowder functions at +1 die size.
 - **Dual Resource Pools:** **Passive Loadout Capacity** limits always-on rigs/armor; **Active Surge AP** refreshes each round to power active tactical discharges and shields. *(Chirurgeon self-heals cost 0 AP.)*
 

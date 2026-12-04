@@ -2,7 +2,7 @@
 
 - **Base Rule:** Pathfinder 2e Remaster (ORC) Human chassis `[Player Core p.44]` / Versatile Heritage model `[Player Core p.58]`
 - **Status:** **Replaced / New**
-- **Authoritative Reference:** `AISummary/WorldSummary.md` (Sections 3 & 6), `Rules/01_CharacterCreation/AncestriesAndHeritages.md`
+- **Status:** **Active Core Rules Module** (Storyteller-gated heritages; see *Ancestries & Heritages* for core play)
 
 ---
 

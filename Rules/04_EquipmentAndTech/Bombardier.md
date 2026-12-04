@@ -1,7 +1,6 @@
 # Bombardier Skill & Reaction Manifolds
 
 - **Topic:** The Bombardier Skill, Specialized Grenade Synthesizers/Dispensers, Ballistics, and Spell-Equivalent Ordnance
-- **Location:** `Rules/04_EquipmentAndTech/Bombardier.md`
 - **Primary Classes:** Influence Classes (**Noble**, **Merchant**, **Grey Marketeer**)
 - **Core Concept:** In a world without supernatural spellcasters, incredibly expensive miniaturized clockwork-chemical devices exist that synthesize, prime, and safely store specialized tactical grenades. These deliver area-of-effect and single-target attacks (poison clouds, incendiaries, static discharges, high explosives, blinding flashes, and debilitating chemical debuffs). Instead of magical incantations, the character uses the **Bombardier** skill to calculate trajectory, prime the payload, and set the detonation threshold.
 
@@ -81,20 +80,20 @@ $$\mathbf{\text{Bombardier DC}} = 10 + \text{Key Attribute Modifier} + \text{Bom
 ## 2. Standardized Reaction Manifolds Across All Users
 
 The physical devices themselves are **standardized across all individuals trained in the skill**. Rather than forcing different classes to carry different mechanical contraptions, every Reaction Manifold operates under the exact same standardized engineering:
-- **Universal Chassis & Spell-Level Restrictions:** The physical dispenser is identical whether wielded by a Grand Duke, an underground Grey Marketeer, a University Scholar, or an Artisan. What dictates what the device can do is strictly the user's **Bombardier proficiency rank and character level**, which limits the spell-rank equivalence of the synthesized payloads.
+- **Universal Chassis & Spell-Level Restrictions:** The physical dispenser is identical whether wielded by a Grand Duke, an underground Grey Marketeer, a University Scholar, or a Clockwork Engineer. What dictates what the device can do is strictly the user's **Bombardier proficiency rank and character level**, which limits the spell-rank equivalence of the synthesized payloads.
 - **Unreachable Market Cost:** These devices represent the pinnacle of clockwork miniaturization, hermetic pneumatic valves, and stabilized catalytic chemistry. On the open or illicit market, a dispenser carries an **astronomical, effectively unreachable price tag** (priced in tens of thousands of gold pieces / multiple Sovereigns and Princes)—far beyond the legal personal wealth or lifetime earnings of ordinary citizens and common soldiers. They simply cannot be bought off a shelf.
 - **Institutional Backing & Sponsorship Requirement (Collegium, Merchant, Noble, or Patron):**
   - Owning, maintaining, and reloading a Reaction Manifold is **strictly restricted** by social and institutional standing. Because the apparatus requires ongoing supplies of expensive volatile salts, pre-formed brass casings, and guild cleanroom calibration, an operator **must possess one of the following institutional backings**:
     1. **University Collegium Standing:** Academic fellows, certified Scholars, Chirurgeons, or Clockwork Engineers backed by university laboratories.
-    2. **Merchant House Standing:** Merchants (Status 3+) or Wall Merchants (Status 6+) with commercial credit lines and company armories.
-    3. **Noble Estate Backing:** Nobles (Status 4+) or Great Nobles (Status 6+) with hereditary house armories.
-    4. **The Social Patron Edge (For Lower Status PCs):** Characters of lower social rank (Status 0–2, such as Warrens survivors or mercenary soldiers) **must purchase the 2-Point Patron Edge (Merchant/Noble) or 3-Point Patron Edge (Wall Merchant/Great Noble)** (or be the sworn retainer of a PC Noble/Merchant). Their patron intercedes legally, covers replacement chemical salts/casings, and grants workshop access.
+    2. **Merchant House Standing:** Standard Merchants (Status 30–70) or Wall Merchants (Status 80–90) with commercial credit lines and company armories.
+    3. **Noble Estate Backing:** Nobles (Status 55–80) or Great House Nobles (Status 85–95) with hereditary house armories.
+    4. **The Social Patron Edge (For Lower Status PCs):** Characters of lower social rank (Status $\le 30$, such as Warrens survivors or enlisted soldiers) **must purchase the 2-Point Social Patron Edge (Merchant/Noble) or 3-Point Great Patron Edge (Wall Merchant/Great House)** (or be the sworn retainer of a PC Noble/Merchant). Their patron intercedes legally, covers replacement chemical salts/casings, and grants workshop access.
   - **Free Issued Apparatus:** Anyone who meets the institutional training and backing requirements **receives their baseline Reaction Manifold completely for free** from their sponsoring institution. The sponsor views the trained Bombardier as a premier tactical investment.
 - **Reload & Synthesis Cycle (8 Hours, 15 Minutes):**
   - **Total Reload Time:** Restocking expended grenades requires **8 hours and 15 minutes** (15 minutes of hands-on calibration + 8 hours of uninterrupted internal chemical synthesis during a long rest).
   - **Step 1 — Active Prep (15 Minutes):** The Bombardier spends 15 minutes of manual maintenance aligning clockwork gears, measuring volatile salts, and priming the chemical manifold.
   - **Step 2 — Automatic Processing (8 Hours):** Over the next 8 hours, the sealed internal mechanism safely synthesizes and restocks all expended grenades back up to full ready capacity (consuming charges from the reservoir).
-  - **Tactical Impact:** Because a reload requires **8 hours and 15 minutes**, ready grenades **cannot be reloaded mid-combat or during a short rest**. A Bombardier\'s ready slots represent their strict daily combat limit.
+  - **Tactical Impact:** Because a reload requires **8 hours and 15 minutes**, ready grenades **cannot be reloaded mid-combat or during a short rest**. A Bombardier's ready slots represent their strict daily combat limit.
   - **Consumable Reservoir:** Stored grenades remain inert in shock-dampened ports until primed. Each device reservoir holds enough bulk chemical charges for **5 full reloads** (5 cycles of 8 hrs 15 min each), providing multi-day autonomous operation before needing laboratory or guild replenishment.
 
 ---
@@ -107,7 +106,7 @@ While field reloads are bound to the strict 8-hour, 15-minute chemical synthesis
   - By visiting a Rapid Recharge Station at the gatehouse or transit gantry immediately before departure, a party steps through the Spire gates into the dangerous Wilds or lifts off into hostile airspace **fully armed, with 100% of their ready grenade slots primed and maximum reservoir charges stored**.
 - **Instantaneous Resupply, Pre-Loading & Charged Cartridge Depots:**
   - By tapping directly into high-pressure industrial Neither/steam conduits and pressurized chemical bulk-lines, a Rapid Recharge Station bypasses the portable dispenser's internal catalytic clockwork timers. In **under 5 to 10 minutes**, the station:
-    1. Completely flushes, scrubs, and **tops off the dispenser's internal consumable chemical reservoir** to maximum capacity ( \times \text{Capacity}$).
+    1. Completely flushes, scrubs, and **tops off the dispenser's internal consumable chemical reservoir** to maximum capacity ($5 \times \text{Capacity}$).
     2. Mechanically feeds pre-formed brass casings, volatile catalysts, and stabilized reactive payloads directly into the pneumatic carousel, **fully pre-loading all ready grenade slots across every active tier without the normal 8-hour synthesis delay**.
   - **Fully Stocked Replacement Cartridges:** Each station maintains massive, climate-controlled dry-stores of pre-synthesized, factory-sealed **charged chemical cartridges, catalytic capsules, and casing clips**. Operators can immediately swap out depleted manifold cells or draw auxiliary reload reserves without waiting for batch synthesis.
 - **Military Administration & Institutional Multi-Key Access (Military, Nobles, Merchants & University):**
@@ -115,7 +114,7 @@ While field reloads are bound to the strict 8-hour, 15-minute chemical synthesis
   - However, through long-standing imperial pacts and institutional treaties, these stations are **formally shared with and accessible to the primary power blocs**:
     1. **The Military:** Frontline tactical units, ordnance officers, and heavy suppression platoons.
     2. **Noble Houses:** High-status Nobility and their sworn retainers/bodyguards, authenticated by hereditary heraldic seal rings and Great House armory manifests.
-    3. **Merchant Consortiums:** High-ranking Merchants (Status 3+) and Wall Merchants (Status 6+) holding licensed military supply charters and commercial transit rights.
+    3. **Merchant Consortiums:** Standard Merchants (Status 30–70) and Wall Merchants (Status 80–90) holding licensed military supply charters and commercial transit rights.
     4. **University Collegium:** Certified Scholars, Chirurgeons, and Clockwork Engineers backed by university laboratories and guild research syndicates.
 - **Confirmed Installation Locations:**
   - **The Spire Military Ward (Base of the Spire):** Located within heavily guarded garrison depots and ordnance vaults at the base of the Spire, shared between military regiments, Noble city guards, and commercial security details.
@@ -137,7 +136,7 @@ The sheer destructive potential of high-grade clockwork munitions imposes dracon
 - **Bonded Constables (Jurisdiction Exceptions & Monitored Courier Transit):**
   - Under normal civil law, standard Constables only possess legal jurisdiction strictly within the specific ward they are assigned to.
   - **Bonded Constables:** A vetted, elite subset of officers are elevated to **Bonded Constables**. They are specifically trusted and certified to transport dangerous, volatile, and otherwise illegal materials across ward lines and throughout the Spire.
-  - **Cross-Ward Authority:** Bonded Constables operate as an explicit exception to ward-boundary laws, possessing legitimate authority to escort and couriered sensitive clockwork-chemical components anywhere in the Spire.
+  - **Cross-Ward Authority:** Bonded Constables operate as an explicit exception to ward-boundary laws, possessing legitimate authority to escort and courier sensitive clockwork-chemical components anywhere in the Spire.
   - **Protected & Heavily Monitored Trips:** Bonded runs are never casual errands; every trip is heavily protected, logged in central military registers, and closely monitored by Spire surveillance apparatus to guarantee cargo integrity.
 - **Constable Checkpoints at the Warrens Entrances:**
   - The massive gatehouses and iron portcullises controlling passage between the lawless **Warrens** (or outer sumps) and the Spire proper are manned by hardened **Constable Stations**.
@@ -183,7 +182,7 @@ Tossing a grenade at a target square is a **Bombardier check against a flat DC 1
 - **Success (Final check result of 10 or higher):** **Direct Hit.** The grenade lands cleanly in the targeted square and detonates on arrival.
 - **Failure (Final check result below 10):** **Scatter / Bounce.** The grenade misses its intended mark. It bounces or rolls **5 feet (1 square) away from the target for every point the final result is below 10** before detonating.
   - **Scatter Distance Cap:** **Scatter distance on a miss is capped at a maximum of half the thrown distance.** For example, throwing at a target 10 feet away caps bounce/scatter at 5 feet (1 square); throwing 20 feet caps scatter at 10 feet (2 squares).
-  - **Scatter Direction (d8):** Roll a **d8** to determine the direction the grenade scatters (matching the **Scatter Diagram** in AISummary/Templates.drawio.svg):
+  - **Scatter Direction (d8):** Roll a **d8** to determine the direction the grenade scatters (see the **Scatter Diagram** below):
     - **1:** South (Down 1 square)
     - **2:** Southwest (Down-Left diagonal)
     - **3:** West (Left 1 square)
@@ -216,7 +215,7 @@ The moment the grenade lands (whether on target or after scattering):
 
 ### Standardized Tactical Blast Templates (0, 1, 3, 5)
 
-All munitions deploy using the standardized grid burst templates detailed in AISummary/Templates.drawio.svg. Explosive blast waves and expanding chemical vapors radiate outward from the central impact square (G) using standard grid movement metrics:
+All munitions deploy using the standardized grid burst templates shown below. Explosive blast waves and expanding chemical vapors radiate outward from the central impact square (G) using standard grid movement metrics:
 - **Cardinals (Horizontal & Vertical):** Each step costs **1 movement unit** (1 square / 5 ft).
 - **Diagonals (1-2-1-2 Alternating Cost):** Diagonal steps alternate in cost: the 1st diagonal costs **1**, the 2nd costs **2**, the 3rd costs **1**, the 4th costs **2**, and so on (1, 2, 1, 2...).
 - **Full Movement Requirement:** A square is only affected if the grenade blast possesses enough remaining movement radius to fully enter that square (partial movement does not cross into a new square). This creates clean, near-circular dispersion profiles across the tactical battle grid:
@@ -247,7 +246,7 @@ All munitions deploy using the standardized grid burst templates detailed in AIS
     - Cardinals reach 5 squares (1 + 1 + 1 + 1 + 1 = 5).
     - Pure diagonals: 1st costs 1, 2nd costs 2, 3rd costs 1 (total cost 4; reaches 3 squares diagonally). A 4th diagonal costs 2 (total 6, exceeding 5).
     - Off-axis combinations expand symmetrically following the full 1-2-1-2 movement requirement to enter each outer square.
-  - **Grid Footprint:** Matches the rounded template in AISummary/Templates.drawio.svg (stepped circular margins across an 11x11 grid).
+  - **Grid Footprint:** 81 squares total (stepped circular margins across an 11×11 grid, as shown below).
   - **Tactical Profile:** Military-grade high-explosive ordnance, creeping asphyxiation clouds, thermobaric cores, and heavy suppressive smoke screens.
   ![Template 5](images/template_5.svg)
 

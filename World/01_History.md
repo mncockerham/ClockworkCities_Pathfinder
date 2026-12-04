@@ -54,7 +54,7 @@ Last 20 Years:  Modern Arms Race; Fall of Besieged Spires; Distant Continents Co
   - By 1890, the **Deep Neither** began to pool in low valleys and ocean basins.
   - By 1910, the equator became completely impassable as the Zone and Deep Neither converged. Even moderate exposure to the Deep Neither proved rapidly fatal to unadapted baseline humans.
 - **The Seven Great Kingdoms:**
-  - In response to the encroaching miasma, world civilization consolidated into **Seven Great Kingdoms**: **English**, **German**, **Scandinavian**, **Western American**, **China**, and **India**.
+  - In response to the encroaching miasma, world civilization consolidated into **Seven Great Kingdoms**: **English**, **German**, **Scandinavian**, **Western American**, **New Zealand**, **China**, and **India**.
   - For roughly 300 years, the wealthy elites lived lives of luxury in the extreme north or on pristine mountain summits in the clean air. The working masses were forced into the encroaching Neither, constantly pushed northward ahead of the rising Deep Neither.
 - **The Dawn of Neither-Tech:**
   - During this era, humanity synthesized the very first Neither-tech: **Neithercrete** (incredibly tough solidified Neither stone), **radiant wireless energy grids**, and early stationary **energy arc weapons** powered directly by dynamos tapped into the Zone.
@@ -71,7 +71,7 @@ Last 20 Years:  Modern Arms Race; Fall of Besieged Spires; Distant Continents Co
   - Humanity proved extraordinarily adaptable. Over several generations, groups stranded in different atmospheric layers biologically diverged:
     - **Humans (Type 3):** Clung to the high spires and valleys directly beneath the Zone, requiring sunlight and uncorrupted food.
     - **Orcs (Type 4):** Those abandoned in the Lower and Deep Neither adapted dense bone structure, heavy muscle, and cellular immunity to fungal toxicity, thriving in conditions that poisoned spire dwellers. By 2400, humans and orcs recognized each other as distinct populations.
-    - **Dwarves (Type 5):** Miners and quarrymen who took shelter in deep underground stone vaults (~2600) developed cat-like low-light reflective optics, intense sunlight glare sensitivity, and mineral resilience, becoming the masters of subterranean survival.
+    - **Dwarves (Type 5):** Miners and quarrymen who took shelter in deep underground stone vaults (emerging as a distinct subterranean population by the end of the Storm Age and early Proto-Spire era) developed cat-like low-light reflective optics, intense sunlight glare sensitivity, and mineral resilience, becoming the masters of subterranean survival.
     - **Deep Ones (Type 6):** Deep miners living over a mile underground in super-heated geothermal depths adapted to boiling temperatures and high-spore atmospheres.
     - **Elves & Half-Elves (Types 1 & 2):** Isolated mountain and polar survivors who never touched the Neither preserved classical sciences and gunpowder chemistry (High Elves), while transition-zone aeronauts adapted to electrical squalls (Half-Elves).
 - **Fungal Mutation:**
@@ -108,6 +108,7 @@ Last 20 Years:  Modern Arms Race; Fall of Besieged Spires; Distant Continents Co
 ---
 
 ### Era V: The Great Neither Drop & The Age of Spires (~1500 – 1100 Years Ago)
+*(Note: Because centuries of dark-age warfare erased unbroken calendar reckonings after the Second Great Storm, modern Spire chroniclers date subsequent eras backward in approximate "Years Ago" [YA] relative to the present day).*
 
 - **The Neither Drop (~1500 Years Ago):**
   - Approximately 1,500 years ago, ambient Neither levels dropped dramatically across the globe.
@@ -160,12 +161,12 @@ Last 20 Years:  Modern Arms Race; Fall of Besieged Spires; Distant Continents Co
 
 - **40 Years Ago — Neither Cartridge Weapons Developed:**
   - Engineers synthesized a classified biochemical catalyst, enabling high-density rechargeable **Neither Cartridges**.
-  - Discharging concentrated pulse force and arc energy, these cartridge firearms fired at ranges **nearly twice that of traditional Great Arc Cannons**.
+  - Discharging concentrated pulse force and arc energy, shipboard **cartridge cannons and siege batteries** fired at ranges **nearly twice that of traditional Great Arc Cannons**, while compact cartridge rifles transformed surface and frontier warfare.
 - **The Resurgence of Conquest (Last 20 Years):**
-  - Cartridge weapons shattered the 200-year stalemate: attacking siege fleets could now bombard a defending spire's arc cannon batteries from outside defensive range.
+  - Cartridge artillery shattered the 200-year stalemate: attacking siege fleets could now bombard a defending spire's arc cannon batteries from outside defensive range.
   - However, weapon cartridges rely on rare chemicals and decay within 3 to 6 months. Attacking armies must outlast a defending city’s cartridge stockpiles, then storm defenses.
   - Over the past 20 years, several major spires have fallen to this tactic. Geopolitical boundaries shifted into a tense, tripartite cold war between the regional powers of the Isles and Channel:
-    - **Arclean:** The industrial hegemon holding most of England and an embattled continental foothold along the Normandy coast (*Rouen Spire*). Its northern border is split evenly between Derdore (East) and the Highland/Western Orcs (West).
+    - **Arclean:** The industrial hegemon holding most of England, its fortified western naval bastion at **Arcona Spire (Cardiff)**, and an embattled continental bridgehead in Normandy anchored by two Spires (*Cherbourg Spire* and *Rouen Spire*). Its northern border is split evenly between Derdore (East) and the Highland/Western Orcs (West).
     - **Derdore:** Anchored in northeast Scotland (Edinburgh and Aberdeen) and the continental Dutch Twin Spires (*The Hague and Rotterdam*), maintaining an overseas North Sea pincer against Arclean while facing Orc pressure from the west.
     - **Feydial:** Commanding Ireland, Northern Wales (*Caernarfon* — the only direct touching point with Arclean), and a southwestern foothold in Plymouth/Cornwall (buffered from Arclean by the 2nd Orc Zone).
     - **The Isle of Man Spire:** Maintained as an independent sovereign city-state; if any single power attempts to seize it, the other two intervene immediately to preserve the balance of the Irish Sea.

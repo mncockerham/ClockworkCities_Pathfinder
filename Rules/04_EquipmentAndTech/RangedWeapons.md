@@ -2,7 +2,6 @@
 
 - **System:** Pathfinder 2e Remaster `[Player Core p.278–283, Guns & Gears p.150–154]`
 - **Status:** **Modified** (Gunpowder weapons boosted by +1 damage die type; Neither Cartridge weapons boosted by +1/+2 damage dice with standard firearm ranges, tripled magazine capacity, and 1/2/3-action reloads by cartridge size)
-- **Precedence:** Rules in `AISummary/00_RulesFoundation.md` and world facts in `AISummary/WorldSummary.md`.
 
 ---
 
@@ -36,7 +35,7 @@ In the Clockwork Cities setting, firearms fall into two distinct mechanical and 
        - **Medium Cartridges** (Rifles, Carbines, Blunderbusses & Slide Pistols, 3 to 15 shots): **Reload 2** (2 Actions)
        - **Large Cartridges** (Heavy Arc Arquebuses, Force Breakers & Dragon Projectors, 3 shots): **Reload 3** (3 Actions / Full Turn)
        - **Shield & Off-Hand Reload Penalty (+1 Action):** Replacing a cartridge requires delicate two-handed manipulation. **Wielding any shield adds +1 Interact Action to any cartridge reload** (unless the character spends actions to unequip and re-equip the shield). Consequently, pistol-and-shield combatants rely heavily on larger rotary cylinders (6 to 9 shots) or slide clips (15 pulses) to avoid reloading under fire.
-     - **Strict Logistics & Martial Balance (Grind Limited):** Cartridges **cannot be field-recharged in the wild** and must be returned to a Spire or rare fortified military outpost. Once empty, they cannot fire. Furthermore, even when Cartridge Weapons out-damage bows on paper, **Dedicated Martials (Soldiers, Brutes, Scouts) still dominate head-to-head fights** thanks to **35–60% more HP** (larger 3-Step Wound buffers), **higher AC** (Heavy Armor, faster armor proficiency, and Shields that shut down `Fatal` crits), **`+2` higher attack proficiency**, and **superior combat feats** (*Double Shot*, *Point-Blank Stance*, *Reactive Strike*).
+     - **Strict Logistics & Martial Balance (Grind Limited):** Cartridges **cannot be field-recharged in the wild** and must be returned to a Spire or rare fortified military outpost. Once empty, they cannot fire. Furthermore, even when Cartridge Weapons out-damage bows on paper, **Dedicated Martials (Soldiers, Marksmen, WarRiders, Pugilists, Scouts) still dominate head-to-head fights** thanks to **35–60% more HP** (larger 3-Step Wound buffers), **higher AC** (Heavy Armor, faster armor proficiency, and Shields that shut down `Fatal` crits), **`+2` higher attack proficiency**, and **superior combat feats** (*Double Shot*, *Point-Blank Stance*, *Reactive Strike*).
 
   2. **Radiant Grid Weapons (Spire Defense & Zone Airships Only):**
      - Possess no internal battery cylinders. Instead, they feature inductive receptor antennae that draw continuous power wirelessly from an active **Radiant Power Grid**.
@@ -114,7 +113,7 @@ Whenever an Elven traditional gunpowder firearm is used within the Aither, its b
 
 ## 4B. Mechanical Bows & Crossbows (0 AP / All-Strata Weapons)
 
-*Unlike Gunpowder weapons (which explode outside the Aither) and NeitherTeck Energy weapons (which require 2–5 AP per shot, finite Spire cartridges, and fail in the Aither), **Bows and Crossbows cost 0 AP, require zero cartridges, never overheat, and operate at 100% effectiveness across all 6 atmospheric strata.** Preferred weapons of the **[Marksman](../../Classes/Core/Marksman.md)**, **[Scout](../../Classes/Core/Scout.md)**, and **[Soldier](../../Classes/Core/Soldier.md)**.*
+*Unlike Gunpowder weapons (which explode outside the Aither) and NeitherTeck Energy weapons (which require 2–5 AP per shot, finite Spire cartridges, and fail in the Aither), **Bows and Crossbows cost 0 AP, require zero cartridges, never overheat, and operate at 100% effectiveness across all 6 atmospheric strata.** Preferred weapons of the **Marksman**, **Scout**, and **Soldier**.*
 
 | Weapon | Category | Group | Damage | Range | Reload | Capacity | Bulk | Hands | Traits | Base Reference & Setting Notes |
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|---|---|
@@ -170,7 +169,7 @@ A weapon with the **Cartridge X** trait holds a sealed, spring-tensioned feed or
 While standard Spire-issue and masterwork energy weapons operate reliably without misfire checks, **poor-quality cartridge weapons**—such as battlefield salvage, mass-produced militia surplus, Warrens knockoffs, or Orc-looted guns—frequently appear on the battlefield.
 - **No Check While Firing:** Even a poor-quality cartridge weapon fires its loaded cartridge shots normally without per-shot jam checks.
 - **20% Component Burnout on Every Reload:** Whenever a **poor-quality cartridge weapon** is reloaded, roll a **d20 (or d100)**: on a **1–4 on 1d20 (20% chance)**, the sudden capacitive surge of seating a fresh cell causes delicate internal components (induction coils, contact relays, or focusing lenses) to **overheat or burn out**. The weapon immediately goes dead and cannot fire until repaired (though mundane attachments like bayonets or reinforced grips still function).
-- **10-Minute Field Repair Attempt:** Outside of combat, a **Clockwork Engineer, Artisan, Scholar**, or any character trained in **Crafting (with NeitherTeck/Clockwork familiarity)** and carrying repair tools can spend **10 minutes** attempting a field repair check (standard level-based Crafting DC for the weapon, typically **DC 15** for simple/pistols, **DC 18** for martial rifles, **DC 20** for heavy weapons):
+- **10-Minute Field Repair Attempt:** Outside of combat, a **Clockwork Engineer, Scholar, Craftsman**, or any character trained in **Crafting (with NeitherTeck/Clockwork familiarity)** and carrying repair tools can spend **10 minutes** attempting a field repair check (standard level-based Crafting DC for the weapon, typically **DC 15** for simple/pistols, **DC 18** for martial rifles, **DC 20** for heavy weapons):
   - **Success:** The burned-out relay is bridged or cleaned; the weapon is restored to working order and can be used again.
   - **Failure:** The burnout is too severe for field tools. Fixing the weapon requires **downtime and access to a full Clockwork Workshop** (in a Spire, citadel, or equipped engineering bay).
 

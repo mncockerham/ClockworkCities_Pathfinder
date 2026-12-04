@@ -1,9 +1,7 @@
 # Clockwork Cities Equipment Catalog
-## Victorian Steampunk, Mad Bomber Ordnance, Chirurgeon Biomedical & Standard Adventuring Gear
+## Victorian Steampunk, Bombardier Ordnance, Chirurgeon Biomedical & Standard Adventuring Gear
 
 - **Base System:** Pathfinder 2e Remaster `[Player Core (PC1), Player Core 2 (PC2), Guns & Gears (G&G), Treasure Vault (TV)]`
-- **Location:** `Rules/04_EquipmentAndTech/EquipmentCatalog.md`
-- **Precedence:** Rules in `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, `Rules/04_EquipmentAndTech/RangedWeapons.md`, and canon in `AISummary/WorldSummary.md`.
 - **Currency System (Industrial Hard-Alloy Standard):** Official Arclean coins: **Sliver (`Sl` = 1 cp)**, **Worker (`W` = 1 sp / 10 Sl)**, **Labor (`L` = 1 gp / 100 Sl)**, **Nobel (`N` = 10 gp / 1 pp / 1,000 Sl)**, **Royal (`Roy` = 100 gp / 10 pp / 10,000 Sl)**, **Prince (`Pr` = 1,000 gp / 100 pp / 100,000 Sl)**, and **Sovereign (`Sov` = 10,000 gp / 1,000 pp / 1,000,000 Sl)**. All catalog items convert directly at **1 cp = 1 Sliver**. Standard merchants never accept Pins for listed catalog goods; Pins (`P`, 10 P = 1 Sl / 1 cp) are common for small informal transactions in slum wards and circulate in the Warrens. For average civilian ward residents, more than 200 Pins may attract attention and more than 3 Labor coins is suspect; authorized government, military, and law-enforcement funds are exempt from these expectations.
 - **Base Level Weapons, Armor, Food & Items Priced in "Units":**
   - **The "Unit" Pricing Standard:** In ordinary Spire commerce, base-level mundane weapons, armor, common tools, rations/meals, and basic everyday goods are priced and sold in **"Units"**.
@@ -30,12 +28,12 @@
   - **Judging Strangers Instantly:** In dense, multi-million-citizen vertical spires where residents constantly encounter total strangers, these material markers and shop tiers provide an immediate visual shorthand. People—from tavern keepers to ward constables—can judge who you are, what backing you carry, and exactly how to treat you within seconds, without needing an introduction or pedigree papers.
   - **Why Rising Is Exhaustingly Tough:** Moving upward in social class—even between the lower and worker levels—is an arduous, compounding struggle. An aspiring citizen must not only hoard enough coin to pay the rising **destination tolls** and **higher ward living rents**, but they must also purchase an entirely new wardrobe, tools, sidearm, and diet of the higher ward's "Unit" standard to avoid being pegged as a loitering pauper or pretender. The compounding pressure of tolls, rent, higher-denominated basic goods, and social suspicion acts as a relentless economic and bureaucratic brake on upward mobility. Most critically, daily survival costs—just to eat and maintain basic shelter—rise sharply with every ward tier, meaning even maintaining one's position at a higher level demands continuous, grueling cash flow.
   - **Why Falling Is Dangerously Easy:** Conversely, slipping downward in social class happens with terrifying speed. Missing a single rent cycle, losing employment/guild backing, suffering an injury, or having your purse depleted leaves a citizen unable to pay the upward toll back to their home ward or maintain the required monthly lifestyle upkeep. Without that upkeep, they are forced down into cheaper tenements, begin buying 5× Down struggling goods or moving to a lower ward where their coins stretch further, and instantly broadcast their diminished status to constables and neighbors alike—cementing their fall before they can recover.
-- **Social Class Equipment Profiles:** Loadouts by social backing (Daily Urban Carry, Neither Expedition vs. Orc Raids, and Spire Defense Mobilization) are documented in [`Rules/04_EquipmentAndTech/SocialClassEquipment/`](SocialClassEquipment).
+- **Social Class Equipment Profiles:** Loadouts by social backing (Daily Urban Carry, Neither Expedition vs. Orc Raids, and Spire Defense Mobilization) are documented in the *Social Class Equipment Tiers* chapters (Tiers 1–7).
 - **The Spire Commercial Store Tiers & The Level 10 Retail Ceiling (Item Lv 11–12 Relics):** 
   Stores across the Spire carry a wide variety of off-the-shelf equipment, but inventory is strictly dictated by ward geography, municipal wealth, and civil security charters under the **Level 10 character cap**:
-  - **Tier 1: Slum & Warren Scavenger Stalls (Levels 1–3):** Pawnshops, scrapper yards, and back-alley tinker stalls. Carry crude daggers, refurbished breather masks, salvaged leather jackets, and volatile home-brewed pipe bombs. Maximum transaction ceiling ~35 Nobels (`+1 Potency / Niracrest`).
-  - **Tier 2: Guild Municipal Outlets & Factorum Depots (Levels 4–7):** Commercial middle wards. Mass-manufactured industrial brassware, standard military carbines, service armor, and reliable biochemical packs. Items range from 100 to 500 Nobels (`Striking / Resilient`).
-  - **Tier 3: High Spire Armories & Master Guild Salons (Levels 8–10):** Royal wards, noble plazas, and high-guild merchant halls. Carry gilded dueling rapiers, custom Mitheral-weave coats, hydraulic heavy plate, and Tier 2 powered exoskeletons up to ~1,000 Nobels (`+2 Potency / Striking / +2 Resilient`). **Item Level 10 is the hard ceiling of the retail economy.**
+  - **Tier 1: Slum & Warren Scavenger Stalls (Levels 1–3):** Pawnshops, scrapper yards, and back-alley tinker stalls. Carry crude daggers, refurbished breather masks, salvaged leather jackets, and volatile home-brewed pipe bombs. Maximum transaction ceiling ~35 gp (`3 N, 5 L`; `+1 Potency / Niracrest`).
+  - **Tier 2: Guild Municipal Outlets & Factorum Depots (Levels 4–7):** Commercial middle wards. Mass-manufactured industrial brassware, standard military carbines, service armor, and reliable biochemical packs. Items range from 100 to 500 gp (`10–50 N`; `Striking / Resilient`).
+  - **Tier 3: High Spire Armories & Master Guild Salons (Levels 8–10):** Royal wards, noble plazas, and high-guild merchant halls. Carry gilded dueling rapiers, custom Mitheral-weave coats, hydraulic heavy plate, and Tier 2 powered exoskeletons up to ~1,000 gp (`100 N / 10 Roy`; `+2 Potency / Striking / +2 Resilient`). **Item Level 10 is the hard ceiling of the retail economy.**
   - **Relic Tier: Bespoke Masterworks & Era 1 Vaults (Item Levels 11–12):** **Acquired completely outside the normal store system.** Apex gear (`+2 Greater Striking`, *Colossus Rig* / *Phantom Mirage* Exosuits, Masterwork Reaction Manifolds) cannot be bought over a counter with coins—it requires **Abyssal leviathan carapaces, pristine pre-collapse Era 1 cores, sky-iron, and master guild artisans**, earned via deep-zone expeditions, royal dispensations, or **Capstone Mastery** commissions. *(Items above Level 12 do not exist.)*
 - **Uncommon Gear, Prototypes & Outland Hardware:** The items listed in this catalog represent **standard, mass-manufactured guild hardware** commonly available across Spire markets. **Uncommon or Rare gear** (scavenged Era 1 relics, bespoke noble masterworks, orcish outland rigs, or experimental prototype apparatuses) **may not conform to standard spire factory baselines**. Such specialized hardware may have **higher or lower passive equipped point costs**, require **more or less active surge AP**, or deliver altered capabilities, reflecting artisan fine-tuning or crude, jury-rigged inefficiency.
 - **The GM's Bespoke Tuning Tool (Restoring Classic DM Agency):** Unlike modern "catalog-shopping" systems where power-gamers optimize fixed lists, the combination of **Discipline Tags** (`[Military]`, `[Professional]`, `[Airships]`, etc.) and **Custom Uncommon Hardware** gives the GM a surgical tool to aid struggling or thematic players. By dropping an uncommon item tailored with a specific player's tag or a bespoke AP/Passive point discount (e.g. –2 AP instead of –1), the GM can directly boost that player's in-game impact without triggering an arms race across the party's min-maxers.
@@ -69,7 +67,7 @@ Secular Victorian technology adapted for vertical spire transit, radiant electri
 | **Moorland Oilskin Heavy Weather Coat** | 2 gp | 1 | 0 | `[New / PC1 p.290]` | Thick linseed-oil-cured heavy canvas coat with high storm-collar and brass clasp seals; grants +1 item bonus to saves against freezing rain, moorland sleet, and ambient Neither mist chill. |
 | **Walking Cane (Reinforced / Sword Cane)** | 3 gp | L | 1 | `[G&G p.152]` | High-society gentleman's ebony cane concealing a narrow stiletto blade (Simple, 1d4 P, Agile, Concealable, Finesse). |
 | **Spire Dueling Blade (Rapier / Dueling Sword)** | 5 to 100 gp | 1 | 1 | `[PC1 p.281 / New]` | **The Gentleman's Legal Sidearm:** Martial, 1d6 P, Disarm, Finesse, Deadly d8. Strictly mundane steel under the Fair Steel Mandate. Cost reflects bespoke aesthetic prestige, hilt artistry, and social pedigree. *(See Section 1A below).* |
-| **Disguise Kit (Cosmetics & Society Wigs)** | 2 gp | L | 2 | `[PC1 p.289]` | Powders, pomades, false whiskers, and tinting pastilles used by actors, Dandies, and underworld spies. |
+| **Disguise Kit (Cosmetics & Society Wigs)** | 2 gp | L | 2 | `[PC1 p.289]` | Powders, pomades, false whiskers, and tinting pastilles used by actors, Rakes, and underworld spies. |
 | **Writing Set (Fountain Pen, Ink & Blotter)** | 1 gp | L | 2 | `[PC1 p.290]` | Brass reservoir pen, iron-gall ink vial, and vellum stationery for civil contracts and legal briefs. |
 
 ---
@@ -78,28 +76,28 @@ Secular Victorian technology adapted for vertical spire transit, radiant electri
 
 The legal status weapon of **Nobles**, **Wall Merchants**, and **Gentleman Officers**. Under Crown statute and high-society dueling etiquette, every dueling blade is strictly subject to the **Fair Steel Mandate**: it **cannot** be forged from performance-enhancing exotic alloys (*Niracrest*, *Mitheral*) and **cannot** possess clockwork, pneumatic, or galvanic enhancements (which legally reclassifies it as a mechanized weapon of war, revoking all dueling immunity).
 
-Mechanically, every dueling blade deals standard mundane damage (**1d6 P, Deadly d8, Disarm, Finesse**). The vast price spectrum (**5 to 100+ Nobels / gp**) reflects **social fashion, hilt artistry, pedigree, and contrasting aesthetic philosophies** in polite society:
+Mechanically, every dueling blade deals standard mundane damage (**1d6 P, Deadly d8, Disarm, Finesse**). The vast price spectrum (**5 to 100+ gp / 5 L to 10+ N**) reflects **social fashion, hilt artistry, pedigree, and contrasting aesthetic philosophies** in polite society:
 
-1. **The Standard Fencing Blade (5 to 10 Nobels):**
+1. **The Standard Fencing Blade (5 to 10 gp / 5 L to 1 N):**
    - Clean, well-tempered Arclean tool steel with a simple brass bell guard, wire-wrapped grip, and leather scabbard.
    - Typically carried by junior military officers, aspiring merchants, and frugal duelists who want legal standing without drawing ostentatious attention.
-2. **The "New Money" Ostentatious Fashion Blade (25 to 75 Nobels):**
+2. **The "New Money" Ostentatious Fashion Blade (25 to 75 gp / 2 N, 5 L to 7 N, 5 L):**
    - Extremely popular among **Wall Merchant heirs and salon socialites**.
    - The blade is heavily etched with floral guilloché patterns, Latin legal maxims, or corporate heraldry; the crossguard is chased with gold filigree and inset with rubies, sapphires, or river pearls; the grip is carved from exotic materials most commoners have never seen—such as fossilized leviathan mammoth ivory, polished Aither ebony, or mother-of-pearl.
    - While traditionalists mock these as gaudy showpieces, they carry immense visual weight in ballroom politics and Ward 13 dinner clubs.
-3. **The Purist's Masterwork (50 to 100+ Nobels — Hardness 9 to 10):**
+3. **The Purist's Masterwork (50 to 100+ gp / 5 N to 10+ N — Hardness 9 to 10):**
    - Held by **High Aristocrats, master duelists, and fencing purists** who view ornate jewels and decorative pommels as vulgar and crude.
    - **There is no rule against having the finest blade in the Spire:** It adheres strictly to the Fair Steel Mandate (zero illegal combat runes, zero clockwork cheats, dealing standard `1d6 P` damage), but achieves supreme structural resilience through master metallurgical folding, carbon-quenching, and surgical balance.
    - **Mechanical Hardness & Durability:**
-     - **50 Nobels:** **Hardness 9**, **36 HP (BT 18)** (Standard-Grade Steel). Will not bend or notch against heavy parries.
-     - **100 Nobels:** **Hardness 10**, **40 HP (BT 20)** (High-Grade Masterwork Steel). Can cleanly parry greatswords, axes, and environmental hazards without taking a scratch; virtually immune to sunder or disarming breaks.
+     - **50 gp (5 N):** **Hardness 9**, **36 HP (BT 18)** (Standard-Grade Steel). Will not bend or notch against heavy parries.
+     - **100 gp (10 N):** **Hardness 10**, **40 HP (BT 20)** (High-Grade Masterwork Steel). Can cleanly parry greatswords, axes, and environmental hazards without taking a scratch; virtually immune to sunder or disarming breaks.
    - In the salon, connoisseurs immediately recognize it: *“No jewels, no vanity—just perfect, flawless steel.”* Grants social respect and pedigree among the dueling elite.
 
 ---
 
-## 2. Mad Bomber Weapons, Munitions & Demolitions
+## 2. Bombardier Weapons, Munitions & Demolitions
 
-Ordnance, volatile chemical concoctions, and grenade canisters manufactured by Mad Bombers, Miners, and Clockwork Engineers. *Note: Chemical bombs are non-magical physical concoctions; when prepared by a Mad Bomber, unstable daily batches expire at end of day.*
+Ordnance, volatile chemical concoctions, and grenade canisters manufactured by Bombardiers, Miners, and Clockwork Engineers. *Note: Chemical bombs are non-magical physical concoctions; when prepared by a Bombardier or Chirurgeon, unstable daily batches expire at end of day.*
 
 | Item | Cost | Bulk | Hands | Reference Book | Function / Damage Details |
 |---|:---:|:---:|:---:|---|---|
@@ -114,13 +112,13 @@ Ordnance, volatile chemical concoctions, and grenade canisters manufactured by M
 | **Dread Ampoule (Nerve Irritant)** | 3 gp | L | 1 | `[PC1 p.547]` | Aerosolized belladonna & fungal irritant inducing chemical panic (1 mental + 1 mental splash + Frightened 1). |
 | **Blasting Charge (Mining Demolition)** | 5 gp | 1 | 2 | `[G&G p.76]` | Fused industrial powder canister for blasting mine faces and breaching Neithercrete (3d6 B to stationary structures). |
 | **Ignition Detonator & Wire (50 ft)** | 4 gp | 1 | 2 | `[New / G&G p.76]` | Brass plunger dynamo generating electric sparks through copper insulated wire for safe standoff demolition. |
-| **Mad Bomber's Chemical Field Rig** | 5 gp | 1 | 2 | `[PC1 p.288]` | Leather bandolier with padded spring-clips holding up to 8 primed grenade canisters without risk of collision. |
+| **Bombardier's Chemical Field Rig** | 5 gp | 1 | 2 | `[PC1 p.288]` | Leather bandolier with padded spring-clips holding up to 8 primed grenade canisters without risk of collision. |
 
 ---
 
 ## 3. Chirurgeon Biomedical Solutions, Sera & Surgical Tools
 
-Sterile biomedical tools, fast-acting cell-stimulants, and biological neutralizers produced from refined fungal enzymes and mineral tinctures per `AISummary/10_Magic.md` and `AISummary/20_Healing.md`.
+Sterile biomedical tools, fast-acting cell-stimulants, and biological neutralizers produced from refined fungal enzymes and mineral tinctures (see *Healing, Hit Points & Mortality* §5).
 
 | Item | Cost | Bulk | Hands | Reference Book | Function / Clinical Use |
 |---|:---:|:---:|:---:|---|---|
@@ -128,35 +126,34 @@ Sterile biomedical tools, fast-acting cell-stimulants, and biological neutralize
 | **Cellular Restorative Serum (Lesser)** | 3 gp | L | 1 | `[PC1 p.555]` | Purified fungal enzyme stimulant (Restores 1d8 HP; stabilizes regular Damage threshold). |
 | **Cellular Restorative Serum (Moderate)** | 10 gp | L | 1 | `[PC1 p.555]` | Concentrated metabolic accelerant (Restores 2d8+5 HP; required for Critical Wound field stabilization). |
 | **Antitoxin Vial (Lesser)** | 3 gp | L | 1 | `[PC1 p.553]` | Broad-spectrum chemical neutralizer (+2 item bonus vs non-Neither biological venoms for 1 hour). |
-| **Adrenal Injector (Wound-Masking Chem-Stim)** | 5 gp / 5 N | L | 1 | `[AISummary/20_Healing.md §2]` | **Single-Charge Emergency Epinephrine Syringe (Chirurgeon / Field Medic Item):** Slammed into a wounded soldier as 1 action (costs 0 AP for a Chirurgeon). Chemically numbs deep trauma: **instantly masks and removes all active Critical and Mortal wound condition penalties for 1 hour**, allowing a mangled character to fight and move without anatomical debuffs. **Post-Combat Crash:** Once the fight concludes or the 1 hour expires, the user suffers **Exhaustion / Fatigued** until a full night's rest. **Overdose Warning:** Taking a subsequent injection between fights causes severe physiological shock, dealing **1d6 direct damage** that flows straight into Mortal Wounds (and can cause fatal cardiac rupture). |
-| **Adrenaline Auto-Injector (Combat Surge - Lv 7)** | 35 gp / 35 N | L | 1 | `[New / Chirurgeon]` | **High-Density Epinephrine & Deep-Spore Catalyst:** Immediate life-saving resuscitation. Grants **+15 ft Speed**, **20 temporary HP**, a **+2 status bonus to Reflex saves**, and allows a target at 0 HP (Unconscious/Dying) to instantly regain consciousness and stand as a free action with Stunned 1. Lasts 1 minute; user is Fatigued after the surge ends. |
+| **Adrenal Injector (Wound-Masking Chem-Stim)** | 5 gp (5 L) | L | 1 | `[New / G&G p.66]` | **Single-Charge Emergency Epinephrine Syringe (Chirurgeon / Field Medic Item):** Slammed into a wounded soldier as 1 action (costs 0 AP for a Chirurgeon). Chemically numbs deep trauma: **instantly masks and suppresses all active Critical and Mortal wound condition penalties for 1 hour (or the duration of the combat)**, allowing a mangled character to fight and move without anatomical debuffs. **Post-Combat Crash:** Once the fight concludes or the 1 hour expires, the user suffers **Exhaustion / Fatigued** until a full night's rest. **Overdose Warning:** Taking a subsequent injection between fights causes severe physiological shock, dealing **1d6 direct damage** that flows through standard wound tiers into Mortal Wounds (and can cause fatal cardiac rupture). |
+| **Adrenaline Auto-Injector (Combat Surge - Lv 7)** | 35 gp (3 N, 5 L) | L | 1 | `[New / Chirurgeon]` | **High-Density Epinephrine & Deep-Spore Catalyst:** Immediate life-saving resuscitation. Grants **+15 ft Speed**, **20 temporary HP**, a **+2 status bonus to Reflex saves**, and allows a target at 0 HP (Unconscious/Dying) to instantly regain consciousness and stand as a free action with Stunned 1. Lasts 1 minute; user is Fatigued after the surge ends. |
 | **Neither Sickness Inoculant** | 5 gp | L | 1 | `[New / PC1 p.553]` | Deep-strain Sycelium antibody tincture; grants +2 item bonus on Fortitude saves against Neither Fog Severity for 8 hours. |
 | **Antiplague Vial (Lesser)** | 3 gp | L | 1 | `[PC1 p.553]` | Carbolic antibacterial wash (+2 item bonus to Fortitude saves vs infectious spire diseases for 1 day). |
 | **Smelling Salts (Ammonia Capsule)** | 2 sp | — | 1 | `[PC1 p.290]` | Pungent ammonium salt crystal packet; revives an unconscious (non-dying) creature to awake status immediately. |
 | **Cat's Eye Elixir (Optical Dilator)** | 3 gp | L | 1 | `[PC1 p.556]` | Belladonna and phosphorus eye drop solution granting Low-Light Vision for 10 minutes. |
 | **Cheetah's Pacing Tonic (Lesser)** | 3 gp | L | 1 | `[PC1 p.556]` | Adrenal circulatory stimulant (+5 ft status bonus to Speed for 1 minute). |
 | **Eagle-Eye Drops (Lesser)** | 3 gp | L | 1 | `[PC1 p.557]` | Optic nerve sensitizer (+1 item bonus to visual Perception and finding concealed doors for 1 hour). |
-| **Adrenal Injector** | 6 gp | L | 1 | `[New / G&G p.66]` | **Emergency Combat Stimulant (1 Charge):** Single-use pneumatic brass auto-syringe. When injected (1-action Interact), all accumulated wound damage/penalties are temporarily removed/suppressed for the duration of the combat. **Aftermath:** When combat ends, the user immediately suffers from **Fatigued / Exhaustion** until a full night's rest. **Overdose Risk:** Additional injections can be administered between fights, but each additional use inflicts **1d6 damage**. Excess damage flows through the standard wound tiers into mortal, which can result in PC death. |
-| **Dermal Hardening Salve (Barkskin equivalent)** | 4 gp | L | 1 | `[AISummary/10 p.2]` | Thick vulcanized tallow-and-mineral wash providing physical damage resistance 2 against piercing/slashing for 10 min. |
+| **Dermal Hardening Salve (Barkskin equivalent)** | 4 gp | L | 1 | `[New]` | Thick vulcanized tallow-and-mineral wash providing physical damage resistance 2 against piercing/slashing for 10 min. |
 | **Pneumatic Auto-Injector Syringe** | 4 gp | L | 1 | `[New / G&G p.66]` | Spring-cocked brass hypodermic tube; allows administering a serum to an ally as a 1-action Interact activity. |
 
 ---
 
 ## 4. Weapons & Ballistics (Neither Energy Weapons, Elven Firearms & Melee)
 
-Detailed in `Rules/04_EquipmentAndTech/RangedWeapons.md`, plus Victorian martial arms.
+Detailed in *Ranged Weapons & Ballistics*, plus Victorian martial arms.
 
 | Item | Cost | Bulk | Damage | Hands | Reference Book | Key Traits & Emission Profile |
 |---|:---:|:---:|:---:|:---:|---|---|
 | **Coat Pistol (Gunpowder)** | 10 gp | L | 1d6 P | 1 | `[G&G p.152]` | Concealable, Concussive, Fatal d10, Range 30 ft (Elven make). |
-| **Neither Arc Pocket Emitter** | 12 gp | L | 1d8 Electricity | 1 | `[RangedWeapons.md]` | Cartridge 3 (Small, **Reload 1**), Concealable, Fatal d12, Range 30 ft. |
+| **Neither Arc Pocket Emitter** | 12 gp | L | 1d8 Electricity | 1 | *Ranged Weapons* | Cartridge 3 (Small, **Reload 1**), Concealable, Fatal d12, Range 30 ft. |
 | **Dueling Pistol (Gunpowder)** | 12 gp | L | 1d8 P | 1 | `[G&G p.152]` | Concealable, Concussive, Fatal d12, Range 60 ft (Elven make). |
-| **Neither Force Dueling Pistol** | 15 gp | L | 1d10 Force | 1 | `[RangedWeapons.md]` | Cartridge 3 (Small, **Reload 1**), Concealable, Fatal d12+2, Range 60 ft. |
-| **Neither Service Arc Pistol** | 12 gp | L | 1d8 Electricity | 1 | `[RangedWeapons.md]` | Cartridge 3 (Small, **Reload 1**), Concealable, Fatal d12, Range 40 ft (Standard constable sidearm). |
-| **Neither Revolving Arc Pistol**| 16 gp | L | 1d8 Electricity | 1 | `[RangedWeapons.md]` | Cartridge 9 (Small, **Reload 1**), Fatal d12, Range 60 ft (9-shot rotary capacitor). |
-| **Neither Service Arc Rifle** | 14 gp | 1 | 1d10 Electricity | 2 | `[RangedWeapons.md]` | Cartridge 3 (Medium, **Reload 2**), Fatal d12+2, Range 70 ft (Infantry arc rifle). |
-| **Neither Heavy Arc Arquebus** | 28 gp | 2 | 2d8 Electricity | 2 | `[RangedWeapons.md]` | Cartridge 3 (Large, **Reload 3**), Fatal d12+4, Kickback, Range 150 ft. |
-| **Neither Force Breaker** | 20 gp | 2 | 2d10 Force | 2 | `[RangedWeapons.md]` | Cartridge 3 (Large, **Reload 3**), Kickback, Range 50 ft (Crushing concussive beam). |
+| **Neither Force Dueling Pistol** | 15 gp | L | 1d10 Force | 1 | *Ranged Weapons* | Cartridge 3 (Small, **Reload 1**), Concealable, Fatal d12+2, Range 60 ft. |
+| **Neither Service Arc Pistol** | 12 gp | L | 1d8 Electricity | 1 | *Ranged Weapons* | Cartridge 3 (Small, **Reload 1**), Concealable, Fatal d12, Range 40 ft (Standard constable sidearm). |
+| **Neither Revolving Arc Pistol**| 16 gp | L | 1d8 Electricity | 1 | *Ranged Weapons* | Cartridge 9 (Small, **Reload 1**), Fatal d12, Range 60 ft (9-shot rotary capacitor). |
+| **Neither Service Arc Rifle** | 14 gp | 1 | 1d10 Electricity | 2 | *Ranged Weapons* | Cartridge 3 (Medium, **Reload 2**), Fatal d12+2, Range 70 ft (Infantry arc rifle). |
+| **Neither Heavy Arc Arquebus** | 28 gp | 2 | 2d8 Electricity | 2 | *Ranged Weapons* | Cartridge 3 (Large, **Reload 3**), Fatal d12+4, Kickback, Range 150 ft. |
+| **Neither Force Breaker** | 20 gp | 2 | 2d10 Force | 2 | *Ranged Weapons* | Cartridge 3 (Large, **Reload 3**), Kickback, Range 50 ft (Crushing concussive beam). |
 | **Rapier (Salon Fencing Blade)** | 2 gp | 1 | 1d6 P | 1 | `[PC1 p.281]` | Deadly d8, Disarm, Finesse (Preferred weapon of Dandies). |
 | **Truncheon / Constable Club** | 1 sp | 1 | 1d6 B | 1 | `[PC1 p.280]` | Nonlethal, Agility (Standard Ward Constable peace weapon). |
 | **Heavy Mining Pick** | 1 gp | 1 | 1d6 P | 1 | `[PC1 p.281]` | Fatal d10 (Standard tool of Dwarven and Orc tunnelers). |
@@ -198,10 +195,10 @@ Tactical devices engineered to neutralize targets without fatal trauma via neuro
 
 | Item | Cost | Bulk / Weight | Quantity | Reference Book | Function & Recharge Notes |
 |---|:---:|:---:|:---:|---|---|
-| **Standard Civil Neither Cartridge (~200g)**| 5 cp | L (5 cells) | 1 cell | `[RangedWeapons.md]` | Low-density cell (**1/20 energy** of weapon cell). Powers radiant lamps, winches & tools. Rechargeable at any station for 1 cp. |
-| **Small Weapon Cartridge (~200g)** | 2 sp | L (5 cells) | 1 cell | `[RangedWeapons.md]` | Military high-density cell for **pistols & emitters** (3 shots / 9 rotary; **Reload 1**). Recharge fee: 1 sp at Spire/dwarf/clan dynamos. |
-| **Medium Weapon Cartridge (~400g)**| 4 sp | L (2 cells) | 1 cell | `[RangedWeapons.md]` | High-density cell for **rifles & carbines** (3 to 6 shots / 15 slide; **Reload 2**). Recharge fee: 2 sp at settlement dynamos. |
-| **Large Weapon Cartridge (~800g)** | 8 sp | 1 (2 cells) | 1 cell | `[RangedWeapons.md]` | High-density industrial cell for **heavy arquebuses & breakers** (3 heavy discharges; **Reload 3**). Recharge fee: 4 sp at dynamos. |
+| **Standard Civil Neither Cartridge (~200g)**| 5 cp | L (5 cells) | 1 cell | *Ranged Weapons* | Low-density cell (**1/20 energy** of weapon cell). Powers radiant lamps, winches & tools. Rechargeable at any Spire/Dwarf/Deep One station for 1 cp. |
+| **Small Weapon Cartridge (~200g)** | 2 sp | L (5 cells) | 1 cell | *Ranged Weapons* | Military high-density cell for **pistols & emitters** (3 shots / 9 rotary; **Reload 1**). Recharge fee: 1 sp at Spire dynamos. |
+| **Medium Weapon Cartridge (~400g)**| 4 sp | L (2 cells) | 1 cell | *Ranged Weapons* | High-density cell for **rifles & carbines** (3 to 6 shots / 15 slide; **Reload 2**). Recharge fee: 2 sp at Spire dynamos. |
+| **Large Weapon Cartridge (~800g)** | 8 sp | 1 (2 cells) | 1 cell | *Ranged Weapons* | High-density industrial cell for **heavy arquebuses & breakers** (3 heavy discharges; **Reload 3**). Recharge fee: 4 sp at Spire dynamos. |
 | **Gunpowder Firearm Rounds** | 1 sp | L | 10 | `[G&G p.154]` | Lead shot & black powder pouches (Aither only; 20%/day explosion risk in Neither). |
 
 ---
@@ -223,7 +220,7 @@ Protective equipment tailored for street brawling, constabulary duty, and high-e
 
 ## 6. Daily Provisions, Food Strains & Spire Rations
 
-Reflecting food classes and fungal agriculture from `AISummary/WorldSummary.md`.
+Reflecting food classes and fungal agriculture across the six atmospheric strata.
 
 | Provision | Cost | Bulk | Reference Book | Setting Nutrition & Exposure Notes |
 |---|:---:|:---:|:---:|---|---|
@@ -495,7 +492,7 @@ The deep physical incompatibility between the conductive, heavy Neither and the 
 
 ## 7. ORC Magic Item Secular Reskinning Index
 
-Per `AISummary/10_Magic.md`, there is zero supernatural magic in the Clockwork Cities setting. All standard magical items from the **ORC License** (`Pathfinder 2e Remaster Player Core, Player Core 2, GM Core, Guns & Gears`) function as either **Clockwork / NeitherTeck mechanical apparatuses** or **Biochemical / chemical preparations**.
+There is zero supernatural magic in the Clockwork Cities setting. All standard magical items from the **ORC License** (`Pathfinder 2e Remaster Player Core, Player Core 2, GM Core, Guns & Gears`) function as either **Clockwork / NeitherTeck mechanical apparatuses** or **Biochemical / chemical preparations**.
 
 ### A. Worn Apparatuses & Personal Gear (Worn Magic Items)
 
@@ -575,9 +572,9 @@ These items give high-resource, non-martial characters reliable tactical options
      $$\text{Fixed Consumable Save DC} = 10 + 1\text{ (Level 1)} + 2\text{ (Trained)} + 0\text{ (Attribute Mod)} = \mathbf{\text{DC } 13}$$
 4. **Physical Weight & Encumbrance:** Every consumable has an explicit **Weight (in lbs)** and **Bulk** rating—carrying crates of glass vials and brass canisters adds real physical weight.
 5. **Standard Setting Restrictions Apply:**
-   - **Environmental Physics (`AISummary/10_Magic.md`):** Neither-catalyzed chemical/galvanic vials operate at **100% in the Neither**, **½ damage/duration in the Zone**, and **fail completely in pure Aither** (purely mechanical spring/bola/foam items function anywhere).
-   - **Civil Spire Law (`World/02_WorldAndLaw.md`):** Ward Constables make **zero distinction** between military grenades and commercial offensive vials. Carrying volatile acid, fire, poison, shock, or blast consumables openly inside Civil Spire wards is illegal contraband; only harmless defensive escapes (*Pocket Smoke-Fan*, *Emergency Impact-Foam*) are tolerated in civil wards.
-   - **Consumable Slots & Downtime Refresh (`ResourcesAndWealth.md §2 & §6`):** Purchased out of your **Monthly Spending** up to your **Consumable Slots** ceiling (`Social Class Base + Class Modifier`). Unexpended consumables reset and restock during the automatic Downtime Reset (preventing cross-adventure hoarding).
+   - **Environmental Physics:** Neither-catalyzed chemical/galvanic vials operate at **100% in the Neither**, **½ damage/duration in the Zone**, and **fail completely in pure Aither** (purely mechanical spring/bola/foam items function anywhere).
+   - **Civil Spire Law (*World Guide: Law & Enforcement*):** Ward Constables make **zero distinction** between military grenades and commercial offensive vials. Carrying volatile acid, fire, poison, shock, or blast consumables openly inside Civil Spire wards is illegal contraband; only harmless defensive escapes (*Pocket Smoke-Fan*, *Emergency Impact-Foam*) are tolerated in civil wards.
+   - **Consumable Slots & Downtime Refresh (*Resources, Wealth & Currency Rules* §2):** Purchased out of your **Monthly Spending** up to your **Consumable Slots** ceiling (`Social Class Base + Class Modifier`). Unexpended consumables reset and restock during the automatic Downtime Reset (preventing cross-adventure hoarding).
 
 ### Commercial Battle Consumables & Gadgets Catalog (`1 gp = 1 Labor [L]`, `10 gp = 1 Nobel [N]`)
 

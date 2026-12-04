@@ -1,8 +1,7 @@
 # Retainers & Hirelings Rules
 
 - **Topic:** Retainers, Servants, Household Guards, and Subordinates in Clockwork Cities
-- **Location:** `Rules/05_MountsAndRetainers/retainers.md`
-- **Status:** **Active Draft / Complete Rewrite**
+- **Status:** **Active Core Rules Module**
 - **Core Design Mandate:** Retainers are a baseline institutional benefit granted by Social Status or Class. They are **never the primary defense or offense of any player character or class**. They exist as simple, low-overhead subordinates without financial tracking or character wealth bookkeeping.
 
 ---
@@ -29,7 +28,7 @@ In Spire society, full-time retainers (personal bodyguards, stewards, valets, ca
 Domestic household servants (chambermaids, cooks, scullery staff, laundry maids, footmen, and household valets) can be hired by **anyone with the money to employ them** (merchants, academics, professionals, and nobles alike). 
 
 Like retainers, their social standing reflects the household they serve:
-- **The -30 Formula (Floor: Status 16):** A domestic household servant operates at **$	ext{Employer's Status} - 30$**, but their status **will never drop below Status 16 (Freeman / Freewoman Baseline)** so long as they are employed:
+- **The -30 Formula (Floor: Status 16):** A domestic household servant operates at **$\text{Employer's Status} - 30$**, but their status **will never drop below Status 16 (Freeman / Freewoman Baseline)** so long as they are employed:
   - *Employed by a Freeman / Craftsman (Employer Status 25–40):* Operates at the **floor of Status 16** (respected free domestic worker).
   - *Employed by a Standard Merchant (Employer Status 50):* Operates at **Status 20** (recognized commercial household staff).
   - *Employed by a Lesser Noble (Employer Status 60):* Operates at **Status 30** (treated with the standing of a junior clerk or shopkeeper).
@@ -46,14 +45,13 @@ Like retainers, their social standing reflects the household they serve:
   - Receive **1 Retainer** at Level 1.
   - Receive a **2nd Retainer** starting at Level 5.
 - **Level Formula (Social Status Track):**  
-  $$\text{Retainer Level} = \left\lceil \frac{\text{PC Level}}{3} \right\rceil \quad (\text{Minimum Level 1, Cap Level 4 at PC Lv 10})$$
+  $$\text{Retainer Level} = \left\lceil \frac{\text{PC Level}}{4} \right\rceil \quad (\text{Minimum Level 1, Cap Level 3 at PC Lv 10})$$
 
 | PC Level | Social Status Retainer Level |
 |:---:|:---:|
-| **Levels 1–3** | Level 1 |
-| **Levels 4–6** | Level 2 |
-| **Levels 7–9** | Level 3 |
-| **Level 10** | Level 4 *(+1 via Capstone Mastery, max Lv 5)* |
+| **Levels 1–4** | Level 1 |
+| **Levels 5–8** | Level 2 |
+| **Levels 9–10** | Level 3 *(+1 via Capstone Mastery, max Lv 4)* |
 
 ---
 
@@ -76,7 +74,7 @@ Like retainers, their social standing reflects the household they serve:
 
 ---
 
-## 3. Alternative Slot Usage: The Part-Time PC Retainer Option
+## 2. Alternative Slot Usage: The Part-Time PC Retainer Option
 
 A player character with retainer slots may choose to expend **1 Retainer Slot** to bring fellow party members onto their house or business payroll as **Part-Time Retainers**:
 
@@ -94,7 +92,7 @@ A player character with retainer slots may choose to expend **1 Retainer Slot** 
 
 ---
 
-## 4. Retainer Loyalty, Accountability & The Realities of Pay
+## 3. Retainer Loyalty, Accountability & The Realities of Pay
 
 A crucial world truth of Clockwork Cities governs how retainers think and act:
 - **Loyal to the House, Not the PC (Types 1 & 2):** Family retainers are assigned and paid by the **family house or commercial enterprise**, not out of the PC's personal coin. Consequently, **their ultimate loyalty is to the House, not the individual PC**.
@@ -107,7 +105,7 @@ A crucial world truth of Clockwork Cities governs how retainers think and act:
 
 ---
 
-## 5. The Four Retainer Types by Social Class
+## 4. The Four Retainer Types by Social Class
 
 Retainers come in **4 distinct types**, with options dictated by Social Class and operational environment:
 
@@ -139,7 +137,7 @@ Grey Marketeers do not command noble valets or legitimate corporate accountants;
 - **Inside the Warrens & Low Sump Corridors:**
   - In addition to standard toughs, Grey Marketeers can add specialists of a decidedly less respectable nature:
     - **Back-Alley Chirurgeons:** Unlicensed sawbones who stitch bullet holes and knife wounds without notifying precinct coroners or filing Spire medical reports.
-    - **Mad Bombers & Alchemical Brewers:** Volatile pipe-bomb fabricators, acid-siphoners, and smoke-grenade chemists operating illegal stills in abandoned drain junctions.
+    - **Bombardiers & Alchemical Brewers:** Volatile pipe-bomb fabricators, acid-siphoners, and smoke-grenade chemists operating illegal stills in abandoned drain junctions.
     - **Pugilists & Enforcers:** Pit-brawlers and bone-breakers maintaining gang order.
 - **Willingness & Street Knowledge:**
   - Unlike the close-mouthed, sullen toughs hired by nobles or merchants (Type 3), a Grey Marketeer's retainers **are far more willing to help, guide, and actively share inside knowledge about the Warrens**—they respect the Marketeer's underworld standing and know that cooperating brings regular profit.
@@ -189,11 +187,11 @@ These retainers are frontier specialists hired when venturing into the unaligned
 
 ---
 
-## 6. Retainer Statistics, Builds & The Civilized Tag
+## 5. Retainer Statistics, Builds & The Civilized Tag
 
-All retainers possess an established **Level** ($\lceil \text{PC Level} / 4 \rceil$), standard class progressions, and pre-equipped gear appropriate to their station and purpose:
+All retainers possess an established **Level** ($\lceil \text{PC Level} / 4 \rceil$ for Social Status track, $\lceil \text{PC Level} / 2 \rceil$ for Influence Class track), standard class progressions, and pre-equipped gear appropriate to their station and purpose:
 - **Standardized Builds with Menu Options:** Rather than forcing players or the Storyteller to build full characters from scratch, retainers utilize **standard class templates** (e.g. Soldier, Chirurgeon, Professional/Commoner, Scout, Pugilist) with simple plug-and-play choices for weapon loadout, primary skills, and purpose.
-- **The Civilized Tag Distribution (`[NPCs.md]`):**
+- **The Civilized Tag Distribution (*Creature Codex: NPCs*):**
   - **Spire Intellectuals & Domestics (Civilized):** Certain interior Spire retainers—such as House Accountants, Lawyers, Valets, Secretaries, and high-society Scribes—possess the **`[Civilized]`** tag. They excel at specialized civilian and institutional knowledge, but suffer from combat hesitation and collapse into near-uselessness if they suffer Mortal damage.
   - **Bodyguards & Non-Spire Hires (NOT Civilized or Protected):**
     - **All Bodyguards inside the Spire** are professionally hardened combat personnel and are **NOT considered Civilized or Protected**.
@@ -201,7 +199,7 @@ All retainers possess an established **Level** ($\lceil \text{PC Level} / 4 \rce
 
 ---
 
-## 7. Summary Comparison of the Four Retainer Types
+## 6. Summary Comparison of the Four Retainer Types
 
 | Type | Operational Zone | Origin & Relationship to House | House Reaction to Retainer Death | Consequences of Death / Neglect |
 |---|---|---|---|---|
@@ -213,11 +211,9 @@ All retainers possess an established **Level** ($\lceil \text{PC Level} / 4 \rce
 
 ---
 
-## 8. Standardized Retainer Builds (Plug-and-Play Examples)
+## 7. Standardized Retainer Builds (Plug-and-Play Examples)
 
-All retainers possess standard class chassis appropriate to their level ($\lceil 	ext{PC Level}/4 
-ceil$ for Social Status track, $\lceil 	ext{PC Level}/2 
-ceil$ for Influence Class track). Their gear scales automatically with their level using **standard mundane materials** (fine wool, dark iron, steel, leather, canvas); they carry **no clockwork technology** unless their core class base explicitly requires it (such as a Mad Bomber's chemical vials or a Chirurgeon's biochemical reagents).
+All retainers possess standard class chassis appropriate to their level ($\lceil \text{PC Level}/4 \rceil$ for Social Status track, $\lceil \text{PC Level}/2 \rceil$ for Influence Class track). Their gear scales automatically with their level using **standard mundane materials** (fine wool, dark iron, steel, leather, canvas); they carry **no clockwork technology** unless their core class base explicitly requires it (such as a Bombardier's chemical vials or a Chirurgeon's biochemical reagents).
 
 Each build focuses on **simple, dedicated skill packages** that directly serve their primary purpose:
 
@@ -293,7 +289,7 @@ Each build focuses on **simple, dedicated skill packages** that directly serve t
 - **Base Class / Archetype:** Professional / Laborer (NOT Civilized or Protected)
 - **Key Skills:** Agriculture Lore, Nature, Athletics, Diplomacy (Tenant Management).
 - **Purpose Feature (*Crop & Herd Yield*):** Can evaluate blighted crops or livestock ailments, preventing spoilage and ensuring full tenant output for the family.
-- **Standard Gear:** Heavy corduroy riding coat, tally ledger, leather crop, pocket pocketknife, sturdy work boots.
+- **Standard Gear:** Heavy corduroy riding coat, tally ledger, leather crop, pocketknife, sturdy work boots.
 
 #### 4. Master Woodsman / Forester (Timber & Fuel)
 - **Base Class / Archetype:** Scout / Laborer (NOT Civilized or Protected)
@@ -302,7 +298,7 @@ Each build focuses on **simple, dedicated skill packages** that directly serve t
 - **Standard Gear:** Plaid wool shirt, reinforced hide trousers, two-handed felling axe, hand hatchet, sharpening stone, wedges.
 
 #### 5. Quarry Foreman / Sapper (Stone & Excavation)
-- **Base Class / Archetype:** Artisan / Laborer (NOT Civilized or Protected)
+- **Base Class / Archetype:** Craftsman / Laborer (NOT Civilized or Protected)
 - **Key Skills:** Crafting (Masonry), Athletics, Subterranean Lore, Perception.
 - **Purpose Feature (*Structural Sounding*):** Can sound rock walls and Neithercrete slabs to detect hollow spaces, impending cave-ins, or subterranean gas pockets.
 - **Standard Gear:** Padded leather vest, hard leather mining cap, heavy iron mining pick, chalk markers, plumb bob.
@@ -318,7 +314,7 @@ Each build focuses on **simple, dedicated skill packages** that directly serve t
 ### Category 3: The Warrens (Underworld Toughs & Guides)
 
 #### 1. Warrens Bouncer / Heavy Muscle (Physical Protection)
-- **Base Class / Archetype:** Brute / Pugilist (NOT Civilized or Protected)
+- **Base Class / Archetype:** Pugilist / Soldier (NOT Civilized or Protected)
 - **Key Skills:** Athletics (Grapple & Shove), Intimidation, Warrens Lore.
 - **Purpose Feature (*Alley Blockade*):** When adjacent to the client in a narrow tunnel (10 ft wide or less), enemies cannot step or tumble past them without rolling Athletics vs. Fortitude DC.
 - **Standard Gear:** Scrap-plate riveted leather vest, lead pipe or iron wrench, spiked brass knuckle-duster, cheap clay pipe.
@@ -330,7 +326,7 @@ Each build focuses on **simple, dedicated skill packages** that directly serve t
 - **Standard Gear:** Charcoal-stained work smock, crude charcoal sponge breather mask, lockpicks, pry bar, shiv.
 
 #### 3. Former Constable (Grey Marketeer Specialist)
-- **Base Class / Archetype:** Soldier / Investigator (NOT Civilized or Protected)
+- **Base Class / Archetype:** Soldier / Scholar (Inquisitor) (NOT Civilized or Protected)
 - **Key Skills:** Society (Constabulary Hierarchy), Perception, Law Enforcement Lore, Intimidation.
 - **Purpose Feature (*Shift & Toll Insight*):** Knows the exact shift change times, which gate sergeants accept which coin scale, and which patrol routes are active.
 - **Standard Gear:** Worn blue watch coat with removed insignia, service truncheon, brass whistle, pocket notebook of gate codes.
@@ -341,8 +337,8 @@ Each build focuses on **simple, dedicated skill packages** that directly serve t
 - **Purpose Feature (*Off-the-Books Stitching*):** Treats critical stab wounds, bullet punctures, and burns in squalid sump conditions without clean hospital facilities and with zero records filed.
 - **Standard Gear:** Blood-stained leather apron, rolled canvas surgical awls and bone needles, carbolic wash flask, sewing sinew, bottle of sycelium rotgut.
 
-#### 5. Sump Chemist / Mad Bomber Apprentice (Grey Marketeer Specialist)
-- **Base Class / Archetype:** Mad Bomber (NOT Civilized or Protected)
+#### 5. Sump Chemist / Bombardier Apprentice (Grey Marketeer Specialist)
+- **Base Class / Archetype:** Bombardier Specialist (NOT Civilized or Protected)
 - **Key Skills:** Crafting (Explosives & Reagents), Thievery, Warrens Lore.
 - **Purpose Feature (*Emergency Smoke Screen*):** Can assemble and toss 1 crude smoke or sulfur flash pot per encounter to cover the client's retreat.
 - **Standard Gear:** Heavy rubberized chemical gloves, wire mesh goggles, tool belt with empty reagent vials and fuse cord, iron pestle.

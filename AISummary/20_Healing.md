@@ -66,11 +66,11 @@ At any time between scenes—and specifically **right before rolling initiative 
    - *Did you rest for several days or have clinical downtime that was not recorded?*
    - *Did you receive infused elixirs, hemostatic sprays, or tonics from the Chirurgeon during morning prep that you forgot to log?*
    - *Did you consume any rations, biomedical tonics, or field dressings earlier in the dungeon/ward that were not marked off?*
-   - *Trauma Ceiling Check:* If you have unhealed Critical or Mortal wounds, confirm your Regular HP is properly capped at your field Trauma Ceiling ($	ext{Level} + 	ext{CON}$, min 1).
+   - *Trauma Ceiling Check:* If you have unhealed Critical or Mortal wounds, confirm your Regular HP is properly capped at your field Trauma Ceiling ($\text{Level} + \text{CON}$, min 1).
    - *Do your three health tiers on the sheet accurately reflect reality right now?*
 2. **Sum Available HP:**
    - Sum the verified current values across all three tiers:
-     $$	ext{Available HP} = 	ext{Current Regular} + 	ext{Current Critical} + 	ext{Current Mortal}$$
+     $$\text{Available HP} = \text{Current Regular} + \text{Current Critical} + \text{Current Mortal}$$
 3. **Lock In the Combat Box:**
    ```
    ┌────────────────────────────────────────────────────────┐
@@ -95,7 +95,7 @@ During combat, tracking functions **identically to standard Pathfinder 2e**:
 Once combat ends (initiative drops, adrenaline fades, and the scene resolves):
 1. **Heal Nonlethal (Drop Nonlethal Damage):**
    - The body immediately recovers from superficial blunt stunning, breath loss, and pain shock: **Heal damage equal to your current Nonlethal Pool** (or simply deduct Nonlethal from Total Damage to determine net lasting trauma):
-     \text{Net Damage to Apply} = \max(0, \text{Total Damage} - \text{Nonlethal Pool})
+     $$\text{Net Damage to Apply} = \max(0, \text{Total Damage} - \text{Nonlethal Pool})$$
 2. **Apply Remaining Damage Downward Across Tiers:**
    - **Step A (Current Regular):** Apply damage against **Current Regular HP** until depleted.
    - **Step B (Current Critical):** Any remaining damage overflows downward into **Current Critical HP** until depleted.
@@ -117,13 +117,13 @@ Across the Great Spires, military cohorts, airship crews, and outland expedition
 - **Scholar Doctors / Chief Physicians (~1 in 150 individuals):** True university-educated medical researchers and hospital physicians are scarce (roughly 1 in 150 people). They are almost exclusively focused in **safe, centralized, high-infrastructure locations**—Spire university cleanrooms, sanatorium dynamos, and aristocratic luxury wards—and almost never venture out into the Neither mud or frontline trenches.
 
 In Victorian Spire healthcare, medical roles are divided across three clear social and operational tiers:
-1. **Tier 1 — The Doctor / Medical Researcher (Scholar Class):** High academic fellows and university chairs (Status 4–6). They design and operate expensive clinical clockwork technology (heart-lung dynamos, vacuum distillation towers, cellular diagnostic meters) and synthesize the most refined elixirs in pristine cleanrooms. They perform long-term inpatient surgeries in established medical facilities (clearing Critical/Mortal trauma during 2-day or 1-week inpatient care), but rarely venture into field trenches.
-2. **Tier 2 — The Paramedic / Clinic Worker & Spore-Cultivator (Chirurgeon Class):** Hands-on medical workhorses, spore-brewers, and triage directors (Status 2–4). 
+1. **Tier 1 — The Doctor / Medical Researcher (Scholar Class):** High academic fellows and university chairs (Status 45–70). They design and operate expensive clinical clockwork technology (heart-lung dynamos, vacuum distillation towers, cellular diagnostic meters) and synthesize the most refined elixirs in pristine cleanrooms. They perform long-term inpatient surgeries in established medical facilities (clearing Critical/Mortal trauma during 2-day or 1-week inpatient care), but rarely venture into field trenches.
+2. **Tier 2 — The Paramedic / Clinic Worker & Spore-Cultivator (Chirurgeon Class):** Hands-on medical workhorses, spore-brewers, and triage directors (Status 26–55). 
    - **Spellcaster Chassis & Analytical Defense:** Operates on an unarmored/simple weapon chassis, calculating threat corridors mentally so that **Intelligence replaces Dexterity for Armor Class (AC)** ($10 + \text{Prof} + \text{INT}$) with no Dex cap.
    - **Neither-Bio Resonance:** In the Neither, Warrens, or Wilds, symbiotic fungal acclimation replaces **Dexterity with Intelligence** for all DEX skills (Stealth, Thievery, Acrobatics) and **Strength with Wisdom** for all STR skills (Athletics).
-   - **Clockwork Micro-Drone Horde:** Deploys miniature brass scuttlers and winged syringe-drones to administer 2-action field triage injections at range (30 ft) and absorb single lethal hits via a 1/round Reaction [R] ( \times \text{INT}$ damage absorb;  \times \text{Level}$ daily uses).
+   - **Clockwork Micro-Drone Horde:** Deploys miniature brass scuttlers and winged syringe-drones to administer 2-action field triage injections at range (30 ft) and absorb single lethal hits via a 1/round Reaction [R] ($2 \times \text{INT}$ damage absorb; $2 \times \text{Level}$ daily uses).
    - **Hemostatic Coagulant Spray (First Aid Check):** Pressurized fibrin spray ends persistent bleed damage on a First Aid (Medicine/Crafting) check against $\text{DC } 15 + \text{Bleed Rate}$.
-   - **Modular Daily Formulations (WIS/INT Multipliers):** Cultivates daily spore strains granting targeted damage resistance (Resistance =  \times \text{WIS}$ against chosen environmental/physical damage types) and caustic solvents that strip enemy armor/DR ( \times \text{INT}$ on a failed save).
+   - **Modular Daily Formulations (WIS/INT Multipliers):** Cultivates daily spore strains granting targeted damage resistance ($\text{Resistance} = 1 \times \text{WIS}$ against chosen environmental/physical damage types) and caustic solvents that strip enemy armor/DR ($2 \times \text{INT}$ on a failed save).
 3. **Tier 3 — The Emergency Responder / Corpsman (Field Medic Archetype):** Combatants (Soldiers, Scouts, Survivors) who take the Chirurgeon Dedication because Tiers 1 and 2 are dead or miles away. Their kit is brutal and practical: tourniquets, crude cautery irons, smelling salts, and emergency adrenaline auto-injectors strapped to armor. When frontline allies collapse in the mud, they drag them behind cover, slam a stim into their chest, and keep the squad fighting.
 
 ---
@@ -169,7 +169,7 @@ While instant field surgery during active combat or short rests remains impossib
    - Characters possessing the Chirurgeon Archetype / Dedication possess this capability, but roll **1d4 per point of INT modifier** (instead of 1d6) for daily Critical recovery and weekly Mortal recovery.
 3. **Activity Requirements & Environmental Shift Limit:**
    - **No Strenuous Activity (Replaces Strict Bed Rest):** Patients are **not required to be bedridden**. They can perform normal camp life, standard overland travel, wagon riding, cooking, reading, and light watch duty. They simply cannot engage in combat ("fight or flight"), sprinting, heavy lifting, forced marching, or hard excavation labor.
-   - **Environmental Penalty Ceiling (Total Shift $\le 2.0$):** To receive this convalescent healing, the patient's total environmental displacement penalty must be manageable: **Total Shift Score ($	ext{Air Shift} + 	ext{Food Shift}$) cannot exceed 2.0**. In extreme foreign biomes where Total Shift is $> 2.0$ (severe atmospheric/cellular strain per `§6`), biological stress is too high for natural cellular regeneration, and convalescence healing cannot function until the patient moves to cleaner air or receives native food/filtration.
+   - **Environmental Penalty Ceiling (Total Shift $\le 2.0$):** To receive this convalescent healing, the patient's total environmental displacement penalty must be manageable: **Total Shift Score ($\text{Air Shift} + \text{Food Shift}$) cannot exceed 2.0**. In extreme foreign biomes where Total Shift is $> 2.0$ (severe atmospheric/cellular strain per `§6`), biological stress is too high for natural cellular regeneration, and convalescence healing cannot function until the patient moves to cleaner air or receives native food/filtration.
    - **Daily / Weekly Cap:** A patient can benefit from this accelerated convalescence roll **strictly once per day** for Critical wounds, and **strictly once per week** for Mortal wounds.
 
 ## 4. Anatomical Trauma & Wound Consequences

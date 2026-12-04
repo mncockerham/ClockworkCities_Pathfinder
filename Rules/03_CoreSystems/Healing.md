@@ -1,8 +1,7 @@
 # Clockwork Cities — Healing, Hit Points, and Mortality
 
-- **Status:** **Core Rules System (In Development)**
-- **Location:** `Rules/03_CoreSystems/Healing.md`
-- **Base Rules:** Rest & Recovery [Player Core p.427], Treat Wounds [Player Core p.240], Dying, Unconscious, & Wounded [Player Core p.410–412]. Precedence per [00_RulesFoundation.md](../../AISummary/00_RulesFoundation.md).
+- **Status:** **Active Core Rules Module**
+- **Base Rules:** Rest & Recovery [Player Core p.427], Treat Wounds [Player Core p.240], Dying, Unconscious, & Wounded [Player Core p.410–412].
 
 ---
 
@@ -23,7 +22,12 @@ This system preserves tactical combat flexibility during active encounters while
 
 A character’s maximum Hit Points are divided into three tiers based on their **Step Size**:
 
-$$\text{Step} = \left\lfloor \frac{\text{Total Maximum Hit Points}}{4} \right\rfloor$$
+- **Total Max HP $\le 16$ (Low-HP Baseline):** Flat wound-tier allocation so low-level characters keep a workable Regular Damage buffer:
+  - **Mortal Wounds:** HP 1 to 3 (3 HP band)
+  - **Critical Wounds:** HP 4 to 6 (3 HP band)
+  - **Damage (Regular):** HP 7 to Max HP
+- **Total Max HP $\ge 17$ (Standard Scaling):**
+  $$\text{Step} = \left\lfloor \frac{\text{Total Maximum Hit Points}}{4} \right\rfloor$$
 
 | Tier | Category | Hit Point Range (from 0) | Natural Recovery Scale | Functional Condition Penalties | Allowed Healing Methods |
 |---|---|---|---|---|---|
@@ -39,7 +43,7 @@ $$\text{Step} = \left\lfloor \frac{\text{Total Maximum Hit Points}}{4} \right\rf
 
 ---
 
-## Combat Damage Tracking & Sheet Protocol (Zero Mid-Combat Math)
+## 3. Combat Damage Tracking & Sheet Protocol (Zero Mid-Combat Math)
 
 To eliminate spreadsheet accounting and condition lookups during active combat initiative, wound tiers and penalties are tracked **exclusively outside of combat**. During an encounter, players track only two running numbers: **Lethal Damage** and **Nonlethal Damage**.
 
@@ -67,11 +71,11 @@ At any time between scenes—and specifically **right before rolling initiative 
    - *Did you rest for several days or have clinical downtime that was not recorded?*
    - *Did you receive infused elixirs, hemostatic sprays, or tonics from the Chirurgeon during morning prep that you forgot to log?*
    - *Did you consume any rations, biomedical tonics, or field dressings earlier in the dungeon/ward that were not marked off?*
-   - *Trauma Ceiling Check:* If you have unhealed Critical or Mortal wounds, confirm your Regular HP is properly capped at your field Trauma Ceiling ($	ext{Level} + 	ext{CON}$, min 1).
+   - *Trauma Ceiling Check:* If you have unhealed Critical or Mortal wounds, confirm your Regular HP is properly capped at your field Trauma Ceiling ($\text{Level} + \text{CON}$, min 1).
    - *Do your three health tiers on the sheet accurately reflect reality right now?*
 2. **Sum Available HP:**
    - Sum the verified current values across all three tiers:
-     $$	ext{Available HP} = 	ext{Current Regular} + 	ext{Current Critical} + 	ext{Current Mortal}$$
+     $$\text{Available HP} = \text{Current Regular} + \text{Current Critical} + \text{Current Mortal}$$
 3. **Lock In the Combat Box:**
    ```
    ┌────────────────────────────────────────────────────────┐
@@ -90,129 +94,103 @@ During combat, tracking functions **identically to standard Pathfinder 2e**:
   - **The Dying vs. Stable Check (Simple Comparison):**
     - Calculate **Net Lethal Damage Taken** = $\text{Total Damage} - \text{Nonlethal Pool}$.
     - **Stable Cushion:** If $\text{Net Lethal Damage Taken} < \text{Available HP}$, the character is simply **unconscious and stable** (no dying condition, no bleed clock, and no wound tier advancement).
-    - **Dying / Bleed Trigger:** If $\text{Net Lethal Damage Taken} \ge \text{Available HP}$, the character enters the **Dying / Bleed Clock** per standard rules (§5).
+    - **Dying / Bleed Trigger:** If $\text{Net Lethal Damage Taken} \ge \text{Available HP}$, the character enters the **Dying / Bleed Clock** per Section 9.
 
 ### 4. Post-Combat Resolution: Nonlethal Drop & Tiered Trauma
 Once combat ends (initiative drops, adrenaline fades, and the scene resolves):
 1. **Heal Nonlethal (Drop Nonlethal Damage):**
    - The body immediately recovers from superficial blunt stunning, breath loss, and pain shock: **Heal damage equal to your current Nonlethal Pool** (or simply deduct Nonlethal from Total Damage to determine net lasting trauma):
-     \text{Net Damage to Apply} = \max(0, \text{Total Damage} - \text{Nonlethal Pool})
+     $$\text{Net Damage to Apply} = \max(0, \text{Total Damage} - \text{Nonlethal Pool})$$
 2. **Apply Remaining Damage Downward Across Tiers:**
    - **Step A (Current Regular):** Apply damage against **Current Regular HP** until depleted.
    - **Step B (Current Critical):** Any remaining damage overflows downward into **Current Critical HP** until depleted.
    - **Step C (Current Mortal):** Any further remaining damage overflows downward into **Current Mortal HP**.
 3. **Verify & Record Health Tier Penalties on Character Sheet:**
    - Check the resulting health tiers:
-     - **Critical Tier Punctured:** If Current Critical HP took damage, verify and record the appropriate **minor anatomical trauma penalty** (§4.C / §4.D, e.g., clumsy, enfeebled, or speed penalty).
-     - **Mortal Tier Punctured:** If Current Mortal HP took damage, verify and record the appropriate **major anatomical trauma penalty**.
-     - **Dropped to 0 HP:** If completely reduced to 0 HP, record the **direct attribute penalty** (§4.E, e.g., –2 to primary physical/mental attributes).
+     - **Critical Tier Punctured:** If Current Critical HP took damage, verify and record the appropriate **minor anatomical trauma penalty** (Section 7, e.g., clumsy, enfeebled, or speed penalty).
+     - **Mortal Tier Punctured:** If Current Mortal HP took damage, verify and record the appropriate **major anatomical trauma penalty** (Section 7).
+     - **Dropped to 0 HP:** If completely reduced to 0 HP, record the **direct attribute penalty** (Section 7, e.g., –2 to primary physical/mental attributes).
 4. **Reset Active Combat Box:**
    - Erase the **Total Damage** and **Nonlethal Pool** tallies.
    - Recalculate and write down the new **Available HP** ($=\text{Current Regular} + \text{Current Critical} + \text{Current Mortal}$) for the next encounter.
 
 ---
 
+## 4. The 3-Tier Medical Hierarchy (Social & Practical Division)
+Across the Great Spires, military cohorts, airship crews, and outland expeditionary companies, medical expertise is distributed across a strict societal pyramid:
+- **Field Medics / Chirurgeon Archetype (~1 in 30 to 1 in 50 individuals):** Roughly 1 in 30 to 1 in 50 people have cross-trained emergency medical skills (the Chirurgeon Archetype / Field Medic). These are company corpsmen, airship hands, and trench soldiers who know basic trauma triage, sutures, and emergency stimulants. Full, primary Chirurgeons who command dedicated micro-drone swarms and run clinical apothecaries are even rarer specialists.
+- **Scholar Doctors / Chief Physicians (~1 in 150 individuals):** True university-educated medical researchers and hospital physicians are scarce (roughly 1 in 150 people). They are almost exclusively focused in **safe, centralized, high-infrastructure locations**—Spire university cleanrooms, sanatorium dynamos, and aristocratic luxury wards—and almost never venture out into the Neither mud or frontline trenches.
+
+In Victorian Spire healthcare, medical roles are divided across three clear social and operational tiers:
+1. **Tier 1 — The Doctor / Medical Researcher (Scholar Class):** High academic fellows and university chairs (Academia & University, Status 45–70). They design and operate expensive clinical clockwork technology (heart-lung dynamos, vacuum distillation towers, cellular diagnostic meters) and synthesize the most refined elixirs in pristine cleanrooms. They perform long-term inpatient surgeries in established medical facilities (clearing Critical/Mortal trauma during 2-day or 1-week inpatient care), but rarely venture into field trenches.
+2. **Tier 2 — The Paramedic / Clinic Worker & Spore-Cultivator (Chirurgeon Class):** Hands-on medical workhorses, spore-brewers, and triage directors (Guild Craftsmen & Artisans, Status 26–55).
+   - **Spellcaster Chassis & Analytical Defense:** Operates on an unarmored/simple weapon chassis, calculating threat corridors mentally so that **Intelligence replaces Dexterity for Armor Class (AC)** ($10 + \text{Prof} + \text{INT}$) with no Dex cap.
+   - **Neither-Bio Resonance:** In the Neither, Warrens, or Wilds, symbiotic fungal acclimation replaces **Dexterity with Intelligence** for all DEX skills (Stealth, Thievery, Acrobatics) and **Strength with Wisdom** for all STR skills (Athletics).
+   - **Clockwork Micro-Drone Horde:** Deploys miniature brass scuttlers and winged syringe-drones to administer 2-action field triage injections at range (30 ft) and absorb single lethal hits via a 1/round Reaction (`[R]`) ($2 \times \text{INT}$ damage absorbed; $2 \times \text{Level}$ daily uses).
+   - **Hemostatic Coagulant Spray (First Aid Check):** Pressurized fibrin spray ends persistent bleed damage on a First Aid (Medicine/Crafting) check against $\text{DC } 15 + \text{Bleed Rate}$.
+   - **Modular Daily Formulations (WIS/INT Multipliers):** Cultivates daily spore strains granting targeted damage resistance ($\text{Resistance} = 1 \times \text{WIS}$ against chosen environmental/physical damage types) and caustic solvents that strip enemy armor/DR ($2 \times \text{INT}$ on a failed save).
+3. **Tier 3 — The Emergency Responder / Corpsman (Field Medic Archetype):** Combatants (Soldiers, Scouts, Survivors) who take the Chirurgeon Dedication because Tiers 1 and 2 are dead or miles away. Their kit is brutal and practical: tourniquets, crude cautery irons, smelling salts, and emergency adrenaline auto-injectors strapped to armor. When frontline allies collapse in the mud, they drag them behind cover, slam a stim into their chest, and keep the squad fighting.
 
 ---
 
-## 3. Technology, Concoctions & First Aid Limitations
+## 5. Technology, Concoctions & First Aid Limitations
 
 In a world devoid of divine miracle healing and supernatural magic:
-- **Regular Damage Only:** Field concoctions (biomedical stims, coagulant sprays, cellular tinctures) and Clockwork tech devices (pneumatic bone clamps, mechanical suture staples) can **only restore regular Damage HP**.
+- **Regular Damage Only:** Field concoctions (biomedical stims, coagulant sprays, cellular tinctures) and Clockwork tech devices (pneumatic bone clamps, mechanical suture staples) **can only restore regular Damage HP**.
 - **No Instant Clinical Recovery:** Field medicine cannot instantly mend crushed viscera, realign fractured spines, or reattach severed blood vessels represented by Critical or Mortal wound steps.
-- **The Chirurgeon Exception:** Highly trained **Chirurgeons** utilizing surgical kits, clinical cleanrooms, and long downtime procedures can perform specialized operations to stabilize and accelerate recovery from deeper wound tiers (see Section 6).
+- **Emergency Exception — Adrenal Injector:** A specialized 1-charge chemical stim injector (*Equipment Catalog §3*) can chemically mask and suppress active wound penalties for 1 hour / the duration of combat, but inflicts **Fatigued / Exhaustion** post-combat until a full night's rest. Subsequent injections between fights cause severe physiological strain, dealing **1d6 direct damage** that flows through standard wound tiers into Mortal Wounds (and can cause fatal cardiac rupture).
+  - **Chirurgeon Calibration (Level 5):** A Level 5+ Chirurgeon crafts **daily doses equal to their INT modifier** without consuming infused reagents.
+  - **Improved Adrenal Injector (Level 10):** At Level 10, a Chirurgeon modifies their injectors with stabilized bio-buffers so subsequent uses deal **only a flat 2 points of damage** (instead of 1d6), preventing accidental cardiac death.
+- **The Chirurgeon Exception:** Trained **Chirurgeons** utilizing surgical kits, clinical cleanrooms, and extended downtime procedures can perform active convalescent care to accelerate recovery from deeper wound tiers (see Section 6.D).
 
 ---
 
-## 4. Healing Order & Tiered Recovery
+## 6. Healing Order, Clinical Recuperation & Active Convalescence
 
 ### A. Hierarchical Recovery (Deepest Upward)
 When recovering naturally or under extended medical care, the human body repairs systemic anatomical damage first before rebuilding superficial reserve stamina:
 1. **Mortal Wounds (Step 1)** must be completely healed first (measured in weeks).
 2. Once Mortal Wounds are fully restored to full capacity, **Critical Wounds (Step 2)** heal (measured in days).
-3. Once Critical Wounds are fully cleared, regular **Damage** can be replenished per standard rules (overnight sleep, standard Treat Wounds).
+3. Once Critical Wounds are fully cleared, remaining **Damage** can be replenished per standard rules (overnight sleep, standard Treat Wounds).
 
 ### B. Regular Damage Healing & The Trauma Ceiling ($\text{Level} + \text{CON}$)
 - **Standard Pathfinder Recovery:** Regular Damage heals **exactly like standard Pathfinder 2e Remaster**:
   - Rest & Recovery: A full night’s rest (8 hours) restores $\text{CON modifier} \times \text{Character Level}$ HP (minimum 1 HP) per [Player Core p.427].
   - Medicine Skill: The **Treat Wounds** exploration activity [Player Core p.240] functions normally to restore regular Damage using standard Medicine DCs and healing dice (2d8, 4d8, etc.).
   - Concoctions & Tech: Biomedical serums, healing tonics, and clockwork suture devices restore regular Damage as written.
-- **The Trauma Ceiling ($\text{Level} + \text{CON}$):**
-  - If a character has **any unhealed Critical Wounds or Mortal Wounds**, their operational capacity is biologically constrained by their internal injuries.
-  - While carrying any Critical or Mortal trauma, **the maximum Regular Damage Hit Points a character can have at any one time is capped at:**
+- **The Trauma Ceiling (Field / Unstabilized):**
+  - If a character has **any unhealed Critical Wounds or Mortal Wounds** without facility stabilization, their operational capacity is biologically constrained by their internal injuries.
+  - While carrying unstabilized Critical or Mortal trauma, **the maximum Regular Damage Hit Points a character can have at any one time is capped at:**
     $$\text{Max Regular HP} = \text{Character Level} + \text{Constitution Modifier} \quad (\text{minimum } 1)$$
-  - *Example:* A 5th-level Soldier with a $+3$ Constitution modifier has a normal Regular Damage buffer of 25 HP. 
-    - When completely healthy, they can heal up to their full 25 Regular HP.
-    - If they suffer deep internal trauma and currently carry **Critical or Mortal damage**, their active stamina cannot exceed their body's fractured state. Their Regular Damage pool is capped at $5 + 3 = \mathbf{8\text{ HP}}$. 
-    - They can use Treat Wounds, sleep, or drink healing tonics to recover up to this **8 HP ceiling** to stay on their feet and fight, but any healing beyond 8 is lost until their deeper Critical and Mortal wounds are medically repaired.
+  - *Example:* A 5th-level Soldier with a $+3$ Constitution modifier has a normal Regular Damage buffer of 25 HP. When completely healthy, they can heal up to their full 25 Regular HP. While carrying unstabilized **Critical or Mortal damage**, their Regular Damage pool is capped at $5 + 3 = \mathbf{8\text{ HP}}$. Any field healing beyond 8 is lost until their deeper wounds are medically stabilized or repaired.
 
----
-
-## The 3-Tier Medical Hierarchy (Social & Practical Division)
-Across the Great Spires, military cohorts, airship crews, and outland expeditionary companies, medical expertise is distributed across a strict societal pyramid:
-- **Field Medics / Chirurgeon Archetype (~1 in 30 to 1 in 50 individuals):** Roughly 1 in 30 to 1 in 50 people have cross-trained emergency medical skills (the Chirurgeon Archetype / Field Medic). These are company corpsmen, airship hands, and trench soldiers who know basic trauma triage, sutures, and emergency stimulants. Full, primary Chirurgeons who command dedicated micro-drone swarms and run clinical apothecaries are even rarer specialists.
-- **Scholar Doctors / Chief Physicians (~1 in 150 individuals):** True university-educated medical researchers and hospital physicians are scarce (roughly 1 in 150 people). They are almost exclusively focused in **safe, centralized, high-infrastructure locations**—Spire university cleanrooms, sanatorium dynamos, and aristocratic luxury wards—and almost never venture out into the Neither mud or frontline trenches.
-
-In Victorian Spire healthcare, medical roles are divided across three clear social and operational tiers:
-1. **Tier 1 — The Doctor / Medical Researcher (Scholar Class):** High academic fellows and university chairs (Status 4–6). They design and operate expensive clinical clockwork technology (heart-lung dynamos, vacuum distillation towers, cellular diagnostic meters) and synthesize the most refined elixirs in pristine cleanrooms. They perform long-term inpatient surgeries in established medical facilities (clearing Critical/Mortal trauma during 2-day or 1-week inpatient care), but rarely venture into field trenches.
-2. **Tier 2 — The Paramedic / Clinic Worker & Spore-Cultivator (Chirurgeon Class):** Hands-on medical workhorses, spore-brewers, and triage directors (Status 2–4). 
-   - **Spellcaster Chassis & Analytical Defense:** Operates on an unarmored/simple weapon chassis, calculating threat corridors mentally so that **Intelligence replaces Dexterity for Armor Class (AC)** ($10 + \text{Prof} + \text{INT}$) with no Dex cap.
-   - **Neither-Bio Resonance:** In the Neither, Warrens, or Wilds, symbiotic fungal acclimation replaces **Dexterity with Intelligence** for all DEX skills (Stealth, Thievery, Acrobatics) and **Strength with Wisdom** for all STR skills (Athletics).
-   - **Clockwork Micro-Drone Horde:** Deploys miniature brass scuttlers and winged syringe-drones to administer 2-action field triage injections at range (30 ft) and absorb single lethal hits via a 1/round Reaction [R] ( \times \text{INT}$ damage absorb;  \times \text{Level}$ daily uses).
-   - **Hemostatic Coagulant Spray (First Aid Check):** Pressurized fibrin spray ends persistent bleed damage on a First Aid (Medicine/Crafting) check against $\text{DC } 15 + \text{Bleed Rate}$.
-   - **Modular Daily Formulations (WIS/INT Multipliers):** Cultivates daily spore strains granting targeted damage resistance (Resistance =  \times \text{WIS}$ against chosen environmental/physical damage types) and caustic solvents that strip enemy armor/DR ( \times \text{INT}$ on a failed save).
-3. **Tier 3 — The Emergency Responder / Corpsman (Field Medic Archetype):** Combatants (Soldiers, Scouts, Survivors) who take the Chirurgeon Dedication because Tiers 1 and 2 are dead or miles away. Their kit is brutal and practical: tourniquets, crude cautery irons, smelling salts, and emergency adrenaline auto-injectors strapped to armor. When frontline allies collapse in the mud, they drag them behind cover, slam a stim into their chest, and keep the squad fighting.
-
----
-
-## 2. Technology & Concoction Limits
-- **Damage Only (Standard Baseline)**: Concoctions (biomedical tonics, stims) and Clockwork Technology (cellular repair gizmos, suture mechanisms) **can only restore regular Damage**.
-- **No Instant Surgery**: Standard technology and concoctions cannot instantly knit ruptured organs or re-anchor shattered bones represented by Critical or Mortal wounds.
-- **Emergency Exception — Adrenal Injector:** A specialized 1-charge chemical stim injector (`EquipmentCatalog.md §3`) can chemically mask and remove active wound damage during combat, but inflicts severe Exhaustion post-combat until a full night's rest. Subsequent injections between fights cause severe physiological strain, dealing **1d6 damage**; excess damage flows through standard wound tiers into mortal (and can result in PC death).
-  - **Chirurgeon Calibration (Level 5):** A Level 5+ Chirurgeon crafts **daily doses equal to their INT modifier** without consuming infused reagents.
-  - **Improved Adrenal Injector (Level 10):** At Level 10, a Chirurgeon modifies their injectors with stabilized bio-buffers so subsequent uses deal **only a flat 2 points of damage** (instead of 1d6), preventing accidental cardiac death.
-
----
-
-## 3. Healing Order & Progression
-- **Hierarchical Recovery**: As a general rule, healing progresses from the deepest trauma upward. The earlier levels must be healed before later damage can be recovered:
-  1. **Mortal Wounds (Step 1)** heal first (measured in weeks).
-  2. Once Mortal Wounds are fully cleared, **Critical Wounds (Step 2)** heal (measured in days).
-  3. Once Critical Wounds are resolved, remaining **Damage** heals per standard Pathfinder rules (Treat Wounds, overnight rest).
-
-### Regular Damage & The Trauma Ceiling ($\text{Level} + \text{CON}$)
-- **Standard PF2e Healing:** Regular Damage heals per standard PF2e rules (Treat Wounds, rest, tonics, tech devices).
-- **The Trauma Ceiling (Field / Unstabilized):** In the field without facility stabilization, if a character has **any unhealed Critical or Mortal wounds**, their maximum Regular Damage pool is capped at:
-  $$\text{Max Regular HP} = \text{Level} + \text{CON modifier} \quad (\text{min } 1)$$
-  Field healing beyond this ceiling is lost until deeper wounds are resolved or clinical care is received.
-
-### Clinical Recuperation & Medical Facility Care
+### C. Clinical Recuperation & Medical Facility Care
 Receiving inpatient medical care in a proper medical facility stabilizes the patient's trauma, unlocking normal healing of their regular hit points and freeing them from the field Trauma Ceiling ($\text{Level} + \text{CON}$):
-- **Critical Care (2 Days):** After **2 full days of proper medical care** in a medical facility when suffering Critical wounds, the patient is **no longer limited by the $\text{Level} + \text{CON}$ Trauma Ceiling**. They can heal their Regular Damage pool back to full through normal rest, Treat Wounds, or biomedical tonics, and **continue to heal regular damage normally** as long as they do not suffer another critical or mortal point of damage.
-  - While this Regular Damage pool remains intact, **wound conditions do not apply**.
-  - Critical wound HP itself heals at **$\text{CON}$ HP / day** (or $\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ / day via simple bed rest).
-- **Mortal Care (1 Full Week):** After **1 full week of proper medical care** in a medical facility when suffering Mortal wounds, the patient is stabilized and is **no longer limited by the $\text{Level} + \text{CON}$ Trauma Ceiling**. They can heal their Regular Damage pool back to full and **heal regular damage normally** as long as they do not take another critical or mortal point of damage.
-  - While this Regular Damage pool remains intact, **wound conditions do not apply**.
-  - Mortal wound HP itself heals at **$\text{CON}$ HP / week** (or $\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ / week via simple bed rest).
-- **Re-injury Clause:** If at any point the character takes a point of Critical or Mortal damage, the surgical repairs rupture, the Trauma Ceiling immediately reasserts itself, and the wound conditions reactivate until proper facility care is received again.
+- **Critical Care (2 Full Days):** After **2 full days of proper medical care** in a medical facility when suffering Critical wounds, the patient is **no longer limited by the $\text{Level} + \text{CON}$ Trauma Ceiling**. They can heal their Regular Damage pool back to full through normal rest, Treat Wounds, or biomedical tonics, and **continue to heal regular damage normally** as long as they do not suffer another critical or mortal point of damage. While this Regular Damage pool remains intact, **wound conditions do not apply**.
+- **Mortal Care (1 Full Week):** After **1 full week of proper medical care** in a medical facility when suffering Mortal wounds, the patient is stabilized and is **no longer limited by the $\text{Level} + \text{CON}$ Trauma Ceiling**. They can heal their Regular Damage pool back to full and **heal regular damage normally** as long as they do not take another critical or mortal point of damage. While this Regular Damage pool remains intact, **wound conditions do not apply**.
+- **Re-Injury Clause:** If at any point the character takes a point of Critical or Mortal damage, the surgical repairs rupture, the Trauma Ceiling immediately reasserts itself, and the wound conditions reactivate until proper facility care is received again.
 
-### D. Active Chirurgical Convalescence (Accelerated Wound Recovery)
-
-
-### C. Clinical Recuperation & Medical Care Rates
-When recovering from deep structural trauma, healing occurs on an extended timescale determined by the quality of rest and medical intervention:
-
-| Wound Tier | Baseline Bed Rest (Clean Environment) | Skilled Medical Attention (Daily Treatment) | Full Skilled Care Bonus (Hospitalization / Sanitarium) |
+| Wound Tier | Baseline Bed Rest (Clean Environment) | Skilled Medical Attention (Daily/Weekly Treatment) | Full Inpatient Care Bonus (Hospital / Sanitarium) |
 |---|---|---|---|
-| **Critical Wounds (Step 2)** | **$\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ HP per day** (min 1) | **$\text{CON}$ HP per day** (minimum 1, uses full CON modifier) | **1 full day** of dedicated clinical care restores **all regular Damage HP** regardless of trauma ceiling. |
-| **Mortal Wounds (Step 1)** | **$\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ HP per week** (min 1) | **$\text{CON}$ HP per week** (minimum 1, uses full CON modifier) | **1 full week** of continuous clinical surgery/monitoring restores **all regular Damage HP**. |
+| **Critical Wounds (Step 2)** | **$\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ HP per day** (min 1) | **$\text{CON}$ HP per day** (min 1, uses full CON modifier) | **2 full days** of dedicated clinical care lifts the Trauma Ceiling and restores normal full Regular Damage recovery. |
+| **Mortal Wounds (Step 1)** | **$\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ HP per week** (min 1) | **$\text{CON}$ HP per week** (min 1, uses full CON modifier) | **1 full week** of continuous clinical surgery/monitoring lifts the Trauma Ceiling and restores normal full Regular Damage recovery. |
 
 - **Medical Attention Requirement:** Requires a character trained in Medicine or a professional Chirurgeon to spend at least 1 hour each day (or week) tending to sutures, changing sterile dressings, and monitoring vitals (DC 15 for Critical, DC 20 for Mortal).
-- **Environmental Hazard Warning:** If resting in high Neither exposure (Total Shift Score $\ge 4$), natural healing is cut by 75% or halted entirely per [TheNeither.md](TheNeither.md). Deep recovery requires clean Aither wards, sealed airlocks, or hyperbaric sanitariums.
+- **Environmental Hazard Warning:** If resting in high Neither exposure (Total Shift Score $\ge 4$), natural healing is cut by 75% or halted entirely (see *The Neither — Atmospheric Strata & Exposure Rules*). Deep recovery requires clean Aither wards, sealed airlocks, or hyperbaric sanitariums.
+
+### D. Active Chirurgical Convalescence (Accelerated Wound Recovery)
+While instant field surgery during active combat or short rests remains impossible, a trained Chirurgeon provides vital specialized clinical care during extended travel, camp maintenance, and downtime:
+1. **Full Chirurgeon Class (1d6 per INT Modifier):**
+   - **Critical Wound Recovery (Daily):** If an injured character completes **1 full day with No Strenuous Activity** under a Chirurgeon's care, the Chirurgeon rolls **1d6 per point of INT modifier** (e.g., 4d6 at +4 INT) to heal the patient's **Critical Wound damage** (max once per day).
+   - **Mortal Wound Recovery (Weekly):** If an injured character completes **1 full week with No Strenuous Activity** under a Chirurgeon's care, the Chirurgeon rolls **1d6 per point of INT modifier** to heal the patient's **Mortal Wound damage** (max once per week).
+2. **Chirurgeon Archetype / Field Medic (1d4 per INT Modifier):** Characters possessing the Chirurgeon Dedication / Field Medic Archetype roll **1d4 per point of INT modifier** (instead of 1d6) for daily Critical recovery and weekly Mortal recovery.
+3. **Activity & Environmental Limits:**
+   - **No Strenuous Activity (Replaces Strict Bed Rest):** Patients are not required to be bedridden; they may handle camp life, wagon travel, reading, cooking, and light watch duty, but cannot engage in combat, sprinting, heavy lifting, forced marches, or hard excavation labor.
+   - **Environmental Penalty Ceiling (Total Shift $\le 2.0$):** Active convalescence only functions if the patient's Total Environmental Shift Score ($\text{Air Shift} + \text{Food Shift}$) is **2.0 or lower**. Above 2.0, cellular stress blocks accelerated regeneration until cleaner air or native food/filtration is reached.
 
 ---
 
-## 5. Anatomical Trauma & Wound Consequences
+## 7. Anatomical Trauma & Wound Consequences
 
 When an attack or hazard cuts through a character's regular Damage buffer and bites into **Critical Wounds** or **Mortal Wounds**, the character sustains a specific, debilitating anatomical injury. 
 
@@ -242,7 +220,7 @@ Whenever a character enters a deeper wound tier (or when taking damage while alr
 
 ---
 
-## 6. Lethal vs. Nonlethal Damage & Tracking
+## 8. Lethal vs. Nonlethal Damage & Tracking
 
 Clockwork Cities uses a clean, two-pool damage hierarchy: **Total Damage** and **Nonlethal Damage** ($\text{Lethal Damage} = \text{Total Damage} - \text{Nonlethal Damage}$).
 
@@ -267,7 +245,7 @@ Clockwork Cities uses a clean, two-pool damage hierarchy: **Total Damage** and *
 
 ---
 
-## 7. Negative Hit Points, Bleeding Out, and Death
+## 9. Negative Hit Points, Bleeding Out, and Death
 
 Clockwork Cities replaces the standard PF2e flat-check recovery system with a deterministic biological bleed-out clock based on the character's **Step Size** ($\text{Step} = \lfloor \text{Max HP} / 4 \rfloor$):
 
@@ -317,9 +295,9 @@ Once lethal damage exceeds the nonlethal cushion and cuts into true negative fle
 
 ---
 
-## 8. Environmental & Atmospheric Interactions
+## 10. Environmental & Atmospheric Interactions
 
-As established in [TheNeither.md](TheNeither.md) and [WorldSummary.md](../../AISummary/WorldSummary.md):
+As established in *The Neither — Atmospheric Strata & Exposure Rules*:
 - **Neither Exposure Modulation:** Natural recuperation is directly suppressed by high Total Shift Scores:
   - **Score 0–1.5:** 100% normal recovery.
   - **Score 2–3.5:** 50% recovery rate.

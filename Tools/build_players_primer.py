@@ -328,7 +328,7 @@ def build_primer(date_str: str) -> Path:
     c_left, c_right = make_two_col_cards(doc)
 
     card_header(c_left, "3. Social Class & Standing (0–100 Scale)")
-    add_bullet(c_left, "Worth = Who You Represent:", "Unaffiliated people are legally vulnerable. Track Social Class (0–100) + faction Standing (−99 to +99).", font_pt=7.5)
+    add_bullet(c_left, "Worth = Who You Represent and Those Who Judge You:", "Unaffiliated people are legally vulnerable. Track Social Class (0–100) + faction Standing (−99 to +99).", font_pt=7.5)
     add_bullet(c_left, "≤0–10 Non-Citizens / Warrens / Penal:", "No vote; barter/Pins, convicts (1–5), or respected indentured (6–10).", font_pt=7.5)
     add_bullet(c_left, "6–33 Free Workers & Apprentices:", "Overlapping 10–15 pt bands: Unskilled (6–18), Trusted (11–24), Freemen (16–30), Apprentices (21–33).", font_pt=7.5)
     add_bullet(c_left, "26–70 Middle Institutions:", "Guilds (26–55), Military/Constabulary (26–65), University (45–70).", font_pt=7.5)
@@ -361,7 +361,7 @@ def build_primer(date_str: str) -> Path:
     add_bullet(ccc, "Step 2 — Social Class & Background:", "Select starting Social Class (12-Point Edge Budget if active) + a 1-sentence personal reason.", font_pt=7.5, space_after=1.0)
     add_bullet(ccc, "Step 3 — Core Class (15 Options):", "Chirurgeon, Clockwork Engineer, Clockwork Rifleman, Grey Marketeer, Marksman, Merchant, Noble, Officer, Pugilist, Rake, Scholar, Scout, Soldier, Survivor, or WarRider.", font_pt=7.5, space_after=1.0)
     add_bullet(ccc, "Step 4 — Skills & Understanding:", "Assign standard skills plus starting Social Skills (2 Auto + Class Base + CHA Mod; pick Broad Group + Specificity).", font_pt=7.5, space_after=1.0)
-    add_bullet(ccc, "Step 5 — Gear, Wounds & E10 Cap:", "Record 3 Citizen Bulwark items, coin parity (1 Sl=1 cp, 1 W=1 sp, 1 L=1 gp, 1 N=10 gp, 1 Roy=100 gp, 1 Pr=1k gp, 1 Sov=10k gp), and HP steps. Vertical levels cap at Lv 10; post-10 play grants horizontal Capstone Mastery.", font_pt=7.5, space_after=0.0)
+    add_bullet(ccc, "Step 5 — Gear, Wounds & E10 Cap:", "Record 4 Resource Stats (Equipment Budget, Monthly Spending, Equipment/Consumable Slots; Writs = 1 slot, Royal Decrees = 0 slots), coin parity (1 Sl=1 cp, 1 W=1 sp, 1 L=1 gp, 1 N=10 gp, 1 Roy=100 gp, 1 Pr=1k gp, 1 Sov=10k gp), and HP steps. Vertical levels cap at Lv 10; post-10 play grants horizontal Capstone Mastery.", font_pt=7.5, space_after=0.0)
 
     # =======================================================================
     # EXPLICIT PAGE BREAK -> PAGE 2 (SIDE B — BACK): AT-THE-TABLE REFERENCE
@@ -418,19 +418,18 @@ def build_primer(date_str: str) -> Path:
         b_left,
         ["Score", "Exposure Effect"],
         [
-            ["0.0", "Equilibrium — normal rest & healing."],
-            ["0.5–1.0", "Rest +50% longer; −1 Fortitude vs. disease."],
-            ["1.5–2.0", "Clumsy 1 or Enfeebled 1; resting HP halved."],
-            ["2.5–3.0", "Clumsy 1, Enfeebled 1, Stupefied 1."],
-            ["3.5–4.0", "Drained 1, Stupefied 2; wkly Fort save; heal −75%."],
-            ["4.5+", "Drained 2, Doomed 1; no heal; 3 mo = Aberrant Drift."],
+            ["0.0–1.5", "100% normal healing — equilibrium / minor drift."],
+            ["2.0–3.5", "50% healing rate (recovery takes 2× as long)."],
+            ["4.0–5.0", "25% healing rate (severe cellular stress)."],
+            ["5.5–6.0", "0% heal + (1d8+5) necrosis dmg/day (after 24h)."],
+            ["6.5+", "0% heal + (3d8+10) collapse dmg/day (after 24h)."],
         ],
         [0.62, 2.94],
         font_pt=7.1,
         center_cols=(0,),
     )
-    add_bullet(b_left, "Mitigation:", "Neithercrete room −1 Air Shift (deep vault −2); Sealed Respirator −1 (8 hrs); Mines −1 storm/100 ft.", font_pt=7.2, space_after=1.0)
-    add_bullet(b_left, "Recovery:", "1 week stabilization in native air/diet + 1 week per Shift point recovered.", font_pt=7.2, space_after=0.5)
+    add_bullet(b_left, "Drift & Mitigation:", "Sustained Air Shift adds Clumsy/Enfeebled/Drained; Food adds Stupefied. Neithercrete −1 Air (−2 vault); Respirator −1 (8h); Mines −1 storm/100 ft.", font_pt=7.1, space_after=1.0)
+    add_bullet(b_left, "Recovery:", "7-day stabilization in native air/diet, then −1 condition value per week (and 3 shift-damage HP/wk).", font_pt=7.1, space_after=0.5)
 
     card_header(b_right, "3. Social Play: Understanding vs. Obligation")
     add_bullet(b_right, "7 Institutional Spheres:", "(1) Bureaucracy/University, (2) Labor, (3) Trade Guilds, (4) Military, (5) Law Enforcement, (6) Underworld, (7) Nobility. Open-ended—propose any fitting group.", font_pt=7.4)
@@ -446,15 +445,15 @@ def build_primer(date_str: str) -> Path:
 
     card_header(l_left, "4. NeitherTeck, Cartridges & Active Surge AP")
     add_bullet(l_left, "Saturated Grid (Spire Walls, Warrens, ≤50 ft Dynamo):", "Unlimited power with attuned converters; tech classes & heavy rigs dominate.", font_pt=7.4)
-    add_bullet(l_left, "Low-Radiant Frontier:", "Finite military cartridges rule (no Spire recharge in Orc wilds): Small (Reload 1, 3–9 shots), Medium (Reload 2, 3–6 rifle), Large (Reload 3, 3 heavy).", font_pt=7.4)
+    add_bullet(l_left, "Low-Radiant Frontier:", "Finite military cartridges rule (no Spire recharge in Orc wilds): Small (Reload 1, 3–9 shots), Medium (Reload 2, 3–15 shots), Large (Reload 3, 3 heavy).", font_pt=7.4)
     add_bullet(l_left, "Zone vs. Aither:", "The Zone halves tech damage/range/duration. Pure Aither kills all NeitherTeck (0%) but boosts gunpowder (+1 die).", font_pt=7.4)
     add_bullet(l_left, "Passive vs. Active Surge AP:", "Passive Loadout limits always-on rigs; Active Surge AP refreshes every round for active pulses/shields (Chirurgeon self-heals = 0 AP).", font_pt=7.4, space_after=0.5)
 
     card_header(l_right, "5. Downtime: Automatic Social Class Reset")
     add_bullet(l_right, "Zero Player Bookkeeping:", "Between adventures, downtime is an automatic reset to your Social Class and House/Institutional standing—no ledger management required.", font_pt=7.4)
-    add_bullet(l_right, "Surplus Goods Consumed:", "Excess coin, windfalls, and consumables beyond Social Class expectations (outside your 3 Citizen Bulwark items) are spent off-screen on lifestyle, taxes, and debts.", font_pt=7.4)
-    add_bullet(l_right, "Class Gear Automatically Restored:", "Any standard clothing, mundane arms, armor, or gear within your Social Class expectations that was damaged or destroyed is automatically repaired or replaced.", font_pt=7.4)
-    add_bullet(l_right, "What Persists:", "Status & Standing, Permanent Wealth, 3 Citizen Bulwark items, Level/XP, story relics, and Obligations.", font_pt=7.4, space_after=0.5)
+    add_bullet(l_right, "Surplus Goods Consumed:", "Excess coin and unslotted loot beyond your Equipment/Consumable Slots, Group Writs, and Royal Decrees are spent or returned to your sponsor off-screen.", font_pt=7.4)
+    add_bullet(l_right, "Budget & Spending Refreshed:", "Damaged/lost gear within Equipment Budget and Standard Writs/Decrees auto-repairs (Lesser = no replace; Greater = converts to Standard ≤ gp); Monthly Spending refreshes.", font_pt=7.4)
+    add_bullet(l_right, "What Persists:", "Status & Standing, Permanent Wealth, Slot counts, Group Writs & Royal Decrees, Level/XP, and Obligations.", font_pt=7.4, space_after=0.5)
 
     add_spacer(doc, 3.5)
 

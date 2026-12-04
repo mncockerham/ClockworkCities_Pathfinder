@@ -1,8 +1,8 @@
-# Social Class Equipment: Warrens, Slums & Outcasts (Status –1 to 0)
+# Social Class Equipment: Warrens, Slums & Outcasts (Status ≤ 0; Penal/Indentured 1–10)
 
 - **Social Standing:** Fungal farmers, indentured debtors, Warrens dwellers, day scavengers, and syndicate toughs.
 - **Backing / Source of Supply:** Informal patronage from local Warrens bosses (e.g., Johnny Ralen, Amanda Coren), black market fences, pawnshops, or scavenged scrap. Gear is frequently battered, secondhand, or improvised.
-- **Reference Catalog:** `Rules/04_EquipmentAndTech/EquipmentCatalog.md`
+- **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 
 ---
 
@@ -16,9 +16,9 @@
 | **Pugilist's Weighted Bandages / Brass Knuckles** | 1 sp | L | `[PC1 p.280]` | Concealed in pockets for tavern fights and alley shakedowns (1d4 B, Agile, Free-Hand). |
 | **Crude Sycelium Spore Pipe & Match Box** | 5 cp | — | `[New]` | Cheap clay pipe and sulfur friction matches for smoking dried fungus fiber. |
 | **Burlap Scavenger Sack** | 1 cp | L | `[PC1 p.289]` | Holds salvage, scavenged scrap metal, or day labor wages. |
-| **Ration Tin of Raw Sycelium Mash** | 1 cp | L | `[WorldSummary p.4]` | Cheap Strata 4 raw fungus mash; staple diet of the underclass (0.5 to 1.0 Food Shift for Humans). |
-| **Tin Flask of Warrens Sump Stout** | 2 cp | L | `[EquipmentCatalog]` | Bitter fermented fungal wash; cheap painkiller and antiseptic. |
-| **Few Loose Pennies (3–8 Copper Bits)** | ~5 cp | — | `[WorldSummary p.7]` | Discretionary pocket cash hidden in boot soles to avoid muggers. |
+| **Ration Tin of Raw Sycelium Mash** | 1 cp | L | *Setting* | Cheap Strata 4 raw fungus mash; staple diet of the underclass (0.5 to 1.0 Food Shift for Humans). |
+| **Tin Flask of Warrens Sump Stout** | 2 cp | L | *Catalog* | Bitter fermented fungal wash; cheap painkiller and antiseptic. |
+| **Few Loose Pins & Slivers (5–15 Pins)** | ~1 cp | — | *Setting* | Informal scrip and scraps of pocket coin hidden in boot soles to avoid muggers. |
 
 ---
 
@@ -27,12 +27,12 @@
 
 | Item | Cost | Bulk | Reference | Notes & In-World Context |
 |---|:---:|:---:|---|---|
-| **Improvised Neither Breather Mask** | 8 sp | L | `[EquipmentCatalog]` | Secondhand leather mask stuffed with dried charcoal sponge; basic protection vs toxic fog. |
+| **Improvised Neither Breather Mask** | 8 sp | L | *Catalog* | Secondhand leather mask stuffed with dried charcoal sponge; basic protection vs toxic fog. |
 | **Reinforced Work Leathers / Heavy Hide** | 2 gp | 1 | `[PC1 p.274]` | Thick cured mole-hide or patchwork boiled leather (+1 AC, Dex cap +3). |
-| **Neither Coat Pistol (Salvaged, 2-Shot)** | 12 gp | L | `[RangedWeapons.md]` | Battered 2-round cartridge sidearm concealed under duster; reliable in Neither damp. |
-| **Neither Cartridge Magazine (2-Shot Clip)** | 2 sp | — | `[EquipmentCatalog]` | 1 spare magazine; rare and prized ammunition. |
+| **Neither Arc Pocket Emitter (Salvaged, Poor-Quality)** | 12 gp | L | *Ranged Weapons* | Battered Cartridge 3 (Small) sidearm (1d8 Electricity, Fatal d12, Range 30 ft, Reload 1; 20% burnout chance on reload). |
+| **Small Neither Cartridge (3-Shot Cell)** | 2 sp | — | *Catalog* | 1 spare salvaged cell; rare and prized ammunition. |
 | **Heavy Sledgehammer or Mining Pick** | 1 gp | 1 | `[PC1 p.281]` | Brutal tool-weapon (1d6 P, Fatal d10) capable of cracking orc armor or clearing debris. |
-| **Crude Shrapnel Canister (Black Powder Scrap)**| 15 sp | L | `[New / PC1 p.545]` | Volatile bomb packed with nails and boiler bolts (1d6 P + 1 splash); high misfire risk. |
+| **Crude Shrapnel Canister (Pressurized Chemical Scrap)** | 15 sp | L | `[New / PC1 p.545]` | Volatile Neither-stable caustic-pressure tin packed with nails and boiler bolts (1d6 P + 1 splash); high misfire risk. |
 | **Smoked Goggles / Wire Gauze Mask** | 3 sp | — | `[G&G p.66]` | Protects eyes from abrasive acid-fog surges and burning embers. |
 | **Rope with Iron Grapple (50 ft)** | 5 sp | 1 | `[PC1 p.289]` | Essential for escaping sinkholes, scaling ruined Neithercrete walls, or hauling salvaged scrap. |
 | **Flask of Pungent Animal Tallow** | 5 cp | L | `[New]` | Used to grease skin against caustic fog burns or lubricate jammed mechanical gear. |

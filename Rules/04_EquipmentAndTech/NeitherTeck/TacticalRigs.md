@@ -1,8 +1,6 @@
 # NeitherTeck & Clockwork Tactical Rigs & Combat Concoctions
 
 - **Base System:** Pathfinder 2e Remaster `[Player Core, Guns & Gears]`
-- **Location:** `Rules/04_EquipmentAndTech/NeitherTeck/TacticalRigs.md`
-- **Precedence:** Rules in `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, and `Rules/04_EquipmentAndTech/NeitherTeck/NeitherTeckRules.md`.
 
 ---
 

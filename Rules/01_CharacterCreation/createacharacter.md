@@ -1,9 +1,7 @@
 # Character Creation Guide: Step-by-Step Procedure
 
 - **Topic:** Step-by-Step Character Creation Order & Advice
-- **Location:** `Rules/01_CharacterCreation/createacharacter.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) `[Player Core pp. 18–31]`
-- **Setting Foundation:** `AISummary/00_RulesFoundation.md`, `Rules/_drafts/edges.md`, `World/03_SocialClasses.md`
 
 ---
 
@@ -43,7 +41,7 @@ Before opening menus, determine who your character is and where they fit in the 
 ---
 
 ## Step 2: Allocate Your 12 Edge Points (Social Rank & Personal Edges)
-Every character starts with **12 Edge Points** (`[edges.md]`). Spend them now:
+Every character starts with **12 Edge Points** (see *Feats, Edges & Archetypes* §3). Spend them now:
 
 1. **Choose Your Starting Social Class Rank:**
    - Through **parental lineage** (starting at the same rank as your parents, or just below them if the parent is an organizational/dynasty leader), **marriage, or formal adoption**, characters can hold any social status they purchase. If you are not born, adopted, or married into a recognized house, firm, or guild, you need only provide a simple 1-sentence in-world explanation for how you hold that rank.
@@ -70,7 +68,7 @@ Every character starts with **12 Edge Points** (`[edges.md]`). Spend them now:
 ---
 
 ## Step 3: Choose Your Biological Heritage (Humanity Spectrum)
-Select one of the six human environmental adaptations (`[AncestriesAndHeritages.md]`):
+Select one of the six human environmental adaptations (*Ancestries & Heritages*):
 - **Human (Upper Neither):** The versatile center; adaptable everywhere, broad feat options.
 - **Orc (Lower Neither):** Dense bone, muscle bulk, stonecrafting, delayed storm reactions.
 - **Half-Elf (The Zone):** Slender, barometrically adapted to altitude, airships, and static lightning.
@@ -82,12 +80,11 @@ Select one of the six human environmental adaptations (`[AncestriesAndHeritages.
 ---
 
 ## Step 4: Choose Your Character Class
-Select your class from the 13 core playable classes (Classes/):
-- **Frontline Combatants:** Soldier, Pugilist, Scout.
-- **Marksmen & Heavy Ballistics:** Clockwork Rifleman (incorporates heavy ordnance and bombardier tracks).
+Select your class from the **15 core playable classes** (*Classes Book*):
+- **Frontline & Mounted Martials:** Soldier, Marksman, WarRider (Spire Cavalier), Pugilist, Officer.
+- **Heavy Ballistics & Field Operatives:** Clockwork Rifleman (incorporates heavy ordnance and bombardier tracks), Scout, Survivor, Rake.
 - **Technical & Scientific:** Clockwork Engineer (incorporates master crafting & gear conditioning), Chirurgeon, Scholar (incorporates forensic investigator & inquisitor doctrines).
-- **Command & Leaders:** Officer.
-- **Influence & Social Intrigue:** Dandy / Rake, Grey Marketeer, Survivor, plus **Noble** and **Merchant** *(see rank warning above)*.
+- **Influence & Social Intrigue:** Grey Marketeer, plus **Noble** and **Merchant** *(see mandatory rank requirements in Social Class Rules)*.
 *(Note: Civilian archetypes like Commoner, Craftsman, Laborer, Professional, and Sailor (Air & Sea) are weaker NPC support classes tuned for world-building, while wild monstrosities use Creature Classes).*
 *Class Details:* Record your Key Attribute, class Hit Points per level, initial proficiencies (Perception, Saves, Attacks, Defenses), 1st-level Class Feat, and class features.
 
@@ -106,21 +103,21 @@ Clockwork Cities uses standard Pathfinder 2e Remaster attribute boosts (`[Player
    - *Cap:* No attribute can exceed +4 at 1st level.
 2. **Assign Starting Skills & Social Skills (`Understanding`):**
    - Select your trained standard PF2e skills (Athletics, Stealth, Crafting, Medicine, etc.) based on your class baseline.
-   - Choose your starting **Social Skills (`Understanding`)** per `[Skills.md]`: 
+   - Choose your starting **Social Skills (`Understanding`)** per *Skills & Social Contacts*: 
      - Choose your Broad Institutional Groups (Trade Guilds, Military, Underworld, Nobility, etc.).
      - Choose each entry's specificity tier: *Broad (+0), Sub-Group (+1), Specific Place (+2), or Specific Person (+3)*.
 
 ---
 
 ## Step 6: Select Starting Gear & 4-Category Resource Allotment
-Unlike standard fantasy games with bags of random gold, equipment and spending cash are set by your **Social Class base** plus your **Character Class modifiers** (`../03_CoreSystems/ResourcesAndWealth.md` §2):
+Unlike standard fantasy games with bags of random gold, equipment and spending cash are set by your **Social Class base** plus your **Character Class modifiers** (*Resources, Wealth & Currency Rules* §2):
 
 1. **Calculate Your Four Refreshing Resource Categories:**
    - Look up your **Social Class Base** (`8 gp` to `80 gp` Equipment Budget; `1 gp` to `75 gp` Monthly Spending; `2–3` Equipment Slots; `0–4` Consumable Slots) and add your **Core Class Modifiers** (Martials gain `+1` to `+2` Equipment Slots and `+5–10 gp` Equipment Budget—**Marksmen** and **Clockwork Riflemen** also get **1 free mundane base ranged weapon** in `1` of their slots at `0 gp` against budget, and **lose `1` slot** if they carry no ranged weapons; Influence classes gain `+25–50%` Monthly Spending and `+4` to `+6` Consumable Slots).
    - *(Everyday Social Class lifestyle—quarters, meals, wardrobe, ward tolls, and a legal `1d4` utility knife—is automatic and costs nothing).*
 2. **Fill Your Equipment Slots & Consumable Slots:**
    - Choose permanent weapons, armor, shields, or tools up to your **Equipment Slots** count whose combined price does not exceed your **Equipment Budget** (`1 gp = 1 Labor`, `10 gp = 1 Nobel`).
-   - Spend your **Monthly Spending** on single-use consumables (such as Section 8 **Commercial Battle Consumables** in `../04_EquipmentAndTech/EquipmentCatalog.md`, coagulant sera, or flares) up to your **Consumable Slots** limit, keeping leftover cash for bribes, wagers, or travel extras.
+   - Spend your **Monthly Spending** on single-use consumables (such as Section 8 **Commercial Battle Consumables** in *Equipment Catalog*, coagulant sera, or flares) up to your **Consumable Slots** limit, keeping leftover cash for bribes, wagers, or travel extras.
    - *(During play, **Group Writs** [`1 Equipment Slot`] and **Royal Decrees** [`0 Slots`] unlock higher-value gear across three tiers: **Lesser** [single item, not replaced if lost], **Standard** [auto-replaced normal level-appropriate gear], and **Greater** [unique/overpowered item carrying a listed `gp` value that converts to a Standard warrant `≤ gp` if lost]. Permanently rising into an unearned Social Class requires story justification plus **1 Standard Writ** per step up to Status ~35, **1 Standard Royal Decree** per step into University/Lesser/Standard Noble, and **1 Greater Royal Decree** into Wall Merchant/Great House—with multi-tier leaps absorbing future warrants **in escrow** until paid off. Remember Civil Spire carrying laws when inside public wards!)*
 
 ---
@@ -132,18 +129,18 @@ Unlike standard fantasy games with bags of random gold, equipment and spending c
 
 Wrap up your character sheet:
 - **Armor Class (AC):** $10 + \text{DEX mod (up to cap)} + \text{Armor Item Bonus} + \text{Proficiency Bonus}$.
-- **Hit Points & Combat Box Setup (AISummary/20_Healing.md):**
+- **Hit Points & Combat Box Setup (*Healing, Hit Points & Mortality*):**
   - Calculate your 3 Health Tiers: **Regular Damage**, **Critical Wounds**, and **Mortal Wounds** using your Step size ($\lfloor \text{Max HP} / 4 \rfloor$, or flat 3/3 for HP $\le 16$).
   - Record the Max and Current values for all three tiers on your sheet.
   - At any time and before combat, conduct a quick 30-second Health Audit to verify that any days rested, morning Chirurgeon concoctions received, or items used earlier were actually marked down. Set up your **Active Combat Box**: $\text{Available HP} = \text{Current Regular} + \text{Current Critical} + \text{Current Mortal}$. Track incoming damage as a single running **Total Damage** tally, noting any nonlethal points in a **Nonlethal Pool**. At negative HP, compare the two to see if you are stable or dying. Post-combat: heal damage equal to current nonlethal, apply remaining damage downward (Current Regular -> Current Critical -> Current Mortal), and record any resulting health tier wound penalties on your character sheet.
-- **Active Power (AP):** Record your starting Active Surge pool (Tier 0 Martials = 0 AP; Tier 1 Operatives = 0 AP; Influence = 1 AP; Technical/Engineers = 2–3 AP; add +1 AP if you purchased the *AP Battery Surge Edge*).
+- **Active Power (AP):** Record your starting Active Surge pool (`INT modifier` + Class Base AP: Tier 0 Martials = +0 AP; Tier 1 Tactical Operatives = +0 AP; Influence = +1 AP; Tier 2 Technical Specialists = +1 AP; Tier 3 Technical Masters = +2 AP; add +1 AP if you purchased the *AP Battery Surge Edge*).
 - **Character Story (The Simple Personal Anecdote):** Write 1 or 2 simple sentences explaining how your character picked up their skills or unusual traits (no long essays required).
 
 
 ---
 
 ## Step 8: Institutional Lineage Succession (Handling Character Death)
-Because Clockwork Cities features deep institutional backing (*"Worth = who you represent"*), permanent character death does not erase a player's hard-earned social capital:
+Because Clockwork Cities features deep institutional backing (*"Worth = who you represent and those who judge you"*), permanent character death does not erase a player's hard-earned social capital:
 - **The Succession Rule:** When a character suffers permanent death, the player creates their replacement character as an **institutional or familial successor**:
   - A younger sibling, junior cousin, or recognized ward heir (Nobles/Merchants).
   - A trusted apprentice, journeyman, or laboratory assistant (Clockwork Engineers/Scholars/Chirurgeons).

@@ -1,8 +1,6 @@
 # NeitherTeck & Clockwork Weapons — Cartridge & Radiant Emitters
 
 - **Base System:** Pathfinder 2e Remaster `[Guns & Gears p.150–154]`
-- **Location:** `Rules/04_EquipmentAndTech/NeitherTeck/Weapons.md`
-- **Precedence:** Rules in `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, and `Rules/04_EquipmentAndTech/NeitherTeck/NeitherTeckRules.md`.
 
 ---
 
@@ -119,6 +117,6 @@ Because replacing a chemical cartridge demands precision two-handed manipulation
 #### Poor-Quality Cartridge Weapons (20% Reload Overheat / Burnout)
 Standard Spire-grade energy weapons do not suffer random misfires. However, **poor-quality cartridge weapons** (battlefield salvage, cheap Warrens knockoffs, worn militia surplus, or Orc-captured rifles) often show up on the battlefield:
 - **20% Burnout Chance on Reload:** Every time a poor-quality cartridge weapon is **reloaded**, there is a **20% chance (1–4 on 1d20)** that delicate internal components overheat or burn out from the fresh capacitor surge, rendering the energy weapon inoperable.
-- **10-Minute Field Repair:** A **Clockwork Engineer, Artisan**, or character with the appropriate technical/Crafting skills can spend **10 minutes** to attempt a **Field Repair check**:
+- **10-Minute Field Repair:** A **Clockwork Engineer, Craftsman**, or character with the appropriate technical/Crafting skills can spend **10 minutes** to attempt a **Field Repair check**:
   - **Success:** The weapon is restored and can be used again.
   - **Failure:** The damage cannot be fixed in the field; repairing the weapon requires time and access to a **full Clockwork Workshop**.

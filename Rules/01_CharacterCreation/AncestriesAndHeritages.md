@@ -2,7 +2,7 @@
 
 - **Base Rule:** Pathfinder 2e Remaster (ORC) Human chassis `[Player Core p.44]`
 - **Status:** **Replaced / New**
-- **Authoritative Reference:** `AISummary/WorldSummary.md` (Section 3), `SourceDocuments/OlderIdeas/OldIdeas`
+- **Status:** **Active Core Rules Module**
 
 ---
 
@@ -51,7 +51,7 @@ All characters, regardless of their heritage, share the core Pathfinder 2e Human
 
 Every character chooses one of the following six biological heritages at 1st level. 
 
-Rather than treating one group as a universal "zero" baseline, all six heritages represent points along the continuous **Strata Spectrum (Strata 1 to 6)**. When determining environmental and dietary strain, calculate distance using the unified **0.5 to 5.0 Total Shift Score** detailed in [TheNeither.md](../03_CoreSystems/TheNeither.md):
+Rather than treating one group as a universal "zero" baseline, all six heritages represent points along the continuous **Strata Spectrum (Strata 1 to 6)**. When determining environmental and dietary strain, calculate distance using the unified **Total Shift Score** detailed in *The Neither — Atmospheric Strata & Exposure Rules*:
 
 ```
 [Strata 1: High Aither]                                                    [Strata 6: Boiling Deep]
@@ -233,7 +233,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 #### 9th Level
 - **Pinnacle of Human Grit:** Once per day when you would be reduced to 0 HP by an attack or hazard, you can drop to 1 HP instead. If you do, your adrenaline surges, granting you a +10-foot status bonus to Speed for 1 round.
 - **Polymath Apprentice:** Gain trained proficiency in three skills of your choice, or improve two skills from trained to expert.
-- **Bounce Back `[Player Core p.48]` `[Modified]`:** Once per day when you regain consciousness from 0 HP, you do not suffer the post-knockout initiative penalty and immediately clear 1 step of nonlethal disorientation (`[Healing.md §6]`).
+- **Bounce Back `[Player Core p.48]` `[Modified]`:** Once per day when you regain consciousness from 0 HP, you do not suffer the post-knockout initiative penalty and immediately clear 1 step of nonlethal disorientation (*Healing, Hit Points & Mortality* §8).
 - **Stubborn Persistence `[Player Core p.48]`:** Succeed at a DC 15 flat check to ignore becoming *Fatigued* after forced marches, night watches, or long foundry shifts.
 - **Unconventional Expertise `[Player Core p.49]`:** *Prerequisite: Unconventional Weaponry.* Advance your chosen unconventional weapon to Expert/Master matching your primary class weapon proficiency.
 
@@ -253,7 +253,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Heavy Hauler's Back:** Years in foundries and lower quarries have reinforced your spine. Gain the *Hefty Hauler* skill feat, and your Bulk limit before becoming encumbered increases by an additional 1.
 - **Beast Trainer `[Player Core p.54]` `[Modified]`:** Become Trained in *Aither Nature* or *Survival: Lower Neither* and gain the *Train Animal* skill feat (+1 circumstance bonus to Command an Animal with wasteland mastiffs, pack mules, or sump-hounds).
 - **Iron Fists `[Player Core p.54]`:** Your fist unarmed attacks lose the *Nonlethal* trait and gain the *Shove* weapon trait.
-- **Orc Ferocity `[reaction]` `[Player Core p.55]` `[Modified]`:** Once per day when reduced to 0 HP by lethal damage, remain standing at **1 HP** instead of collapsing unconscious (`[Healing.md §6.C]`), though the overflow damage still records onto your post-combat Critical/Mortal wound tracker.
+- **Orc Ferocity `[reaction]` `[Player Core p.55]` `[Modified]`:** Once per day when reduced to 0 HP by lethal damage, remain standing at **1 HP** instead of collapsing unconscious (*Healing, Hit Points & Mortality* §8.C), though the overflow damage still records onto your post-combat Critical/Mortal wound tracker.
 - **Orc Lore `[Player Core p.55]` `[Modified]`:** Gain Trained proficiency in Athletics and Survival (Lower Neither), plus *Labor Lore* or *Wasteland Lore*.
 - **Orc Weapon Familiarity `[Player Core p.55]` `[Modified]`:** Gain Trained proficiency in heavy cleavers, machetes, breaching mauls, and heavy lever-action scatterguns; unlock critical specialization effects at 5th level.
 - **Tusks `[Player Core p.55]` `[Modified]`:** Gain a 1d6 unarmed Jaws/Headbutt Strike (Brawling group).
@@ -271,7 +271,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Neither Surge Recovery:** When resting in the Lower Neither, your biological systems accelerate. The time required to heal Damage and Critical Wounds is reduced by half.
 - **Vanguard Charge ([two-actions]):** Stride twice and make a melee Strike or Shove. If you hit or succeed, deal an additional 1d8 bludgeoning damage and push the target 5 feet back.
 - **Deep-Vein Acclimation:** You can visit and work in the subterranean caverns and The Deep without suffering heat exhaustion or low-altitude pressure sickness for up to two weeks.
-- **Death's Drums `[Player Core p.56]` `[Modified]`:** While carrying an active **Critical or Mortal Wound** (`[Healing.md]`) or taking persistent bleed/fire damage, you gain a **+2 status bonus to Fortitude saves**.
+- **Death's Drums `[Player Core p.56]` `[Modified]`:** While carrying an active **Critical or Mortal Wound** (*Healing, Hit Points & Mortality*) or taking persistent bleed/fire damage, you gain a **+2 status bonus to Fortitude saves**.
 - **Undying Ferocity `[Player Core p.56]`:** *Prerequisite: Orc Ferocity.* When you trigger *Orc Ferocity*, you also gain Temporary Hit Points equal to your Character Level.
 
 #### 9th Level
@@ -292,7 +292,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Precision Vision / Unwavering Mien `[Player Core p.43]` `[Modified]`:** Your eyes are calibrated for clean air and bright horizons. Reduce penalties from range increments on projectile/gunpowder weapons by 1, and reduce the duration of mental/emotion conditions by 1 round (+2 status vs. sleep/ether gases).
 - **Elven Aloofness `[Player Core p.42]`:** If a non-Elf rolls a Failure on an Intimidation check to Demoralize or Coerce you, they get a Critical Failure instead (and cannot Demoralize you for 24 hours).
 - **Elven Lore `[Player Core p.42]` `[Modified]`:** Gain Trained proficiency in *Clockwork Technology* (or *Aither Nature*), *Society*, and *Gunpowder/Combustion Lore*.
-- **Elven Weapon Familiarity `[Player Core p.42]` `[Modified]`:** Gain Trained proficiency in rapiers, shortswords, longbows, and all **Elven Gunpowder Firearms** (dueling pistols, jezails, arquebuses per `[RangedWeapons.md §3]`); unlock critical specialization at 5th level.
+- **Elven Weapon Familiarity `[Player Core p.42]` `[Modified]`:** Gain Trained proficiency in rapiers, shortswords, longbows, and all **Elven Gunpowder Firearms** (dueling pistols, jezails, arquebuses per *Ranged Weapons* §3); unlock critical specialization at 5th level.
 - **Forlorn `[Player Core p.42]`:** Gain a +1 circumstance bonus to saving throws against emotion effects; a Success on a save against an emotion effect becomes a **Critical Success**.
 - **Nimble Elf `[Player Core p.42]`:** Your base land Speed increases by 5 feet (to 30 feet).
 
@@ -366,7 +366,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 #### 9th Level
 - **Deep Delver's Instinct:** You immediately sense shifts in subterranean air currents and gas pockets. You and allies within 15 feet gain a +2 circumstance bonus to saving throws against explosive mine gases and subterranean cave-ins.
 - **Pike & Hammer Drill:** You gain trained proficiency in martial hammers and picks. When wielding a hammer or pick, your strikes gain the *Backswing* trait.
-- **Mountain's Stoutness `[Player Core p.40]` `[Modified]`:** Increases your maximum Hit Points by your **Character Level** (stacking with *Toughness* to expand your **3-Step Wound Thresholds** per `[Healing.md §2]`), and increases your Biological Death Threshold by $+0.5 \times \text{Step}$.
+- **Mountain's Stoutness `[Player Core p.40]` `[Modified]`:** Increases your maximum Hit Points by your **Character Level** (stacking with *Toughness* to expand your **3-Step Wound Thresholds** per *Healing, Hit Points & Mortality* §2), and increases your Biological Death Threshold by $+0.5 \times \text{Step}$.
 - **Structural Stress Reader `[Player Core p.40]` `[Replaces Stonewalker]`:** *(Replaces magical *Meld into Stone*)* By spending 1 minute inspecting a tunnel or Spire foundation, you determine the exact thickness of walls, locate hollow chambers up to 30 feet behind stone, and identify the exact load-bearing point to place a demolition charge.
 
 #### 9th Level

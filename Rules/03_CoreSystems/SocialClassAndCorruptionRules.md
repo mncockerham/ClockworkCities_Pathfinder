@@ -1,8 +1,7 @@
 # Social Class, Wealth & Neither Exposure Rules
 
 - **Topic:** Game Mechanics for Social Status, Permanent vs. Transitory Wealth, Currency, and Neither Corruption / Environmental Exposure
-- **Status:** **Active Core Rules Module** (Wealth details in [`ResourcesAndWealth.md`](ResourcesAndWealth.md); Exposure details in [`TheNeither.md`](TheNeither.md))
-- **Authoritative Reference:** `AISummary/WorldSummary.md`
+- **Status:** **Active Core Rules Module** (see *Resources, Wealth & Currency Rules* and *The Neither — Atmospheric Strata & Exposure Rules* for detailed mechanics)
 
 ---
 
@@ -22,7 +21,7 @@ Social class and residence are related, but they are not the same. A person's we
 
 ### Status Tiers & Standing (The 0–100 Scale)
 
-Social standing is tracked on the canonical **0–100 Social Class Hierarchy** ([SocialClasses.md]), with a character's internal faction reputation represented by **Standing (-99 to +99)** within their sponsoring institution.
+Social standing is tracked on the canonical **0–100 Social Class Hierarchy** (*World Guide: Social Classes*), with a character's internal faction reputation represented by **Standing (-99 to +99)** within their sponsoring institution.
 
 Social class is **not purely linear**: each social class (and each sub-rank within major institutions) spans a **10 to 15 point range** that overlaps neighboring strata. While the overall social order does not change, personal reputation, reliability, household stability, and prosperity create real overlap at the margins—for example, the most respected **Unskilled Physical Laborer (Status 18)** holds slightly *more* daily standing than the least respected **Freeman (Status 16)**, and a prestigious **Lesser Noble** municipal governor (**Status 68**) carries more social weight than an impoverished backwater **Standard Noble** baron (**Status 65**). Hard legal prerogatives—such as voting weight, guild charters, and **Sword Rights**—remain tied to legal class and title rather than raw Status score alone.
 
@@ -62,7 +61,7 @@ A fall from social standing is swift, brutal, and completely public—there is n
 
 ### Rising in Social Class (The 3-Step Warrant Gate & Escrow Rule)
 While falling in Spire society is swift and unforgiving, **permanently rising into a higher, previously unearned Social Class** during a campaign requires **both**:
-1. **3-Step Warrant Cost (`ResourcesAndWealth.md` §2.D):** Working & entry guild/military climbs (`Status ≤ 0` up to `~35`) cost **1 Standard Group Writ** per tier step; upper institutional and noble climbs (`University 45+`, `Lesser Noble 55+`, `Standard Noble 65+` w/ Sword Rights) cost **1 Standard Royal Decree** per tier step; entering the apex (`Wall Merchant 80+` or `Great House 85+`) costs **1 Greater Royal Decree**. Multi-tier story leaps update status immediately, **holding future earned Writs and Royal Decrees in escrow** until every crossed rung is paid off.
+1. **3-Step Warrant Cost (*Resources, Wealth & Currency Rules* §2.D):** Working & entry guild/military climbs (`Status ≤ 0` up to `~35`) cost **1 Standard Group Writ** per tier step; upper institutional and noble climbs (`University 45+`, `Lesser Noble 55+`, `Standard Noble 65+` w/ Sword Rights) cost **1 Standard Royal Decree** per tier step; entering the apex (`Wall Merchant 80+` or `Great House 85+`) costs **1 Greater Royal Decree**. Multi-tier story leaps update status immediately, **holding future earned Writs and Royal Decrees in escrow** until every crossed rung is paid off.
 2. **Concrete In-Story Justification:** Coin or heroics alone never magically rewrite Spire class lines—the advancement must be anchored in legitimate setting reality (e.g., marriage or formal adoption into a higher house, acquiring qualifying commercial vessels/warehouses for Merchant entry, earning a senior military commission or collegium chair, or receiving an explicit royal patent of nobility from the King). *(Reclaiming a dormant status already paid for with Edge Points at character creation remains exempt from this cost).*
 
 ### Status, Access & Understanding: Talking vs. Information
@@ -77,9 +76,9 @@ While falling in Spire society is swift and unforgiving, **permanently rising in
 
 ### Status Mechanics & Upkeep
 - **Lifestyle Upkeep:** Characters must expend wealth commensurate with their status tier each month. Failing to maintain appearances causes a loss of status tier or standing within their house/guild.
-- **Institutional Backing & Downward Reclassification:** If an artisan leaves their guild or a soldier deserts, their status immediately drops to Citizen (Status 1) or Indentured (Status –1), as appropriate. If a Merchant House fails, its members lose the backing and standing tied to it; individuals with enough independent resources may retain or qualify for base Merchant status, while others fall to Citizen or lower. Nobles whose wealth and standing fall below what their rank can sustain may be reclassified as Merchants; their noble title ceases to exist, and many relocate to another Spire to avoid the shame of their fall.
+- **Institutional Backing & Downward Reclassification:** If an artisan leaves their guild or a soldier deserts, their status immediately drops to **Freeman (Status 16–30)**, **Unskilled Labor (Status 6–18)**, or **Penal / Indentured (Status 1–10)**, as appropriate. If a Merchant House fails, its members lose the backing and standing tied to it; individuals with enough independent resources may retain or qualify for base Merchant status (Status 30–70), while others fall to Freeman or lower. Nobles whose wealth and standing fall below what their rank can sustain may be reclassified as Merchants; their noble title ceases to exist, and many relocate to another Spire to avoid the shame of their fall.
 - **Class Fluidity vs. Mandatory Status Restrictions (Noble & Merchant Only):**
-  - **The Universal Rule:** Across the entire game, **the only classes with mandatory social class restrictions are the Noble and Merchant**. All other classes (Soldier, Scout, Bombardier, Clockwork Engineer, Chirurgeon, Pugilist, Rake, Scholar, Survivor, Officer, Clockwork Rifleman, Grey Marketeer) can be played across any social stratum (Status $\le 0$ to 100) without losing class features or combat efficacy.
+  - **The Universal Rule:** Across the entire game, **the only classes with mandatory social class restrictions are the Noble and Merchant**. All other Core Classes (Soldier, Marksman, WarRider, Clockwork Rifleman, Pugilist, Officer, Scout, Survivor, Rake, Clockwork Engineer, Chirurgeon, Scholar, Grey Marketeer) can be played across any social stratum (Status $\le 0$ to 100) without losing class features or combat efficacy.
   - **Noble & Merchant Ability Loss & Forfeiture of Sword Rights:**
     - **Nobles (Mandatory Status 55+):** Must maintain Noble status. If stripped of rank, disowned, bankrupted, or demoted below Status 55, they retain combat feats and skills, but suffer:
       1. **Immediate Loss of 3/4 (75%) Connections:** 75% of high-society patrons, court contacts, and council favors refuse audience. The **player chooses which 1/4 (25%) remains loyal**.
@@ -90,7 +89,7 @@ While falling in Spire society is swift and unforgiving, **permanently rising in
       2. **Revocation of Sword Rights & Retainers (Wall Merchants):** If falling below Status 80, **Wall Merchants immediately lose their legal sword rights and the legal right to field armed private retainers** in public wards.
       3. **Suspension of Credit & Syndicate Abilities:** Lines of Credit, wholesale networks, and commercial retinues freeze until solvency or guild licensure is restored.
 - **Social Friction:** Characters interacting with social strata significantly above or below their own suffer circumstance penalties to social skill checks (Diplomacy, Deception, Intimidation) proportional to the gap, unless introduced by a recognized patron.
-- **Downtime Reset (Automatic, Zero Player Interaction):** Between adventures, downtime functions as an automatic refresh to your **4-Category Resource Baseline** (Social Class + Class Modifiers; see [`ResourcesAndWealth.md`](ResourcesAndWealth.md) Section 6). Surplus coin and unslotted goods beyond your **Equipment Slots**, **Consumable Slots**, **Group Writs**, and **Royal Decrees** are consumed or returned to your sponsor off-screen, while damaged/destroyed gear within your **Equipment Budget** and **Standard Writs/Decrees** is automatically restored (*Lesser* warrants do not replace lost items; *Greater* warrants convert to a Standard warrant up to their listed `gp` value if the unique item is lost) and **Monthly Spending** refreshes to restock consumables.
+- **Downtime Reset (Automatic, Zero Player Interaction):** Between adventures, downtime functions as an automatic refresh to your **4-Category Resource Baseline** (Social Class + Class Modifiers; see *Resources, Wealth & Currency Rules* Section 2). Surplus coin and unslotted goods beyond your **Equipment Slots**, **Consumable Slots**, **Group Writs**, and **Royal Decrees** are consumed or returned to your sponsor off-screen, while damaged/destroyed gear within your **Equipment Budget** and **Standard Writs/Decrees** is automatically restored (*Lesser* warrants do not replace lost items; *Greater* warrants convert to a Standard warrant up to their listed `gp` value if the unique item is lost) and **Monthly Spending** refreshes to restock consumables.
 
 ### Institutional Legacy & Lineage Succession (Mitigating the Cost of Character Death)
 In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grinding attrition fights, character death is an inevitable, looming reality. To ensure players do not lose the institutional and political progress they have spent months advancing, Clockwork Cities features the **Lineage Succession System**:
@@ -110,29 +109,27 @@ In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grind
 ## 2. Wealth, Player Resources & Currency
 
 > [!IMPORTANT]
-> **Money & Resource Rules Relocated:**
-> All mechanics for **Permanent vs. Transitory Wealth**, the **Four Refreshing Player Resource Categories** (*Equipment Budget*, *Monthly Spending*, *Equipment Slots*, and *Consumable Slots*), **Character Class Modifiers**, **Group Writs & Royal Decrees**, and the **Industrial Hard-Alloy Currency System** (`Pin` through `Sovereign`) live in [`ResourcesAndWealth.md`](ResourcesAndWealth.md).
-
----
+> **Money & Resource Rules:**
+> All mechanics for **Permanent vs. Transitory Wealth**, the **Four Refreshing Player Resource Categories** (*Equipment Budget*, *Monthly Spending*, *Equipment Slots*, and *Consumable Slots*), **Character Class Modifiers**, **Group Writs & Royal Decrees**, and the **Industrial Hard-Alloy Currency System** (`Pin` through `Sovereign`) are detailed in *Resources, Wealth & Currency Rules*.
 
 ---
 
 ## 3. Atmospheric Exposure & Neither Corruption
 
 > [!IMPORTANT]
-> **Core Neither Mechanics Relocated:**
-> For full rules on atmospheric layers, the 6-strata air distance matrix, dietary shift half-points, combined Total Shift Scores, and the temporal combustion surge cycle, see the dedicated reference module: [TheNeither.md](TheNeither.md).
+> **Core Neither Mechanics:**
+> For full rules on atmospheric layers, the 6-strata air distance matrix, dietary shift half-points, combined Total Shift Scores, and the temporal combustion surge cycle, see *The Neither — Atmospheric Strata, Dietary Drift & Exposure Rules*.
 
 ### Quick Reference: Total Shift Score (Air + Food)
 - **Air Shift Levels:** Integer steps (0 to 5) determined by biological distance from your Heritage's native layer.
-- **Food Shift Levels:** 0.5-point increments based on diet (e.g. 50% Mela + 50% raw Sycelium = 0.5 Shift).
-- **Combined Penalty Track:**
-  - **Score 0.0:** Equilibrium (normal healing/rest).
-  - **Score 0.5–1.0:** Mild Imbalance (rest healing takes 50% longer, –1 Fortitude vs. disease).
-  - **Score 1.5–2.0:** Chronic Degradation (*Clumsy 1* or *Enfeebled 1*, resting HP recovery halved).
-  - **Score 2.5–3.0:** Severe Cellular Stress (*Clumsy 1*, *Enfeebled 1*, *Stupefied 1*).
-  - **Score 3.5–4.0:** Acute Breakdown (*Drained 1*, *Stupefied 2*, weekly Fortitude save vs. *Acute Neither Sickness*).
-  - **Score 4.5+:** Systemic Failure / Mutation (*Drained 2*, *Doomed 1*; 3 months = Aberrant Speciation into Goblins, Neanderthals, or Troglodytes).
+- **Food Shift Levels:** 0.5-point increments based on diet (e.g., 50% Mela + 50% raw Sycelium = 0.5 Shift).
+- **Combined Healing & Cellular Stress Track:**
+  - **Score 0.0–1.5:** Equilibrium (**100% normal healing**; no biological healing penalty).
+  - **Score 2.0–3.5:** Moderate Displacement (**50% normal healing**; natural HP and wound recovery take twice as long).
+  - **Score 4.0–5.0:** Severe Cellular Stress (**25% normal healing**; sluggish recovery).
+  - **Score 5.5–6.0:** Cellular Necrosis (**0% natural healing** + **(1d8 + 5) damage per day**, starting 24 hours after exposure).
+  - **Score 6.5+:** Acute Systemic Collapse (**0% natural healing** + **(3d8 + 10) damage per day**, starting 24 hours after exposure; rapid fatal breakdown without evacuation or hermetic life support).
+- **Physical & Mental Drift:** Sustained Air Shift accumulates *Clumsy*, *Enfeebled*, and *Drained* in –1 increments over time, while incompatible Food Shift accumulates *Stupefied* (see *The Neither* §5 for exact escalation intervals).
 
 ### Environmental Mitigations
 - **Architecture:** Standard Neithercrete rooms reduce effective Air Shift by **1 Level**; hermetic deep vaults reduce by **2 Levels**.

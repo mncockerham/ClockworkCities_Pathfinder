@@ -76,7 +76,7 @@
 
     <!-- Tense Borders -->
     <line x1="22" y1="388" x2="50" y2="388" stroke="#ff5252" stroke-width="3" stroke-dasharray="5,4"/>
-    <text x="60" y="386" fill="#ff8a80" font-size="10.5" font-weight="bold">Derdore Border (North) / Hampshire Enclave (South)</text>
+    <text x="60" y="386" fill="#ff8a80" font-size="10.5" font-weight="bold">Derdore Border (North) / SW Feydial Approaches</text>
     <line x1="22" y1="406" x2="50" y2="406" stroke="#ffb74d" stroke-width="3.5" stroke-dasharray="7,4"/>
     <text x="60" y="405" fill="#ffb74d" font-size="10.5" font-weight="bold">2nd Orc Zone Badlands (West / Severn Corridors)</text>
   </g>
@@ -100,7 +100,7 @@
     <text x="25" y="226" fill="#ffcdd2" font-size="10"><tspan font-weight="bold">[F8] Fort Severn Bastion</tspan> — West Country frontier outpost (To New Avalon)</text>
 
     <text x="25" y="250" fill="#ffd54f" font-size="11.5" font-weight="bold">SOUTHERN &amp; CONTINENTAL BORDER LINE (Forts 9–10):</text>
-    <text x="25" y="268" fill="#ffcdd2" font-size="10"><tspan font-weight="bold">[F9] Fort Solent Watch</tspan> — Borders Feydial Hampshire enclave (To New Avalon)</text>
+    <text x="25" y="268" fill="#ffcdd2" font-size="10"><tspan font-weight="bold">[F9] Fort Solent Watch</tspan> — Guards Solent approaches &amp; Channel flank (To New Avalon)</text>
     <text x="25" y="286" fill="#ffcdd2" font-size="10"><tspan font-weight="bold">[F10] Fort Normandy Line</tspan> — Continental trench &amp; palisade (To Rouen)</text>
 
     <!-- Garrison Doctrine Note -->

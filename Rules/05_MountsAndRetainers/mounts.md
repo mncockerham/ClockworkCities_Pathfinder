@@ -1,15 +1,13 @@
 # Clockwork Cities — Mounts, Equine Social Status & Neither Beast Scaling
 
 - **Base System:** Pathfinder 2e Remaster (`[Player Core p.214–217, 429–430]`, `[Player Core 2 p.199–201]`, `[Monster Core p.198]`, `[GM Core]`)
-- **Location:** `Rules/05_MountsAndRetainers/mounts.md`
-- **Status:** **Active Rules Document**
-- **Related Documents:** [WarRider.md](../../Classes/Core/WarRider.md), [TheNeither.md](../03_CoreSystems/TheNeither.md), [ResourcesAndWealth.md](../03_CoreSystems/ResourcesAndWealth.md), [AncestriesAndHeritages.md](../01_CharacterCreation/AncestriesAndHeritages.md)
+- **Status:** **Active Core Rules Module**
 
 ---
 
 ## 1. The Evolutionary Paradox: Why Humans Shrink While Beasts Grow in the Neither
 
-A foundational biological law of the Clockwork Cities world is the **inverse evolutionary response of Humanity versus Animals** when exposed to the atmospheric strata of the Neither (`[TheNeither.md]`):
+A foundational biological law of the Clockwork Cities world is the **inverse evolutionary response of Humanity versus Animals** when exposed to the atmospheric strata of the Neither (see *The Neither — Atmospheric Strata & Exposure Rules*):
 
 1. **Humanity Tends to Become Smaller and More Compact with Deeper Neither Exposure:**
    - Humanity is one of the very few biological species on the planet that adapts to deeper Neither pressure and subterranean environments by **reducing body volume and stature**:
@@ -26,7 +24,7 @@ A foundational biological law of the Clockwork Cities world is the **inverse evo
 
 ## 2. Atmospheric Mount Scaling Rules (Aither vs. Light Neither vs. Dark Neither)
 
-All mounts and animal companions in Clockwork Cities are categorized into **three atmospheric biological tiers** based on their native stratum. These modifiers apply both to **standalone creature stat blocks** (`[Monster Core]`) and to **Bonded War-Mounts / Animal Companions** (`[WarRider.md]`):
+All mounts and animal companions in Clockwork Cities are categorized into **three atmospheric biological tiers** based on their native stratum. These modifiers apply both to **standalone creature stat blocks** (`[Monster Core]`) and to **Bonded War-Mounts / Animal Companions** (*WarRider* class):
 
 | Atmospheric Beast Tier | Native Strata | Hit Point Multiplier | Natural Strike Damage Dice Boost | Biological & Visual Profile |
 |---|---|---|---|---|
@@ -39,23 +37,23 @@ All mounts and animal companions in Clockwork Cities are categorized into **thre
    - **Tier 1 (Aither / Spire):** $\text{Total HP} = \text{Standard PF2e HP}$.
    - **Tier 2 (Light Neither — Double HP):** $\text{Total HP} = \mathbf{2.0 \times \text{Standard PF2e HP}}$.
    - **Tier 3 (Dark Neither — Double HP + 20%):** $\text{Total HP} = \mathbf{2.4 \times \text{Standard PF2e HP}}$ (i.e., $1.20 \times \text{Light Neither HP}$, rounded down).
-2. **Simple Mount HP Pools, Riding Skill, Morale (Bolting) & Healing (`[Skills.md]`, `[20_Healing.md]`):**
+2. **Simple Mount HP Pools, Riding Skill, Morale (Bolting) & Healing:**
    - **Normal Single HP Pools Only:** To keep mounted play fast and simple at the table, all mounts use **normal single Hit Point pools for animals** (mounts do **not** track 3-Step Regular / Critical / Mortal wound thresholds).
-   - **Riding Skill, Morale (Bolting) & 0 HP Rules (`[Skills.md]`):**
-     - **Riding Checks & Proficiency Tiers:** Controlling a mount, performing special mounted maneuvers, and resisting being *Unseated* use the **Riding (`DEX / WIS`)** skill. Standard classes can advance *Riding* up to **Expert**; taking the *WarRider Dedication* unlocks **Master** (Lv 7+); the **[WarRider](../../Classes/Core/WarRider.md)** class automatically advances *Riding* for free from **Trained (Lv 1) $\rightarrow$ Expert (Lv 3) $\rightarrow$ Master (Lv 7) $\rightarrow$ Legendary (Capstone)**.
+   - **Riding Skill, Morale (Bolting) & 0 HP Rules:**
+     - **Riding Checks & Proficiency Tiers:** Controlling a mount, performing special mounted maneuvers, and resisting being *Unseated* use the **Riding (`DEX / WIS`)** skill. Standard classes can advance *Riding* up to **Expert**; taking the *WarRider Dedication* unlocks **Master** (Lv 7+); the **WarRider** class automatically advances *Riding* for free from **Trained (Lv 1) $\rightarrow$ Expert (Lv 3) $\rightarrow$ Master (Lv 7) $\rightarrow$ Legendary (Capstone)**.
      - **Non-War-Trained Mounts (`DC 20 Riding Check` at $\ge 50\%$ Damage — 0 Actions):** Civilian riding horses, palfreys, draft horses, and pack mules are not conditioned for lethal trauma. Once a non-war-trained mount takes **50% or more damage** (reduced to $\le 50\%$ of its maximum HP), the rider must succeed at a **0-action DC 20 Riding check every round in combat** (never costs the PC an action or turn!) to keep the mount from bolting. On a failed check, the mount **bolts** (fleeing at full speed away from combat).
      - **War-Trained Mounts (All Bonded War-Mounts, Cavalry Chargers, and Neither War-Beasts):** **Will not bolt** under gunfire, explosions, or trauma (even below 50% HP), and **will fight to the death (0 HP)** without requiring Riding checks to prevent bolting.
      - **Clockwork Horses:** **Never bolt**, are completely immune to fear, and operate until reduced to **0 HP (at `0 HP`, a Clockwork Horse is totally destroyed—reduced to scrap—and cannot be repaired)**.
      - **When a Mount Drops to `0 HP` (Dismount Check — 0 Actions):** When any living or clockwork mount is reduced to `0 HP`, the rider immediately makes a **0-action DC 15 Riding (or Reflex) check**: on a **Success**, the rider lands standing in an adjacent square (no damage); on a **Failure**, the rider lands **Prone** in an adjacent square and takes **`1d6` bludgeoning damage**.
    - **Unified Riding & Maneuver Rules:** **Clockwork Mounts work identically to normal war-trained mounts** for all game rules governing riding, mounting/dismounting, commanding, and any special mounted maneuvers.
-   - **Healing Living Mounts vs. Repairing Clockwork Mounts (`[20_Healing.md]`):**
-     - **Living Biological Mounts:** Heal using **standard living creature rules** (`[20_Healing.md]`: natural rest recovery, *Treat Wounds*, and **Chirurgeon** field triage/sera).
-     - **Clockwork Creatures & Clockwork Horses (Mechanical Repair Rules):** Clockwork mounts do not heal naturally and cannot be healed by biological medicine. Instead, they are repaired via **Clockwork Engineering (Crafting)** (see `[§8.B]`):
+   - **Healing Living Mounts vs. Repairing Clockwork Mounts:**
+     - **Living Biological Mounts:** Heal using **standard living creature rules** (*Healing, Hit Points & Mortality*: natural rest recovery, *Treat Wounds*, and **Chirurgeon** field triage/sera).
+     - **Clockwork Creatures & Clockwork Horses (Mechanical Repair Rules):** Clockwork mounts do not heal naturally and cannot be healed by biological medicine. Instead, they are repaired via **Clockwork Engineering (Crafting)** (see Section 8.B):
        - **Equipped Workshop Repair (`DC 15`):** In an equipped workshop (1 hour per check), roll a **DC 15 Crafting check** and restore Hit Points equal to **the amount by which the roll exceeds DC 15** ($\text{HP Healed} = \text{Roll Total} - 15$).
        - **Field Repair (`1 Hour`, `DC 20`, Max `10 HP / Hour`):** In the field, repairs take **1 hour**, require a **DC 20 Crafting check**, and restore Hit Points equal to $\text{Roll Total} - 20$, to a **maximum of 10 HP per hour**.
-3. **Atmospheric & Fodder Exposure (`[TheNeither.md]`):**
+3. **Atmospheric & Fodder Exposure:**
    - Biological mounts suffer **Atmospheric Shift** and **Food Shift** (`Clumsy`, `Enfeebled`, `Drained`, and reduced healing) whenever they travel outside their native Stratum (`Strata 1–3` for Spire Equines, `Strata 4` for Light Neither mounts, `Strata 5–6` for Dark Neither mounts).
-   - Fitting a biological mount with an **Equine / Beast Atmospheric Rebreather Hood** (`[§6.A]`) reduces its **Atmospheric Shift by 2.0 points**, and carrying native fodder (*Mela Oats* for Spire horses; *Sycelium Mash* or carrion for Neither beasts) eliminates **Food Shift**.
+   - Fitting a biological mount with an **Equine / Beast Atmospheric Rebreather Hood** (Section 6.A) reduces its **Atmospheric Shift by 2.0 points**, and carrying native fodder (*Mela Oats* for Spire horses; *Sycelium Mash* or carrion for Neither beasts) eliminates **Food Shift**.
 4. **Natural Strike Damage Dice Progression (`+1 Die` / `+2 Dice`):**
    - The bonus damage dice apply permanently to all of the mount's unarmed natural Strikes (*Hoof*, *Jaws*, *Tusk*, *Horn*, *Claw*, *Tail*) and stack with **Mature (Lv 4)** and **Specialized / Apex (Capstone)** companion upgrades:
 
@@ -67,37 +65,37 @@ All mounts and animal companions in Clockwork Cities are categorized into **thre
 
 > **Why Ride a Tier 1 Spire Horse if Neither Beasts Are Tougher?**
 > 1. **Speed & Mobility:** Spire Warhorses and Aither Coursers are the **fastest surface mounts** (`Speed 45–50 ft` with *Gallop*), outrunning heavier Neither beasts in open maneuvers.
-> 2. **Atmospheric Adaptation (`[TheNeither.md]`):** Light and Dark Neither beasts suffer **Upward Decompression Sickness** (`Enfeebled`, `Sickened`, and rapid Environmental Shift) if brought up into the clean air of the Upper Spire Wards or High Aither without pressurized rebreather harnesses!
+> 2. **Atmospheric Adaptation:** Light and Dark Neither beasts suffer **Upward Decompression Sickness** (`Enfeebled`, `Sickened`, and rapid Environmental Shift) if brought up into the clean air of the Upper Spire Wards or High Aither without pressurized rebreather harnesses!
 > 3. **Social Status & Legal Access:** Inside civilized Spire wards, riding a pedigreed horse is a badge of high **Social Status**, whereas bringing an un-quarantined Dire Boar or Abyssal Lizard into a middle- or upper-class ward triggers an immediate armed response from the Ward Constabulary.
 
 ---
 
 ## 3. Horses & Social Status in the Great Spires
 
-In a vertical Spire city housing millions of citizens (`[NewAvalon.md]`, `[ResourcesAndWealth.md]`), open ground is precious, pasture exists only on elevated sky-terraces or royal country estates, and every bale of hay must be hoisted by freight elevator or dirigible. Consequently, **the breed, grooming, and tack of a character's horse is one of the most visible markers of Social Status in civilized society**.
+In a vertical Spire city housing millions of citizens, open ground is precious, pasture exists only on elevated sky-terraces or royal country estates, and every bale of hay must be hoisted by freight elevator or dirigible. Consequently, **the breed, grooming, and tack of a character's horse is one of the most visible markers of Social Status in civilized society**.
 
 ### A. The Five Equine Status Grades in Spire Society
 
-Just like weapons, clothing, and meals (`[ResourcesAndWealth.md §1]`), equine mounts in the Spire visually broadcast their rider's **Social Status Tier** and the **Group / Organization** that issued them:
+Just like weapons, clothing, and meals (*Resources, Wealth & Currency Rules* §1), equine mounts in the Spire visually broadcast their rider's **Social Status Tier** and the **Group / Organization** that issued them:
 
 | Equine Status Grade | Typical Breed & Role | Issuing Group & Social Status Tier | Social & Mechanical Impact in the Spires |
 |---|---|---|---|
-| **Grade 1: Underclass / Pit Beast**<br>*(Status 0–1: Slums & Mines)* | **Blind Pit-Pony, Cull-Nag, or Scavenged Mule**<br>*(Swaybacked, scarred, fed on fungal mash)* | **Slum / Mine Labor Gangs**<br>*(Status 0–1)* | • Used for hauling slag carts in Worker/Slum wards.<br>• **Social Stigma:** Riding a cull-nag in Ward 13 or any middle/upper ward inflicts a **–2 circumstance penalty to Society and Diplomacy (*Make an Impression*)** and draws immediate suspicion from constables. |
-| **Grade 2: Working Guild Beast**<br>*(Status 2: Worker Wards 7–9)* | **Heavy Draft Percheron, Shire Dray, or Pack Mule**<br>*(Thick-legged, iron-shod, braided work harness)* | **Trade, Teamster & Freight Guilds**<br>*(Status 2)* | • Respectable working animals issued by Teamster, Brewer, and Freight Guilds.<br>• **Traffic Restriction:** Permitted on freight avenues and cargo lifts, but barred from Upper Ward passenger promenades unless pulling a licensed guild dray. |
-| **Grade 3: Military & Service Charger**<br>*(Status 3: Military Ward & Ward 13)* | **Crown Dragoon Warhorse, Constable Steed, or Frontier Mustang**<br>*(Brand-marked on flank, steel bit, service saddle)* | **Military Regiments, Ward Constabulary & Scout Corps**<br>*(Status 3)* | • Standard issue for **Officers**, **Cavaliers**, **Mounted Constables**, and **Scout Outriders**.<br>• **Service Authority:** Grants a **+1 circumstance bonus to Intimidation (*Demoralize* / *Coerce*)** against pedestrian civilians and rioters while mounted.<br>• Permitted on all Military, Ward 13, and municipal thoroughfares. |
-| **Grade 4: High-Society Hackney & Palfrey**<br>*(Status 4: Merchant Ward & Lesser Nobles)* | **Spire Park Palfrey, High-Stepping Hackney, or Matched Carriage Pair**<br>*(Curried coat, silvered stirrups, velvet shabrack)* | **Merchant Consortiums, University & Lesser Houses**<br>*(Status 4)* | • Ridden for leisure and business across Ward 13 parks, University quadrangles, and Merchant Ward avenues.<br>• **Genteel Prestige:** Grants a **+1 status bonus to Society and Diplomacy (*Make an Impression*)** with Status 3–4 citizens, merchants, and officials. |
-| **Grade 5: Royal & Great House Courser**<br>*(Status 5–6: The 25 Great Houses & Crown)* | **Purebred Aither Courser or Royal Destrier**<br>*(Raised on Strata 1–2 Aither estates; tattooed ear-pedigree, gilded barding)* | **The 25 Great Houses & Royal Household**<br>*(Status 5–6)* | • The pinnacle of equestrian breeding; bloodlines registered in the Royal Studbook since the Great Kingdom.<br>• **Aristocratic Awe:** Grants a **+2 status bonus to Society, Diplomacy (*Make an Impression*), and Command/Leadership checks** across all Spire wards.<br>• Ward Constables automatically salute and clear checkpoint lanes for a rider mounted on a Grade 5 Courser. |
+| **Grade 1: Underclass / Pit Beast**<br>*(Status $\le 18$: Slums, Warrens & Unskilled Mines)* | **Blind Pit-Pony, Cull-Nag, or Scavenged Mule**<br>*(Swaybacked, scarred, fed on fungal mash)* | **Slum / Mine Labor Gangs**<br>*(Status $\le 18$)* | • Used for hauling slag carts in Worker/Slum wards.<br>• **Social Stigma:** Riding a cull-nag in Ward 13 or any middle/upper ward inflicts a **–2 circumstance penalty to Society and Diplomacy (*Make an Impression*)** and draws immediate suspicion from constables. |
+| **Grade 2: Working Guild Beast**<br>*(Status 16–55: Freemen, Worker Wards 7–9 & Guilds)* | **Heavy Draft Percheron, Shire Dray, or Pack Mule**<br>*(Thick-legged, iron-shod, braided work harness)* | **Trade, Teamster & Freight Guilds**<br>*(Status 16–55)* | • Respectable working animals issued by Teamster, Brewer, and Freight Guilds.<br>• **Traffic Restriction:** Permitted on freight avenues and cargo lifts, but barred from Upper Ward passenger promenades unless pulling a licensed guild dray. |
+| **Grade 3: Military & Service Charger**<br>*(Status 26–65: Military Ward & Ward 13)* | **Crown Dragoon Warhorse, Constable Steed, or Frontier Mustang**<br>*(Brand-marked on flank, steel bit, service saddle)* | **Military Regiments, Ward Constabulary & Scout Corps**<br>*(Status 26–65)* | • Standard issue for **Officers**, **Cavaliers**, **Mounted Constables**, and **Scout Outriders**.<br>• **Service Authority:** Grants a **+1 circumstance bonus to Intimidation (*Demoralize* / *Coerce*)** against pedestrian civilians and rioters while mounted.<br>• Permitted on all Military, Ward 13, and municipal thoroughfares. |
+| **Grade 4: High-Society Hackney & Palfrey**<br>*(Status 30–80: Merchants, University, Lesser & Standard Nobles)* | **Spire Park Palfrey, High-Stepping Hackney, or Matched Carriage Pair**<br>*(Curried coat, silvered stirrups, velvet shabrack)* | **Merchant Consortiums, University & Landed Houses**<br>*(Status 30–80)* | • Ridden for leisure and business across Ward 13 parks, University quadrangles, and Merchant Ward avenues.<br>• **Genteel Prestige:** Grants a **+1 status bonus to Society and Diplomacy (*Make an Impression*)** with middle- and upper-ward citizens, merchants, and officials. |
+| **Grade 5: Royal & Great House Courser**<br>*(Status 80–95: Wall Merchants, Great Houses & Crown)* | **Purebred Aither Courser or Royal Destrier**<br>*(Raised on Strata 1–2 Aither estates; tattooed ear-pedigree, gilded barding)* | **Wall Merchants, The 25 Great Houses & Royal Household**<br>*(Status 80–95)* | • The pinnacle of equestrian breeding; bloodlines registered in the Royal Studbook since the Great Kingdom.<br>• **Aristocratic Awe:** Grants a **+2 status bonus to Society, Diplomacy (*Make an Impression*), and Command/Leadership checks** across all Spire wards.<br>• Ward Constables automatically salute and clear checkpoint lanes for a rider mounted on a Grade 5 Courser. |
 
-### B. Issued Mounts & Zero Upkeep Costs (`[ResourcesAndWealth.md]`)
+### B. Issued Mounts & Zero Upkeep Costs
 1. **Zero Upkeep Costs (100% Covered by the Issuing Group):**
-   - There are **no purchase or upkeep costs tracked for mounts**. Just like weapons, armor, and class gear (`[ResourcesAndWealth.md]`), **both living mounts and Clockwork Mounts** (along with their saddles, barding, clockwork battle gear, modules, stabling, fodder, and replacement parts) are **issued and all costs are 100% covered by the group, guild, warband, or organization issuing them**.
+   - There are **no purchase or upkeep costs tracked for mounts**. Just like weapons, armor, and class gear (*Resources, Wealth & Currency Rules*), **both living mounts and Clockwork Mounts** (along with their saddles, barding, clockwork battle gear, modules, stabling, fodder, and replacement parts) are **issued and all costs are 100% covered by the group, guild, warband, or organization issuing them**.
 2. **Spire Equine & Beast Ordinances (World Law):**
    - **Spire Street Tack:** Inside paved Spire wards (Wards 1–13), horses are issued rubber-cushioned or brass-rimmed *Cobble-Shoes* (preventing sparks near gas/arc lines) and a leather *Catch-Apron*.
    - **Neither-Beast Quarantine Writs:** **Tier 2 (Light Neither)** and **Tier 3 (Dark Neither)** beasts—such as *Dire Boars*, *Dire-Wolves*, *Cave-Rams*, and *Abyssal Monitor Lizards*—are classified as **Hazardous Fauna** inside civilized Spire walls. They are freely ridden in the Outlands, frontier towns, subterranean mines, and Perimeter Military Yards, but bringing one inside Upper Spire Wards requires a stamped **Military/University Quarantine Writ** and a heavy steel muzzle when off-duty.
 
 ---
 
-## 4. Bonded War-Mount Statistics by Atmospheric Tier (`[WarRider.md]`)
+## 4. Bonded War-Mount Statistics by Atmospheric Tier
 
 Below are the updated **Young (Lv 1)** statistics for all **Bonded War-Mounts**, incorporating the **Tier 2 Light Neither (`2.0× HP`, `+1 Damage Die`)** and **Tier 3 Dark Neither (`2.4× HP`, `+2 Damage Dice`)** biological scaling rules.
 
@@ -165,7 +163,7 @@ When the GM fields unbonded mounts, cavalry patrols, or wild beasts, use these r
 
 | Item / Tack | Stats & Mechanical Effect |
 |---|---|
-| **Military / Cavalry Saddle** | Grants **+2 circumstance bonus** to Reflex DC/Athletics against being *Unseated* (`[WarRider.md]`). Keeps rider in the saddle if knocked *Unconscious*. |
+| **Military / Cavalry Saddle** | Grants **+2 circumstance bonus** to Reflex DC/Athletics against being *Unseated*. Keeps rider in the saddle if knocked *Unconscious*. |
 | **Orcish Bone-Cantle Boar Saddle** | High-backed rib-and-raw-hide war saddle anchored behind a Dire Boar's shoulder hump. Grants **+2 circumstance bonus** vs. being *Unseated*, and absorbs forward shock so the rider takes **0 recoil damage** when the Boar rams solid walls or barricades. |
 | **Low-Slung Wolf-Pelt Harness** | Flexible knee-strap and chest-band harness allowing a Wolf-Rider to lie flat along the wolf's spine. Grants the rider **Lesser Cover (+1 circumstance to AC)** against ranged attacks while mounted and imposes **0 Stealth penalty** when the wolf Sneaks. |
 | **Forged Iron / Bone Tusk-Caps** *(Boar Attachment)* | Sharpened iron or calcified bone sheaths bolted over a Dire Boar's natural tusks. Grants the Boar's Tusk Strikes the **Versatile S** and **Deadly d10** traits, and allows standard weapon potency/striking conditioning to apply to its tusks! |
@@ -188,7 +186,7 @@ While a **Clockwork Horse (`[§8]`)** is the pinnacle mount in the game (capable
 
 | Clockwork Mount Gear | Item Level & AP Cost | Mechanical Effect on Biological Mount |
 |---|:---:|---|
-| **1. Clockwork Gyro-Stabilized Saddle** | **Item Lv 2**<br>**`+1 AP` Maintenance** | Spring-dampened gyroscopic cantle & brass pommel pintle: grants **+2 circumstance bonus vs. Unseat**, **waives the `Cumbersome` free-hand lockout** (`[NeitherTeckRules.md §2.C]`) and 1st range increment penalty on two-handed firearms/crossbows while mounted, and **eliminates Heavy Barding's –5 ft Speed penalty**! |
+| **1. Clockwork Gyro-Stabilized Saddle** | **Item Lv 2**<br>**`+1 AP` Maintenance** | Spring-dampened gyroscopic cantle & brass pommel pintle: grants **+2 circumstance bonus vs. Unseat**, **waives the `Cumbersome` free-hand lockout** (*NeitherTeck Rules* §2.C) and 1st range increment penalty on two-handed firearms/crossbows while mounted, and **eliminates Heavy Barding's –5 ft Speed penalty**! |
 | **2. Pneumatic Hock & Tendon Braces**<br>*(External Speed & Jump Rig)* | **Item Lv 4 (`+1 AP`)**<br>*or*<br>**Item Lv 8 (`+2 AP`)** | External spring-piston braces strapped to the mount's hindquarters:<br>• **`+1 AP` (Item Lv 4):** **+5 ft status bonus to Speed** and `[one-action]` **Spring Leap** (20-ft Long Jump / 8-ft High Jump without a check; ignore 20 ft fall damage).<br>• **`+2 AP` (Item Lv 8):** **+10 ft status bonus to Speed** (*55 ft on a Night-Stallion!*) and `[one-action]` **30-ft Long Jump / 15-ft High Jump** without a check (ignore 30 ft fall damage). |
 | **3. Clockwork Reactive Battle-Barding**<br>*(Powered Armor & Temp HP)* | **Item Lv 4 (`+1 AP`)**<br>*or*<br>**Item Lv 9 (`+2 AP`)** | Articulated Niracrest deflection plates and shock-absorber cylinders fitted over Light or Heavy Barding:<br>• **`+1 AP` (Item Lv 4):** Grants **Physical Resistance = $2 + \lfloor \text{Level}/2 \rfloor$** and **$1.5 \times \text{Level}$ Temporary HP** at the start of each combat.<br>• **`+2 AP` (Item Lv 9):** Grants **+1 chassis bonus to AC** (stacking with Barding!), **Physical Resistance = $3 + \lfloor \text{Level}/2 \rfloor$**, and **$3 \times \text{Level}$ Temporary HP** each combat! |
 | **4. Saddle-Holstered Outrigger Weapon**<br>*(1 Active `[one-action]` Module)* | **Item Lv 3 (`+1 AP`)**<br>*or*<br>**Item Lv 8 (`+2 AP`)** | Mounts **one Active `[one-action]` Combat Module** from Section 8.D (*Pommel Flechette Swivel-Gun*, *Saddle-Tank Steam Vent*, *Stirrup Shock-Bumper*, or *Pneumatic Harpoon Winch*) onto the saddle!<br>• Uses the exact same **0-MAP**, **Expert + $\left\lceil \frac{3}{4} \times \text{Player Level} \right\rceil$** attack/DC and **`1d4`/`2d4`/`3d4` (`+1 AP`)** or **`2d6`/`3d6` (`+2 AP`)** damage. *(Max 1 Active Weapon Module on a biological mount).* |
@@ -197,7 +195,7 @@ While a **Clockwork Horse (`[§8]`)** is the pinnacle mount in the game (capable
 
 ## 7. Ready-to-Field Wolf-Rider & Boar-Rider Warband Templates (Zero Clockwork Tech)
 
-To field a **Savage Orc Raiding Party** (or Outland/Subterranean warband) using **[WarRider.md](../../Classes/Core/WarRider.md)** with **0 AP / Zero Clockwork Technology**, combine the rider and their Light or Dark Neither mount into these fast-play encounter templates:
+To field a **Savage Orc Raiding Party** (or Outland/Subterranean warband) using the **WarRider** class with **0 AP / Zero Clockwork Technology**, combine the rider and their Light or Dark Neither mount into these fast-play encounter templates:
 
 ### A. Savage Orc Wolf-Outrider (Harrier & Pack Skirmisher — Lv 2 / Lv 4)
 - **Heritage & Class:** Orc (`Strata 4`) **WarRider** (*Doctrine of the Outland Outrider* or *Warband Beast-Rider*).
@@ -221,7 +219,7 @@ To field a **Savage Orc Raiding Party** (or Outland/Subterranean warband) using 
 
 ## 8. Clockwork Horses (Mechanical Steeds, `4 / 6 / 8 AP` Maintenance & Modular Components)
 
-For **Clockwork Engineers**, **Clockwork Riflemen**, and mechanized Spire expeditions venturing into the toxic Lower Neither or deep caverns where living Spire horses choke on the air, master machinists construct **Clockwork Horses**—quadrupedal brass, spring-steel, and pneumatic steeds powered by Neither-catalytic regulators (`[ClockworkEngineer.md]`, `[ClockworkRifleman.md]`).
+For **Clockwork Engineers**, **Clockwork Riflemen**, and mechanized Spire expeditions venturing into the toxic Lower Neither or deep caverns where living Spire horses choke on the air, master machinists construct **Clockwork Horses**—quadrupedal brass, spring-steel, and pneumatic steeds powered by Neither-catalytic regulators.
 
 ### A. Daily AP Maintenance Requirement, 15 AP Maximum Cap & 24-Hour Shutdown Rule
 1. **Daily Synchronization Threshold & 15 AP Maximum Mount Value:**
@@ -253,8 +251,8 @@ For **Clockwork Engineers**, **Clockwork Riflemen**, and mechanized Spire expedi
      - **Capstone Mastery (`–4 AP` Discount):** **5** Clockwork Mounts (Personal + **4** Allies).
    - When an Engineer maintains a Clockwork Horse for an ally, the Engineer synchronizes the saddle controls to that ally for 24 hours—allowing a **Soldier**, **WarRider**, **Officer**, or **Noble** to ride and Command the Clockwork Horse with **0 AP required from the rider**!
 4. **Unified Riding, Maneuver & Morale Rules for Clockwork Horses:**
-   - **Identical to Normal War-Trained Mounts:** Clockwork Horses use the **exact same game rules as normal living mounts** (`[PC1 p.429–430]`, `[WarRider.md §3]`) for riding, mounting and dismounting (`[one-action]` Move), *Command an Animal* (`[one-action]` for 2 mount actions; automatic with the *Ride* feat or as a WarRider's Bonded War-Mount), and all special mounted maneuvers.
-   - **Clockwork Saddle Synchrony (Engineer & Rifleman Feat 2):** Both the **Clockwork Engineer** and **Clockwork Rifleman** can take the 2nd-level class feat **Clockwork Saddle Synchrony** (`[ClockworkEngineer.md §3]`, `[ClockworkRifleman.md §3]`), which makes them **Trained in Riding** (or if they already have Riding, **increases their Riding proficiency by 1 step up to a maximum of Master**) and grants a **+2 circumstance bonus to all Riding checks** (**+3 at Lv 8+**) whenever riding a **Clockwork Horse**.
+   - **Identical to Normal War-Trained Mounts:** Clockwork Horses use the **exact same game rules as normal living mounts** (`[PC1 p.429–430]`) for riding, mounting and dismounting (`[one-action]` Move), *Command an Animal* (`[one-action]` for 2 mount actions; automatic with the *Ride* feat or as a WarRider's Bonded War-Mount), and all special mounted maneuvers.
+   - **Clockwork Saddle Synchrony (Engineer & Rifleman Feat 2):** Both the **Clockwork Engineer** and **Clockwork Rifleman** can take the 2nd-level class feat **Clockwork Saddle Synchrony**, which makes them **Trained in Riding** (or if they already have Riding, **increases their Riding proficiency by 1 step up to a maximum of Master**) and grants a **+2 circumstance bonus to all Riding checks** (**+3 at Lv 8+**) whenever riding a **Clockwork Horse**.
    - **Never Bolts & Simple HP Pool:** Like all mounts, Clockwork Horses use a **normal single Hit Point pool** (no 3-Step Wound Thresholds). Clockwork Horses **never bolt** under any circumstances and fight/operate until reduced to 0 HP.
    - **Multiple Attack Penalty (Piston Hooves vs. Active `[one-action]` Modules):**
      - A Clockwork Horse's heavy **Piston Hoof / Ram Strike (`1d8` to `5d8`)** works like any normal mount's natural Strike (`[PC1 p.429]`): **it shares a Multiple Attack Penalty with the rider** (unless the rider has the WarRider's *Uncoupled First Bite/Gore* feature).
@@ -267,11 +265,11 @@ For **Clockwork Engineers**, **Clockwork Riflemen**, and mechanized Spire expedi
 All three chassis share **Construct Immunities**: immune to **Bleed, Poison, Disease, Mental/Fear, Paralyzed, Fatigue/Exhaustion, and Atmospheric/Food Exposure Shift**.
 - **Clockwork Creature Repair & Total Destruction Rules (Workshop vs. Field):**
   - **0 HP = Total Destruction (Scrap):** If a Clockwork Horse is reduced to **`0 HP`**, its core mechanisms shatter into **unrepairable scrap** (it cannot be repaired and must be replaced by the issuing group, just like a slain biological mount).
-  - **Repairing Damaged Clockwork Mounts (`> 0 HP`):** Unlike biological mounts (which heal via `[20_Healing.md]` standard living creature rules), damaged Clockwork Horses do not heal naturally and are repaired using **Clockwork Engineering (Crafting)**:
+  - **Repairing Damaged Clockwork Mounts (`> 0 HP`):** Unlike biological mounts (which heal via standard living creature rules), damaged Clockwork Horses do not heal naturally and are repaired using **Clockwork Engineering (Crafting)**:
     1. **Equipped Workshop Repair (`DC 15`, Uncapped):** Working in an equipped shop (1 hour per check), roll a **DC 15 Crafting check**; the Clockwork Creature heals Hit Points equal to **the number by which your roll exceeds 15** ($\mathbf{\text{HP Restored} = \text{Roll Total} - 15}$).
     2. **Field Repair (`1 Hour`, `DC 20`, Max `10 HP / Hour`):** Working in the field without a shop takes **1 hour** and requires a **DC 20 Crafting check**; the Clockwork Creature heals Hit Points equal to $\text{Roll Total} - 20$, **up to a maximum of 10 HP per hour**!
-- **Environmental Physics (`[10_Magic.md]`):** Operates at **100% in Neither and Spire Wards (Strata 3–6)**, **1/2 efficiency in the Zone (Strata 2)** (–10 ft Speed unless fed 1 Military Cartridge/hour), and **shuts down completely in Pure Aither (Strata 1)**.
-- **Issued Equipment & Spire Social Status (`[mounts.md §3]`):** Like living mounts, Clockwork Horses and their modular components are **issued and their costs/upkeep are 100% covered by the issuing group**. Treated as **Grade 4–5 Prestige Hardware** (`+1` to `+2` status bonus to Society/Intimidation in the Spires).
+- **Environmental Physics:** Operates at **100% in Neither and Spire Wards (Strata 3–6)**, **1/2 efficiency in the Zone (Strata 2)** (–10 ft Speed unless fed 1 Military Cartridge/hour), and **shuts down completely in Pure Aither (Strata 1)**.
+- **Issued Equipment & Spire Social Status (Section 3):** Like living mounts, Clockwork Horses and their modular components are **issued and their costs/upkeep are 100% covered by the issuing group**. Treated as **Grade 4–5 Prestige Hardware** (`+1` to `+2` status bonus to Society/Intimidation in the Spires).
 
 | Chassis Model | Minimum Item Level & Crafting Rank | Base Maintenance AP | **Engineer** Cost *(Lv 1 $\rightarrow$ 3 $\rightarrow$ 6 $\rightarrow$ 9 $\rightarrow$ Cap)* | **Rifleman** Cost *(Lv 1 $\rightarrow$ 4 $\rightarrow$ 8+)* | Equivalent Biological Tier & Base Speed | Total HP Progression<br>*(Lv 1 / Lv 4 / Lv 8 / Lv 10)* | Piston Hoof / Ram Strike<br>*(Lv 1 $\rightarrow$ Lv 4 $\rightarrow$ Capstone)* |
 |---|:---:|:---:|:---:|:---:|---|---|---|
@@ -285,7 +283,7 @@ All three chassis share **Construct Immunities**: immune to **Bleed, Poison, Dis
 
 ### C. Modular Component Upgrades (`+1 AP` Standard vs. `+2 AP` Heavy — Gated by Item Level, Max 15 AP Total Mount Value)
 
-Just like weapon *Potency*, *Striking*, and armor *Resilient* runes (`[00_RulesFoundation.md]`), Clockwork Horse **Chassis Marks** and **Modular Components** are gated by **Item Level & Crafting Rank**:
+Just like weapon *Potency*, *Striking*, and armor *Resilient* enhancements, Clockwork Horse **Chassis Marks** and **Modular Components** are gated by **Item Level & Crafting Rank**:
 1. **Standard `+1 AP` Modules (Item Levels 2–4, Trained in Crafting):** Available in Spire Guild shops and military quartermasters during early tiers (Levels 2–4).
 2. **Heavy / Overclocked `+2 AP` Modules (Item Levels 8–10, Expert in Crafting):** Available starting at Levels 8–10.
 3. **The Level 10 Spire Retail Ceiling (`12 AP` Retail Store Cap vs. `15 AP` Capstone Masterwork Cap):**
@@ -294,7 +292,7 @@ Just like weapon *Potency*, *Striking*, and armor *Resilient* runes (`[00_RulesF
 
 | Modular Component | Focus | **`+1 AP` Standard Module**<br>*(Item Levels 2–4 — Trained Crafting)* | **`+2 AP` Heavy / Overclocked Module**<br>*(Item Levels 8–10 — Expert Crafting)* |
 |---|---|---|---|
-| **1. Gyro-Stabilized Saddle Pintle** | **Physical Gunner Rest** | **Item Lv 2 (`+1 AP`):** Brass pommel recoil gimbal supports two-handed firearms/crossbows—**waiving the `Cumbersome` free-hand lockout** (`[NeitherTeckRules.md §2.C]`) and ignoring the 1st range increment penalty while mounted. | — *(1-Point Module Only)* |
+| **1. Gyro-Stabilized Saddle Pintle** | **Physical Gunner Rest** | **Item Lv 2 (`+1 AP`):** Brass pommel recoil gimbal supports two-handed firearms/crossbows—**waiving the `Cumbersome` free-hand lockout** (*NeitherTeck Rules* §2.C) and ignoring the 1st range increment penalty while mounted. | — *(1-Point Module Only)* |
 | **2. High-Ratio Flywheel Governor** | **Speed** | **Item Lv 2 (`+1 AP`):** Increases Land Speed by **+5 feet** and unlocks **Pneumatic Gallop `[two-actions]`** (Stride twice at +10 ft Speed). | **Item Lv 8 (`+2 AP`):** Increases Land Speed by **+10 feet** (*e.g., 40 ft $\rightarrow$ 50 ft base Speed*, or **60 ft** per Stride with *Pneumatic Gallop*!). |
 | **3. Auxiliary Shock-Cylinder Frame** | **Hit Points** | **Item Lv 3 (`+1 AP`):** Increases Maximum HP by **+15% ($+3\text{ HP per Level}$)** and grants **$2 \times \text{Level}$ Temporary HP** at the start of each combat. | **Item Lv 8 (`+2 AP`):** Increases Maximum HP by **+30% ($+6\text{ HP per Level}$)** and grants **$4 \times \text{Level}$ Temporary HP** at the start of each combat. |
 | **4. Pneumatic Vaulting Pistons** | **Jumping Distance** | **Item Lv 4 (`+1 AP`):** **`[one-action]` Pneumatic Leap:** Long Jump up to **25 feet** or High Jump up to **10 feet** without an Athletics check; ignore 30 ft of falling damage. | **Item Lv 9 (`+2 AP`):** **`[one-action]` Overpressured Vault:** Long Jump up to **45 feet** or High Jump up to **20 feet** without an Athletics check; ignore 50 ft of falling damage. |

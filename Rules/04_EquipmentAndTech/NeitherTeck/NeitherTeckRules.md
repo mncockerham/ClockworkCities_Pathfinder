@@ -1,11 +1,7 @@
 # NeitherTeck & Clockwork Systems — Core Rules & Activation Mechanics
 
 - **Base System:** Pathfinder 2e Remaster `[Player Core, Guns & Gears]`
-- **Location:** `Rules/04_EquipmentAndTech/NeitherTeck/NeitherTeckRules.md`
-- **Precedence:** Rules in `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, and world facts in `AISummary/WorldSummary.md`.
-- **Companion Files:**
-  - Weapons: [`Weapons.md`](Weapons.md)
-  - Tactical Rigs & Apparatuses: [`TacticalRigs.md`](TacticalRigs.md)
+- **Companion Chapters:** *NeitherTeck Weapons* & *Tactical Rigs & Apparatuses*
 - **Uncommon Gear, Prototypes & Outland Hardware:** The equipment values and costs in these rules reflect **standardized, mass-manufactured Spire hardware**. Non-standard gear—such as **Uncommon or Rare items**, experimental prototypes, salvaged Era 1 relics, bespoke noble masterworks, or crude Orcish outland rigs—**may not follow standard Spire baselines**. Depending on engineering quality, these items may have **higher or lower passive equipped point costs**, require **more or less active surge AP**, or yield modified capabilities.
 
 ---
@@ -55,10 +51,10 @@ $$\mathbf{\text{Passive Loadout Capacity}} = \mathbf{\text{Key Attribute Modifie
    - **Classes:** **Soldier** (including *Savage Combatants*), **WarRider (Spire Cavalier)**.
    - **Key Attribute:** Higher of **Strength** or **Constitution** modifier. (Skeletal density and muscle conditioning to carry heavy hydraulic frames and thick ballistic plates).
 2. **Track B: Ergonomic & Agile Tuning (Light Martials & Operatives):**
-   - **Classes:** **Marksman, WarRider (Outrider), Dandy, Pugilist, Survivor, Scout, Sailor (Air & Sea), Officer, Clockwork Rifleman**.
+   - **Classes:** **Marksman, WarRider (Outrider), Rake, Pugilist, Survivor, Scout, Sailor (Air & Sea), Officer, Clockwork Rifleman**.
    - **Key Attribute:** Higher of **Dexterity** or **Constitution** modifier (or **Strength** for Strength-based Pugilists/Marksmen). (Precision balance, kinetic posture, and reflex articulation).
 3. **Track C: Precision Engineering & Bespoke Tailoring (Technical & Academic):**
-   - **Classes:** **Scholar, Clockwork Engineer, Clockwork Engineer, Chirurgeon, Clockwork Rifleman / Bombardier, Scholar, Merchant, Noble, Grey Marketeer**.
+   - **Classes:** **Scholar, Clockwork Engineer, Chirurgeon, Bombardier Specialists, Merchant, Noble, Grey Marketeer**.
    - **Key Attribute:** Higher of **Intelligence**, **Strength**, or **Constitution** modifier. (Ergonomic micro-cables, custom-calibrated pressure regulators, and tailored linings).
 
 #### Armor-Weight Passive Modifiers
@@ -149,10 +145,10 @@ $$\mathbf{\text{Active Surge AP per Round}} = \mathbf{\text{Intelligence Modifie
 
 | Technical Tier | Base AP (Lv 1) | Progression Scaling | Target Classes & Tactical Role |
 |:---:|:---:|:---:|---|
-| **Tier 3 (Technical Masters)** | **+2 AP** | **+1 AP at Levels 4, 8, 10** | **Scholar, Clockwork Engineer, Clockwork Engineer**. Master designers capable of firing multiple energy shots or operating complex apparatuses. |
-| **Tier 2 (Technical Specialists)** | **+1 AP** | **+1 AP at Levels 5, 10** | **Scholar, Clockwork Rifleman, Chirurgeon, Clockwork Rifleman / Bombardier**.<br>• *Clockwork Rifleman:* Features **Singular Neither Efficiency**, reducing the AP cost to fire any NeitherTeck ranged weapon by **–1 AP at 1st, –2 AP at 6th, and –3 AP at 10th level** (minimum 1 AP).<br>• *Chirurgeon & Clockwork Rifleman / Bombardier Autonomy:* Personal class features, quick field vials, medical sera, and infused bombs cost **0 AP** for the creator. |
+| **Tier 3 (Technical Masters)** | **+2 AP** | **+1 AP at Levels 4, 8, 10** | **Scholar, Clockwork Engineer**. Master designers and academics capable of firing multiple energy shots or operating complex apparatuses. |
+| **Tier 2 (Technical Specialists)** | **+1 AP** | **+1 AP at Levels 5, 10** | **Clockwork Rifleman, Chirurgeon** *(including Bombardier specialists)*.<br>• *Clockwork Rifleman:* Features **Singular Neither Efficiency**, reducing the AP cost to fire any NeitherTeck ranged weapon by **–1 AP at 1st, –2 AP at 6th, and –3 AP at 10th level** (minimum 1 AP).<br>• *Chirurgeon & Bombardier Autonomy:* Personal class features, quick field vials, medical sera, and infused bombs cost **0 AP** for the creator. |
 | **Tier 1 (Tactical Operatives)** | **+0 AP** | **+1 AP at Levels 6, 10** | **Officer, Sailor (Air & Sea), Survivor, Scout**. Tactical skirmishers relying on signature sidearms and mobility gadgets. |
-| **Tier 0 (Dedicated Martials)** | **+0 AP** | **+1 AP at Level 10** | **Soldier, Marksman, WarRider (Spire Cavalier), Brute, Pugilist, Rake**. Pure martial backbone relying on steel, bows, crossbows, mounts, and brawn (0 AP dependency). |
+| **Tier 0 (Dedicated Martials)** | **+0 AP** | **+1 AP at Level 10** | **Soldier, Marksman, WarRider (Spire Cavalier), Pugilist, Rake**. Pure martial backbone relying on steel, bows, crossbows, mounts, and brawn (0 AP dependency). |
 | **Influence Category** | **+1 AP** | **+1 AP at Levels 6, 10** | **Merchant, Noble, Grey Marketeer** (Commercial directives, mercenary contracts, credit-line triggers). |
 
 ### Progression Table (Levels 1–10 Base AP Before INT Modifier — E10 Cap)
@@ -202,7 +198,7 @@ To prevent untrained characters from spamming high-level energy weaponry like ca
      - *Levels 1–9 (+0 INT, 2 AP floor with minimal stat/prep):* Can fire a tagged pistol (2 AP) **once per turn**, spending their other 2 actions moving, raising a shield, or striking with masterwork steel or bows (0 AP).
      - *Level 10+ (+0 INT, 3–4 AP):* Can fire a tagged pistol **twice** ($2 \times 2 = 4\text{ AP}$) or a Medium/Large Cartridge weapon once (3 AP).
    - **Why Martials Still Dominate Head-to-Head Fights (Even Against Boosted Cartridge Weapons):**
-     - **Superior HP & Trauma Thresholds:** Martials have **10 to 12 HP per level** (plus higher Constitution) vs. **6 to 8 HP per level** for Technical/Influence classes. Under the 3-Step Wound System (`[Healing.md]`), a Martial's **Regular Damage buffer and Critical/Mortal step size ($\lfloor \text{Max HP}/4 \rfloor$) are 35% to 60% larger**, meaning a Technical gunner drops into debilitating Critical Wounds and hits their Trauma Ceiling far earlier in a shootout.
+     - **Superior HP & Trauma Thresholds:** Martials have **10 to 12 HP per level** (plus higher Constitution) vs. **6 to 8 HP per level** for Technical/Influence classes. Under the 3-Step Wound System (*Healing, Hit Points & Mortality*), a Martial's **Regular Damage buffer and Critical/Mortal step size ($\lfloor \text{Max HP}/4 \rfloor$) are 35% to 60% larger**, meaning a Technical gunner drops into debilitating Critical Wounds and hits their Trauma Ceiling far earlier in a shootout.
      - **Higher AC & Saves:** Martials wear **Medium and Heavy Armor** (`+1` to `+2` higher baseline AC, scaling to **Expert/Master armor proficiency** earlier) and carry **Shields** (*Raise a Shield* for `+2 AC` + *Shield Block* damage reduction). That `+2` to `+4` effective AC swing directly shuts down the `Fatal d12` / `Fatal d12+4` critical hits that Cartridge Weapons rely on for spike damage.
      - **Superior Weapon Proficiency & Action-Compression Combat Feats:** Dedicated Martials scale to **Expert/Master/Legendary weapon proficiency (+2 to hit and crit)** and gain **premier combat feats** (*Point-Blank Stance*, *Double Shot*, *Triple Shot*, *Reactive Strike*, *Sudden Charge*, *Snagging Strike*, *Running Reload*, *Intimidating Strike*). While a Technical class spends raw actions firing and 2–3 actions manually reloading Medium/Large cartridges, a Martial compresses actions, disrupts reloads with *Reactive Strike*, and lands crits on a lower die roll.
      - **Result:** Boosted Cartridge Weapons let a Technical specialist or Rifleman contribute meaningful, exciting firepower while their cartridges hold out—without ever dethroning the Dedicated Martial in a stand-up fight.

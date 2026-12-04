@@ -1,7 +1,7 @@
 # World, Social Order & Law
 
 - **Topic:** Setting Explanation, Social Structure, Municipal Wards, Governance & Legal Hierarchy
-- **Status:** **Draft**
+- **Status:** **Authoritative Reference & Setting Lore**
 - **Authoritative Reference:** `AISummary/WorldSummary.md`
 
 ---
@@ -61,7 +61,7 @@ In Clockwork Cities, airship travel and aerial combat operate under strict physi
 - **Airspace Sovereignty & Military Flight Prohibitions:**
   - **Military airships and war-dirigibles operate under rigid geographic restrictions:** they patrol strictly within their own kingdom's airspace or directly over the sovereign waters they formally claim.
   - **Crossing into Foreign Airspace is an Act of War:** Unlike civilian merchant vessels flying commercial transit flags, **a military airship entering another country's sovereign airspace without clear, formally pre-arranged diplomatic clearances and ratified permissions is considered an immediate, unequivocal Act of War.** Air defense batteries and Great Arc Cannons are under standing orders to fire upon unauthorized foreign military dirigibles without warning.
-- **Social Philosophy:** **Status is greater than the individual.** In Arclean, personal worth is measured by *who you represent*—your Noble House, Trade Guild, University Collegium, or Merchant Cartel. Individuals without institutional backing are viewed with suspicion and possess minimal legal standing.
+- **Social Philosophy:** **Status is greater than the individual.** In Arclean, personal worth is measured by *who you represent and those who judge you*—your Noble House, Trade Guild, University Collegium, or Merchant Cartel, and the peers and authorities who weigh your standing. Individuals without institutional backing are viewed with suspicion and possess minimal legal standing.
 
 ---
 
@@ -86,7 +86,7 @@ Except for rare exceptions like the twin Dutch ports of **The Hague and Rotterda
 | **Orc Badlands (Dual Buffers)** | 1) **Highland & Western Scottish Orcs:** Envelops the north and west of Scotland, holding the western 1/2 of Arclean's northern border and boxing Derdore into the east.<br>2) **2nd Orc Zone (Severn / West Country Buffer):** Buffers Arclean from Feydial's SW peninsula tip. | **Constant Frontier Threat & Strategic Buffers.** Orcs are a shared existential wall in the North (holding half of Arclean's northern border) and act as a neutral buffer badlands in the South. Any war beyond a 1v1 triggers catastrophic Orc breakthroughs. |
 
 - **The Hegemon’s Dilemma & The 2.5-Front War:**
-  - Arclean is the unquestioned industrial powerhouse, but it is locked in a state of **mighty paralysis**. If Arclean moves its grand army north against Derdore, Feydial attacks Hampshire/the Channel, and coastal European powers assault Normandy.
+  - Arclean is the unquestioned industrial powerhouse, but it is locked in a state of **mighty paralysis**. If Arclean moves its grand army north against Derdore, Feydial threatens the western sea lanes and Southwest approaches, and coastal European powers assault Normandy.
   - Open total war is suicidal; the region is locked in a **Victorian Cold War equilibrium** of espionage, privateering with Crown Letters of Marque, border skirmishes, and proxy conflicts.
 - **The Unspoken Doctrine of the Isles ("Me Against My Brother..."):**
   - While none of the three kingdoms on the British Isles would ever admit it in public, in Privy Council chambers, or in diplomatic dispatches, all three live on a primal, unspoken cultural foundation: ***"I against my brother, my brother and I against our cousins, our cousins and ourselves against the world."***
@@ -213,7 +213,7 @@ The spire is partitioned vertically and horizontally into distinct concentric ci
   - **The Peasant Paths (Wards 1 through 13, Low Circles):** Heavy industrial and public transit. Includes the South Route (private carriages, small freight), North Route (heavy 100-ton cargo haulers), and East/West Transit (commuter trams carrying 200+ passengers and 10 tons of cargo).
   - **Ward Tolls & Chits:** Travel from a higher-wealth zone to a lower one is free. Residents can buy a low-cost return chit when leaving their home zone; employers may issue chits for free travel to and from an assigned work level. Without a chit, travelers may use open ward routes by paying the usual toll of one coin in the denomination standard for the destination ward.
   - **The Noble Path:** Elevated, secure transport. North route open to high-paying public carriages (10× cost), East route strictly noble-only (stops at high circles), West route connecting the University Collegium, and the South Route forming the sealed **Royal Road** reserved for Crown business.
-  - **The Trade Road:** Dedicated freight lines and elevators connecting the Merchant Ward (14), Sea Docks, Sky Docks, and Guild Craft Foundries (11).
+  - **The Trade Road:** Dedicated freight lines and elevators connecting the **Merchant Ward (14)**, up through the **Dock Ward (15)** and across the **Sky Docks**, and up to the **University Collegium** (linking commercial warehouses directly to aerial freight and academic supply).
   - **The Warrens Corridors:** Informal, narrow service passages running ½ to 1 mile behind the wards. Subject to underworld tolls (12 Pins to 1 Labor) controlled by syndicates.
 
 ### Ward Breakdown (New Avalon)
@@ -269,7 +269,7 @@ While often operating above the day-to-day concerns of individual citizens and a
    - **Noble Houses as Working Administrators & Landlords:** The Great Houses manage their territory through lesser and middle **Noble Houses**, who perform the actual work of collecting taxes and running holdings. Any non-dedicated decent-sized holding has a noble running it (specialized operations like mines or farmers' combines may or may not have a noble). Like most things in the Spire, leasing a location follows a **strict formula (with a regulated surcharge on wealth generation)**; Nobles collect the rent and handle finding new tenants when properties are empty. Citizens may move freely among Ward 13 and lower if they can obtain a lease and afford the lifestyle costs; changing residence does not change hereditary or institutional class. Most people live in apartments supplied by their guild or family, so maintaining the group's status and wealth remains important to their living conditions. Nobles also fill much of the Spire's government offices, while **non-nobles who have completed their education in the University Collegium make up nearly everyone else** in government administration.
    - **Class by Lineage, Resources, Service or Enrollment:** Noble and Royal distinctions are hereditary, acquired by birth or recognized marriage. Sufficient resources and standing—demonstrated by owning one or more significant commercial assets such as an inn, warehouse, or skyship—can earn base Merchant class; merely trading or owning a small shop is not enough. Wall Merchants are usually dynastic robber barons whose holdings may include airship fleets, multiple warhorses, territory in other Spires, and royal grants of mines or hamlets; rarely, a new house replaces a failing one. Nobles whose wealth and standing fall far enough may descend into Merchant class; their noble title ceases to exist, and they commonly relocate to another Spire to escape social shame. Military status comes from serving, and University status from being a student or instructor. Residential choice in Ward 13 and below is instead based on the ability to lease and sustain the lifestyle; it does not itself confer hereditary or institutional status.
    - **The Great Disruption (Merchant Co-ops, Marriage & Outland Leases):** Over the last few centuries, clockwork technology and stability both enabled and demanded massive trade to keep the Spires supplied. Small merchant co-ops grew into giant Merchant Houses whose wealth exceeded the Noble Houses and rivaled or surpassed the Great Noble Houses. To absorb this new wealth: 1) it suddenly became acceptable for ultra-wealthy merchants to **marry into Noble or Great Noble Houses**, and 2) the King began **leasing royal grants to properties outside the Spires** directly to top merchants, where previously only the Great Noble Houses were ever allowed to hold them.
-   - Every trade guild, merchant syndicate, and factory operates under these royal charters and property leases. Because private hoarding and money-laundering do not exist (institutions strictly audit and confiscate unapproved liquid fortunes), wealth is synonymous with Crown-backed property. Defying the nobility means immediate economic ruin, eviction from the Spire, and revocation of guild livelihood.
+   - Every trade guild, merchant syndicate, and factory operates under these royal charters and property leases. Because large unbacked private hoards are aggressively audited and confiscated by Crown and Guild treasuries, enduring institutional wealth is synonymous with Crown-backed property and charters. Defying the nobility means immediate economic ruin, eviction from the Spire, and revocation of guild livelihood.
 2. **Deep-Seated Cultural Conditioning & Hierarchy of Expectations:**
    - Centuries of post-collapse civilization have conditioned the populace to view aristocratic hierarchy as the natural, inevitable order of existence. Common laborers and guild artisans do not expect egalitarian democracy; they expect strong, paternalistic oversight that maintains the dynamos, repels savage outland warbands, and ensures food and air transit remain orderly. Rising in social class is celebrated, but seeking to abolish the class structure is viewed by the masses as dangerous, chaotic madness that would collapse the fragile machinery keeping humanity alive in the Neither.
 3. **The High Aither Ballistic Fortress & Elven Armaments:**
@@ -305,12 +305,13 @@ While often operating above the day-to-day concerns of individual citizens and a
    - Any ordinance passed automatically becomes law if the King does not formally veto it within 5 calendar days.
 4. **The Voting Franchise:**
    - Universal suffrage does not exist. Voting power is strictly weighted by social backing:
-     - **Warrens, Serfs, Debtors:** 0 votes (No franchise).
-     - **Freemen & Enlisted Citizens:** 1/10th vote.
-     - **Trade Guild Masters & Journeymen:** 1/2 vote.
-     - **Educated Citizens (BA+), Merchants, Commissioned Officers:** Full 1 vote.
-     - **Lesser Nobles & Guild Leaders:** 1 vote (with direct council lobbying access).
-     - **Great Houses & Royal Councilors:** Imperial veto and direct crown petition rights.
+     - **Non-Citizens, Warrens & Penal Restraint:** 0 votes (No franchise).
+     - **Physical & Trusted Laborers:** 1/10th vote.
+     - **Freemen, Freewomen, Apprentices & Enlisted Recruits:** 1/4 vote.
+     - **Guild Craftsmen & Junior Enlisted Watch/Military:** 1/2 vote.
+     - **Educated Citizens (BA+), Standard Merchants & Senior Military Officers:** Full 1 vote.
+     - **Lesser Nobility:** 2 votes (with direct council lobbying access).
+     - **Standard Nobility, Wall Merchants & Great Houses:** Direct petition, Privy Voice/Seat, and Royal Council authority.
 
 ---
 
@@ -326,7 +327,7 @@ Arclean recognizes three tiers of statutory law: **Royal (Crown) Law**, **Privy 
   - Can enforce Crown Law on all individuals, but enforce Privy and Ward law **only on non-nobles**. In practice, constables cannot arrest or detain a Noble without explicit authorization from the King's Guard.
   - Foremen and trade guilds often pay supplemental stipends to ensure constabulary presence in commercial circles.
 - **The King's Guard:**
-  - An elite, highly disciplined corp limited to no more than 1,000 sworn knights and investigators.
+  - An elite, highly disciplined corps limited to no more than 1,000 sworn knights and investigators.
   - Holds universal jurisdiction across every ward, spire, road, and enclave in Arclean; answers **solely to King Macelus**.
   - Possesses the legal authority to commandeer municipal constables, seize evidence, command garrison troops, and deputize any citizen on the spot. Refusing a direct order from a King's Guardsman is treated as high treason.
 - **Foresters & Outriders:**
@@ -336,7 +337,7 @@ Arclean recognizes three tiers of statutory law: **Royal (Crown) Law**, **Privy 
 
 - **Low Court (Magistrates' Bench):**
   - Handles petty crimes, theft, minor assault, debt defaults, and unauthorized low-circle trade.
-  - Presided over by a appointed municipal magistrate. Fines, penal labor in the sump-mines, or public lashings are standard.
+  - Presided over by an appointed municipal magistrate. Fines, penal labor in the sump-mines, or public lashings are standard.
 - **Mid Court (Commercial & Guild Court):**
   - Handles contract disputes, corporate patent infringement, guild border disputes, smuggling, and manslaughter.
   - Involves legal barristers, forensic accountants, and formal juries drawn from property-owning freemen.
@@ -364,7 +365,7 @@ Life within the megalithic spires is dense, crowded, and heavily policed. To pre
 
 - **The Severe Cultural Taboo & Enforcement on Concealed Weapons in the Spire:**
   - **Unlike Traditional RPGs, Concealed Carry of Weapons of War is Not a Normal Outcome:** In many fantasy tabletop campaigns, players treat concealing firearms, energy pistols, or combat daggers as routine adventurer behavior. **In the Clockwork Cities setting, carrying concealed NeitherTeck weapons, combat firearms, or illegal ordnance inside the Spire is virtually unthinkable and almost never done.**
-  - **Familial Exile & Societal Self-Preservation:** Due to ancient tradition and immense societal pressure (*Worth = Who You Represent*), the consequences of an individual being caught carrying concealed weapons of war inside civil wards fall directly upon their entire family, trade guild, or noble house. To protect the organization's standing from catastrophic downgrade, **the family or guild will immediately exile the offender, sever all legal ties, or at the very least impose a severe lifetime demotion** to salvage whatever social status they can before the crown magistrates intervene.
+  - **Familial Exile & Societal Self-Preservation:** Due to ancient tradition and immense societal pressure (*Worth = Who You Represent and Those Who Judge You*), the consequences of an individual being caught carrying concealed weapons of war inside civil wards fall directly upon their entire family, trade guild, or noble house. To protect the organization's standing from catastrophic downgrade, **the family or guild will immediately exile the offender, sever all legal ties, or at the very least impose a severe lifetime demotion** to salvage whatever social status they can before the crown magistrates intervene.
   - **Why Even the Criminal Underworld Avoids It:** The Spire's crime syndicates and Ward 13 vice bosses actively enforce this taboo within their own ranks. Any criminal crew or smuggling ring that earns a reputation for members carrying concealed weapons of war or live NeitherTeck firearms inside the civil wards immediately becomes the **number one priority target of local Ward Constables**.
   - **The Threat of the King's Guard (Total Organizational Annihilation):** Worse still, regular violations bring down **The King's Guard**. While ward constables manage day-to-day street crime, the King's Guard represents sovereign violence and treason suppression. When the King's Guard is mobilized against a criminal syndicate, **they are an overwhelming, existential threat that does not negotiate, execute targeted arrests, or offer fines—their deployment almost universally results in the total destruction, eradication, and execution of the entire organization**, along with the seizure of all front businesses and assets. For this reason, underworld bosses ruthlessly police their own people to keep concealed weapons of war out of the civil circles.
 
@@ -373,17 +374,17 @@ Life within the megalithic spires is dense, crowded, and heavily policed. To pre
   - **The Strict "Fair Steel" Definition of a Dueling Blade:** Under Spire honor codes, fencing guild charters, and municipal statute, **a dueling blade is strictly defined as standard, unenhanced craftsmanship**. It **must be forged from ordinary, mundane steel or iron**.
   - **By Definition NOT a Dueling Blade:** If a sword incorporates **exotic materials that improve combat performance** (such as *Niracrest* `+1 Potency / Striking`, *Mitheral* `+2 Greater Striking`, or deeper metallurgical tiers) or features **clockwork enhancements, spring-loaded escapements, pneumatic pistons, weighted balances, or galvanic channels**, **it is by legal definition NOT a dueling blade**.
   - **Loss of Immunity & Weapon of War Classification:** A blade forged from exotic performance-enhancing alloys or fitted with clockwork mechanisms is classified as a **mechanized weapon of war**. If worn openly in the Spire—even by a Noble or Wall Merchant—it loses all dueling exemptions. The wearer faces immediate confiscation, heavy censure from their peers for bringing "unfair/mechanical cheat blades" into polite society, and prosecution for carrying an unboxed weapon of war in civil wards.
-  - **Combat Balance in Civil Wards:** This hard restriction prevents high-level Soldiers or Dandies from dominating Spire social play with high-potency Striking weapons. In an urban parlor or street duel, a Wall Merchant Soldier is capped at a standard mundane steel rapier (`1d6 P`, Deadly d8, no potency bonus, no striking dice), keeping them grounded and competitive with unarmored **Pugilists** (`1d6` fists) and **Survivors** (`1d4` utility daggers with sneak attack).
+  - **Combat Balance in Civil Wards:** This hard restriction prevents heavily equipped martials or salon duelists from dominating Spire social play with high-potency Striking weapons. In an urban parlor or street duel, a Wall Merchant Soldier or Rake is capped at a standard mundane steel rapier (`1d6 P`, Deadly d8, no potency bonus, no striking dice), keeping them grounded and competitive with unarmored **Pugilists** (`1d6` fists) and **Survivors** (`1d4` utility daggers with sneak attack).
 - **General Weapon Ownership:**
   - **Who May Own:** Any free citizen (anyone not actively enslaved, serving a penal term, or imprisoned in the workhouses) has the legal right to purchase and own weapons—including broadswords, polearms, bows, crossbows, and firearms.
   - **Peace-Bonding & Packaging in Public:** Unless an individual or caravan is actively departing the spire, larger weapons **must never be displayed openly in public corridors, streets, or transit trams**. When transported through the spire, all non-dagger weapons must be **securely boxed, bound, or peace-packaged in a manner that prevents them from being easily or quickly drawn**. Walking openly through a municipal circle brandishing a polearm, battleaxe, or rifle will prompt immediate interception by ward constables, confiscation of the arms, and heavy fines in the Low Court.
-  - **The Civil Spire Physical Threat (Pugilists, Dandies, Survivors & Inspectors Dominate):**
+  - **The Civil Spire Physical Threat (Pugilists, Rakes, Survivors & Scholars Dominate):**
     - Because military firearms, energy carbines, and radiant emitters require strictly guarded ammunition or heavy converter modules that are banned from civilian wards, and because martial weapons (greatswords, polearms, warhammers) must be peace-bonded and boxed in public, **the actual lethal physical threat in everyday Spire society shifts away from gunners and armored soldiers to a specialized urban quartet**:
       - **The Pugilist (including Savage Combatants):** Entirely unhindered by weapon prohibitions or armor restrictions. In any drawing room, ballroom, tavern, or alleyway, an unarmored Pugilist can deliver blinding flurries of lethal strikes with bare fists, weighted wraps, or brass knuckles against citizens wearing only everyday padded coats or linen—and those trained in *Savage Combatant* (Levels 2/4/8) can tap into raw pit-fighter adrenaline at the cost of social penalties.
-      - **The Dandy:** The sole class possessing the legal class privilege to openly wear and draw dueling swords and rapiers in public spaces; masters of agile, unarmored Panache footwork in tailored silks.
+      - **The Rake (Aristocratic & Salon Duelists):** Masters of agile, unarmored Panache footwork and fencing finesse in tailored silks; when backed by Standard Noble, Wall Merchant, or Great House social rank (which confers legal Sword Rights), they are deadly in salon and street duels with a fair-steel rapier.
       - **The Survivor:** The lethal covert shadow. Fully leverages legally permitted mundane utility daggers for deadly Sneak Attacks (`+1d6` to `+4d6` precision damage comes from the Survivor's anatomical skill rather than illegal weapon enhancements); unarmored and trained in urban infiltration to bypass ward checkpoints and strike from darkness.
-      - **The Inspector:** Commands legal authority, forensic precision Strikes, and subtle `[Professional]` / `[Clandestine]` tools that pass Spire checkpoints.
-    - Consequently, noble houses, wealthy merchants, and criminal bosses retain Pugilists, Dandies, Survivors, and Inspectors as personal enforcers and inner-ward bodyguards, knowing that when metal weapons are locked away or peace-bonded, raw physical mastery, dueling finesse, and clandestine opportunism decide who survives.
+      - **The Scholar (Forensic Investigators & Crown Inquisitors):** Commands analytical precision, legal authority, and subtle investigative tools that pass Spire checkpoints without raising alarms.
+    - Consequently, noble houses, wealthy merchants, and criminal bosses retain Pugilists, Rakes, Survivors, and Scholars as personal enforcers and inner-ward bodyguards, knowing that when metal weapons are locked away or peace-bonded, raw physical mastery, dueling finesse, and clandestine opportunism decide who survives.
 
 ### Firearms, Constables, Guardhouse Controls & Arms Bunkers
 
@@ -436,7 +437,7 @@ Life within the megalithic spires is dense, crowded, and heavily policed. To pre
 
 ### Gunpowder Prohibition & Estate Ammunition Rites
 
-Because black powder is violently unstable outside the pure Aither (possessing an unpreventable 20% daily risk of spontaneous ignition in the Neither and extreme combustion volatility in the Zone), its presence within a crowded Neithercrete spire poses an catastrophic fire and explosion risk. Consequently, the Crown imposes near-total bans on gunpowder possession:
+Because black powder is violently unstable outside the pure Aither (possessing an unpreventable 20% daily risk of spontaneous ignition in the Neither and extreme combustion volatility in the Zone), its presence within a crowded Neithercrete spire poses a catastrophic fire and explosion risk. Consequently, the Crown imposes near-total bans on gunpowder possession:
 
 - **Forbidden to the General Public:**
   - It is **strictly forbidden for most citizens to even be in possession of gunpowder or black powder ammunition** within the Spire or Arclean territory.
@@ -461,9 +462,9 @@ Carrying martial weapons or fielding armed escorts through the municipal circles
   - Ward-level charters, granted by the local Alderman or Privy Council magistrate, can authorize a citizen to employ security retainers armed with **dueling swords, broadswords, or crossbows**.
   - This is reserved for powerful guild factors, major banking heads, and upper-middle-class figures. **Nobles and Wall Merchants always possess this right by default** without needing ward-level petitions.
 
-### Volatile Concoctions, Chirurgeon Medical Kits & Mad Bomber Ordnance in the Spire
+### Volatile Concoctions, Chirurgeon Medical Kits & Bombardier Ordnance in the Spire
 
-Ward Constables, gate inspectors, and the King's Guard **do not make any legal distinction** between standard manufactured weapons/ordnance and the improvised chemical concoctions of **Mad Bombers** or **Chirurgeons**:
+Ward Constables, gate inspectors, and the King's Guard **do not make any legal distinction** between standard manufactured weapons/ordnance and the improvised chemical concoctions or Reaction Manifold payloads of **Bombardiers** or **Chirurgeons**:
 - **Carrying Volatile Solutions = Carrying a Live Grenade:** Possessing volatile solutions, concentrated caustic acids, lethal poisons, or reactive chemical precursors capable of synthesizing offensive mixtures inside civilized Spire wards is a **severe criminal violation treated just as harshly as carrying a live fragmentation grenade or illegal military cartridge**.
 - **What a Chirurgeon May Legally Carry in the Spires:** Within civilized Spire wards, a Chirurgeon is legally permitted to carry **pre-made healing and restorative items** (such as *Cellular Restorative Sera*, *Antitoxins*, *Smelling Salts*, and surgical sutures), and any chemical reagents/vials they carry in the city **can only be benign medical precursors capable of making healing and restorative items**. They cannot legally walk through Spire wards carrying versatile chemical precursors capable of whipping up acids or poisons on the fly.
 
@@ -491,22 +492,16 @@ Ward Constables, gate inspectors, and the King's Guard **do not make any legal d
   - Descending into the lawless lower circles of the Warrens or the subterranean deep Warrens/Tombs presents lethal dangers.
   - If a group possesses sufficient **social influence, guild standing, or bribery coin** to convince the **Ward Gate Guards** that they are embarking on a legitimate, high-risk foray into the deep Warrens, they can make special legal arrangements to check out and carry **charged Neither cartridges or radiant converter modules** directly through the ward check-points.
 
-### The Citizen Bulwark (Ancient Militia Upkeep Law & 3-Item Resource Exemption)
+### The Citizen Bulwark (Ancient Militia Upkeep Law & Institutional Gear Support)
 
 Clockwork and NeitherTeck equipment require constant maintenance, calibration, and costly spare parts—an ongoing financial burden far beyond what most residents of the Spire could ever afford on their personal wages. To ensure the city always possesses a core of well-equipped defenders, this cost is offset by one of the oldest statutes in Arclean legal history: **The Citizen Bulwark**.
 
-- **The Statutory Grant (3 Subsidized Items):**
-  - The Citizen Bulwark grants recognized "skilled citizens" municipal and guild-backed funding and spare-parts access to maintain **three personal defense items**:
-    1. **1 Suit of Protective Armor**
-    2. **1 Primary Weapon**
-    3. **1 Additional Clockwork Item** (a spare weapon, shield, tactical rig, or other device that can aid in the defense of the Spire).
+- **The Statutory Grant (Municipal Maintenance & Equipment Backing):**
+  - The Citizen Bulwark obligates guilds, merchant houses, noble patrons, and municipal armories to subsidize the spare parts, calibration, and upkeep of a recognized citizen's core personal defense and trade gear—providing the in-world legal basis for why Spire citizens maintain permanent equipment loadouts and receive automatic downtime repairs/replacements through their sponsoring institution rather than paying out of pocket for every broken spring or dented plate (see the **4-Category Refreshing Resource System** in the *Rules Book*).
 - **The Militia Clause (An Ancient Legal Fossil):**
   - Under the wording of the Bulwark, each citizen participating in the grant formally agrees to serve in the Spire Militia in times of need.
   - *Historical Irony:* More recent Crown and Privy statutes have long since codified that **every citizen is legally required to serve in the militia and submit to conscription during a crisis regardless**. The fact that the Citizen Bulwark still treats militia service as a voluntary agreement is a legal anachronism that shows just how ancient the law truly is.
-- **Player Resource Rule (Exempt from Normal Spire Limits & Level-Scaled Valuation):**
-  - Mechanically, the Citizen Bulwark ensures that **every PC can keep and maintain 3 core items (1 Armor, 1 Weapon, 1 Additional Clockwork/Defense Item) completely outside of their normal Spire resource limits, Personal Property Caps, and social wealth ceilings**.
-  - **Level-Adjusted Price Ceiling (`[GM Core p.58]`):** The allowed price and tier of each of the 3 Bulwark items scales by **Character Level** (supporting permanent items up to **Item Level = Character Level**), aligning directly with the normal Pathfinder 2e permanent magic item progression (`[GM Core p.58]`). This guarantees that every PC—regardless of social class—can maintain level-appropriate fundamental weapon/armor enhancements (`+1 Niracrest`, `Striking`, `Resilient`, `+2 Mitheral`, etc.) and clockwork upgrades as they level up.
-  - Note that while the Citizen Bulwark subsidizes the ownership and mechanical upkeep of these three items, **all standard municipal carry, peace-bonding, and cartridge/converter checkout laws still apply** while walking through interior public wards.
+- **Spire Carry Laws Still Apply:** While the Citizen Bulwark subsidizes the ownership and mechanical upkeep of a citizen's issued defense gear, **all standard municipal carry, peace-bonding, and cartridge/converter checkout laws still apply** while walking through interior public wards.
 
 ### Bribery, Greed & Law Enforcement Realities (What is Tolerated vs. What Ends Families)
 
@@ -529,21 +524,21 @@ Bribery in Arclean is not a rare, covert anomaly; it is a semi-institutionalized
 - **Draconian Consequences:** Any sworn King's Guardsman discovered soliciting, negotiating, or accepting a bribe—regardless of the amount or the item—is **immediately stripped of rank and dishonorably expelled from the corps**.
 - Depending on their family status and the severity of the violation, corrupt guardsmen are routinely sentenced to the deep penal mines or **publicly executed for high treason**. 
 
-#### 3. What is Tolerated (Low Stakes & Minor Repercussions):
+#### 4. What is Tolerated (Low Stakes & Minor Repercussions):
 - **Basic Commercial Goods & Raw Materials:** Bribing a gate guard or constable to overlook undeclared grain sacks, untaxed textiles, uninspected personal baggage, or moving people (who are not known rebels or wanted felons) in and out of the Spire is viewed as petty graft.
 - **Clockwork Raw Materials:** Smuggling brass cogs, uncharged springs, optical lenses, or raw Neither-infused ore for artisans is not investigated with any real vigor. 
 - **Consequences if Caught:** If a constable or clerk is caught taking bribes for ordinary trade goods or clockwork parts, the fallout depends on the lost tax revenue:
   - *Minor infractions:* A modest fine or an administrative **black mark** on their guild record.
   - *Repeat/major graft:* Removal from their post or reassignment to a grim lower ward. It **never results in execution or penal servitude**, provided the smuggled goods have zero potential to destabilize the political or military order of the Spire.
 
-#### 4. The Red Line: Destabilizing Arms (Cartridges, Converters & Gunpowder)
+#### 5. The Red Line: Destabilizing Arms (Cartridges, Converters & Gunpowder)
 - The entire tolerance system vanishes the instant contraband touches **military Neither cartridges, active radiant converter modules, or black powder**:
 - **Why It Almost Never Happens:** Attempting to bribe a constable or guard to smuggle live cartridges or converter modules into the municipal circles almost never occurs. Constables know that if an unbonded cartridge or converter they let through is later traced to a shootout, robbery, or rebellion:
   - The guard is arrested by the King's Guard for conspiracy and treason.
   - **Total Family Destruction:** The punishment goes far beyond losing a job; it destroys the social standing, wealth, and guild employment of their **entire extended family for generations**, resulting in permanent penal servitude or the gallows.
 - Constables will cheerfully pocket a handful of Slivers to let three crates of smuggled fine silk or clockwork escapements pass through the gate, but will draw their clubs and scream for the watch the moment someone reaches into a coat pocket containing a lead-sealed Neither military cartridge.
 
-#### 5. Organized Crime in the Wards: Legitimate Fronts & The Three-Part Tolerance Rule
+#### 6. Organized Crime in the Wards: Legitimate Fronts & The Three-Part Tolerance Rule
 - **Legitimate Fronts & Social Class Integration:** While crime families and organized criminal syndicates are common inside the civilized Wards themselves, they never operate as open, unaligned outlaw gangs. Every Ward crime family is built directly around **ties to legitimate commercial or institutional fronts**—such as smaller trade guilds, taverns, bars, restaurants, freight haulers, or social clubs.
 - **Living Within the Front's Means:** Most members of a crime family live within the visible financial means of a **slightly more profitable version of that legitimate business or guild**, and **Spire society treats them socially and legally as members of that legitimate social class** (e.g., as respectable tavern-keepers, minor guild factors, or small merchants).
 - **The Spire Tolerance Doctrine:** Like most things in the Spire, organized crime in the Wards is passively tolerated by the magistrates and constabulary so long as it abides by three unwritten rules:
@@ -634,9 +629,9 @@ If a Grey Marketeer stays within the boundaries of legal goods sold through illi
 
 ## 6. Obligations (Forced Behavior via Societal Pressure & Soft Social Currency)
 
-While **Social Skills (`Understanding`)** are permanent, long-term roleplay aids representing **who you know and what you know about** (allowing players to build out a detailed world and differentiate their character from other PCs), **Obligations** are **limited-use markers of forced behavior driven by societal pressure** (see [`Rules/02_SkillsAndFeats/Skills.md`](../Rules/02_SkillsAndFeats/Skills.md)):
+While **Social Skills (`Understanding`)** are permanent, long-term roleplay aids representing **who you know and what you know about** (allowing players to build out a detailed world and differentiate their character from other PCs), **Obligations** are **limited-use markers of forced behavior driven by societal pressure** (see the *Skills & Understanding* chapter in the *Rules Book*):
 
-- **No Affection or Dice Roll Needed:** An NPC bound by an Obligation **may not like you at all, requires no dice roll to compel, and may deeply resent what you force them to do**. They comply because in a society where *"Worth = who you represent"*, publicly defaulting on a recognized debt or obligation brings ruin upon their family name, guild standing, and personal honor.
+- **No Affection or Dice Roll Needed:** An NPC bound by an Obligation **may not like you at all, requires no dice roll to compel, and may deeply resent what you force them to do**. They comply because in a society where *"Worth = who you represent and those who judge you"*, publicly defaulting on a recognized debt or obligation brings ruin upon their family name, guild standing, and personal honor.
   - *Bribery vs. Obligation Example (`Constable Johnathan Treible`):*
     - **With a Social Skill (`Understanding: Law Enforcement [13th Ward Constables]`):** Your knowledge of the 13th Ward precinct tells you that Constable **Johnathan Treible** accepts bribes to let people travel into the Warrens off-book, and that you should slip the coin to him framed as a *"donation to the Constable Fire-Rescue Team."*
     - **With an `Obligation` (`Johnathan Treible`):* *"Johnathan Treible owes me big—he will smuggle us into the Warrens off-book, and it won't cost a thing."*

@@ -2,7 +2,6 @@
 
 - **Topic:** The Neither Medium, Atmospheric Layers, Air & Food Distance Metrics, Combined Environmental Penalties
 - **Status:** **Authoritative Reference & Core Rules Module**
-- **Authoritative Reference:** `AISummary/WorldSummary.md` (Sections 2 & 4), `Rules/01_CharacterCreation/AncestriesAndHeritages.md`, `Rules/01_CharacterCreation/RareHeritages.md`
 
 ---
 
@@ -230,7 +229,7 @@ Biological healing from natural rest, medical treatment, and downtime recuperati
 | **2.0 to 3.5** | **50% Normal Healing Rate.** All natural HP recovery and wound recovery steps take twice as long. |
 | **4.0 to 5.0** | **25% Normal Healing Rate.** Sluggish, suppressed cellular recovery; resting restores only 1/4 normal HP. |
 | **5.5 to 6.0** | **No Natural Healing + (1d8 + 5) Damage per Day.** Cellular necrosis sets in. Natural rest restores 0 HP, and the character suffers **(1d8 + 5) damage per day** (begins 24 hours after exposure; cannot be reduced by physical resistance). |
-| **6.5 or Higher** | **No Natural Healing + 3d8 Damage per Day.** Acute systemic collapse. Natural rest restores 0 HP, and the character suffers **3d8 damage each day at dawn**. Rapidly results in death without immediate evacuation or hermetic life support. |
+| **6.5 or Higher** | **No Natural Healing + (3d8 + 10) Damage per Day.** Acute systemic collapse. Natural rest restores 0 HP, and the character suffers **(3d8 + 10) damage each day** (begins 24 hours after exposure; cannot be reduced by physical resistance). Rapidly results in death without immediate evacuation or hermetic life support. |
 
 ---
 

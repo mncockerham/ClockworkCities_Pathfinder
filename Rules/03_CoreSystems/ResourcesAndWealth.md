@@ -1,15 +1,13 @@
 # Resources, Wealth & Currency Rules
 
 - **Topic:** Game Mechanics for Institutional vs. Personal Wealth, The Four Social Class Resource Categories (*Equipment Budget*, *Monthly Spending*, *Equipment Slots*, *Consumable Slots*), Class Modifiers, Group Writs & Royal Decrees, and the Industrial Hard-Alloy Currency System
-- **Location:** `Rules/03_CoreSystems/ResourcesAndWealth.md`
-- **Status:** **Draft**
-- **Authoritative Reference:** `AISummary/WorldSummary.md` (Sections 7 & 8), `AISummary/00_RulesFoundation.md`
+- **Status:** **Active Core Rules Module**
 
 ---
 
 ## 1. Core Philosophy: Institutional Backing vs. Personal Coin
 
-In the Great Spires of Clockwork Cities, personal pocket cash is secondary to institutional credit and backing (*"Worth = who you represent"*). Wealth is divided into **Institutional Backing (Permanent Wealth)** and **Personal Allowances (Transitory Wealth)**:
+In the Great Spires of Clockwork Cities, personal pocket cash is secondary to institutional credit and backing (*"Worth = who you represent and those who judge you"*). Wealth is divided into **Institutional Backing (Permanent Wealth)** and **Personal Allowances (Transitory Wealth)**:
 - **Storyteller Guidance, Not Universal Cutoffs:** Currency norms, toll examples, wealth thresholds, and social-reaction examples in this document are practical guidelines for building a consistent setting, not a complete price list or fixed legal mechanics. The Storyteller may adapt them to the story, local ward, and characters; decide how much scrutiny, resistance, or consequence a situation draws; and create a distinct local economy or social order where useful. The King's authority remains absolute within the setting: his word is law, while society shapes the likely consequences of how he exercises it.
 - **Scope & Default Setting:** These wealth rules are chiefly calibrated for play in **Ward 13, the Military, the other Wards, and the University**. These settings are generally middle-class to upper-middle-class, with frequent visits from the truly wealthy. This is a practical baseline for those environments, not a claim that every resident has the same means; the truly wealthy and the destitute of the Inner Warrens need distinct treatment. **Ward 13 Warrens have their own special rules in Section 3; Inner Warrens have their own rules in Section 4.**
 - **Price, Quality & Social Signaling:** Price differences between wealth zones reflect both real differences in quality and the King's higher taxes on goods, as well as higher rents and labor costs in wealthier zones. Wealth and quality form a spectrum, not a set of sharp tiers: the finest goods affordable within one stratum may look much like the cheapest goods sold in the next, and neighboring strata overlap in materials, workmanship, style, and price. Most people can make a rough estimate of an item's quality and likely market, but cannot reliably infer its owner's status from one item alone. Owning or wearing goods from another stratum is legal; any social reaction depends on context and the wearer's circumstances, and people close to moving up or down may be hard to distinguish from one another. Constables and the King's Guard shut down businesses engaged in deceptive imitation or fraud, not legitimate lower-cost goods whose quality naturally overlaps with higher-priced wares. Within a zone, residents can usually find establishments offering goods or services around one currency level below or above the local norm, serving those barely making ends meet as well as customers aspiring to move up or afford the highest standard their ward supports.
@@ -82,7 +80,7 @@ Every character's access to equipment, consumables, and discretionary coin is go
    - The maximum number of permanent combat, protective, or specialized utility items (weapons, armor, shields, respirators, diagnostic rigs, clockwork tools) you can maintain and field across adventures.
    - Any combination of items is permitted (e.g., 3 weapons, or 1 armor + 1 rifle + 1 shield + 2 tools)—players are never forced into a fixed weapon/armor/item trinity.
 4. **Consumables *(Consumable Slots)*:**
-   - The maximum number of **single-use (`1-and-done`) items**—such as **Commercial Battle Consumables & Pocket Gadgets** (`../04_EquipmentAndTech/EquipmentCatalog.md` §8), healing coagulants/sera, antitoxins, and signal flares—that you may purchase using your **Monthly Spending** and carry per refresh.
+   - The maximum number of **single-use (`1-and-done`) items**—such as **Commercial Battle Consumables & Pocket Gadgets** (*Equipment Catalog §8*), healing coagulants/sera, antitoxins, and signal flares—that you may purchase using your **Monthly Spending** and carry per refresh.
 
 ---
 
@@ -105,13 +103,13 @@ Every character's access to equipment, consumables, and discretionary coin is go
 | **Wall Merchants** | 80–90 | **75 gp** *(7 N, 5 L)* | **60 gp** *(6 N)* | **3** | **4** | 1 `+1 Niracrest` firearm + hazmat/coat; 4 consumables |
 | **Great House Nobles** | 85–95 | **80 gp** *(8 N)* | **75 gp** *(7 N, 5 L)* | **3** | **4** | Full Plate (`30 gp`) + 1 `+1 Niracrest` weapon; 4 consumables |
 
-*(Note: Standard municipal Civil Spire carry, peace-bonding, and cartridge/converter checkout laws in `World/02_WorldAndLaw.md` always apply regardless of what items occupy your slots).*
+*(Note: Standard municipal Civil Spire carry, peace-bonding, and cartridge/converter checkout laws in the World Guide always apply regardless of what items occupy your slots).*
 
 ---
 
 ### C. Character Class Resource Modifiers
 
-Character Class modifies your Social Class baseline as follows (**Martial** classes expand **Equipment Slots** and kit budget; **Influence** classes strongly boost **Monthly Spending** and **Consumable Slots**; **NPC Civilian Classes** in `Classes/NPC/` receive **`+0`** across all categories):
+Character Class modifies your Social Class baseline as follows (**Martial** classes expand **Equipment Slots** and kit budget; **Influence** classes strongly boost **Monthly Spending** and **Consumable Slots**; **NPC Civilian Classes** receive **`+0`** across all categories):
 
 | Role Group | Core Class | Equipment Budget Mod | Monthly Spending Mod | Equipment Slots Mod | Consumable Slots Mod |
 |---|---|:---:|:---:|:---:|:---:|
@@ -175,12 +173,12 @@ Because Equipment Budgets cap at `80–90 gp` even for Great House Nobles, mid- 
 ---
 
 ### E. Retainers (Institutional Support & The Part-Time PC Option)
-- **Governed by Dedicated Rules:** Full mechanics for NPC retainers, bodyguards, and hirelings are codified in [retainers.md](../05_MountsAndRetainers/retainers.md).
+- **Governed by Dedicated Rules:** Full mechanics for NPC retainers, bodyguards, and hirelings are codified in *Retainers, Hirelings & Institutional Support*.
 - **Zero Cost & Outside Equipment Slots:** Retainers are funded directly by your sponsoring house, firm, or syndicate and never consume your Equipment Budget, Monthly Spending, or Equipment Slots.
 - **Two Acquisition Tracks:**
   - *Social Status Track:* Standard Nobles/Merchants get 1 Retainer; Greater Nobles/Wall Merchants get 1 at Lv 1 and a 2nd at Lv 5 ($\text{Retainer Level} = \lceil \text{PC Level}/4 \rceil$, min 1).
   - *Influence Class Track (Noble, Merchant, Grey Marketeer):* Start with 2 Retainers at Lv 1; gain +1 Retainer at Levels 5 and 10 (up to 6 via Capstone Mastery; $\text{Retainer Level} = \lceil \text{PC Level}/2 \rceil$, min 1).
-- **The Part-Time PC Retainer Option:** A PC may expend **1 Retainer Slot** to place **two (2) other player characters** onto the house payroll as part-time retainers, upgrading their mundane baseline gear to the base retainer tier (`20–35 gp`), issuing house livery, granting short sword carry rights (if house guards hold them), and covering Spire transit tolls (`../05_MountsAndRetainers/retainers.md`).
+- **The Part-Time PC Retainer Option:** A PC may expend **1 Retainer Slot** to place **two (2) other player characters** onto the house payroll as part-time retainers, upgrading their mundane baseline gear to the base retainer tier (`20–35 gp`), issuing house livery, granting short sword carry rights (if house guards hold them), and covering Spire transit tolls (see *Retainers, Hirelings & Institutional Support*).
 
 ---
 
@@ -192,13 +190,9 @@ The luxury underworld behind Ward 13, run by Johnny Ralen and Amanda Coren, is a
 - **Three Levels & Price Tiers:**
   - **First Ring:** Caters to Ward 13 residents and visitors, with prices and establishments aligned to Ward 13.
   - **Second Level:** After paying the access toll, visitors reach a level catering to those with fewer resources; prices and establishments align with the Labor Wards.
-  - **Top Level:** Caters to the ultra-rich, with prices and establishments mirroring the Nobel and Merchant Wards, including venues specifically serving Wall Merchants and Greater Nobles.
+  - **Top Level:** Caters to the ultra-rich, with prices and establishments mirroring the Noble and Merchant Wards, including venues specifically serving Wall Merchants and Greater Nobles.
 - **Citizenship & Resource Limits:** Ward 13 syndicate operators and Grey Marketeers who hold legal citizenship are subject to the same citizenship and resource limits as other citizens; the district does not bypass the standard wealth rules.
-- **Pins & Enforcement Elsewhere:** Pins are unofficial scrip and standard merchants reject them for ordinary listed goods, but they are common for small purchases and debts in slum wards. Constables generally overlook ordinary use. For an average civilian ward resident, more than 200 Pins may attract questioning or confiscation, while possessing more than 3 Labor coins is suspect because Labors are difficult to spend locally. These are informal social-enforcement expectations, not universal legal limits; authorized government, military, and law-enforcement funds are treated differently. The Inner Warrens have a separate subsistence economy.
-  - **Worker Wards & Sky Dock Workers:** In Wards 7–9 and worker-accessible Sky Dock areas, Workers are the usual denomination for food, meals, and restaurants, with Slivers for small purchases. In upper Worker and luxury wards, Slivers replace Pins as the lowest commonly used denomination, while Nobels are common in the wealthiest districts and transactions. Pins carry social stigma in these areas, but 10–15 are generally overlooked and may be used for minor child errands. A street vendor's business till may contain around 200 Pins without drawing attention; do not treat that business float as a worker's personal coin.
-  - **Military Ward, University & Ward 13:** Most prices are in Nobels, with Labors common as change; Slivers are spare change and children readily accept them for minor tasks. Pins arrive with lower-ward visitors but more than about 10 on a person is suspicious. Food and restaurant costs range from Slivers for basic worker-supplied food to Princes for the finest dining.
-  - **High-Status Exemption & Social Penalty:** Constables do not search or confiscate ordinary currency from high-status citizens (Nobles, Wall Merchants, senior guild masters, commissioned officers). However, Wall Merchants, lesser or base Nobles, Greater Nobles, and royalty view carrying Pins or handling Slivers with severe disdain. Wall Merchants, Greater Nobles, and royalty may also refuse Workers as change. Like Wall Merchants, lesser or base Nobles may keep 5–10 Slivers to reward children, but commonly tell others to keep Sliver change. On-duty personal servants embody their master's honor; handling Slivers or Pins in an official capacity dishonors a noble patron. Pins are present on noble estates only secretly belowstairs or when carried covertly by family spies.
-  - **Spire-Wide Small Favors & Oversight:** Across the ordinary Spire wards, Pins may pay children for small errands or favors too minor to justify a Sliver. The King's Guard tacitly monitors Pin volume to let the poorest trade and survive without stabilizing a parallel formal economy.
+- **Currency Enforcement & High-Status Disdain (Across the Spire):** As detailed in Section 1, Pins are unofficial scrip tolerated for small slum-ward commerce and minor children's errands (a street vendor's business till may hold around 200 Pins as operating float without counting as personal coin), while constables never search or confiscate ordinary currency from high-status citizens (Nobles, Wall Merchants, senior guild masters, commissioned officers). On-duty personal servants embody their master's honor—handling Slivers or Pins in an official capacity dishonors a noble patron, so Pins exist on noble estates only belowstairs or covertly with family spies. The King's Guard tacitly monitors Pin circulation to let the poorest survive without stabilizing a parallel formal economy.
 
 ---
 

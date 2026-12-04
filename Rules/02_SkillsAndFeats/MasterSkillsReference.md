@@ -1,9 +1,7 @@
 # Master Reference: Skills & Social Skills (Understanding)
 
 - **Document:** Core Rules Master Reference
-- **Location:** `Rules/02_SkillsAndFeats/MasterSkillsReference.md`
 - **System Baseline:** Pathfinder 2e Remaster (ORC) adapted for the secular steampunk world of Clockwork Cities.
-- **Related Documents:** [`Rules/02_SkillsAndFeats/Skills.md`](Skills.md), [`Rules/01_CharacterCreation/createacharacter.md`](../01_CharacterCreation/createacharacter.md), [`World/03_SocialClasses.md`](../../World/03_SocialClasses.md).
 
 ---
 
@@ -161,7 +159,7 @@ Whenever you acquire a social skill, you choose **either a Broad or Narrow focus
 | **Crown Army Regiments** | 3rd Royal Line Infantry Regiment | Company Quartermaster & Arms Sergeant |
 | **Spire Artillery & Battery** | Great Spire Inductive Cannon Batteries | Sovereign Siege Battery 12 Gunners |
 | **Airship Marine Corps** | Sky-Dock Fleet Airborne Boarding Crews | Royal Aeronaut Marine 5th Wing |
-| **Arms Bunker Quartermasters** | Ward 2 Sovereign Gunpowder Arsenal | Senior Arsenal Keeper of New Avalon |
+| **Arms Bunker Quartermasters** | Ward 2 Sovereign Cartridge & Ordnance Arsenal | Senior Arsenal Keeper of New Avalon |
 | **Outland Rangers & Outriders** | 50-Sq-Mile Perimeter Outrider Scouts | Frontier Border-Fort Ranger Captain |
 | **CATEGORY 6: CRIMINAL UNDERWORLD & VICE** | | |
 | **Warrens Gangs & Footpads** | Ward 4 ("Lost Ward") Rookery Crews | Alley-Cat Cutpurse Ring of the Drains |

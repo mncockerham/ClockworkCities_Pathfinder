@@ -142,7 +142,7 @@ Adversaries across Levels -1 to 14 (`PL+4` Campaign Capstone ceiling for a Level
 - **Rule of Thumb:** All template modifications are optional; erring on the side of making a creature slightly too weak is never an issue, but stacking heavy buffs requires adjusting the effective Level (CR) upward.
 
 ## Mitigating Character Death — The Institutional Lineage Succession Rule
-Because Clockwork Cities features deep institutional backing (*"Worth = who you represent"*) alongside high mortal combat stakes, player deaths do not force players to abandon what they have worked for:
+Because Clockwork Cities features deep institutional backing (*"Worth = who you represent and those who judge you"*) alongside high mortal combat stakes, player deaths do not force players to abandon what they have worked for:
 - **Encouraged (Not Mandatory) Continuity:** Players are encouraged to create their replacement character within the same **Family House, Trade Guild, Military Regiment, or Syndicate** (e.g., a junior apprentice, sibling officer, or branch cousin).
 - **Inherited Assets:** Successor characters within the same institution inherit **Permanent Wealth** (housing, workshops, lab benches, guild credit), **House-issued gear** (re-issued without cost), accumulated **Faction Standing** (starting at old Standing –10), and up to **half of the deceased character's social contacts and Focus Understandings** (passed down via ledgers, diaries, or family records).
 - **Freedom to Pivot:** Players who prefer an entirely clean break can roll a new character from any other social tier at standard party level and baseline starting gear, leaving their previous house behind as potential allies or rivals.
