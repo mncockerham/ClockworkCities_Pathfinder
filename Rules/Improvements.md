@@ -15,23 +15,23 @@ Each equipment slot uses **two separate `1–10` numbers: `Item / Quality`**:
 3. **Calculate Each Number Independently (`min 1`, `max 10`):**
    - **`Item` (`1`–`10`, cap `10`):** Which **Equipment List (`List 1`–`List 10`)** you can draw from, matching Pathfinder Item Levels `1–10`. Across classes, slots scale between **`Level`** (primary role), **`Level - 1`** (secondary role, min `1`), and **`Level - 2`** (off-role, min `1`). Item `10` is the hard Spire retail ceiling.
    - **`Quality` (`1`–`10`, min `1`, cap `10`):** How far up that Equipment List (`Quality 1` to `Quality 10`) you have access to—controlling armor weight, weapon classes, exotic materials, and institutional apparatuses. Add your Starting Social base Quality + your Class `+Quality` bonus.
-   - **`Share` (`gp`/month):** Free discretionary monthly gold (`Labors / Nobels`) for bribes, travel, lifestyle flair, hiring local help, and incidentals. Permanent enhanced gear is institutionally licensed and priced so `Share` cannot easily bypass your slot limits.
-   - **`Consumables`:** Number of swappable single-use consumables or commercial battle gadgets you can restock inside your Spire / influence area.
-   - **`Class Slot` (4th Slot):** A dedicated role-specific slot granted by your Core Class. Add your **Starting Social base Quality** to the Class Slot's `+Quality` (min `1`, cap `10`), just like the three base slots.
+   - **`Share` (`gp`/month):** Pure discretionary monthly cash (`Labors / Nobels`) to spend on lifestyle display, prestige, bribes, travel, hiring local help, and incidentals—never needed to pay for your Consumables slots. Permanent equipment is priced outside ordinary spending levels, and spending your Share to stockpile combat gear carries **social consequences**: that allowance exists to represent your social class and prestige, not to buy arms out of pocket. *(When departing the Spire for extended adventures, the Storyteller may grant a story-driven expedition gold stipend so characters can buy and replenish supplies outside the Spire economy.)*
+   - **`Consumables` (`X` items of Level `Y` or less):** Auto-restocked single-use consumables or commercial battle gadgets inside your Spire / influence area (separate from `Share`), tracked simply as **`X` items of Item Level `Y` or less** *(with `Y` either tracking your `Other` Item Level or listed explicitly as `X / Y` once finalized)*.
+   - **Class `Other` *(Final Column)*:** A flexible class-specific column reserved for extra slots or features needed to ensure class playability. At this time, most classes leave it blank (`—`); **Soldiers** gain a 2nd, less powerful weapon slot (melee or ranged), while **Clockwork Riflemen** and **Marksmen** gain a higher-power, higher-quality ranged weapon slot so they remain viable. Whenever a slot is listed here, add your **Starting Social base Quality** to its `+Quality` (min `1`, cap `10`), just like the three base slots.
 
-*Example:* A **Status 30 Guild Soldier** (`Share 20 gp | Base Quality 1 | Consumables 1`) at **Level 5** (`Share +5 gp | Defence 5 / +3 | Offence 5 / +3 | Other 3 / +1 | Consumables +1 | 2nd Offence 3 / +2`) totals:
-**`Share 25 gp | Defence 5 / 4 | Offence 5 / 4 | Other 3 / 2 | Consumables 2 | 2nd Offence 3 / 3`**
-*(For Defence, open **Item List 5** and pick any Defence item rated **Quality 1–4**.)*
+*Example:* A **Status 30 Guild Soldier** (`Share 20 gp | Base Quality 1 | Consumables 1`) at **Level 5** (`Share +5 gp | Defence 5 / +3 | Offence 5 / +3 | Other 3 / +1 | Consumables +1 | Class Other [2nd Weapon] 3 / +2`) totals:
+**`Share 25 gp | Defence 5 / 4 | Offence 5 / 4 | Other 3 / 2 | Consumables 2 | 2nd Weapon 3 / 3`**
+*(For Defence, open **Item List 5** and pick a single Defence item rated **Quality 1–4**; to carry both Armor and a Shield, place the Shield in your **Other** slot.)*
 
 ### Swappable Slots & Automatic Lifestyle
 
 - **Automatic Lifestyle:** Normal housing, daily meals, station-appropriate wardrobe, ward transit tolls, a legal `1d4` mundane utility knife, and a legal Fair Steel `1d6` dueling blade (if your Status grants Sword Rights) remain automatic and never consume slots. Standard Civil Spire carry and disarmament laws always apply.
 - **Swapping Gear:** Given reasonable time inside the Spire or an area of strong family/guild influence (downtime, an armory visit, or overnight requisition), you may freely swap catalog gear in and out of your slots up to each slot's `Item / Quality` limit, and damaged baseline slot gear is automatically repaired or replaced.
-- **The 3 Base Slots + 1 Class Slot:**
-  - **Base Defence (`1` Slot):** Primary Armor suit *(plus `1` Shield **or** Reactive Defense Device up to your Defence `Item / Quality`, following the Third-Item rule: Shield or Reactive Device, never both)*.
+- **The 3 Base Slots (Plus Class `Other` Where Listed):**
+  - **Base Defence (`1` Item Only):** A **single** defensive item—`1` Armor suit, **or** `1` Shield, **or** `1` Reactive Defense Device. If a character wants **both** Armor and a Shield (or Armor and a Reactive Defense Device), the second item must occupy their **`Other`** slot *(still following the Third-Item rule: never equip both a Shield and a Reactive Defense Device at the same time)*.
   - **Offence (`1` Slot):** Primary Weapon *(melee, ranged, or unarmed handwraps/knuckles)*.
-  - **Other (`1` Slot):** Primary utility item, worn/held apparatus, kit, or protective rig.
-  - **Class Slot (`1` Slot):** Dedicated 4th slot defined on your Core Class table.
+  - **Other (`1` Slot):** A single utility item, worn/held apparatus, kit, protective rig, **or** a secondary combat item (such as a Shield when Base Defence holds Armor).
+  - **Class `Other` *(Final Column, When Listed)*:** Class-specific extra slot or playability provision defined on your Core Class table (blank `—` for most classes).
 
 ---
 
@@ -66,6 +66,16 @@ Because your **Social + Class** line handles normal `Level` to `Level - 2` swapp
   3. **Extra Permanent Slot:** An additional permanent swappable slot at your current `Item / Quality` rating.
 - **Royal Decree (*"In the King's Name"*):** The rarest reward, granted directly by the Crown or a royal bailiff. Grants **either** an **Item 11–12 Relic / Bespoke Masterwork** (outside the 10 Spire retail lists) **or** a **slot-free Quality `10` item** exempt from normal slot limits and social-grade restrictions.
 - **Replacement Tiers:** Both Writs and Decrees still follow the three durability tiers—**Lesser** (single physical item; no replacement if lost/destroyed), **Standard** (catalog item; automatically repaired/replaced at Downtime), and **Greater** (unique/relic item with a recorded value; if lost/destroyed, converts into a Standard Writ/Decree of equivalent tier).
+
+### Group Honors, Positions, and Punishments
+
+Beyond individual item Writs and Royal Decrees, a character's House, Guild, Regiment, Collegium, Syndicate, or the Crown can grant or impose institutional adjustments that **directly modify any part of your combined Class + Social benefits** (`Share`, `Defence`, `Offence`, `Other`, `Consumables`, class `Other` entries, or institutional privileges):
+
+- **Group Honors *(Earned Distinctions & Citations)*:** Formal commendations for notable service (e.g., *Regimental Citation*, *Guild Master's Mark*, *House Champion*, *Collegium Fellow*). Grant lasting bonuses to your Class + Social line—such as **`+1` Quality** in a chosen slot, **`+1` Consumables**, or a permanent **`Share`** stipend boost—alongside institutional prestige.
+- **Positions *(Active Offices & Appointments)*:** Formal posts within an organization (e.g., *Armory Quartermaster*, *Expedition Factor*, *House Guard Captain*, *Ward Inspector*, *Junior Magistrate*). Modify any Class + Social benefits relevant to the job—such as higher **`Item`** or **`Quality`** in specific slots, added **`Share`**, extra **`Consumables`**, or a role-specific temporary slot—**for as long as you hold the position and meet its obligations**. Resigning, retiring, or being removed ends the Position's modifiers.
+- **Punishments *(Censure, Probation & Garnishment)*:** Institutional sanctions for misconduct, failure, scandal, or unpaid obligations short of full expulsion or a Social Fall (e.g., *Stipend Garnishment*, *Armory Restriction*, *Probationary Rank*, *Suspended Privileges*). Impose penalties on any Class + Social benefits—such as **`–1` to `–2` Item or Quality** in affected slots, reduced or frozen **`Share`**, reduced **`Consumables`**, or suspended access to a class `Other` slot or `Group Writ`—until the sentence, debt, or redemption requirement is fulfilled.
+
+*(Standard Spire retail caps—`Item 10` and `Quality 10`—still apply to Honors and Positions unless explicitly backed by a Royal Decree; final slot values never drop below `Item 1` / `Quality 1` or `0 gp` `Share` under Punishments.)*
 
 ---
 
@@ -149,44 +159,44 @@ Players have 2 options when buying higher Status:
 
 ## Core Class Tables
 
-Each slot cell lists **`Item / +Quality`**. Add your **Starting Social Base Quality** to each slot's **`+Quality`** (minimum final Quality **`1`**, maximum **`10`**). Your **Class Slot** adds your Starting Social Base Quality in the same way.
+Each slot cell lists **`Item / +Quality`**. Add your **Starting Social Base Quality** to each slot's **`+Quality`** (minimum final Quality **`1`**, maximum **`10`**). The final **`Other`** column is reserved for class-specific playability slots or features (currently populated only for **Clockwork Rifleman**, **Marksman**, and **Soldier**; when populated, add your Starting Social Base Quality in the same way).
 
 ### Chirurgeon
-*Role Focus:* Full `Other` (`L`), high `Consumables`, and a dedicated **Medical / Surgical Rig** (`L`).
+*Role Focus:* Full `Other` (`L`), high `Consumables`, `Defence`/`Offence` (`L-2`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Medical / Surgical Rig) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +0 | 1 / +0 | 1 / +1 | +2 | 1 / +2 |
-| 2 | +0 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | 2 / +2 |
-| 3 | +5 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | 3 / +3 |
-| 4 | +5 gp | 2 / +1 | 2 / +1 | 4 / +2 | +3 | 4 / +3 |
-| 5 | +5 gp | 3 / +1 | 3 / +1 | 5 / +3 | +4 | 5 / +4 |
-| 6 | +10 gp | 4 / +1 | 4 / +1 | 6 / +3 | +4 | 6 / +4 |
-| 7 | +10 gp | 5 / +2 | 5 / +2 | 7 / +4 | +5 | 7 / +5 |
-| 8 | +15 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | 8 / +5 |
-| 9 | +15 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | 9 / +6 |
-| 10 | +20 gp | 8 / +3 | 8 / +3 | 10 / +6 | +6 | 10 / +6 |
+| 1 | +0 gp | 1 / +0 | 1 / +0 | 1 / +1 | +2 | — |
+| 2 | +0 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | — |
+| 3 | +5 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | — |
+| 4 | +5 gp | 2 / +1 | 2 / +1 | 4 / +2 | +3 | — |
+| 5 | +5 gp | 3 / +1 | 3 / +1 | 5 / +3 | +4 | — |
+| 6 | +10 gp | 4 / +1 | 4 / +1 | 6 / +3 | +4 | — |
+| 7 | +10 gp | 5 / +2 | 5 / +2 | 7 / +4 | +5 | — |
+| 8 | +15 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
+| 9 | +15 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
+| 10 | +20 gp | 8 / +3 | 8 / +3 | 10 / +6 | +6 | — |
 
 ### Clockwork Engineer
-*Role Focus:* Full `Other` (`L`), balanced `Defence`/`Offence` (`L-1`), and a dedicated **Prototype / Apparatus Slot** (`L`).
+*Role Focus:* Full `Other` (`L`), balanced `Defence`/`Offence` (`L-1`), solid `Consumables`.
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Prototype / Apparatus) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | 1 / +2 |
-| 2 | +0 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | 2 / +2 |
-| 3 | +5 gp | 2 / +1 | 2 / +1 | 3 / +2 | +1 | 3 / +3 |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | 4 / +3 |
-| 5 | +5 gp | 4 / +2 | 4 / +2 | 5 / +3 | +2 | 5 / +4 |
-| 6 | +10 gp | 5 / +2 | 5 / +2 | 6 / +3 | +2 | 6 / +4 |
-| 7 | +10 gp | 6 / +3 | 6 / +3 | 7 / +4 | +2 | 7 / +5 |
-| 8 | +15 gp | 7 / +3 | 7 / +3 | 8 / +5 | +3 | 8 / +5 |
-| 9 | +15 gp | 8 / +4 | 8 / +4 | 9 / +5 | +3 | 9 / +6 |
-| 10 | +20 gp | 9 / +4 | 9 / +4 | 10 / +6 | +3 | 10 / +6 |
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +0 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | — |
+| 3 | +5 gp | 2 / +1 | 2 / +1 | 3 / +2 | +1 | — |
+| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | — |
+| 5 | +5 gp | 4 / +2 | 4 / +2 | 5 / +3 | +2 | — |
+| 6 | +10 gp | 5 / +2 | 5 / +2 | 6 / +3 | +2 | — |
+| 7 | +10 gp | 6 / +3 | 6 / +3 | 7 / +4 | +2 | — |
+| 8 | +15 gp | 7 / +3 | 7 / +3 | 8 / +5 | +3 | — |
+| 9 | +15 gp | 8 / +4 | 8 / +4 | 9 / +5 | +3 | — |
+| 10 | +20 gp | 9 / +4 | 9 / +4 | 10 / +6 | +3 | — |
 
 ### Clockwork Rifleman
-*Role Focus:* Dedicated **Ranged Firearm Slot** (`L`, starting at `+4` Quality so even low-status Riflemen can field a working cartridge arm) plus `Defence`/`Offence` (`L-1`).
+*Role Focus:* `Defence`/`Offence` (`L-1`), `Other` (`L-2`), plus a dedicated **Ranged Firearm Slot** in the final `Other` column (`L`, starting at `+4` Quality so Riflemen stay viable with cartridge arms).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Ranged Firearm) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
 | 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 1 / +4 |
 | 2 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 2 / +4 |
@@ -200,25 +210,25 @@ Each slot cell lists **`Item / +Quality`**. Add your **Starting Social Base Qual
 | 10 | +15 gp | 9 / +4 | 9 / +4 | 8 / +3 | +2 | 10 / +6 |
 
 ### Grey Marketeer
-*Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), and a **Black-Market Flex Slot** (`L-1`, usable for either `Offence` or `Other`).
+*Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Black-Market Flex) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +10 gp | 1 / +0 | 1 / +1 | 1 / +1 | +2 | 1 / +1 |
-| 2 | +15 gp | 1 / +0 | 1 / +1 | 2 / +1 | +2 | 1 / +1 |
-| 3 | +25 gp | 1 / +0 | 2 / +1 | 3 / +2 | +3 | 2 / +2 |
-| 4 | +35 gp | 2 / +1 | 3 / +2 | 4 / +2 | +3 | 3 / +2 |
-| 5 | +45 gp | 3 / +1 | 4 / +2 | 5 / +3 | +4 | 4 / +3 |
-| 6 | +55 gp | 4 / +1 | 5 / +2 | 6 / +3 | +4 | 5 / +3 |
-| 7 | +65 gp | 5 / +2 | 6 / +3 | 7 / +4 | +5 | 6 / +4 |
-| 8 | +75 gp | 6 / +2 | 7 / +3 | 8 / +5 | +5 | 7 / +4 |
-| 9 | +85 gp | 7 / +2 | 8 / +4 | 9 / +5 | +6 | 8 / +5 |
-| 10 | +100 gp | 8 / +3 | 9 / +4 | 10 / +6 | +6 | 9 / +5 |
+| 1 | +10 gp | 1 / +0 | 1 / +1 | 1 / +1 | +2 | — |
+| 2 | +15 gp | 1 / +0 | 1 / +1 | 2 / +1 | +2 | — |
+| 3 | +25 gp | 1 / +0 | 2 / +1 | 3 / +2 | +3 | — |
+| 4 | +35 gp | 2 / +1 | 3 / +2 | 4 / +2 | +3 | — |
+| 5 | +45 gp | 3 / +1 | 4 / +2 | 5 / +3 | +4 | — |
+| 6 | +55 gp | 4 / +1 | 5 / +2 | 6 / +3 | +4 | — |
+| 7 | +65 gp | 5 / +2 | 6 / +3 | 7 / +4 | +5 | — |
+| 8 | +75 gp | 6 / +2 | 7 / +3 | 8 / +5 | +5 | — |
+| 9 | +85 gp | 7 / +2 | 8 / +4 | 9 / +5 | +6 | — |
+| 10 | +100 gp | 8 / +3 | 9 / +4 | 10 / +6 | +6 | — |
 
 ### Marksman
-*Role Focus:* Dedicated **Ranged Bow / Crossbow Slot** (`L`, starting at `+3` Quality for full bows/crossbows) plus `Defence`/`Offence`/`Other` (`L-1`).
+*Role Focus:* `Defence`/`Offence`/`Other` (`L-1`), plus a dedicated **Ranged Bow / Crossbow Slot** in the final `Other` column (`L`, starting at `+3` Quality so Marksmen stay viable with full ranged arms).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Ranged Bow / Crossbow) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
 | 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 1 / +3 |
 | 2 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 2 / +3 |
@@ -232,121 +242,121 @@ Each slot cell lists **`Item / +Quality`**. Add your **Starting Social Base Qual
 | 10 | +15 gp | 9 / +4 | 9 / +4 | 9 / +3 | +2 | 10 / +6 |
 
 ### Merchant
-*Role Focus:* Highest `Share` and `Consumables`, full `Other` (`L`), plus a **2nd `Other` (Trade) Slot** (`L-1`); `Defence`/`Offence` (`L-2`).
+*Role Focus:* Highest `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (2nd Other — Trade) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +20 gp | 1 / +0 | 1 / +0 | 1 / +1 | +3 | 1 / +1 |
-| 2 | +30 gp | 1 / +0 | 1 / +0 | 2 / +1 | +3 | 1 / +1 |
-| 3 | +45 gp | 1 / +0 | 1 / +0 | 3 / +2 | +4 | 2 / +2 |
-| 4 | +60 gp | 2 / +1 | 2 / +1 | 4 / +2 | +4 | 3 / +2 |
-| 5 | +75 gp | 3 / +1 | 3 / +1 | 5 / +3 | +5 | 4 / +3 |
-| 6 | +95 gp | 4 / +1 | 4 / +1 | 6 / +3 | +6 | 5 / +3 |
-| 7 | +115 gp | 5 / +2 | 5 / +2 | 7 / +4 | +6 | 6 / +4 |
-| 8 | +135 gp | 6 / +2 | 6 / +2 | 8 / +5 | +7 | 7 / +4 |
-| 9 | +155 gp | 7 / +2 | 7 / +2 | 9 / +5 | +7 | 8 / +5 |
-| 10 | +180 gp | 8 / +3 | 8 / +3 | 10 / +6 | +8 | 9 / +5 |
+| 1 | +20 gp | 1 / +0 | 1 / +0 | 1 / +1 | +3 | — |
+| 2 | +30 gp | 1 / +0 | 1 / +0 | 2 / +1 | +3 | — |
+| 3 | +45 gp | 1 / +0 | 1 / +0 | 3 / +2 | +4 | — |
+| 4 | +60 gp | 2 / +1 | 2 / +1 | 4 / +2 | +4 | — |
+| 5 | +75 gp | 3 / +1 | 3 / +1 | 5 / +3 | +5 | — |
+| 6 | +95 gp | 4 / +1 | 4 / +1 | 6 / +3 | +6 | — |
+| 7 | +115 gp | 5 / +2 | 5 / +2 | 7 / +4 | +6 | — |
+| 8 | +135 gp | 6 / +2 | 6 / +2 | 8 / +5 | +7 | — |
+| 9 | +155 gp | 7 / +2 | 7 / +2 | 9 / +5 | +7 | — |
+| 10 | +180 gp | 8 / +3 | 8 / +3 | 10 / +6 | +8 | — |
 
 ### Noble
-*Role Focus:* High `Share` and `Consumables`, full `Other` (`L`), plus a **2nd `Other` (Prestige) Slot** (`L-1`); `Defence`/`Offence` (`L-2`).
+*Role Focus:* High `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (2nd Other — Prestige) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +15 gp | 1 / +0 | 1 / +0 | 1 / +1 | +2 | 1 / +1 |
-| 2 | +25 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | 1 / +1 |
-| 3 | +35 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | 2 / +2 |
-| 4 | +45 gp | 2 / +1 | 2 / +1 | 4 / +2 | +3 | 3 / +2 |
-| 5 | +60 gp | 3 / +1 | 3 / +1 | 5 / +3 | +4 | 4 / +3 |
-| 6 | +75 gp | 4 / +1 | 4 / +1 | 6 / +3 | +4 | 5 / +3 |
-| 7 | +90 gp | 5 / +2 | 5 / +2 | 7 / +4 | +5 | 6 / +4 |
-| 8 | +110 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | 7 / +4 |
-| 9 | +130 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | 8 / +5 |
-| 10 | +150 gp | 8 / +3 | 8 / +3 | 10 / +6 | +6 | 9 / +5 |
+| 1 | +15 gp | 1 / +0 | 1 / +0 | 1 / +1 | +2 | — |
+| 2 | +25 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | — |
+| 3 | +35 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | — |
+| 4 | +45 gp | 2 / +1 | 2 / +1 | 4 / +2 | +3 | — |
+| 5 | +60 gp | 3 / +1 | 3 / +1 | 5 / +3 | +4 | — |
+| 6 | +75 gp | 4 / +1 | 4 / +1 | 6 / +3 | +4 | — |
+| 7 | +90 gp | 5 / +2 | 5 / +2 | 7 / +4 | +5 | — |
+| 8 | +110 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
+| 9 | +130 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
+| 10 | +150 gp | 8 / +3 | 8 / +3 | 10 / +6 | +6 | — |
 
 ### Officer
-*Role Focus:* Full `Defence` (`L`), strong `Offence`/`Other` (`L-1`), solid `Share`, and a **Command Sidearm / Kit Slot** (`L-2`).
+*Role Focus:* Full `Defence` (`L`), strong `Offence`/`Other` (`L-1`), solid `Share` & `Consumables`.
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Command Sidearm / Kit) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +5 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | 1 / +1 |
-| 2 | +5 gp | 2 / +1 | 1 / +1 | 1 / +1 | +1 | 1 / +1 |
-| 3 | +10 gp | 3 / +2 | 2 / +2 | 2 / +1 | +1 | 1 / +1 |
-| 4 | +15 gp | 4 / +2 | 3 / +2 | 3 / +2 | +2 | 2 / +2 |
-| 5 | +20 gp | 5 / +3 | 4 / +3 | 4 / +2 | +2 | 3 / +2 |
-| 6 | +25 gp | 6 / +3 | 5 / +3 | 5 / +2 | +2 | 4 / +2 |
-| 7 | +30 gp | 7 / +4 | 6 / +4 | 6 / +3 | +2 | 5 / +3 |
-| 8 | +35 gp | 8 / +4 | 7 / +4 | 7 / +3 | +3 | 6 / +3 |
-| 9 | +40 gp | 9 / +5 | 8 / +5 | 8 / +4 | +3 | 7 / +4 |
-| 10 | +50 gp | 10 / +5 | 9 / +5 | 9 / +4 | +3 | 8 / +4 |
+| 1 | +5 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +5 gp | 2 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 3 | +10 gp | 3 / +2 | 2 / +2 | 2 / +1 | +1 | — |
+| 4 | +15 gp | 4 / +2 | 3 / +2 | 3 / +2 | +2 | — |
+| 5 | +20 gp | 5 / +3 | 4 / +3 | 4 / +2 | +2 | — |
+| 6 | +25 gp | 6 / +3 | 5 / +3 | 5 / +2 | +2 | — |
+| 7 | +30 gp | 7 / +4 | 6 / +4 | 6 / +3 | +2 | — |
+| 8 | +35 gp | 8 / +4 | 7 / +4 | 7 / +3 | +3 | — |
+| 9 | +40 gp | 9 / +5 | 8 / +5 | 8 / +4 | +3 | — |
+| 10 | +50 gp | 10 / +5 | 9 / +5 | 9 / +4 | +3 | — |
 
 ### Pugilist
-*Role Focus:* Full `Defence` and `Offence` (`L`, applying to unarmed handwraps/knuckles & concealed weave), `Other` (`L-1`), and a **Mobility / Concealed Wear Slot** (`L-2`).
+*Role Focus:* Full `Defence` and `Offence` (`L`, applying to unarmed handwraps/knuckles & concealed weave), `Other` (`L-1`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Mobility / Concealed Wear) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +1 | 1 / +1 |
-| 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +1 | 1 / +1 |
-| 3 | +0 gp | 3 / +2 | 3 / +2 | 2 / +0 | +1 | 1 / +1 |
-| 4 | +5 gp | 4 / +2 | 4 / +2 | 3 / +1 | +2 | 2 / +2 |
-| 5 | +5 gp | 5 / +3 | 5 / +3 | 4 / +1 | +2 | 3 / +2 |
-| 6 | +5 gp | 6 / +3 | 6 / +3 | 5 / +1 | +2 | 4 / +2 |
-| 7 | +10 gp | 7 / +4 | 7 / +4 | 6 / +2 | +2 | 5 / +3 |
-| 8 | +10 gp | 8 / +4 | 8 / +5 | 7 / +2 | +3 | 6 / +3 |
-| 9 | +10 gp | 9 / +5 | 9 / +5 | 8 / +2 | +3 | 7 / +4 |
-| 10 | +15 gp | 10 / +5 | 10 / +6 | 9 / +3 | +3 | 8 / +4 |
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +1 | — |
+| 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +1 | — |
+| 3 | +0 gp | 3 / +2 | 3 / +2 | 2 / +0 | +1 | — |
+| 4 | +5 gp | 4 / +2 | 4 / +2 | 3 / +1 | +2 | — |
+| 5 | +5 gp | 5 / +3 | 5 / +3 | 4 / +1 | +2 | — |
+| 6 | +5 gp | 6 / +3 | 6 / +3 | 5 / +1 | +2 | — |
+| 7 | +10 gp | 7 / +4 | 7 / +4 | 6 / +2 | +2 | — |
+| 8 | +10 gp | 8 / +4 | 8 / +5 | 7 / +2 | +3 | — |
+| 9 | +10 gp | 9 / +5 | 9 / +5 | 8 / +2 | +3 | — |
+| 10 | +15 gp | 10 / +5 | 10 / +6 | 9 / +3 | +3 | — |
 
 ### Rake
-*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), elevated `Share` & `Consumables`, and a **Salon / Dueling Gear Slot** (`L-2`).
+*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), elevated `Share` & `Consumables`.
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Salon / Dueling Gear) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +10 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | 1 / +1 |
-| 2 | +15 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | 1 / +1 |
-| 3 | +20 gp | 2 / +1 | 3 / +2 | 2 / +2 | +2 | 1 / +1 |
-| 4 | +25 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | 2 / +2 |
-| 5 | +35 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | 3 / +2 |
-| 6 | +40 gp | 5 / +2 | 6 / +3 | 5 / +3 | +3 | 4 / +2 |
-| 7 | +50 gp | 6 / +3 | 7 / +4 | 6 / +4 | +3 | 5 / +3 |
-| 8 | +60 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | 6 / +3 |
-| 9 | +70 gp | 8 / +4 | 9 / +5 | 8 / +5 | +4 | 7 / +4 |
-| 10 | +80 gp | 9 / +4 | 10 / +5 | 9 / +5 | +4 | 8 / +4 |
+| 1 | +10 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +15 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | — |
+| 3 | +20 gp | 2 / +1 | 3 / +2 | 2 / +2 | +2 | — |
+| 4 | +25 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | — |
+| 5 | +35 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | — |
+| 6 | +40 gp | 5 / +2 | 6 / +3 | 5 / +3 | +3 | — |
+| 7 | +50 gp | 6 / +3 | 7 / +4 | 6 / +4 | +3 | — |
+| 8 | +60 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | — |
+| 9 | +70 gp | 8 / +4 | 9 / +5 | 8 / +5 | +4 | — |
+| 10 | +80 gp | 9 / +4 | 10 / +5 | 9 / +5 | +4 | — |
 
 ### Scholar
-*Role Focus:* Full `Other` (`L`), elevated `Share` & `Consumables`, `Defence`/`Offence` (`L-2`), and a dedicated **Analytical / Reactive Slot** (`L`).
+*Role Focus:* Full `Other` (`L`), elevated `Share` & `Consumables`, `Defence`/`Offence` (`L-2`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Analytical / Reactive) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +5 gp | 1 / +0 | 1 / +0 | 1 / +1 | +1 | 1 / +2 |
-| 2 | +5 gp | 1 / +0 | 1 / +0 | 2 / +1 | +1 | 2 / +2 |
-| 3 | +10 gp | 1 / +0 | 1 / +0 | 3 / +2 | +2 | 3 / +3 |
-| 4 | +15 gp | 2 / +1 | 2 / +1 | 4 / +2 | +2 | 4 / +3 |
-| 5 | +20 gp | 3 / +1 | 3 / +1 | 5 / +3 | +2 | 5 / +4 |
-| 6 | +25 gp | 4 / +1 | 4 / +1 | 6 / +3 | +3 | 6 / +4 |
-| 7 | +30 gp | 5 / +2 | 5 / +2 | 7 / +4 | +3 | 7 / +5 |
-| 8 | +35 gp | 6 / +2 | 6 / +2 | 8 / +5 | +3 | 8 / +5 |
-| 9 | +40 gp | 7 / +2 | 7 / +2 | 9 / +5 | +4 | 9 / +6 |
-| 10 | +50 gp | 8 / +3 | 8 / +3 | 10 / +6 | +4 | 10 / +6 |
+| 1 | +5 gp | 1 / +0 | 1 / +0 | 1 / +1 | +1 | — |
+| 2 | +5 gp | 1 / +0 | 1 / +0 | 2 / +1 | +1 | — |
+| 3 | +10 gp | 1 / +0 | 1 / +0 | 3 / +2 | +2 | — |
+| 4 | +15 gp | 2 / +1 | 2 / +1 | 4 / +2 | +2 | — |
+| 5 | +20 gp | 3 / +1 | 3 / +1 | 5 / +3 | +2 | — |
+| 6 | +25 gp | 4 / +1 | 4 / +1 | 6 / +3 | +3 | — |
+| 7 | +30 gp | 5 / +2 | 5 / +2 | 7 / +4 | +3 | — |
+| 8 | +35 gp | 6 / +2 | 6 / +2 | 8 / +5 | +3 | — |
+| 9 | +40 gp | 7 / +2 | 7 / +2 | 9 / +5 | +4 | — |
+| 10 | +50 gp | 8 / +3 | 8 / +3 | 10 / +6 | +4 | — |
 
 ### Scout
-*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), and a **Backup Weapon / Sapper Rig Slot** (`L-2`).
+*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), solid `Consumables`.
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Backup Weapon / Sapper Rig) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | 1 / +1 |
-| 2 | +0 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | 1 / +1 |
-| 3 | +0 gp | 2 / +1 | 3 / +2 | 2 / +2 | +1 | 1 / +1 |
-| 4 | +5 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | 2 / +2 |
-| 5 | +5 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | 3 / +2 |
-| 6 | +5 gp | 5 / +2 | 6 / +3 | 5 / +3 | +2 | 4 / +2 |
-| 7 | +10 gp | 6 / +3 | 7 / +4 | 6 / +4 | +2 | 5 / +3 |
-| 8 | +10 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | 6 / +3 |
-| 9 | +10 gp | 8 / +4 | 9 / +5 | 8 / +5 | +3 | 7 / +4 |
-| 10 | +15 gp | 9 / +4 | 10 / +5 | 9 / +5 | +3 | 8 / +4 |
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +0 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | — |
+| 3 | +0 gp | 2 / +1 | 3 / +2 | 2 / +2 | +1 | — |
+| 4 | +5 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | — |
+| 5 | +5 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | — |
+| 6 | +5 gp | 5 / +2 | 6 / +3 | 5 / +3 | +2 | — |
+| 7 | +10 gp | 6 / +3 | 7 / +4 | 6 / +4 | +2 | — |
+| 8 | +10 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | — |
+| 9 | +10 gp | 8 / +4 | 9 / +5 | 8 / +5 | +3 | — |
+| 10 | +15 gp | 9 / +4 | 10 / +5 | 9 / +5 | +3 | — |
 
 ### Soldier
-*Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`), plus a **2nd Offence (Backup Weapon) Slot** (`L-2`).
+*Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`), plus a **2nd, less powerful weapon slot (melee or ranged)** in the final `Other` column (`L-2`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (2nd Offence — Backup) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
 | 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 1 / +1 |
 | 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +0 | 1 / +1 |
@@ -360,42 +370,44 @@ Each slot cell lists **`Item / +Quality`**. Add your **Starting Social Base Qual
 | 10 | +15 gp | 10 / +6 | 10 / +6 | 8 / +3 | +2 | 8 / +4 |
 
 ### Survivor
-*Role Focus:* Full `Other` (`L`), strong `Defence`/`Offence` (`L-1`), and a **Clandestine / Tool Slot** (`L-1`).
+*Role Focus:* Full `Other` (`L`), strong `Defence`/`Offence` (`L-1`), solid `Share` & `Consumables`.
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Clandestine / Tool) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | 1 / +1 |
-| 2 | +5 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | 1 / +1 |
-| 3 | +5 gp | 2 / +1 | 2 / +2 | 3 / +2 | +1 | 2 / +2 |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | 3 / +2 |
-| 5 | +10 gp | 4 / +2 | 4 / +3 | 5 / +3 | +2 | 4 / +3 |
-| 6 | +10 gp | 5 / +2 | 5 / +3 | 6 / +3 | +2 | 5 / +3 |
-| 7 | +15 gp | 6 / +3 | 6 / +4 | 7 / +4 | +2 | 6 / +4 |
-| 8 | +15 gp | 7 / +3 | 7 / +4 | 8 / +4 | +3 | 7 / +4 |
-| 9 | +20 gp | 8 / +4 | 8 / +5 | 9 / +5 | +3 | 8 / +5 |
-| 10 | +25 gp | 9 / +4 | 9 / +5 | 10 / +5 | +3 | 9 / +5 |
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +5 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | — |
+| 3 | +5 gp | 2 / +1 | 2 / +2 | 3 / +2 | +1 | — |
+| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | — |
+| 5 | +10 gp | 4 / +2 | 4 / +3 | 5 / +3 | +2 | — |
+| 6 | +10 gp | 5 / +2 | 5 / +3 | 6 / +3 | +2 | — |
+| 7 | +15 gp | 6 / +3 | 6 / +4 | 7 / +4 | +2 | — |
+| 8 | +15 gp | 7 / +3 | 7 / +4 | 8 / +4 | +3 | — |
+| 9 | +20 gp | 8 / +4 | 8 / +5 | 9 / +5 | +3 | — |
+| 10 | +25 gp | 9 / +4 | 9 / +5 | 10 / +5 | +3 | — |
 
 ### WarRider
-*Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`), and a **Mount & Barding Slot** (`L-1`).
+*Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Class Slot (Mount & Barding) |
+| Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 1 / +1 |
-| 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +0 | 1 / +1 |
-| 3 | +5 gp | 3 / +2 | 3 / +2 | 1 / +0 | +0 | 2 / +2 |
-| 4 | +5 gp | 4 / +2 | 4 / +2 | 2 / +1 | +1 | 3 / +2 |
-| 5 | +5 gp | 5 / +3 | 5 / +3 | 3 / +1 | +1 | 4 / +3 |
-| 6 | +10 gp | 6 / +3 | 6 / +3 | 4 / +1 | +1 | 5 / +3 |
-| 7 | +10 gp | 7 / +4 | 7 / +4 | 5 / +2 | +1 | 6 / +4 |
-| 8 | +15 gp | 8 / +5 | 8 / +5 | 6 / +2 | +2 | 7 / +4 |
-| 9 | +15 gp | 9 / +5 | 9 / +5 | 7 / +2 | +2 | 8 / +5 |
-| 10 | +20 gp | 10 / +6 | 10 / +6 | 8 / +3 | +2 | 9 / +5 |
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | — |
+| 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +0 | — |
+| 3 | +5 gp | 3 / +2 | 3 / +2 | 1 / +0 | +0 | — |
+| 4 | +5 gp | 4 / +2 | 4 / +2 | 2 / +1 | +1 | — |
+| 5 | +5 gp | 5 / +3 | 5 / +3 | 3 / +1 | +1 | — |
+| 6 | +10 gp | 6 / +3 | 6 / +3 | 4 / +1 | +1 | — |
+| 7 | +10 gp | 7 / +4 | 7 / +4 | 5 / +2 | +1 | — |
+| 8 | +15 gp | 8 / +5 | 8 / +5 | 6 / +2 | +2 | — |
+| 9 | +15 gp | 9 / +5 | 9 / +5 | 7 / +2 | +2 | — |
+| 10 | +20 gp | 10 / +6 | 10 / +6 | 8 / +3 | +2 | — |
 
 ---
 
 ## Equipment Lists (Items 1–10)
 
 Each **Item (`1`–`10`)** corresponds to one Equipment List below (aligned to Pathfinder Item Levels `1–10`). A character may freely swap in any item from **their slot's Item List (or any lower Item List)** up to their slot's **Quality (`1`–`10`)**.
+
+> **Design Goal (Printable Player Handouts):** Keep the core reference unified here while structuring each Item List cleanly so they can later be exported as **printable shopping/equip handouts** for easy table play. Once finalized, class tables will also be reviewed alongside core class sheets to decide whether they merge into one combined class table or remain separate.
 
 ### Item List 1 — Mundane & Level 1 Gear *(Example Starter List)*
 
