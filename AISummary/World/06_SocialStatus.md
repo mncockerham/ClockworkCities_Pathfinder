@@ -78,9 +78,9 @@ Inner Warrens Nameless (0 vote) → Serfs & Debtors (0; <5% freed, 95% via 10 yr
 - **Automatic Lifestyle:** Housing, meals, clothes, ward tolls, and legal `1d4` knife are free/automatic for your Social Class; Downtime resets wealth/gear to Social Class baseline automatically.
 - **4 Monthly-Refreshing Stats (Social Base + Class Modifiers):**
   1. **Equipment Budget (`8–80 gp`):** Total cap across non-Writ permanent gear (intentionally prevents buying `100+ gp` `Striking`/`+1 Armor` out of pocket; damaged baseline gear auto-restores at Downtime).
-  2. **Monthly Spending (`1–75 gp`):** Discretionary cash for consumables, bribes, living above station (cannot pool with Equipment Budget; resets at Downtime).
+  2. **Monthly Spending `(Max Item)` (`1 (1) gp` to `75 (4) gp`):** Discretionary cash for consumables, bribes, living above station; parenthetical `(Max Item)` = `max(1, round(∛Base Monthly))` caps the maximum `gp` cost of any single consumable bought for a Consumable Slot, anchored strictly to Social Class (cannot pool with Equipment Budget; resets at Downtime).
   3. **Equipment Slots (`2–3` base + martial bonuses):** Permanent gear slots (*Marksmen* & *Clockwork Riflemen* also get 1 free mundane base ranged weapon at `0 gp` taking `1` slot, losing `1` slot if carrying zero ranged weapons).
-  4. **Consumable Slots (`0–4` base):** Single-use items bought from Monthly Spending (Influence classes Noble/Merchant/Grey Marketeer gain `+50%/+50%/+25%` Monthly Spending and `+4/+6/+4` Consumable Slots).
+  4. **Consumable Slots (`0–4` base):** Single-use items bought from Monthly Spending, each `≤ (Max Item)` (Influence classes Noble/Merchant/Grey Marketeer gain `+50%/+50%/+25%` Monthly Spending [total pool only] and `+4/+6/+4` Consumable Slots).
 - **Group Writs & Royal Decrees (3 Tiers for `100–2,000+ gp` Gear):**
   - **Group Writ:** Exempts item from `gp` Budget; uses `1 Equipment Slot`.
   - **Royal Decree (*"In the King's Name"*):** Exempts item from **both** Budget and Slots (`0` slots).

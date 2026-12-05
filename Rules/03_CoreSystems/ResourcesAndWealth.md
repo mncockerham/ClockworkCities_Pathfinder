@@ -78,36 +78,39 @@ Every character's access to equipment, consumables, and discretionary coin is go
    - The maximum **total `gp` (Labor / Nobel) value** allowed across all non-Writ permanent items held in your **Equipment Slots**.
    - Even at the highest aristocratic ranks, Equipment Budget grants only a **modest `+1` bump in baseline gear** (e.g., Full Plate plus a single `+1 Niracrest` weapon)—never allowing a player to buy mid- or high-tier enhanced armaments out of pocket.
    - During each monthly/Downtime refresh, any lost, damaged, or destroyed baseline gear within your Equipment Budget is **automatically repaired or replaced at zero cost**, and you may freely swap non-Writ slot items within your budget.
-2. **Monthly Spending *(Discretionary Cash Refresh)*:**
-   - Liquid personal cash refreshed each month/Downtime. Growth across Social Classes is noticeable—allowing wealthy characters to fund bribes, high-stakes wagers, travel beyond their station, and full belts of consumables—without breaking combat balance.
-   - **Primary Tactical Use:** Purchasing single-use **Consumables** up to your **Consumable Slots** ceiling.
+2. **Monthly Spending *(Discretionary Cash & Per-Consumable Cap — Format: `Total (Max Item)`)*:**
+   - Listed as **`Total gp (Max Item gp)`**—for example, `8 gp (2 gp)` means you have **`8 gp` in liquid Monthly Spending**, and **no single consumable** you purchase to fill a Consumable Slot may cost more than **`2 gp`**.
+   - **Cube-Root Per-Item Cap Formula:** The parenthetical **`(Max Item)`** value is derived from the **cube root of your Social Class's base Monthly Spending**, rounded to the nearest whole `gp` with a minimum of **`(1 gp)`** (e.g., `8 gp → (2 gp)`, `27 gp → (3 gp)`, `64 gp → (4 gp)`):
+     $$\text{Max Consumable Value} = \max\!\left(1\text{ gp},\ \text{round}\!\left(\sqrt[3]{\text{Base Monthly Spending}}\right)\right)$$
+   - Liquid personal cash refreshes each month/Downtime. Growth across Social Classes rewards higher standing with deeper spending pools (bribes, high-stakes wagers, travel beyond station) and a gradual, grounded step-up in **`(Max Item)`** per-consumable quality (`1 gp → 4 gp`, rewarding status without creating orders-of-magnitude combat gaps) while preserving lower Social Classes' ability to fill their slots up to their allowance.
+   - **Primary Tactical Use:** Purchasing single-use **Consumables** (each costing `≤ (Max Item)`) up to your **Consumable Slots** ceiling.
    - **Strict Firewall:** Monthly Spending **cannot** be pooled with your Equipment Budget or hoarded across months to overbuy permanent equipment. Any unspent surplus resets at Downtime (returned to your organization for potential Standing gains if aligned, or lost to vice, taxes, and extortion if unaligned).
 3. **Equipment Slots *(Permanent Gear Capacity)*:**
    - The maximum number of permanent combat, protective, or specialized utility items (weapons, armor, shields, respirators, diagnostic rigs, clockwork tools) you can maintain and field across adventures.
    - Any combination of items is permitted (e.g., 3 weapons, or 1 armor + 1 rifle + 1 shield + 2 tools)—players are never forced into a fixed weapon/armor/item trinity.
 4. **Consumables *(Consumable Slots)*:**
-   - The maximum number of **single-use (`1-and-done`) items**—such as **Commercial Battle Consumables & Pocket Gadgets** (*Equipment Catalog §8*), healing coagulants/sera, antitoxins, and signal flares—that you may purchase using your **Monthly Spending** and carry per refresh.
+   - The maximum number of **single-use (`1-and-done`) items**—such as **Commercial Battle Consumables & Pocket Gadgets** (*Equipment Catalog §8*), healing coagulants/sera, antitoxins, and signal flares—that you may purchase using your **Monthly Spending** (respecting your Social Class **`(Max Item)`** cap per consumable) and carry per refresh.
 
 ---
 
 ### B. Social Class Base Resource Table (`1 gp = 1 Labor [L]`, `10 gp = 1 Nobel [N]`)
 
-| Social Class Bracket | Status Range | 1) Equipment Budget | 2) Monthly Spending | 3) Equipment Slots | 4) Consumable Slots | Typical Baseline Gear Benchmark |
+| Social Class Bracket | Status Range | 1) Equipment Budget | 2) Monthly Spending *(Max Item = `round(∛Base)`, min `1`)* | 3) Equipment Slots | 4) Consumable Slots | Typical Baseline Gear Benchmark |
 |---|:---:|:---:|:---:|:---:|:---:|---|
-| **Non-Citizen / Warrens Outcast** | $\le 0$ | **8 gp** *(8 L)* | **1 gp** *(1 L)* | **2** | **0** | Leather (`2 gp`) + bow, club, or axe (`1–3 gp`) |
-| **Penal / Bondsman / Indentured** | 1–10 | **8 gp** *(8 L)* | **1 gp** *(1 L)* | **2** | **0** | Basic work/penal tools + padded coat |
-| **Unskilled Physical Labor** | 6–18 | **12 gp** *(1 N, 2 L)* | **2 gp** *(2 L)* | **3** | **0** | Leather + melee weapon + standard crossbow |
-| **Trusted Laborers** | 11–24 | **16 gp** *(1 N, 6 L)* | **4 gp** *(4 L)* | **3** | **1** | Studded vest + melee OR 1 scrap/service pistol (`12 gp`) |
-| **Apprentices & Enlisted Recruits** | 21–33 | **20 gp** *(2 N)* | **5 gp** *(5 L)* | **3** | **1** | Service breastplate (`8 gp`) + crossbow or sidearm |
-| **Freemen / Freewomen** | 16–30 | **25 gp** *(2 N, 5 L)* | **8 gp** *(8 L)* | **3** | **1** | Breastplate + Neither pistol/rifle (`12–14 gp`) |
-| **Guild Craftsmen & Artisans** | 26–55 | **30 gp** *(3 N)* | **10 gp** *(1 N)* | **3** | **1** | Masterwork tools + rifle/pistol + breather mask |
-| **Military & Constabulary** | 26–65 | **35 gp** *(3 N, 5 L)* | **8 gp** *(8 L)* | **3** | **1** | Service Arc Rifle (`14 gp`) + Breastplate + Shield/Sidearm |
-| **Academia & University** | 45–70 | **35 gp** *(3 N, 5 L)* | **12 gp** *(1 N, 2 L)* | **3** | **2** | Hazard/diagnostic gear + 2 chemical/medical consumables |
-| **Standard Merchants** | 30–70 | **35 gp** *(3 N, 5 L)* | **18 gp** *(1 N, 8 L)* | **3** | **2** | Fine mundane kit + cash for 2 battle consumables |
-| **Lesser Nobility (Working Gentry)** | 55–68 | **45 gp** *(4 N, 5 L)* | **20 gp** *(2 N)* | **3** | **2** | Either 1 `+1 Niracrest` blade (`36 gp`) OR full mundane kit |
-| **Standard Nobility (Landed Peers)** | 65–80 | **60 gp** *(6 N)* | **35 gp** *(3 N, 5 L)* | **3** | **3** | 1 `+1 Niracrest` rapier/pistol (`37–50 gp`) + light armor |
-| **Wall Merchants** | 80–90 | **75 gp** *(7 N, 5 L)* | **60 gp** *(6 N)* | **3** | **4** | 1 `+1 Niracrest` firearm + hazmat/coat; 4 consumables |
-| **Great House Nobles** | 85–95 | **80 gp** *(8 N)* | **75 gp** *(7 N, 5 L)* | **3** | **4** | Full Plate (`30 gp`) + 1 `+1 Niracrest` weapon; 4 consumables |
+| **Non-Citizen / Warrens Outcast** | $\le 0$ | **8 gp** *(8 L)* | **1 gp (1 gp)** *(1 L)* | **2** | **0** | Leather (`2 gp`) + bow, club, or axe (`1–3 gp`) |
+| **Penal / Bondsman / Indentured** | 1–10 | **8 gp** *(8 L)* | **1 gp (1 gp)** *(1 L)* | **2** | **0** | Basic work/penal tools + padded coat |
+| **Unskilled Physical Labor** | 6–18 | **12 gp** *(1 N, 2 L)* | **2 gp (1 gp)** *(2 L)* | **3** | **0** | Leather + melee weapon + standard crossbow |
+| **Trusted Laborers** | 11–24 | **16 gp** *(1 N, 6 L)* | **4 gp (2 gp)** *(4 L)* | **3** | **1** | Studded vest + melee OR 1 scrap/service pistol (`12 gp`) |
+| **Apprentices & Enlisted Recruits** | 21–33 | **20 gp** *(2 N)* | **5 gp (2 gp)** *(5 L)* | **3** | **1** | Service breastplate (`8 gp`) + crossbow or sidearm |
+| **Freemen / Freewomen** | 16–30 | **25 gp** *(2 N, 5 L)* | **8 gp (2 gp)** *(8 L)* | **3** | **1** | Breastplate + Neither pistol/rifle (`12–14 gp`) |
+| **Guild Craftsmen & Artisans** | 26–55 | **30 gp** *(3 N)* | **10 gp (2 gp)** *(1 N)* | **3** | **1** | Masterwork tools + rifle/pistol + breather mask |
+| **Military & Constabulary** | 26–65 | **35 gp** *(3 N, 5 L)* | **8 gp (2 gp)** *(8 L)* | **3** | **1** | Service Arc Rifle (`14 gp`) + Breastplate + Shield/Sidearm |
+| **Academia & University** | 45–70 | **35 gp** *(3 N, 5 L)* | **12 gp (2 gp)** *(1 N, 2 L)* | **3** | **2** | Hazard/diagnostic gear + 2 chemical/medical consumables |
+| **Standard Merchants** | 30–70 | **35 gp** *(3 N, 5 L)* | **18 gp (3 gp)** *(1 N, 8 L)* | **3** | **2** | Fine mundane kit + cash for `≤ 3 gp` consumables |
+| **Lesser Nobility (Working Gentry)** | 55–68 | **45 gp** *(4 N, 5 L)* | **20 gp (3 gp)** *(2 N)* | **3** | **2** | Either 1 `+1 Niracrest` blade (`36 gp`) OR full mundane kit |
+| **Standard Nobility (Landed Peers)** | 65–80 | **60 gp** *(6 N)* | **35 gp (3 gp)** *(3 N, 5 L)* | **3** | **3** | 1 `+1 Niracrest` rapier/pistol (`37–50 gp`) + light armor |
+| **Wall Merchants** | 80–90 | **75 gp** *(7 N, 5 L)* | **60 gp (4 gp)** *(6 N)* | **3** | **4** | 1 `+1 Niracrest` firearm + hazmat/coat; `≤ 4 gp` consumables |
+| **Great House Nobles** | 85–95 | **80 gp** *(8 N)* | **75 gp (4 gp)** *(7 N, 5 L)* | **3** | **4** | Full Plate (`30 gp`) + 1 `+1 Niracrest` weapon; `≤ 4 gp` consumables |
 
 *(Note: Standard municipal Civil Spire carry, peace-bonding, and cartridge/converter checkout laws in the World Guide always apply regardless of what items occupy your slots).*
 
@@ -135,7 +138,7 @@ Character Class modifies your Social Class baseline as follows (**Martial** clas
 | | **Merchant** | — | **+50%** | — | **+6** |
 | | **Grey Marketeer** | — | **+25%** | **+1** | **+4** |
 
-*(Percentage modifiers to Monthly Spending round to the nearest `1 sp` / `1 Worker`; e.g., a Standard Merchant [Status 40, base `18 gp`] of the Merchant class gets `27 gp` Monthly Spending and `2 + 6 = 8` Consumable Slots).*
+*(Percentage modifiers to Monthly Spending apply only to your **total Monthly Spending pool**, rounded to the nearest `1 sp` / `1 Worker`, while the **`(Max Item)` per-consumable cap remains anchored to your Social Class's base Monthly Spending**—e.g., a Standard Merchant [Status 40, base `18 gp (3 gp)`] of the Merchant class gets **`27 gp (3 gp)`** Monthly Spending and `2 + 6 = 8` Consumable Slots).*
 
 - **\*Marksman (Archer) & Clockwork Rifleman — Free Base Ranged Weapon & Mandatory Ranged Slot:**
   - **Free Base Ranged Weapon (`0 gp` Against Budget; Uses `1 Equipment Slot`):** Both **Marksmen** and **Clockwork Riflemen** receive **1 free mundane base ranged weapon** (`0 gp` counted against their Equipment Budget, occupying `1` of their Equipment Slots)—any mundane Bow or Crossbow for a Marksman, or any mundane Firearm (including base Neither Cartridge pistols/rifles) or Crossbow for a Clockwork Rifleman.
