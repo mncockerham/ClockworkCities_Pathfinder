@@ -2,20 +2,20 @@
 
 ## Starting Social
 
-Use the Cost column to determine starting Status: **Status = 10 × Cost**.
+Use the Cost column to determine starting Status: **Share** is the amount of free spending resources provided by your Status.
 
-| Cost | Status | Defence | Offence | Other | Consumables |
-|---:|---:|---|---|---|---|
-| 0 | 0 | — | — | — | — |
-| 1 | 10 | — | — | — | — |
-| 2 | 20 | — | — | — | — |
-| 3 | 30 | — | — | — | — |
-| 4 | 40 | — | — | — | — |
-| 5 | 50 | — | — | — | — |
-| 6 | 60 | — | — | — | — |
-| 7 | 70 | — | — | — | — |
-| 8 | 80 | — | — | — | — |
-| 9 | 90 | — | — | — | — |
+| Cost | Status | Share | Defence | Offence | Other | Consumables |
+|---:|---:|---|---|---|---|---|
+| 0 | 0 | — | — | — | — | — |
+| 1 | 10 | — | — | — | — | — |
+| 2 | 20 | — | — | — | — | — |
+| 3 | 30 | — | — | — | — | — |
+| 4 | 40 | — | — | — | — | — |
+| 5 | 50 | — | — | — | — | — |
+| 6 | 60 | — | — | — | — | — |
+| 7 | 70 | — | — | — | — | — |
+| 8 | 80 | — | — | — | — | — |
+| 9 | 90 | — | — | — | — | — |
 
 ## Social Classes
 
@@ -64,5 +64,239 @@ Any professional who is neither a Merchant nor a Noble has a retired Status equa
 When a player character retires or is discharged, their Status immediately drops to the new level. They may work with the Storyteller to regain their former Status by providing a good story-driven reason, but will be judged by both groups.
 
 The exception is when a character purchased higher Status at character creation. For example, a Lesser Noble who served in the military and purchased Lesser Noble Status remains a Lesser Noble upon retirement. Society judges them by their birth Status, not by the group they served.
+
+### Higher Status
+Players have 2 options when buying higher status
+
+1) Disowned ownknown they have no obligation to the higer status group bur resources are calculated off the assumed played status
+
+2) Serving For any reason the group assigned them to the new role.  Thier base resources are based off the purchased status but they must always live up to the rules and expectations of both groups.  The status used is by activity if it is unclear which one takes presedence the player can choose but the decision is always the Game Master after listening to the players objection if any.
+
+## Core Class Tables
+
+### Chirurgeon
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Clockwork Engineer
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Clockwork Rifleman
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Grey Marketeer
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Marksman
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Merchant
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Noble
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Officer
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Pugilist
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Rake
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Scholar
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Scout
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Soldier
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### Survivor
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
+
+### WarRider
+
+| Level | Defence | Offence | Other | Consumables | Other |
+|---:|---|---|---|---|---|
+| 1 | — | — | — | — | — |
+| 2 | — | — | — | — | — |
+| 3 | — | — | — | — | — |
+| 4 | — | — | — | — | — |
+| 5 | — | — | — | — | — |
+| 6 | — | — | — | — | — |
+| 7 | — | — | — | — | — |
+| 8 | — | — | — | — | — |
+| 9 | — | — | — | — | — |
+| 10 | — | — | — | — | — |
 
 
