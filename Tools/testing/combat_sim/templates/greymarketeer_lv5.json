@@ -88,8 +88,8 @@
   "abilities": {
     "armed_retainers": true,
     "retainer_count": 2,
-    "retainer_hp": 18,
-    "retainer_attack": 6,
+    "retainer_hp": 20,
+    "retainer_attack": 7,
     "retainer_damage_dice": "1d6",
     "retainer_flat_damage": 2,
     "arc_deflection_screen": true,

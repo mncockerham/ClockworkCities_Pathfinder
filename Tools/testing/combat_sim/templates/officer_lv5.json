@@ -80,7 +80,7 @@
     "retainer_count": 2,
     "retainer_hp": 20,
     "retainer_attack": 7,
-    "retainer_damage_dice": "1d8",
+    "retainer_damage_dice": "1d6",
     "retainer_flat_damage": 2
   },
   "entity_type": "pc"

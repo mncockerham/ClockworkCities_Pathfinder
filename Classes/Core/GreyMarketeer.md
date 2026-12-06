@@ -101,7 +101,7 @@ When dealing with stolen luxury goods, heirlooms, and precious art, Grey Markete
 | 1 | Underworld Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Street commands, cutthroat cues, and criminal dirty-fighting signals:<br>• ***Cutthroat Incentive*** (1 Action; replaces *Courageous Anthem*): You call out an enemy's exposed blindspot or promise a bounty cut. Allies within 60 feet gain a +1 status bonus to attack rolls, damage rolls, and checks to Feint or Create a Diversion for 1 round.<br>• ***Scatter & Cover*** (1 Action; replaces *Rallying Anthem*): You hiss a street-alarm cue; allies within 60 feet gain a +1 status bonus to AC and a +10 ft circumstance bonus to Speeds when moving toward cover. |
 | 1 | Jitter Shunt (Bootleg Arc Deflector) | — | **New** | You carry a jury-rigged capacitor shunt on your belt tapping ungrounded electrical bleed. When an incoming attack hits or critically hits you, you can spend **2 AP** as a **Reaction** to emit an erratic deflection flare, gaining a **+3 circumstance bonus to AC** against the triggering strike. |
 | 1 | Contraband Cache | — | **New** | You maintain hidden dead-drops and stash houses throughout the lower circles. Once per day, you can retrieve a restricted, illegal, or specialized item (e.g., lockpicks, forged papers, smoke bombs, bootleg converters) without triggering constable suspicion or paying full retail coin. |
-| 1 | Underworld Retinues (Disposable Thugs) | `[retainers.md]` | **New** | You command cheap street muscle, footpads, and Warrens roughnecks supported by your syndicate. You start with **2 Retainers** at Level 1, gaining **+1 additional Retainer at Levels 5 and 10** (4 at Lv 10; up to 6 via Capstone Mastery). Unlike elite noble guards, disposable street thugs scale on the **One-Quarter Level track**: $\text{Retainer Level} = \lceil \text{Grey Marketeer Level} / 4 \rceil$ (Lv 1 at 1–4, Lv 2 at 5–8, Lv 3 at 9–10 + Capstone). They absorb 50% incoming damage via intercept and launch street-brawler strikes. |
+| 1 | Underworld Retinues (Disposable Thugs) | `[retainers.md]` | **New** | You command street muscle, footpads, and Warrens roughnecks supported by your syndicate. You gain **+1 Bonus Retainer at Level 1, +2 at Level 5, and +3 at Level 10** (on top of any Social Status retainers). Retainers are loyal to you, **played by the GM** (you may give **free voice orders** for the GM to implement), and never passively soak damage. |
 | 1 | Clandestine Breaching Munitions (Bombardier Variant) | `[Bombardier.md]` | **New** | You utilize modified, compact Underworld Reaction Manifolds engineered for vault cracking, door breaching, and tight alley firefights:<br>• **Double Reservoir Capacity:** Stores **double standard reservoir charges** (30 charges at Lv 1, 40 at Lv 4, 50 at Lv 7, 60 at Lv 10).<br>• **Tight Tactical Templates:** Limited strictly to **Template 0** (Single target), **Template 1** (15-ft burst), and **Template 3** (35-ft room clearer). Large military carpet-bombing templates (Template 5) are **Removed**.<br>• **Saboteur Trade-Off:** Deals **25% less direct creature damage**, but **deals double damage and bypasses all Hardness up to character level** against doors, locks, vaults, constructs, barricades, and clockwork machinery. |
 | 3 | Warrens Street Lore | `[Player Core p.99]` | **Replaced (Bardic Lore)** | You can use your street-smarts to Recall Knowledge on any criminal organization, black-market price, bounty, underworld gossip, or hidden passage using your Underworld Lore or Deception. |
 | 7 | Scoundrel's Resolve | `[Player Core p.100]` | **Unchanged** | Will saves increase to Master; success becomes critical success. |
@@ -109,22 +109,6 @@ When dealing with stolen luxury goods, heirlooms, and precious art, Grey Markete
 | Capstone *(was 13)* | Incredible Senses | `[Player Core p.101]` | **Unchanged** | Perception increases to Legendary. |
 | Capstone | Warrens Don | `[Player Core p.101]` | **New** | You are undisputed kingpin of the lower circles. Gate guards openly take your bribes, criminal gangs treat your word as law, and your Underworld Directives increase their status bonuses to +2. |
 
-
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
-
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +10 gp | 1 / +0 | 1 / +1 | 1 / +1 | +2 | — |
-| 2 | +15 gp | 1 / +0 | 1 / +1 | 2 / +1 | +2 | — |
-| 3 | +25 gp | 1 / +0 | 2 / +1 | 3 / +2 | +3 | — |
-| 4 | +35 gp | 2 / +1 | 3 / +2 | 4 / +2 | +3 | — |
-| 5 | +45 gp | 3 / +1 | 4 / +2 | 5 / +3 | +4 | — |
-| 6 | +55 gp | 4 / +1 | 5 / +2 | 6 / +3 | +4 | — |
-| 7 | +65 gp | 5 / +2 | 6 / +3 | 7 / +4 | +5 | — |
-| 8 | +75 gp | 6 / +2 | 7 / +3 | 8 / +5 | +5 | — |
-| 9 | +85 gp | 7 / +2 | 8 / +4 | 9 / +5 | +6 | — |
-| 10 | +100 gp | 8 / +3 | 9 / +4 | 10 / +6 | +6 | — |
 
 ### Resource Progression (`Share` & `Item / Quality`)
 *Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).

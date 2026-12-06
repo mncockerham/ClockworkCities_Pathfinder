@@ -5,6 +5,11 @@
 - **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial (Heavy Armor Mastery, Defensive Reactions & Tactical Authority)
 
+<!-- design:start -->
+> [!WARNING]
+> **Balance Flag (`combat_sim` 15×15 PvP Audit):** Strong at Lv 1 (`60.1%` avg) and Lv 5 (`49.7%` avg), but dips at Lv 10 outside Civil Spire (`High 25.5%`, `Low 29.8%`, `Neither 33.2%`). Review Lv 10 offensive/defensive level modifiers when adjusting class level scaling.
+<!-- design:end -->
+
 ---
 
 ## 1. Setting Overview
@@ -57,22 +62,6 @@
 | Capstone *(was 13)* | Armor Mastery | `[Player Core 2 p.22]` | **Unchanged** | Heavy armor and other defenses increase to Master. |
 | Capstone | Supreme Commander | `[Player Core 2 p.22]` | **New** | You can use your Officer's Reaction twice per round. |
 
-
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Defence` (`L`), strong `Offence`/`Other` (`L-1`), solid `Share` & `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
-
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +5 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
-| 2 | +5 gp | 2 / +1 | 1 / +1 | 1 / +1 | +1 | — |
-| 3 | +10 gp | 3 / +2 | 2 / +2 | 2 / +1 | +1 | — |
-| 4 | +15 gp | 4 / +2 | 3 / +2 | 3 / +2 | +2 | — |
-| 5 | +20 gp | 5 / +3 | 4 / +3 | 4 / +2 | +2 | — |
-| 6 | +25 gp | 6 / +3 | 5 / +3 | 5 / +2 | +2 | — |
-| 7 | +30 gp | 7 / +4 | 6 / +4 | 6 / +3 | +2 | — |
-| 8 | +35 gp | 8 / +4 | 7 / +4 | 7 / +3 | +3 | — |
-| 9 | +40 gp | 9 / +5 | 8 / +5 | 8 / +4 | +3 | — |
-| 10 | +50 gp | 10 / +5 | 9 / +5 | 9 / +4 | +3 | — |
 
 ### Resource Progression (`Share` & `Item / Quality`)
 *Role Focus:* Full `Defence` (`L`), strong `Offence`/`Other` (`L-1`), solid `Share` & `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).

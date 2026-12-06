@@ -70,22 +70,6 @@
 | 8 | +10 gp | 8 / +4 | 8 / +5 | 7 / +2 | +3 | — |
 | 9 | +10 gp | 9 / +5 | 9 / +5 | 8 / +2 | +3 | — |
 | 10 | +15 gp | 10 / +5 | 10 / +6 | 9 / +3 | +3 | — |
-
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Defence` and `Offence` (`L`, applying to unarmed handwraps/knuckles & concealed weave), `Other` (`L-1`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
-
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +1 | — |
-| 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +1 | — |
-| 3 | +0 gp | 3 / +2 | 3 / +2 | 2 / +0 | +1 | — |
-| 4 | +5 gp | 4 / +2 | 4 / +2 | 3 / +1 | +2 | — |
-| 5 | +5 gp | 5 / +3 | 5 / +3 | 4 / +1 | +2 | — |
-| 6 | +5 gp | 6 / +3 | 6 / +3 | 5 / +1 | +2 | — |
-| 7 | +10 gp | 7 / +4 | 7 / +4 | 6 / +2 | +2 | — |
-| 8 | +10 gp | 8 / +4 | 8 / +5 | 7 / +2 | +3 | — |
-| 9 | +10 gp | 9 / +5 | 9 / +5 | 8 / +2 | +3 | — |
-| 10 | +15 gp | 10 / +5 | 10 / +6 | 9 / +3 | +3 | — |
 ---
 
 ## 3. Class Feats

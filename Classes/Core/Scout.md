@@ -5,6 +5,11 @@
 - **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial / Skill (Tracking, Neither Navigation & Ranged Combat)
 
+<!-- design:start -->
+> [!WARNING]
+> **Balance Flag (`combat_sim` 15×15 PvP Audit):** Solid at Lv 1 (`42.2%` avg), but drops off by Lv 10 (`25.3%` avg; `Civil 11.8%`, `High 22.9%`, `Low 31.4%`, `Neither 35.0%`). Review Lv 5–10 offensive/defensive level modifiers when adjusting class level scaling.
+<!-- design:end -->
+
 ---
 
 ## 1. Setting Overview

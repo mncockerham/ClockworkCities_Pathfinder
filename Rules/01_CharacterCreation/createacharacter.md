@@ -63,7 +63,7 @@ Every character starts with **12 Edge Points** (see *Feats, Edges & Archetypes* 
 2. **Spend Remaining Points on Personal Edges (Single-Purchase Only):**
    - **Tactical Edges:** Armor Step-Up (3 pts, max Expert), AP Battery Surge (4 pts: +1 AP at Lv 1, 5, 10), Hardened Frame (+HP / Diehard, 2 pts).
    - **Heritage / Biological Edges:** Iron-Gut Poison Immunity (2 pts), Neither-Conditioned Lungs (3 rerolls vs Neither, 2 pts), Attribute Boost (+1 to STR/DEX/CON, 4 pts), Workhorse Bulk (1 pt), Half-Elf Static/Rigging traits (1–2 pts), Dwarf Stone Anchor/Sapper traits (1–3 pts).
-   - **Practical Edges:** Extra Trained Skill (1 pt), Bonus 1st-Level Feat (2 pts), Jury-Rigger (2 pts), Street Anonymity (1 pt).
+   - **Practical Edges:** Extra Trained Skill (1 pt), Additional 1st-Level Feat (3 pts, excludes Class feats), Two Additional 1st-Level Feats (5 pts, excludes Class feats), Jury-Rigger (2 pts), Street Anonymity (1 pt).
 
 ---
 
@@ -113,7 +113,7 @@ Clockwork Cities uses standard Pathfinder 2e Remaster attribute boosts (`[Player
 Unlike standard fantasy games with bags of random gold, true personal ownership is not a thing—possessions are **resources your sponsoring group grants you access to use**, calculated by combining your **Starting Social** row and your **Core Class** row (*Resources, Wealth & Currency Rules* §2):
 
 1. **Calculate Your Unified Resource Line (`Share` & `Item / Quality`):**
-   - **Copy your Starting Social row** (based on starting Status `0–90`, rounded down to the nearest 10; gives your starting **Share** `gp/month`, base **Quality** `0–4`, starting **Consumables**, and for Status `60–90` your **Retainers** [any class, `1–4`] and **Servants** [NPC class only, `2–8`], each at **`1/2` your level** and assignable to any PC or defined by you for their role).
+   - **Copy your Starting Social row** (based on starting Status `0–90`, rounded down to the nearest 10; gives your starting **Share** `gp/month`, base **Quality** `0–4`, starting **Consumables**, and for Status `60–90` your **Retainers** [`1–4`] and **Servants** [`2–8`], scaled at `1/3` PC level for Core-class Retainers, `PC Level - 2` [min `1`] for NPC-class Retainers, and `1/2` PC level rounded up for Servants—assigned before a story starts with a `1`-week trade-out if unavailable, or assigned as a mutual-consent upward-only PC boost).
    - **Add your Core Class row** for your Character Level (`1–10`) to determine each slot's **`Item / Quality`** (`1–10` / `1–10`, `min 1`, `max 10`), total **`Share`**, **`Consumables`**, and any class-specific **`Other`** weapon/playability slot.
    - *(Everyday Social Class lifestyle—quarters, meals, wardrobe, ward tolls, a legal `1d4` utility knife, and a Fair Steel `1d6` dueling blade if you hold Sword Rights—is automatic and costs nothing. Livery, affiliation badges, and signet rings never occupy gear slots.)*
 2. **Fill Your Swappable Slots & Consumables:**

@@ -42,7 +42,7 @@
     "flurry_of_blows": true,
     "damage_resistance_physical": 1,
     "armed_retainers": true,
-    "retainer_count": 2,
+    "retainer_count": 3,
     "retainer_hp": 12,
     "retainer_attack": 4,
     "retainer_damage_dice": "1d8",

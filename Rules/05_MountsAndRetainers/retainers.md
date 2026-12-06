@@ -10,7 +10,7 @@
 
 Retainers come from two primary tracks: **Social Status (The Baseline Track)** and **The Dedicated Influence Class Track (Noble, Merchant, Grey Marketeer)**.
 - **Superior Choice Governs:** Characters use whichever track provides the superior retainer entitlement. The dedicated class option significantly surpasses the baseline social status track.
-- **Zero Financial Upkeep:** Retainers are supported entirely by the family house, merchant firm, or syndicate pipeline. There is **no cost to having them**, and they are **never tracked as part of character wealth or monthly spending limits**.
+- **GM-Controlled Loyal Subordinates (No Forced Damage Shift):** Retainers are **loyal people to the owning player** and are **played by the Game Master**; the player may give **free orders by voice** for the GM to implement. Retainers **never passively intercept or soak incoming combat damage** for the PC.
 
 
 ### Retainer Social Status (The -20 Reflected Status Rule)
@@ -45,35 +45,33 @@ Like retainers, their social standing reflects the household they serve:
   - **Status 80 (Cost 8):** **3 Retainers**, **6 Servants**
   - **Status 90 (Cost 9):** **4 Retainers**, **8 Servants**
 - **Classes, PC Slots & Role Assignment:** For **NPCs**, **Servants** use **NPC classes** (`Classes/NPC/`) while **Retainers** can be **any class** (Core or NPC). This class restriction applies **only to NPCs**—a Status `60` patron (`1` Retainer + `2` Servants) can grant improved rights to **3 PCs** of any class, with the major restriction that **only 1 (the Retainer) can be armed**. Each Retainer or Servant can either be **assigned to any PC** or **defined by the player as an appropriate person for their role**.
-- **Level Formula (Half Level — Unified Across Both Tracks):**
-  $$\text{Retainer / Servant Level} = \left\lceil \frac{\text{PC Level}}{2} \right\rceil \quad (\text{Minimum Level 1, Cap Level 5 at PC Lv 10})$$
+- **Level Formulas (Three-Tier Split):**
+  - **Core-Class Retainers:** $\lceil \text{PC Level} / 3 \rceil$ (min 1: Lv 1 at PC Lv 1–3, Lv 2 at 4–6, Lv 3 at 7–9, Lv 4 at 10).
+  - **NPC-Class Retainers (`Classes/NPC/`):** $\max(1,\ \text{PC Level} - 2)$ (Lv 1 at PC Lv 1–3, up to Lv 8 at PC Lv 10).
+  - **Servants (`Classes/NPC/`):** $\lceil \text{PC Level} / 2 \rceil$ (Lv 1 at PC Lv 1–2, Lv 2 at 3–4, Lv 3 at 5–6, Lv 4 at 7–8, Lv 5 at 9–10).
+  - **Civilized HP Generation:** All **Servants** and **NPC-Class Retainers** use **`[Civilized]` HP generation**.
+- **Pre-Story Assignment & 1-Week Trade-Out:** Retainers and Servants not assigned as a PC boost must be **assigned before a story starts**; when a retainer or servant is unavailable, trading them out takes **1 week**.
 
-| PC Level | Retainer / Servant Level |
-|:---:|:---:|
-| **Levels 1–2** | Level 1 |
-| **Levels 3–4** | Level 2 |
-| **Levels 5–6** | Level 3 |
-| **Levels 7–8** | Level 4 |
-| **Levels 9–10** | Level 5 *(+1 via Capstone Mastery, max Lv 6)* |
+| PC Level | Core-Class Retainer (`ceil(Lv/3)`) | NPC-Class Retainer (`Lv - 2`) | Servant (`ceil(Lv/2)`) |
+|:---:|:---:|:---:|:---:|
+| **1–2** | Level 1 | Level 1 | Level 1 |
+| **3** | Level 1 | Level 1 | Level 2 |
+| **4** | Level 2 | Level 2 | Level 2 |
+| **5–6** | Level 2 | Level 3–4 | Level 3 |
+| **7–8** | Level 3 | Level 5–6 | Level 4 |
+| **9** | Level 3 | Level 7 | Level 5 |
+| **10** | Level 4 | Level 8 | Level 5 |
 
 ---
 
 ### Track B: The Dedicated Influence Class Track (Noble, Merchant, Grey Marketeer)
-*Characters with levels in the **Noble**, **Merchant**, or **Grey Marketeer** classes receive superior retainer scaling representing active leadership and organizational networks.*
+*Characters with levels in the **Noble**, **Merchant**, or **Grey Marketeer** classes receive bonus retainers on top of any Social Status retainers, so they always maintain broader networks than other classes.*
 
-- **Starting Retainers:** They each start with **2 Retainers** at Level 1.
-- **Retainer Progression (Levels 1–10 + Capstone Mastery):** They gain **+1 additional Retainer** at **Levels 5 and 10** (plus up to **+2** more via Capstone Mastery Institutional Milestones):
-  - **Levels 1–4:** 2 Retainers
-  - **Levels 5–9:** 3 Retainers
-  - **Level 10:** 4 Retainers *(up to 6 via Capstone Mastery)*
-- **Superior Level Formula (Half Level):** Retainers on this track are far more capable, scaling at **half the PC's level**:  
-  $$\text{Retainer Level} = \left\lceil \frac{\text{PC Level}}{2} \right\rceil \quad (\text{Minimum Level 1, Cap Level 5 at PC Lv 10})$$
-
-| PC Level | Class Track Retainer Level | Total Retainers |
-|:---:|:---:|:---:|
-| **Levels 1–4** | Level 1–2 (Lv 1 at 1–2, Lv 2 at 3–4) | 2 |
-| **Levels 5–9** | Level 3–5 | 3 |
-| **Level 10** | Level 5 *(+1 via Capstone Mastery, max Lv 6)* | 4 *(up to 6 via Capstone)* |
+- **Bonus Retainer Progression (`+1` / `+2` / `+3`):**
+  - **Levels 1–4:** **+1** Bonus Retainer
+  - **Levels 5–9:** **+2** Bonus Retainers
+  - **Level 10:** **+3** Bonus Retainers *(expandable via Capstone Mastery)*
+- **Level & Assignment Rules:** Bonus Influence retainers follow the same three-tier level formulas (**Core-Class Retainer:** $\lceil \text{PC Level} / 3 \rceil$; **NPC-Class Retainer:** $\max(1, \text{PC Level} - 2)$), pre-story assignment, and **1-week trade-out** rules above.
 
 ---
 
@@ -194,7 +192,7 @@ These retainers are frontier specialists hired when venturing into the unaligned
 
 ## 5. Retainer Statistics, Builds & The Civilized Tag
 
-All retainers and servants possess an established **Level** ($\lceil \text{PC Level} / 2 \rceil$, min 1), standard class progressions (**Servants** use NPC classes; **Retainers** can be any class), and pre-equipped gear appropriate to their station and purpose:
+All retainers and servants possess an established **Level** (**Core-Class Retainer:** $\lceil \text{PC Level} / 3 \rceil$; **NPC-Class Retainer:** $\max(1, \text{PC Level} - 2)$; **Servant:** $\lceil \text{PC Level} / 2 \rceil$), standard class progressions (**NPC Servants** use NPC classes; **NPC Retainers** can be any class), and pre-equipped gear appropriate to their station and purpose:
 - **Standardized Builds with Menu Options:** Rather than forcing players or the Storyteller to build full characters from scratch, retainers utilize **standard class templates** (e.g. Soldier, Chirurgeon, Professional/Commoner, Scout, Pugilist) with simple plug-and-play choices for weapon loadout, primary skills, and purpose.
 - **The Civilized Tag Distribution (*Creature Codex: NPCs*):**
   - **Spire Intellectuals & Domestics (Civilized):** Certain interior Spire retainers—such as House Accountants, Lawyers, Valets, Secretaries, and high-society Scribes—possess the **`[Civilized]`** tag. They excel at specialized civilian and institutional knowledge, but suffer from combat hesitation and collapse into near-uselessness if they suffer Mortal damage.
@@ -218,7 +216,7 @@ All retainers and servants possess an established **Level** ($\lceil \text{PC Le
 
 ## 7. Standardized Retainer Builds (Plug-and-Play Examples)
 
-All retainers and servants possess standard class chassis appropriate to their level ($\lceil \text{PC Level}/2 \rceil$, min 1). Their gear scales automatically with their level using **standard mundane materials** (fine wool, dark iron, steel, leather, canvas); they carry **no clockwork technology** unless their core class base explicitly requires it (such as a Bombardier's chemical vials or a Chirurgeon's biochemical reagents).
+All retainers and servants possess standard class chassis appropriate to their level (**Core-Class Retainer:** $\lceil \text{PC Level}/3 \rceil$; **NPC-Class Retainer:** $\max(1, \text{PC Level}-2)$; **Servant:** $\lceil \text{PC Level}/2 \rceil$). Their gear scales automatically with their level using **standard mundane materials** (fine wool, dark iron, steel, leather, canvas); they carry **no clockwork technology** unless their core class base explicitly requires it (such as a Bombardier's chemical vials or a Chirurgeon's biochemical reagents).
 
 Each build focuses on **simple, dedicated skill packages** that directly serve their primary purpose:
 

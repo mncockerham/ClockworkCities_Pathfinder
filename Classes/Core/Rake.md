@@ -83,22 +83,6 @@
 | 8 | +60 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | — |
 | 9 | +70 gp | 8 / +4 | 9 / +5 | 8 / +5 | +4 | — |
 | 10 | +80 gp | 9 / +4 | 10 / +5 | 9 / +5 | +4 | — |
-
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), elevated `Share` & `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
-
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +10 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
-| 2 | +15 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | — |
-| 3 | +20 gp | 2 / +1 | 3 / +2 | 2 / +2 | +2 | — |
-| 4 | +25 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | — |
-| 5 | +35 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | — |
-| 6 | +40 gp | 5 / +2 | 6 / +3 | 5 / +3 | +3 | — |
-| 7 | +50 gp | 6 / +3 | 7 / +4 | 6 / +4 | +3 | — |
-| 8 | +60 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | — |
-| 9 | +70 gp | 8 / +4 | 9 / +5 | 8 / +5 | +4 | — |
-| 10 | +80 gp | 9 / +4 | 10 / +5 | 9 / +5 | +4 | — |
 ---
 
 ## 3. Class Feats

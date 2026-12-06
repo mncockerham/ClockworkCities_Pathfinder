@@ -60,29 +60,13 @@
 | 1 | Commercial Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Non-magical leadership commands and financial incentives (replaces Composition cantrips):<br>• ***Lucrative Incentive*** (1 Action; replaces *Courageous Anthem*): You promise a concrete bonus, bonus wage, or tactical payout to your companions. Allies within 60 feet who hear your directive gain a +1 status bonus to attack rolls, damage rolls, and saves against fear for 1 round.<br>• ***Contractual Defense*** (1 Action; replaces *Rallying Anthem*): You bark defensive positioning clauses; allies within 60 feet gain a +1 status bonus to AC and physical resistance for 1 round. |
 | **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Highest `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Line of Credit | — | **New** | You possess substantial financial backing. Once per day, you can requisition mundane tools, basic transportation, lodging, or emergency gear up to your level's credit limit without paying out of pocket. |
-| 1 | Commercial Retinues | `[retainers.md]` | **New** | You command practical business and security retainers supported entirely by your merchant firm (zero wealth cost; untracked). You start with **2 Retainers** at Level 1, gaining **+1 additional Retainer at Levels 5 and 10** (4 at Lv 10; up to 6 via Capstone Mastery). Retainer Level = $\lceil \text{Merchant Level} / 2 \rceil$. You can also expend 1 retainer slot to grant **two (2) other PCs** part-time employment in your firm with free gear upgrades, company livery, short sword rights (if Wall Merchant), and hassle-free transit (`[retainers.md]`). |
+| 1 | Commercial Retinues | `[retainers.md]` | **New** | You command practical business and security retainers supported entirely by your merchant firm (zero wealth cost; untracked). You gain **+1 Bonus Retainer at Level 1, +2 at Level 5, and +3 at Level 10** (on top of any Social Status retainers). Retainers are loyal to you, **played by the GM** (you may give **free voice orders** for the GM to implement), and never passively soak damage. You can also expend 1 retainer slot to grant **two (2) other PCs** part-time employment in your firm (`[retainers.md]`). |
 | 3 | Market Appraisal | `[Player Core p.99]` | **Replaced (Bardic Lore)** | You can use your mercantile acumen to Recall Knowledge on any item, cargo, contract, guild heraldry, or organization using your Mercantile Lore or Society, even if untrained in the specific topic. |
 | 7 | Merchant's Resolve | `[Player Core p.100]` | **Unchanged** | Will saves increase to Master; success becomes critical success. |
 | Capstone *(was 11)* | Merchant Expertise | `[Player Core p.100]` | **Unchanged** | Class DC increases to Expert. |
 | Capstone *(was 13)* | Incredible Senses | `[Player Core p.101]` | **Unchanged** | Perception increases to Legendary. |
 | Capstone | Supreme Syndicate | `[Player Core p.101]` | **New** | Your commercial network reaches the pinnacle of spire society. You gain automatic merchant house immunity or noble audience access, and your Commercial Directives increase their status bonuses to +2. |
 
-
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Highest `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
-
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +20 gp | 1 / +0 | 1 / +0 | 1 / +1 | +3 | — |
-| 2 | +30 gp | 1 / +0 | 1 / +0 | 2 / +1 | +3 | — |
-| 3 | +45 gp | 1 / +0 | 1 / +0 | 3 / +2 | +4 | — |
-| 4 | +60 gp | 2 / +1 | 2 / +1 | 4 / +2 | +4 | — |
-| 5 | +75 gp | 3 / +1 | 3 / +1 | 5 / +3 | +5 | — |
-| 6 | +95 gp | 4 / +1 | 4 / +1 | 6 / +3 | +6 | — |
-| 7 | +115 gp | 5 / +2 | 5 / +2 | 7 / +4 | +6 | — |
-| 8 | +135 gp | 6 / +2 | 6 / +2 | 8 / +5 | +7 | — |
-| 9 | +155 gp | 7 / +2 | 7 / +2 | 9 / +5 | +7 | — |
-| 10 | +180 gp | 8 / +3 | 8 / +3 | 10 / +6 | +8 | — |
 
 ### Resource Progression (`Share` & `Item / Quality`)
 *Role Focus:* Highest `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).

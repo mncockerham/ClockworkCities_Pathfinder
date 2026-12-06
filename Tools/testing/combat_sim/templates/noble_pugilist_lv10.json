@@ -42,11 +42,11 @@
     "flurry_of_blows": true,
     "damage_resistance_physical": 4,
     "armed_retainers": true,
-    "retainer_count": 4,
-    "retainer_hp": 55,
-    "retainer_attack": 13,
+    "retainer_count": 5,
+    "retainer_hp": 42,
+    "retainer_attack": 11,
     "retainer_damage_dice": "2d8",
-    "retainer_flat_damage": 4
+    "retainer_flat_damage": 3
   },
   "entity_type": "pc"
 }

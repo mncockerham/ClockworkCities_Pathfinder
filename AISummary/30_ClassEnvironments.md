@@ -107,10 +107,10 @@ Because strict disarmament **only applies inside the enclosed Spire proper (Ward
 
 ### C. Retainer Scaling & The Four Operating Spheres
 Retainers commanded by Social Status or Influence classes (**Noble**, **Merchant**, **Grey Marketeer**) operate under codified limits to preserve party balance (`[retainers.md]`):
-1. **Never Primary Defense or Offense:** Retainers were never meant to be the primary combat engine of any class. They do **not** take independent initiative turns, do **not** absorb 50% passive damage, and do **not** replace martial PCs.
+1. **Never Primary Defense or Offense:** Retainers were never meant to be the primary combat engine of any class. They do **not** take independent initiative turns, do **not** absorb 50% passive damage, and do **not** replace martial PCs. They are loyal to the owning player and **played by the GM** (player gives **free voice orders** for the GM to implement).
 2. **Two Tracks (Status vs. Class):**
-   - **Social Status Track (`Status 60–90`):** Status `60` = `1` Retainer / `2` Servants; `70` = `2 / 4`; `80` = `3 / 6`; `90` = `4 / 8`. **Servants** use NPC classes; **Retainers** can be any class; each may be assigned to any PC or defined by the player for their role. Level = $\lceil \text{PC Level} / 2 \rceil$ (min 1).
-   - **Influence Class Track (Noble, Merchant, Grey Marketeer):** Start with **2 Retainers** at Lv 1; gain +1 Retainer at **Levels 5 and 10** (4 at Lv 10; up to 6 via Capstone Mastery). Retainer Level = $\lceil \text{PC Level} / 2 \rceil$ (min 1).
+   - **Social Status Track (`Status 60–90`):** Status `60` = `1` Retainer / `2` Servants; `70` = `2 / 4`; `80` = `3 / 6`; `90` = `4 / 8`. **NPC-only class limit:** NPC Servants use NPC classes; NPC Retainers can be any class; PCs of any class may fill Servant/Retainer slots (only Retainers armed). **Levels:** Core-Class Retainers = $\lceil \text{PC Level} / 3 \rceil$ (min `1`); NPC-Class Retainers = $\max(1, \text{PC Level} - 2)$; Servants = $\lceil \text{PC Level} / 2 \rceil$; all **Servants and NPC-Class Retainers** use **`[Civilized]` HP generation**. Non-PC-boost assignments lock **before a story starts** and take **1 week** to trade out when unavailable.
+   - **Influence Class Track (Noble, Merchant, Grey Marketeer):** Gain **+1 Bonus Retainer at Lv 1, +2 at Lv 5, and +3 at Lv 10** (on top of Social Status retainers).
 3. **Four Operating Types:**
    - *Type 1 (Spire Servants & Guards):* Urban domestics/experts (`[Civilized]`) and bodyguards (short sword carry permitted for Nobles/Wall Merchants). Loyal to the House, not PC.
    - *Type 2 (The Civilized Wild):* Rural tenantry and guards outside Spire proper. Loyal to the House.

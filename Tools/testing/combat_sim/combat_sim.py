@@ -612,14 +612,7 @@ class Simulator:
         if pulse_dr > 0 and total_dmg > 0:
             total_dmg = max(0, total_dmg - pulse_dr)
 
-        # Retainers intercept 50% of incoming damage
-        if defender.retainers_hp and total_dmg > 0:
-            retainer_idx = 0
-            intercept = min(defender.retainers_hp[retainer_idx], total_dmg // 2)
-            defender.retainers_hp[retainer_idx] -= intercept
-            total_dmg -= intercept
-            if defender.retainers_hp[retainer_idx] <= 0:
-                defender.retainers_hp.pop(0)
+        # Retainers do not passively intercept/soak incoming damage for the PC.
 
         is_phys = weapon.damage_type in ["B", "P", "S"]
         self._apply_damage(defender, total_dmg, is_phys, weapon.damage_type)

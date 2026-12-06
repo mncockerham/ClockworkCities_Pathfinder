@@ -5,6 +5,11 @@
 - **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Clockwork Technology (Devices, Mechanisms & Hardware)
 
+<!-- design:start -->
+> [!WARNING]
+> **Balance Flag (`combat_sim` 15×15 PvP Audit):** Strong in `High Radiant` (`38%–68%`), but underperforms in **3 environments** at Levels 5 and 10 (`Civil 1.8%`, `Low 19.1%–24.5%`, `Neither 10.9%–16.6%`). Review non-grid weapon/rig fallbacks and level modifiers when adjusting class level scaling.
+<!-- design:end -->
+
 ---
 
 ## 1. Setting Overview
@@ -49,22 +54,6 @@
 | 1 | Explode | `[G&G p.16]` | **Unchanged** | Vent pent-up kinetic or electrical energy from your innovation in a 5-ft emanation (or 10-ft with Unstable). |
 | 1 | Overdrive | `[G&G p.16]` | **Unchanged** | Temporarily supercharge your mechanism with a Crafting check for bonus damage. |
 
-
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Other` (`L`), balanced `Defence`/`Offence` (`L-1`), solid `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
-
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
-| 2 | +0 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | — |
-| 3 | +5 gp | 2 / +1 | 2 / +1 | 3 / +2 | +1 | — |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | — |
-| 5 | +5 gp | 4 / +2 | 4 / +2 | 5 / +3 | +2 | — |
-| 6 | +10 gp | 5 / +2 | 5 / +2 | 6 / +3 | +2 | — |
-| 7 | +10 gp | 6 / +3 | 6 / +3 | 7 / +4 | +2 | — |
-| 8 | +15 gp | 7 / +3 | 7 / +3 | 8 / +5 | +3 | — |
-| 9 | +15 gp | 8 / +4 | 8 / +4 | 9 / +5 | +3 | — |
-| 10 | +20 gp | 9 / +4 | 9 / +4 | 10 / +6 | +3 | — |
 
 ### Resource Progression (`Share` & `Item / Quality`)
 *Role Focus:* Full `Other` (`L`), balanced `Defence`/`Offence` (`L-1`), solid `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).

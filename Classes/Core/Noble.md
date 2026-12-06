@@ -61,29 +61,13 @@
 | 1 | Sovereign Writs & Petitions | — | **New** | You carry royal influence. Once per day, you can issue an official petition, safe-conduct warrant, or legal requisition to bypass minor municipal inspections, obtain private library access, or command an audience with city aldermen without bureaucratic delays. |
 | **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* High `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Dueling Sword Exemption | `[WorldAndLaw p.5]` | **Canon Feature** | As an accredited Noble, you possess the exclusive legal privilege under Crown Law to **openly wear and draw dueling swords and rapiers** within all municipal wards. |
-| 1 | Noble Retinues | `[retainers.md]` | **New** | You command household subordinates supported entirely by your family house (zero wealth cost; untracked). You start with **2 Retainers** at Level 1, gaining **+1 additional Retainer at Levels 5 and 10** (4 at Lv 10; up to 6 via Capstone Mastery). Retainer Level = $\lceil \text{Noble Level} / 2 \rceil$. You can also expend 1 retainer slot to grant **two (2) other PCs** part-time employment in your house with free gear upgrades, house livery, short sword carry rights, and hassle-free transit (`[retainers.md]`). |
+| 1 | Noble Retinues | `[retainers.md]` | **New** | You command household subordinates supported entirely by your family house (zero wealth cost; untracked). You gain **+1 Bonus Retainer at Level 1, +2 at Level 5, and +3 at Level 10** (on top of any Social Status retainers). Retainers are loyal to you, **played by the GM** (you may give **free voice orders** for the GM to implement), and never passively soak damage. You can also expend 1 retainer slot to grant **two (2) other PCs** part-time employment in your house (`[retainers.md]`). |
 | 3 | High-Society Lore | `[Player Core p.99]` | **Replaced (Bardic Lore)** | You can use your aristocratic education to Recall Knowledge on any noble house, court scandal, crown treaty, artistic masterpiece, or academic thesis using your Noble Lore or Society. |
 | 7 | Noble's Resolve | `[Player Core p.100]` | **Unchanged** | Will saves increase to Master; success becomes critical success. |
 | Capstone *(was 11)* | Noble Expertise | `[Player Core p.100]` | **Unchanged** | Class DC increases to Expert. |
 | Capstone *(was 13)* | Incredible Senses | `[Player Core p.101]` | **Unchanged** | Perception increases to Legendary. |
 | Capstone | Imperial Peerage | `[Player Core p.101]` | **New** | You stand at the right hand of the King or Privy Council. Common constables cannot arrest you without a direct King's Warrant, and your Sovereign Directives increase their status bonuses to +2. |
 
-
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* High `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
-
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +15 gp | 1 / +0 | 1 / +0 | 1 / +1 | +2 | — |
-| 2 | +25 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | — |
-| 3 | +35 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | — |
-| 4 | +45 gp | 2 / +1 | 2 / +1 | 4 / +2 | +3 | — |
-| 5 | +60 gp | 3 / +1 | 3 / +1 | 5 / +3 | +4 | — |
-| 6 | +75 gp | 4 / +1 | 4 / +1 | 6 / +3 | +4 | — |
-| 7 | +90 gp | 5 / +2 | 5 / +2 | 7 / +4 | +5 | — |
-| 8 | +110 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
-| 9 | +130 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
-| 10 | +150 gp | 8 / +3 | 8 / +3 | 10 / +6 | +6 | — |
 
 ### Resource Progression (`Share` & `Item / Quality`)
 *Role Focus:* High `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).

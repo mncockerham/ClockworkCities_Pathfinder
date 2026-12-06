@@ -5,6 +5,11 @@
 - **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Knowledge / Skill / Intellect
 
+<!-- design:start -->
+> [!WARNING]
+> **Balance Flag (`combat_sim` 15×15 PvP Audit):** Solid at Lv 1 (`44.7%` avg), but drops in `Low/Neither` at Lv 5 (`31.4% / 21.4%`) and Lv 10 (`Low 24.8%`, `Neither 11.8%`, `30.3%` avg). Review non-grid/outland offensive level modifiers when adjusting class level scaling.
+<!-- design:end -->
+
 ---
 
 ## 1. Setting Overview

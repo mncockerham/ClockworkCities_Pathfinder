@@ -78,22 +78,6 @@
 | 8 | +10 gp | 7 / +3 | 7 / +3 | 6 / +2 | +2 | 8 / +5 |
 | 9 | +10 gp | 8 / +4 | 8 / +4 | 7 / +2 | +2 | 9 / +6 |
 | 10 | +15 gp | 9 / +4 | 9 / +4 | 8 / +3 | +2 | 10 / +6 |
-
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* `Defence`/`Offence` (`L-1`), `Other` (`L-2`), plus a dedicated **Ranged Firearm Slot** in the final `Other` column (`L`, starting at `+4` Quality so Riflemen stay viable with cartridge arms). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
-
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 1 / +4 |
-| 2 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 2 / +4 |
-| 3 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +0 | 3 / +4 |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 2 / +1 | +1 | 4 / +4 |
-| 5 | +5 gp | 4 / +2 | 4 / +2 | 3 / +1 | +1 | 5 / +5 |
-| 6 | +5 gp | 5 / +2 | 5 / +2 | 4 / +1 | +1 | 6 / +5 |
-| 7 | +10 gp | 6 / +3 | 6 / +3 | 5 / +2 | +1 | 7 / +5 |
-| 8 | +10 gp | 7 / +3 | 7 / +3 | 6 / +2 | +2 | 8 / +5 |
-| 9 | +10 gp | 8 / +4 | 8 / +4 | 7 / +2 | +2 | 9 / +6 |
-| 10 | +15 gp | 9 / +4 | 9 / +4 | 8 / +3 | +2 | 10 / +6 |
 ---
 
 ## 3. Class Feats

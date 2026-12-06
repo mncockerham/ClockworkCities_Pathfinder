@@ -77,10 +77,10 @@
   ],
   "abilities": {
     "armed_retainers": true,
-    "retainer_count": 4,
-    "retainer_hp": 47,
-    "retainer_attack": 13,
-    "retainer_damage_dice": "2d8",
+    "retainer_count": 3,
+    "retainer_hp": 42,
+    "retainer_attack": 11,
+    "retainer_damage_dice": "2d6",
     "retainer_flat_damage": 3,
     "start_combat_temp_hp": 15
   },

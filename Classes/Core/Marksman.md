@@ -80,22 +80,6 @@
 | 8 | +10 gp | 7 / +3 | 7 / +3 | 7 / +2 | +2 | 8 / +5 |
 | 9 | +10 gp | 8 / +4 | 8 / +4 | 8 / +2 | +2 | 9 / +6 |
 | 10 | +15 gp | 9 / +4 | 9 / +4 | 9 / +3 | +2 | 10 / +6 |
-
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* `Defence`/`Offence`/`Other` (`L-1`), plus a dedicated **Ranged Bow / Crossbow Slot** in the final `Other` column (`L`, starting at `+3` Quality so Marksmen stay viable with full ranged arms). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
-
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 1 / +3 |
-| 2 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 2 / +3 |
-| 3 | +0 gp | 2 / +1 | 2 / +1 | 2 / +0 | +0 | 3 / +3 |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 3 / +1 | +1 | 4 / +4 |
-| 5 | +5 gp | 4 / +2 | 4 / +2 | 4 / +1 | +1 | 5 / +4 |
-| 6 | +5 gp | 5 / +2 | 5 / +2 | 5 / +1 | +1 | 6 / +4 |
-| 7 | +10 gp | 6 / +3 | 6 / +3 | 6 / +2 | +1 | 7 / +5 |
-| 8 | +10 gp | 7 / +3 | 7 / +3 | 7 / +2 | +2 | 8 / +5 |
-| 9 | +10 gp | 8 / +4 | 8 / +4 | 8 / +2 | +2 | 9 / +6 |
-| 10 | +15 gp | 9 / +4 | 9 / +4 | 9 / +3 | +2 | 10 / +6 |
 ---
 
 ### A. The Three Marksman's Creeds (Choose One at 1st Level)

@@ -47,7 +47,7 @@ $$\text{Cost} = \left\lceil \frac{\text{Lowest Status in Bracket}}{10} \right\rc
 
 > [!IMPORTANT]
 > **Closing the "Low-Status Edge Hoarder" Loophole (3-Step Climb Gate & Escrow Rule):**
-> Starting at a low Social Class to spend all 12 Edge Points on combat/attribute boosts and then trying to climb into nobility in play carries a real, equivalent opportunity cost (`../03_CoreSystems/ResourcesAndWealth.md` §2.D). Permanently rising into an **unearned** Social Class requires story justification **plus** sacrificing **1 Standard Group Writ** per step up to Status ~35, **1 Standard Royal Decree** per step into University (`45+`), Lesser Noble (`55+`), or Standard Noble (`65+`), and **1 Greater Royal Decree** to enter Wall Merchant (`80+`) or Great House (`85+`). Rungs cannot be skipped for free: if marriage or a royal act jumps multiple tiers at once, future earned Writs/Decrees are absorbed **in escrow** until every crossed tier is paid off. *(Characters who paid Edge Points at character creation for a higher **Dormant Status** reclaim it for free whenever their story arc turns).*
+> Starting at a low Social Class to spend all 12 Edge Points on combat/attribute boosts and then trying to climb into nobility in play carries a real, equivalent opportunity cost (`../03_CoreSystems/ResourcesAndWealth.md` §2.F). Permanently rising into an **unearned** Social Class requires story justification **plus** sacrificing **1 Standard Group Writ** per step up to Status ~35, **1 Standard Royal Decree** per step into University (`45+`), Lesser Noble (`55+`), or Standard Noble (`65+`), and **1 Greater Royal Decree** to enter Wall Merchant (`80+`) or Great House (`85+`). Rungs cannot be skipped for free: if marriage or a royal act jumps multiple tiers at once, future earned Writs/Decrees are absorbed **in escrow** until every crossed tier is paid off. *(Characters who paid Edge Points at character creation for a higher **Dormant Status** reclaim it for free whenever their story arc turns).*
 
 
 ## 2. Potential Edge Options (Menu of Working Ideas)
@@ -114,8 +114,10 @@ $$\text{Cost} = \left\lceil \frac{\text{Lowest Status in Bracket}}{10} \right\rc
 ### C. Skill, Technical & Practical Edges
 - **Extra Trained Skill (1 Point):**
   - Gain training in one additional skill of your choice.
-- **Bonus 1st-Level General or Skill Feat (2 Points):**
-  - Select one additional 1st-level feat from the general or skill feat lists.
+- **Additional 1st-Level Feat (3 Points — Excludes Class Feats):**
+  - Select **one (1)** additional 1st-level feat (General, Skill, or Ancestry feat; **excludes Class feats**).
+- **Two Additional 1st-Level Feats (5 Points — Excludes Class Feats):**
+  - Select **two (2)** additional 1st-level feats (General, Skill, or Ancestry feats; **excludes Class feats**).
 - **Jury-Rigger / Scrap Savant (2 Points):**
   - Can field-repair broken or burned-out NeitherTeck devices in 10 minutes instead of hours, using half the normal salvage scrap.
 - **Street Anonymity (1 Point):**
