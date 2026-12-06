@@ -33,6 +33,39 @@ Each equipment slot uses **two separate `1–10` numbers: `Item / Quality`**:
   - **Other (`1` Slot):** A single utility item, worn/held apparatus, kit, protective rig, **or** a secondary combat item (such as a Shield when Base Defence holds Armor).
   - **Class `Other` *(Final Column, When Listed)*:** Class-specific extra slot or playability provision defined on your Core Class table (blank `—` for most classes).
 
+### Livery, Badges & Signet Rings
+
+Within the Spire, every recognized group (House, Guild, Regiment, Collegium, or Syndicate) maintains distinct **livery, badges, and colors**. These identifiers are **not equipment** and **do not occupy any gear slots**; they identify the wearer's affiliation and institutional backing:
+
+- **Recognizable Group Scale:** Groups are kept small enough that members recognize one another on sight; larger organizations are subdivided by shared sub-themes, chapters, or house branches.
+- **Full Members:** Full members are generally known by sight within their own home wards and may or may not wear group livery day-to-day. When operating outside their normal area, however, they wear outfits and colors that clearly signal which group they belong to.
+- **Servants & Retainers (Trimmed Livery):** Servants and retainers are not mere hired hands—they are considered part of the group itself. They wear the group's symbols restricted to a **small portion of their outfit as trim**, with **the width of the trim distinguishing retainers from ordinary servants**. These liveried outfits are worn **only while on official house service or traveling to and from that service**.
+- **Affiliation Badges *(Lapel Pins)*:** Small pieces of jewelry—typically **lapel pins**—worn on ordinary clothing to show varying degrees of affiliation:
+  1. **Simple / Contractor Badges:** Simple lapel pins worn by workers and outside contractors performing a task for a house (issued temporarily or long-term) and worn **only while actively performing that service** (e.g., delivery workers carrying a Great House badge that grants free lift transit into the Noble Quarter to deliver food).
+  2. **Servant Badges:** Lapel pins worn proudly by servants of groups able to afford them—even **when off duty**. They declare that the wearer is **under the group's protection** and cover expenses appropriate to their social class.
+  3. **Retainer Badges:** More elaborate lapel pins signifying that the wearer is **trusted by the house**. Treated with greater deference than Servant Badges and grant **greater flexibility** in the resources the wearer can claim on the group's behalf, even while off duty.
+- **Signet Rings:**
+  - **Personal Signets (`Status > 60`):** Characters with **Status above 60** own a **personal signet ring** bearing a seal that identifies **both their group and their individual identity**.
+  - **Institutional / Role Signets (Any Status Tier):** The **most powerful member(s) of any group** (even below Status 60) may also carry signet rings, but these represent **the group and the owner's role/office**, rather than personal identification.
+
+#### Claiming a False Status (Impersonation Costs & Penalties)
+Because Spire society relies on visual recognition, **any time you claim a status or affiliation that is not your own** (via false colors, livery, badges, or signets) comes with a steep cost. **All penalties below apply in addition to punishment for any crimes or actions committed while claiming that false status:**
+
+| Claimed Status vs. Your Actual Status | Penalty |
+|---|---|
+| **20+ Status Below** | **Personal shame** and loss of standing. |
+| **0 to 19 Status Below** *(including lateral impersonation at equal Status)* | **House and personal shame**, plus **potential loss of Status**. |
+| **1 to 10 Status Above** | **Increasing financial penalty** and **major social loss**. |
+| **11 to 30 Status Above** | **Prison, fines**, and **potential expulsion** from your current group. |
+| **31+ Status Above** | **Long prison terms** and **potential execution**, depending on who you are falsely representing. |
+
+*(Illicitly using a Simple/Contractor Badge is handled on the lower end of this scale according to the Status gap, escalating sharply with Servant, Retainer, Member, or Signet impersonation.)*
+
+#### Recognition, Introductions & House-Reimbursed Coin
+- **Home Ward Recognition:** Inside your normal social-class ward areas, routine expenses are handled directly through **recognition** without counting coins.
+- **Outside Your Normal Area (Introductions):** When traveling outside your normal area, if you can arrange an **introduction** from someone known to the business whose Status sits between yours and theirs, informal recognition-based transactions for services and resources proceed normally.
+- **Large Gaps or Unknown Places (House-Reimbursed Coin):** Where the status gap is too wide or you are completely unknown, transactions are paid in **coin**. These ordinary role-appropriate coin purchases are **not deducted from your monthly `Share`** and **do not need to be tracked**, as your house replaces that money—provided the spending remains **at or below what is appropriate for your role in your group**.
+
 ---
 
 ## Equipment Quality Scale (`1` to `10`)
