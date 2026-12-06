@@ -96,7 +96,7 @@ When dealing with stolen luxury goods, heirlooms, and precious art, Grey Markete
 | 1 | Initial Proficiencies | `[Player Core p.94]` | **Modified** | Perception: Expert.<br>Fortitude: Trained, Reflex: Expert, Will: Trained.<br>Skills: Trained in Deception, Thievery, one Underworld Lore (Smuggling, Warrens Factions, Contraband, or Counterfeiting), plus **6 + Int modifier** additional skills.<br>Attacks: Trained in simple weapons, martial weapons, daggers, hand crossbows, and pocket Neither weapons.<br>Defenses: **Trained in light armor, medium armor, and unarmored defense** (improves to Expert via Capstone Mastery: Veteran Defensive Polish).<br>Class DC: Trained in Grey Marketeer class DC. |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 4 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Criminal Underworld** (*Ward 13 Vice Syndicates*, *Warrens Rookeries, Street Gangs & Footpads*, *Smugglers, Blockade Runners & Illicit Air-Drops*, *Bootleg Tech, Jammer & Converter Forgers*, or *Fences, Pawnshops & Legitimate Fronts*).<br>• **Selectable Starting Broad Groups (70/30 Rule):** Choose your `4 + CHA Mod` entries primarily (**~70%**) from **Criminal Underworld** and **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Spire Transit & Lift Riggers*, *Subterranean Miners, Sappers & Sump Crews*), with up to **~30%** from **Law Enforcement** (*Ward Constabulary & Precinct Watch*, *Customs, Gate & Transit Checkpoints*) or **Trade Guilds & Commercial Houses** (*Merchant Houses*, *Neither-Tech & Cartridge Factors*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific syndicate/gang/union), **3) Specific Place** (`+2`, single ward/rookery/checkpoint), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 1 Social Advancement Track (Separate from Skill Increases):** Gain **7 Social Advancements** across Levels 1–10 (+ Capstone) (**every even level: `2, 4, 6, 8, 10` + bonus at `3, 7`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 5+, **Legendary** at Lv 9+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within your 70% primary sphere). |
 | 1 | Accelerated Skills | `[Player Core p.170]` | **New (from Rogue)** | Gain an additional skill increase and skill feat at 2nd level and **every level thereafter** (skill increase and skill feat every level up to Level 10). |
-| 1 | Class Resource Modifiers | `[ResourcesAndWealth.md §2]` | **New** | Modifies your Social Class resource baseline: **+25% Monthly Spending**, **+1 Equipment Slot**, and **+4 Consumable Slots** (`+0` Equipment Budget). Reflects black-market cash flow, stashed contraband gear, and a deep supply of single-use street gadgets and **Commercial Battle Consumables** (`../../Rules/04_EquipmentAndTech/EquipmentCatalog.md` §8). |
+| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Syndicate Enterprise | `[Player Core p.97]` | **Replaced (Muse)** | Your primary criminal operation and network:<br>• **Cartridge & Converter Smuggler:** Trafficks in charged Neither weapon cells and bootleg low-power converters (Thievery/Engineering Lore).<br>• **Warrens Fence:** Moves high-value stolen goods, salvaged jewelry, and noble family heirlooms (Appraisal/Deception).<br>• **Extortion Syndicate:** Controls protection rackets, dock muscle, and illegal gambling pits (Intimidation/Streetwise).<br>• **Doc & Chute Fixer:** Controls secret passages, toll bribes, and unrecorded vertical lift shafts (Stealth/Warrens Lore). |
 | 1 | Underworld Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Street commands, cutthroat cues, and criminal dirty-fighting signals:<br>• ***Cutthroat Incentive*** (1 Action; replaces *Courageous Anthem*): You call out an enemy's exposed blindspot or promise a bounty cut. Allies within 60 feet gain a +1 status bonus to attack rolls, damage rolls, and checks to Feint or Create a Diversion for 1 round.<br>• ***Scatter & Cover*** (1 Action; replaces *Rallying Anthem*): You hiss a street-alarm cue; allies within 60 feet gain a +1 status bonus to AC and a +10 ft circumstance bonus to Speeds when moving toward cover. |
 | 1 | Jitter Shunt (Bootleg Arc Deflector) | — | **New** | You carry a jury-rigged capacitor shunt on your belt tapping ungrounded electrical bleed. When an incoming attack hits or critically hits you, you can spend **2 AP** as a **Reaction** to emit an erratic deflection flare, gaining a **+3 circumstance bonus to AC** against the triggering strike. |
@@ -109,6 +109,38 @@ When dealing with stolen luxury goods, heirlooms, and precious art, Grey Markete
 | Capstone *(was 13)* | Incredible Senses | `[Player Core p.101]` | **Unchanged** | Perception increases to Legendary. |
 | Capstone | Warrens Don | `[Player Core p.101]` | **New** | You are undisputed kingpin of the lower circles. Gate guards openly take your bribes, criminal gangs treat your word as law, and your Underworld Directives increase their status bonuses to +2. |
 
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +10 gp | 1 / +0 | 1 / +1 | 1 / +1 | +2 | — |
+| 2 | +15 gp | 1 / +0 | 1 / +1 | 2 / +1 | +2 | — |
+| 3 | +25 gp | 1 / +0 | 2 / +1 | 3 / +2 | +3 | — |
+| 4 | +35 gp | 2 / +1 | 3 / +2 | 4 / +2 | +3 | — |
+| 5 | +45 gp | 3 / +1 | 4 / +2 | 5 / +3 | +4 | — |
+| 6 | +55 gp | 4 / +1 | 5 / +2 | 6 / +3 | +4 | — |
+| 7 | +65 gp | 5 / +2 | 6 / +3 | 7 / +4 | +5 | — |
+| 8 | +75 gp | 6 / +2 | 7 / +3 | 8 / +5 | +5 | — |
+| 9 | +85 gp | 7 / +2 | 8 / +4 | 9 / +5 | +6 | — |
+| 10 | +100 gp | 8 / +3 | 9 / +4 | 10 / +6 | +6 | — |
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +10 gp | 1 / +0 | 1 / +1 | 1 / +1 | +2 | — |
+| 2 | +15 gp | 1 / +0 | 1 / +1 | 2 / +1 | +2 | — |
+| 3 | +25 gp | 1 / +0 | 2 / +1 | 3 / +2 | +3 | — |
+| 4 | +35 gp | 2 / +1 | 3 / +2 | 4 / +2 | +3 | — |
+| 5 | +45 gp | 3 / +1 | 4 / +2 | 5 / +3 | +4 | — |
+| 6 | +55 gp | 4 / +1 | 5 / +2 | 6 / +3 | +4 | — |
+| 7 | +65 gp | 5 / +2 | 6 / +3 | 7 / +4 | +5 | — |
+| 8 | +75 gp | 6 / +2 | 7 / +3 | 8 / +5 | +5 | — |
+| 9 | +85 gp | 7 / +2 | 8 / +4 | 9 / +5 | +6 | — |
+| 10 | +100 gp | 8 / +3 | 9 / +4 | 10 / +6 | +6 | — |
 ---
 
 ## 3. Class Feats (The 70/30 Split)

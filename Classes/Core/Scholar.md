@@ -71,7 +71,7 @@
   - **Academic Mastery:** You gain a Skill Increase and a Skill Feat at **every level** (2nd through 10th). At 3rd and 7th levels, you gain an additional Lore skill increase.
 - **Attacks:** Trained in simple weapons, rapiers, shortswords, canes/clubs, crossbows, and light Neither cartridge pistols. Improves to Expert at 5th level, Master via Capstone Mastery.
 - **Defenses:** Trained in light armor and unarmored defense. Can improve to Expert via Capstone Veteran Defensive Polish.
-- **Class Resource Modifiers (`ResourcesAndWealth.md §2`):** Modifies your Social Class resource baseline by **+5 gp Equipment Budget**, **+25% Monthly Spending**, **+1 Equipment Slot**, and **+1 Consumable Slot**, funding analytical instruments, academic stipends, and punched-tape/chemical consumables.
+- **Class Resource Access (ResourcesAndWealth.md §2):** Uses the unified **`Share` & `Item / Quality`** progression below (full `Other` at `L`, elevated `Share` & `Consumables`, `Defence`/`Offence` at `L-2`). Add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`).
 - **Starting Social Skills (`Understanding`) & Social Advancement:**
   - **Total Starting Pool (Trained):** `2 Automatic + 3 Class Base + CHA Modifier` (min 1 selectable; see [`Skills.md`](../../Rules/02_SkillsAndFeats/Skills.md)).
   - **2 Automatic Broad Entries:** Choose 2 from **Bureaucracy & University Connections** (*University Collegium & Natural Philosophy*, *Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*, *Zone & Radiant Grid Authorities*, or *Sanatoriums, Chirurgery & Public Health*).
@@ -79,6 +79,22 @@
   - **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific college/ministry/bureau), **3) Specific Place** (`+2`, single ward/court/observatory), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).
   - **Tier 2 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–10 (**every even level: `2, 4, 6, 8, 10`**, plus more via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 6+, **Legendary** at Lv 10+; max 2 Legendary entries). May swap up to **3** entries per level-up.
 
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Other` (`L`), elevated `Share` & `Consumables`, `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +5 gp | 1 / +0 | 1 / +0 | 1 / +1 | +1 | — |
+| 2 | +5 gp | 1 / +0 | 1 / +0 | 2 / +1 | +1 | — |
+| 3 | +10 gp | 1 / +0 | 1 / +0 | 3 / +2 | +2 | — |
+| 4 | +15 gp | 2 / +1 | 2 / +1 | 4 / +2 | +2 | — |
+| 5 | +20 gp | 3 / +1 | 3 / +1 | 5 / +3 | +2 | — |
+| 6 | +25 gp | 4 / +1 | 4 / +1 | 6 / +3 | +3 | — |
+| 7 | +30 gp | 5 / +2 | 5 / +2 | 7 / +4 | +3 | — |
+| 8 | +35 gp | 6 / +2 | 6 / +2 | 8 / +5 | +3 | — |
+| 9 | +40 gp | 7 / +2 | 7 / +2 | 9 / +5 | +4 | — |
+| 10 | +50 gp | 8 / +3 | 8 / +3 | 10 / +6 | +4 | — |
 ---
 
 ### 1st Level Features

@@ -109,16 +109,18 @@ Clockwork Cities uses standard Pathfinder 2e Remaster attribute boosts (`[Player
 
 ---
 
-## Step 6: Select Starting Gear & 4-Category Resource Allotment
-Unlike standard fantasy games with bags of random gold, equipment and spending cash are set by your **Social Class base** plus your **Character Class modifiers** (*Resources, Wealth & Currency Rules* §2):
+## Step 6: Build Your Resource Line (`Item / Quality`) & Starting Gear
+Unlike standard fantasy games with bags of random gold, true personal ownership is not a thing—possessions are **resources your sponsoring group grants you access to use**, calculated by combining your **Starting Social** row and your **Core Class** row (*Resources, Wealth & Currency Rules* §2):
 
-1. **Calculate Your Four Refreshing Resource Categories:**
-   - Look up your **Social Class Base** (`8 gp` to `80 gp` Equipment Budget; `1 gp (1 gp)` to `75 gp (4 gp)` Monthly Spending & cube-root per-consumable `(Max Item)` cap; `2–3` Equipment Slots; `0–4` Consumable Slots) and add your **Core Class Modifiers** (Martials gain `+1` to `+2` Equipment Slots and `+5–10 gp` Equipment Budget—**Marksmen** and **Clockwork Riflemen** also get **1 free mundane base ranged weapon** in `1` of their slots at `0 gp` against budget, and **lose `1` slot** if they carry no ranged weapons; Influence classes gain `+25–50%` Monthly Spending [total pool only; `(Max Item)` stays anchored to Social Class] and `+4` to `+6` Consumable Slots).
-   - *(Everyday Social Class lifestyle—quarters, meals, wardrobe, ward tolls, and a legal `1d4` utility knife—is automatic and costs nothing).*
-2. **Fill Your Equipment Slots & Consumable Slots:**
-   - Choose permanent weapons, armor, shields, or tools up to your **Equipment Slots** count whose combined price does not exceed your **Equipment Budget** (`1 gp = 1 Labor`, `10 gp = 1 Nobel`).
-   - Spend your **Monthly Spending** on single-use consumables (such as Section 8 **Commercial Battle Consumables** in *Equipment Catalog*, coagulant sera, or flares), each costing **`≤` your Social Class `(Max Item)` cap**, up to your **Consumable Slots** limit—keeping leftover cash for bribes, wagers, or travel extras.
-   - *(During play, **Group Writs** [`1 Equipment Slot`] and **Royal Decrees** [`0 Slots`] unlock higher-value gear across three tiers: **Lesser** [single item, not replaced if lost], **Standard** [auto-replaced normal level-appropriate gear], and **Greater** [unique/overpowered item carrying a listed `gp` value that converts to a Standard warrant `≤ gp` if lost]. Permanently rising into an unearned Social Class requires story justification plus **1 Standard Writ** per step up to Status ~35, **1 Standard Royal Decree** per step into University/Lesser/Standard Noble, and **1 Greater Royal Decree** into Wall Merchant/Great House—with multi-tier leaps absorbing future warrants **in escrow** until paid off. Remember Civil Spire carrying laws when inside public wards!)*
+1. **Calculate Your Unified Resource Line (`Share` & `Item / Quality`):**
+   - **Copy your Starting Social row** (based on starting Status `0–90`, rounded down to the nearest 10; gives your starting **Share** `gp/month`, base **Quality** `0–4`, starting **Consumables**, and for Status `60–90` your **Retainers** [any class, `1–4`] and **Servants** [NPC class only, `2–8`], each at **`1/2` your level** and assignable to any PC or defined by you for their role).
+   - **Add your Core Class row** for your Character Level (`1–10`) to determine each slot's **`Item / Quality`** (`1–10` / `1–10`, `min 1`, `max 10`), total **`Share`**, **`Consumables`**, and any class-specific **`Other`** weapon/playability slot.
+   - *(Everyday Social Class lifestyle—quarters, meals, wardrobe, ward tolls, a legal `1d4` utility knife, and a Fair Steel `1d6` dueling blade if you hold Sword Rights—is automatic and costs nothing. Livery, affiliation badges, and signet rings never occupy gear slots.)*
+2. **Fill Your Swappable Slots & Consumables:**
+   - **Base Defence (`1` Item Only):** Choose `1` Armor suit, **or** `1` Shield, **or** `1` Reactive Defense Device from your Defence `Item List` up to its `Quality` rating. (To carry both Armor and a Shield, place the second item in your **`Other`** slot).
+   - **Offence (`1` Slot) & Other (`1` Slot):** Choose your primary weapon (`Offence`), utility/apparatus or secondary combat item (`Other`), and any **Class `Other`** slot listed on your Core Class table.
+   - **Consumables:** Select up to your **`Consumables`** count of auto-restocked single-use items/gadgets (separate from **`Share`**, which is pure discretionary cash for prestige, bribes, and travel).
+   - *(During play, **Group Writs** [internal group grants] and **Decrees** [external group grants, up to **Royal Decrees**] unlock above-curve items, while **Honors, Positions, and Punishments** can dynamically modify any part of your resource line. Remember Civil Spire carrying laws when inside public wards!)*
 
 ---
 

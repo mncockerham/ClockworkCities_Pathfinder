@@ -44,7 +44,7 @@
 | 1 | Hit Points | `[Player Core p.138]` | **Unchanged** | 10 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.138]` | **Unchanged** | Strength or Dexterity. |
 | 1 | Initial Proficiencies | `[Player Core p.138]` | **Unchanged** | Perception: Expert.<br>Fortitude: Expert, Reflex: Expert, Will: Trained.<br>Skills: Trained in Athletics or Acrobatics, plus 3 + Int mod.<br>Attacks: Expert in simple, martial, and unarmed; Trained in advanced.<br>Defenses: Trained in light, medium, heavy armor, and unarmored defense.<br>Class DC: Trained in Soldier (Fighter) class DC. |
-| 1 | Class Resource Modifiers | `[ResourcesAndWealth.md §2]` | **New** | Modifies your Social Class resource baseline: **+10 gp Equipment Budget** and **+2 Equipment Slots** (`+0` Monthly Spending, `+0` Consumable Slots), supporting heavy armor, shields, and multiple Writ-backed battlefield weapons. |
+| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`), plus a **2nd, less powerful weapon slot (melee or ranged)** in the final `Other` column (`L-2`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Crown Army Regiments & Garrison Infantry*, *Siege Artillery & Great Arc Cannon Batteries*, *Arms Bunker Quartermasters & Ordnance Depots*, or *Outland Rangers & Frontier Forts*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military**, **Law Enforcement** (*Ward Constabulary & Precinct Watch*, *Private House Guards & Licensed Bodyguards*), **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Foundrymen, Millhands & Boilermakers*), or **Criminal Underworld** (*Ward 13 Prize-Fighting Pits*, *Warrens Rookeries & Street Gangs*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific regiment/guard company), **3) Specific Place** (`+2`, single barracks/ward/bunker), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **3 Social Advancements** across Levels 1–10 (+ Capstone) (**every 3 levels: `3, 6, 9`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 4+, **Master** at Lv 8+; capped at **Master**). May swap up to **1** entry per level-up. |
 | 1 | Reactive Strike | `[Player Core p.138]` | **Unchanged** | Make a melee Strike as a reaction against a creature that manipulates, moves, or makes a ranged attack. |
 | 1 | Shield Block | `[Player Core p.138]` | **Unchanged** | Shield Block general feat granted as a bonus class feature. |
@@ -60,6 +60,22 @@
 | Capstone *(was 11)* | Soldier Expertise | `[Player Core p.139]` | **Unchanged** | Soldier class DC increases to Expert. |
 | Capstone *(was 13)* | Weapon Legend | `[Player Core p.139]` | **Unchanged** | Proficiency with chosen weapon group increases to Legendary; all other simple, martial, and unarmed attacks increase to Master. |
 
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`), plus a **2nd, less powerful weapon slot (melee or ranged)** in the final `Other` column (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 1 / +1 |
+| 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +0 | 1 / +1 |
+| 3 | +0 gp | 3 / +2 | 3 / +2 | 1 / +0 | +0 | 1 / +1 |
+| 4 | +5 gp | 4 / +2 | 4 / +2 | 2 / +1 | +1 | 2 / +2 |
+| 5 | +5 gp | 5 / +3 | 5 / +3 | 3 / +1 | +1 | 3 / +2 |
+| 6 | +5 gp | 6 / +3 | 6 / +3 | 4 / +1 | +1 | 4 / +2 |
+| 7 | +10 gp | 7 / +4 | 7 / +4 | 5 / +2 | +1 | 5 / +3 |
+| 8 | +10 gp | 8 / +5 | 8 / +5 | 6 / +2 | +2 | 6 / +3 |
+| 9 | +10 gp | 9 / +5 | 9 / +5 | 7 / +2 | +2 | 7 / +4 |
+| 10 | +15 gp | 10 / +6 | 10 / +6 | 8 / +3 | +2 | 8 / +4 |
 ---
 
 ## 3. Class Feats

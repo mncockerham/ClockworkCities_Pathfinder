@@ -43,12 +43,44 @@
 |---|---|---|---|---|
 | 1 | Hit Points | `[G&G p.15]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Initial Proficiencies | `[G&G p.15]` | **Modified** | Perception: Trained.<br>Fortitude: Expert, Reflex: Trained, Will: Expert.<br>Skills: Trained in Crafting, plus 3 + Int mod.<br>Attacks: Trained in simple, martial, and unarmed.<br>Defenses: Trained in light and medium armor.<br>Class DC: Trained in Inventor class DC. |
-| 1 | Class Resource Modifiers | `[ResourcesAndWealth.md §2]` | **New** | Modifies your Social Class resource baseline: **+10 gp Equipment Budget** and **+2 Equipment Slots** (`+0` Monthly Spending, `+0` Consumable Slots), providing space and budget for precision workshop tools, protective rigs, and Writ-backed apparatuses alongside your free *Clockwork Innovation*. |
+| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Other` (`L`), balanced `Defence`/`Offence` (`L-1`), solid `Consumables`. See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Clockwork Innovation | [G&G p.15] | **Modified** | Choose **Armor Innovation** (powered harness/suit), **Weapon Innovation** (mechanical/radiant enhanced weapon), **Combat Backpack Innovation** (pre-mounted, shoulder-swiveling clockwork turret & deflector harness), or **Clockwork Steed Innovation** (a personal Mark I/II/III **Clockwork Horse**; see `[mounts.md §8]`). Autonomous humanoid/free-roaming Construct companions remain **Removed**. |
 | 3, 6, 9, Capstone | Clockwork Mount Synchronization & Squadron Maintenance | `[mounts.md §8]` | **New** | **Progressive –4 AP Maintenance Discount (Levels `3, 6, 9`, & Capstone — 15 AP Max Mount Cap):** You reduce the Daily Maintenance AP threshold of any **Clockwork Horse** (`4 AP` Mark I, `6 AP` Mark II, `8 AP` Mark III, plus `+1/+2 AP` Modular Components, up to the **15 AP maximum total mount value**) by **–1 AP at 3rd level**, **–2 AP at 6th level**, **–3 AP at 9th level**, and **–4 AP via Capstone Mastery** (minimum 0 AP).<br>**Squadron Maintenance (+1 Extra Mount per 3 Levels):** In addition to maintaining your own Clockwork Horse, you can maintain **1 additional Clockwork Horse for an ally (using your current discount and your Base AP Capacity) for every 3 Clockwork Engineer levels you possess** (+1 mount at Lv 3, +2 at Lv 6, +3 at Lv 9, and +4 via Capstone Mastery). Allies riding a Clockwork Horse you maintain require **0 AP** to ride and Command it for 24 hours.<br>**Clockwork Creature Repair (Shop vs. Field):** In an **equipped workshop**, you can roll a **DC 15 Crafting check** (1 hour) to heal a Clockwork Creature by **the amount your roll exceeds 15** ($\text{Roll} - 15$). **Field repairs** take **1 hour**, require a **DC 20 Crafting check**, and heal $\text{Roll} - 20$ up to a **maximum of 10 HP per hour**. |
 | 1 | Explode | `[G&G p.16]` | **Unchanged** | Vent pent-up kinetic or electrical energy from your innovation in a 5-ft emanation (or 10-ft with Unstable). |
 | 1 | Overdrive | `[G&G p.16]` | **Unchanged** | Temporarily supercharge your mechanism with a Crafting check for bonus damage. |
 
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Other` (`L`), balanced `Defence`/`Offence` (`L-1`), solid `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +0 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | — |
+| 3 | +5 gp | 2 / +1 | 2 / +1 | 3 / +2 | +1 | — |
+| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | — |
+| 5 | +5 gp | 4 / +2 | 4 / +2 | 5 / +3 | +2 | — |
+| 6 | +10 gp | 5 / +2 | 5 / +2 | 6 / +3 | +2 | — |
+| 7 | +10 gp | 6 / +3 | 6 / +3 | 7 / +4 | +2 | — |
+| 8 | +15 gp | 7 / +3 | 7 / +3 | 8 / +5 | +3 | — |
+| 9 | +15 gp | 8 / +4 | 8 / +4 | 9 / +5 | +3 | — |
+| 10 | +20 gp | 9 / +4 | 9 / +4 | 10 / +6 | +3 | — |
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Other` (`L`), balanced `Defence`/`Offence` (`L-1`), solid `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +0 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | — |
+| 3 | +5 gp | 2 / +1 | 2 / +1 | 3 / +2 | +1 | — |
+| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | — |
+| 5 | +5 gp | 4 / +2 | 4 / +2 | 5 / +3 | +2 | — |
+| 6 | +10 gp | 5 / +2 | 5 / +2 | 6 / +3 | +2 | — |
+| 7 | +10 gp | 6 / +3 | 6 / +3 | 7 / +4 | +2 | — |
+| 8 | +15 gp | 7 / +3 | 7 / +3 | 8 / +5 | +3 | — |
+| 9 | +15 gp | 8 / +4 | 8 / +4 | 9 / +5 | +3 | — |
+| 10 | +20 gp | 9 / +4 | 9 / +4 | 10 / +6 | +3 | — |
 ---
 
 

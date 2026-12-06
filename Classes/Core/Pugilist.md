@@ -44,7 +44,7 @@
 | 1 | Hit Points | `[Player Core 2 p.140]` | **Unchanged** | 10 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core 2 p.140]` | **Unchanged** | Strength or Dexterity. |
 | 1 | Initial Proficiencies | `[Player Core 2 p.140]` | **Unchanged** | Perception: Trained.<br>Fortitude: Expert, Reflex: Expert, Will: Expert (all three saving throws begin at Expert).<br>Skills: Trained in Athletics or Acrobatics, plus 4 + Int mod.<br>Attacks: Trained in simple weapons and unarmed attacks.<br>Defenses: **Expert in unarmored defense** (no armor allowed).<br>Class DC: Trained in Pugilist (Monk) class DC. |
-| 1 | Class Resource Modifiers | `[ResourcesAndWealth.md §2]` | **New** | Modifies your Social Class resource baseline: **+1 Equipment Slot** and **+1 Consumable Slot** (`+0` Equipment Budget, `+0` Monthly Spending), reflecting minimal weapon/armor overhead paired with knuckle-wraps and prize-ring coagulants. |
+| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Defence` and `Offence` (`L`, applying to unarmed handwraps/knuckles & concealed weave), `Other` (`L-1`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Foundrymen, Millhands & Boilermakers*, or *Spire Transit & Lift Riggers*) or **Criminal Underworld** (*Ward 13 Vice Syndicates — Prize-Fighting Pits*, *Warrens Rookeries, Street Gangs & Footpads*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Labor Organizations**, **Criminal Underworld**, **Law Enforcement** (*Ward Constabulary & Precinct Watch*), or **Nobility & High Society** (*High-Society Salons, Gentlemen's Clubs & Sporting Patrons*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific union/boxing circuit/gang), **3) Specific Place** (`+2`, single prize-ring/ward/dockyard), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **3 Social Advancements** across Levels 1–10 (+ Capstone) (**every 3 levels: `3, 6, 9`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 4+, **Master** at Lv 8+; capped at **Master**). May swap up to **1** entry per level-up. |
 | 1 | Flurry of Blows | `[Player Core 2 p.141]` | **Unchanged** | 1 Action. Make two unarmed Strikes against a single target or two different targets. Multiple attack penalty increases only after both strikes are completed. |
 | 1 | Powerful Fist | `[Player Core 2 p.141]` | **Unchanged** | Unarmed strikes deal 1d6 damage (instead of 1d4). You can choose to deal nonlethal or lethal damage without taking the standard –2 circumstance penalty. |
@@ -54,6 +54,38 @@
 | 9 | Metal Knuckles | `[Player Core 2 p.142]` | **Modified** | Replaces *Metal Strikes*: Devastating kinetic leverage allows your unarmed strikes to bypass hardness and count as adamantine. |
 | Capstone *(was 13)* | Master Unarmored Defense | `[Player Core 2 p.143]` | **Unchanged** | Unarmored defense increases to Master. |
 
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Defence` and `Offence` (`L`, applying to unarmed handwraps/knuckles & concealed weave), `Other` (`L-1`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +1 | — |
+| 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +1 | — |
+| 3 | +0 gp | 3 / +2 | 3 / +2 | 2 / +0 | +1 | — |
+| 4 | +5 gp | 4 / +2 | 4 / +2 | 3 / +1 | +2 | — |
+| 5 | +5 gp | 5 / +3 | 5 / +3 | 4 / +1 | +2 | — |
+| 6 | +5 gp | 6 / +3 | 6 / +3 | 5 / +1 | +2 | — |
+| 7 | +10 gp | 7 / +4 | 7 / +4 | 6 / +2 | +2 | — |
+| 8 | +10 gp | 8 / +4 | 8 / +5 | 7 / +2 | +3 | — |
+| 9 | +10 gp | 9 / +5 | 9 / +5 | 8 / +2 | +3 | — |
+| 10 | +15 gp | 10 / +5 | 10 / +6 | 9 / +3 | +3 | — |
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Defence` and `Offence` (`L`, applying to unarmed handwraps/knuckles & concealed weave), `Other` (`L-1`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +1 | — |
+| 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +1 | — |
+| 3 | +0 gp | 3 / +2 | 3 / +2 | 2 / +0 | +1 | — |
+| 4 | +5 gp | 4 / +2 | 4 / +2 | 3 / +1 | +2 | — |
+| 5 | +5 gp | 5 / +3 | 5 / +3 | 4 / +1 | +2 | — |
+| 6 | +5 gp | 6 / +3 | 6 / +3 | 5 / +1 | +2 | — |
+| 7 | +10 gp | 7 / +4 | 7 / +4 | 6 / +2 | +2 | — |
+| 8 | +10 gp | 8 / +4 | 8 / +5 | 7 / +2 | +3 | — |
+| 9 | +10 gp | 9 / +5 | 9 / +5 | 8 / +2 | +3 | — |
+| 10 | +15 gp | 10 / +5 | 10 / +6 | 9 / +3 | +3 | — |
 ---
 
 ## 3. Class Feats

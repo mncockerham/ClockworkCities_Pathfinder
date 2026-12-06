@@ -30,14 +30,19 @@ Social class is **not purely linear**: each social class (and each sub-rank with
 | **$\le 0$** | **Non-Citizens & Warrens** | Slum-dwellers, escaped debtors, goblins, outcasts | 0 | Subsistence: barter, scarce Pins, vat-work flophouse bunk |
 | **1–10** | **Penal Restraint** | Hard labor convicts & court bondsmen (1–5), contractual indentured servants in respected workshops/households (6–10) | 0 | Barracks cell, workhouse bunk, guarded compound, or master's attic quarters |
 | **6–18** | **Physical Labor (Unskilled)** | Ditch diggers, rubble movers, field weeders, scrap haulers (6–12); veteran work-gang leads & reliable heavy haulers (13–18) | 1/10 | Tenement flophouse or modest shared room in Lower Industrial Wards |
+| **10–30** | **Servant** | Full-time domestic & estate staff of Status 50+ employers (must buy Status within 30 pts of employer; uses `()` Quality replacement) | 1/10 | Employer's household quarters or modest ward lodging |
 | **11–24** | **Trusted Laborers** | Dock stevedores, high-pressure boiler stokers, warehouse inventory movers, senior riggers & boiler chiefs | 1/10 | Modest shared tenement flat or small family room in Worker Wards |
 | **16–30** | **Freemen / Freewomen** | Independent skilled carpenters, seamstresses, teamsters (unaffiliated)—from struggling freelancers (16) to prosperous independent tradesfolk (30) | 1/4 | Private rented room/flat in Ward 11 or lower wards |
+| **20–50** | **Retainer** | Trusted house employees, sworn escorts, and household associates (must buy Status within 20 pts of employer; uses `()` Quality replacement) | 1/4–1/2 | Employer-provided retainer quarters or private ward flat |
 | **21–33** | **Apprentices & Recruits** | Registered trade guild apprentices & raw enlisted recruits (21–26); senior final-year apprentices & decorated senior recruits (27–33) | 1/4 | Guild apprentice hall or military barracks quarters |
 | **26–55** | **Guild Craftsmen & Artisans** | Licensed journeymen (26–38), shop foremen (33–45), master artisans (40–52), grand guildmasters (45–55) | 1/2 | Guild livery lodgings or private Ward 11 flats |
 | **26–65** | **Military & Constabulary** | Beat constables/privates (26–38), sergeants (33–45), lieutenants/inspectors (40–52), captains/commanders (48–60), colonels (55–65) | 1/2 to 1 | Precinct quarters, officer apartments, or subsidized military housing |
 | **30–70** | **Standard Merchants** | Small shopkeepers (30–45), innkeepers/factors/warehouse owners (42–57), shipmasters/merchant house directors (55–70) | 1 | Comfortable townhouse in Commercial Wards |
+| **35–60** | **Professional Organizations** | Licensed surveyors, civil engineers, barristers, assayers, and non-guilded chartered specialists | 1/2 to 1 | Comfortable ward apartments or professional hall quarters |
+| **40–60** | **Crown Servants** | Non-nobles pledged to the Crown serving as lower-level administrators (Status applies only while employed) | 1 | Crown administrative quarters or Ward 11–13 flats |
 | **45–70** | **Academia & University** | Graduate fellows/solicitors (45–56), senior fellows/magistrates (51–63), collegium chairs/assize judges/chancellors (58–70) | 1 (BA+) | Faculty apartments in University Ward |
 | **55–68** | **Lesser Nobility** | Working gentry, ward rent collectors, municipal governors, crown magistrates (*no sword rights, even at 65–68*) | 2 | Gentry townhouse or ward administration manor |
+| **55–85** | **Noble House Specialists** | Specialists attached to a Standard Noble household or higher-status organization to perform a defined job | 1–2 | Noble estate wing or subsidized high-ward quarters |
 | **65–80** | **Standard Nobility** | Landed barons, shire lords, viscounts, hereditary peers (*holds sword rights by peerage title*) | Direct Petition | Private manicured manors in Noble Wards |
 | **80–90** | **Wall Merchants** | Concession barons, airship fleet magnates, sovereign financiers (*sword rights & retainers*) | Privy Voice | Fortified luxury high-Aither estates in Wards 13 & 14 |
 | **85–95** | **Great House Nobles** | Cadets & scions (85–91) and heirs & patriarchs (89–95) of the 25 Great Houses (*sword rights & retainers*) | Privy Seat | Ancestral Great House estates in Summit Wards |
@@ -49,6 +54,14 @@ Social class is **not purely linear**: each social class (and each sub-rank with
 - **Baseline Lineage:** For the vast majority of citizens (laborers, freemen, craftsmen, soldiers, junior merchants, academics), children start at the **exact same rank as their parents**.
 - **The Leadership Caveat:** When parents hold a **leadership role** in an organization, dynasty, or guild (e.g. Grand Guildmaster, House Patriarch, Fortress Commandant, Merchant Baron), the PC **starts just below them** (reflecting junior family/cadet standing rather than unearned apex executive control).
 - **Marriage & Adoption:** Characters who buy higher status through Edge Points are canonically explained via marriage, formal adoption, or parental standing; unaffiliated characters need only a simple one-sentence explanation.
+- **Servants & Retainers:**
+  - *Servants:* Full-time employees of individuals with Status 50+ who can afford to employ them. Must purchase a Status within 30 points of the people they serve. When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.
+  - *Retainers:* The most trusted employees and associates of a house or group. Must purchase a Status within 20 points of the group they serve. When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.
+- **Crown Servants:** Non-nobles who have pledged primary allegiance to the Crown and serve as lower-level administrators; this Status applies only while employed.
+- **Retired Professionals & PC Retirement/Discharge:** Any non-Merchant, non-Noble professional has a retired Status equal to **half** the active Status of their profession after an honorable retirement or discharge. When a PC retires or is discharged, their Status immediately drops to the new level (unless they purchased higher birth/standing Status at character creation, such as a Lesser Noble serving in the military, who remains judged by their birth Status).
+- **Buying Higher Status (Two Options):**
+  1. *Disowned / Unknown:* No obligation to the higher-status group, but resources are calculated off their assumed played Status.
+  2. *Serving:* Assigned to the new role by the higher-status group. Base resources are calculated off the purchased Status, but the PC must live up to the rules and expectations of both groups (the Storyteller resolves precedence if unclear).
 
 ### Ward Travel, Escort & Formal Summons
 - **The Ward Sponsor Rule:** Anyone traveling into a ward **alongside a companion whose base status equals or exceeds that ward's entry threshold** may travel freely through that ward, provided all required **wealth fees, gate tolls, and ward transit tariffs are fully covered by the group**.
@@ -71,8 +84,9 @@ While falling in Spire society is swift and unforgiving, **permanently rising in
 ### Sword Rights: Firm Law & Custom (No Workarounds)
 - **Zero Loopholes:** Law and custom regarding Sword Rights are completely firm. **No workarounds exist.** Sword rights are bound strictly to legal title/class, never merely to raw Status score.
   - **Lesser Nobility (Status 55–68):** Do **NOT** possess sword rights under any legal theory, post, or pretext—even when a prestigious municipal governor or magistrate reaches Status 65–68 and overlaps the lower edge of Standard Nobility.
-  - **Standard Nobility (Status 65–80), Wall Merchants (80–90), and Great Houses (85–95):** Possess full legal sword rights and authorization to open-carry dueling blades in public wards.
-  - Any attempt by lesser nobility or unentitled merchants to carry dueling swords via honorary commissions or legal dodges results in immediate weapon confiscation and punitive fines by the King's Guard.
+  - **Standard Nobility (Status 65–80), Wall Merchants (80–90), and Great Houses (85–95):** Possess full legal sword rights and authorization to open-carry dueling blades in public wards. **Characters of these entitled classes should almost exclusively carry rapiers**; carrying any other `1d6` weapon instead of a rapier will be noticed and judged socially.
+  - **Retainers (On Duty / In Livery):** Authorized retainers/bodyguards of entitled classes may carry **any normal `1d6` damage weapon in the Spire, with the single exception of a rapier** (rapiers remain reserved for entitled peers).
+  - Any attempt by lesser nobility or unentitled merchants to carry `1d6` weapons via honorary commissions or legal dodges results in immediate weapon confiscation and punitive fines by the King's Guard.
 
 ### Status Mechanics & Upkeep
 - **Lifestyle Upkeep:** Characters must expend wealth commensurate with their status tier each month. Failing to maintain appearances causes a loss of status tier or standing within their house/guild.
@@ -89,7 +103,7 @@ While falling in Spire society is swift and unforgiving, **permanently rising in
       2. **Revocation of Sword Rights & Retainers (Wall Merchants):** If falling below Status 80, **Wall Merchants immediately lose their legal sword rights and the legal right to field armed private retainers** in public wards.
       3. **Suspension of Credit & Syndicate Abilities:** Lines of Credit, wholesale networks, and commercial retinues freeze until solvency or guild licensure is restored.
 - **Social Friction:** Characters interacting with social strata significantly above or below their own suffer circumstance penalties to social skill checks (Diplomacy, Deception, Intimidation) proportional to the gap, unless introduced by a recognized patron.
-- **Downtime Reset (Automatic, Zero Player Interaction):** Between adventures, downtime functions as an automatic refresh to your **4-Category Resource Baseline** (Social Class + Class Modifiers; see *Resources, Wealth & Currency Rules* Section 2). Surplus coin and unslotted goods beyond your **Equipment Slots**, **Consumable Slots**, **Group Writs**, and **Royal Decrees** are consumed or returned to your sponsor off-screen, while damaged/destroyed gear within your **Equipment Budget** and **Standard Writs/Decrees** is automatically restored (*Lesser* warrants do not replace lost items; *Greater* warrants convert to a Standard warrant up to their listed `gp` value if the unique item is lost) and **Monthly Spending** refreshes to restock consumables.
+- **Downtime Reset (Automatic, Zero Player Interaction):** Between adventures, downtime functions as an automatic refresh to your **Unified Resource Baseline (`Share` & `Item / Quality`)** (Starting Social + Core Class; see *Resources, Wealth & Currency Rules* Section 2). Surplus coin and unslotted goods beyond your swappable slots (`Defence`, `Offence`, `Other`, `Class Other`), `Consumables`, **Group Writs**, and **Decrees** are consumed or returned to your sponsor off-screen, while damaged/destroyed baseline slot gear and **Standard** Writs/Decrees are automatically restored (*Lesser* warrants do not replace lost items; *Greater* warrants convert to a Standard warrant up to their listed `gp` value if the unique item is lost) and **Share** / **Consumables** refresh.
 
 ### Institutional Legacy & Lineage Succession (Mitigating the Cost of Character Death)
 In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grinding attrition fights, character death is an inevitable, looming reality. To ensure players do not lose the institutional and political progress they have spent months advancing, Clockwork Cities features the **Lineage Succession System**:
@@ -100,7 +114,7 @@ In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grind
 - **What Is Preserved (The Inherited Legacy):**
   - **Faction Standing & Favors:** The new character inherits the deceased character's accumulated **Standing (-99 to +99)** and institutional trust within that sponsor, modified by a minor "re-proving" tax (starting at the old Standing –10, minimum 0).
   - **Permanent Institutional Wealth:** Housing rights, laboratory access, workshop benches, carriage allotments, and guild credit lines remain fully intact and immediately transfer to the successor.
-  - **Equipment, Group Writs & Royal Decrees:** The deceased character's **Group Writ** and **Royal Decree** gear (alongside institutional baseline equipment) is officially reclaimed by the sponsor and re-issued to the successor without cost (slotting into the successor's Equipment Slots as normal). Only personal transitory pocket cash and unslotted street gear are lost.
+  - **Equipment, Group Writs & Decrees:** The deceased character's **Group Writ** and **Decree** gear (alongside institutional baseline slot equipment) is officially reclaimed by the sponsor and re-issued to the successor without cost (slotting into the successor's slots as normal). Only personal transitory pocket cash and unslotted street gear are lost.
   - **Contact & Understanding Hand-off:** The successor automatically inherits up to **half (rounded down)** of the deceased character's specific social contacts and Focus Understandings, representing family diaries, shared workshop ledgers, or briefing notes passed through the institution.
 - **Freedom to Pivot:** If the player chooses *not* to continue the lineage and instead rolls an entirely new character from a different social tier (e.g., abandoning the Machinists' Guild to play a Warrens Survivor or an outland Scout), they start fresh at standard party level and baseline wealth for that new social tier, while their previous house remains in the world as potential allies or rivals.
 
@@ -110,7 +124,7 @@ In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grind
 
 > [!IMPORTANT]
 > **Money & Resource Rules:**
-> All mechanics for **Permanent vs. Transitory Wealth**, the **Four Refreshing Player Resource Categories** (*Equipment Budget*, *Monthly Spending*, *Equipment Slots*, and *Consumable Slots*), **Character Class Modifiers**, **Group Writs & Royal Decrees**, and the **Industrial Hard-Alloy Currency System** (`Pin` through `Sovereign`) are detailed in *Resources, Wealth & Currency Rules*.
+> All mechanics for **Group Stewardship (No Personal Ownership)**, **Unified Resource Access (`Item / Quality`)**, **Starting Social & `Share`**, **Livery, Badges & Signets**, **Group Writs, External Decrees, Honors, Positions & Punishments**, **Equipment Lists (`1–10`)**, and the **Industrial Hard-Alloy Currency System** (`Pin` through `Sovereign`) are detailed in *Resources, Wealth & Currency Rules*.
 
 ---
 
