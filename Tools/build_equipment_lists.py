@@ -62,6 +62,10 @@ def parse_item_list(md_path: Path) -> Tuple[str, List[str], Dict[str, List[List[
         if line.startswith("## Consumables"):
             section = "Consumables"
             continue
+        if line.startswith("## "):
+            section = clean_md(line[3:])
+            tables.setdefault(section, [])
+            continue
 
         if section == "header" and line.startswith(">"):
             note = clean_md(line.lstrip("> ").strip())
@@ -69,8 +73,8 @@ def parse_item_list(md_path: Path) -> Tuple[str, List[str], Dict[str, List[List[
                 notes.append(note)
         elif section in tables and line.startswith("|"):
             cells = [clean_md(c.strip()) for c in line.strip("|").split("|")]
-            if len(cells) >= 3 and cells[0] and cells[0].lower() != "quality" and not set(cells[0]) <= set("-:"):
-                tables[section].append(cells[:3])
+            if len(cells) >= 3 and cells[0] and cells[0].lower() not in ("quality", "item") and not set(cells[0]) <= set("-:"):
+                tables[section].append(cells)
         elif section == "Consumables" and line.startswith("- "):
             consumables.append(clean_md(line[2:]))
 
@@ -86,27 +90,49 @@ def build_handout(md_path: Path, out_dir: Path) -> Path:
     subtitle = " | ".join(notes) if notes else "Choose items from this list or any lower list up to your slot Quality (1-10)."
     add_banner(doc, title.upper(), subtitle, pal)
 
-    for cat in ("Offensive", "Defensive", "Other"):
-        rows = tables.get(cat, [])
+    for cat, rows in tables.items():
         if not rows:
             continue
-        label = {
-            "Offensive": "1. Offensive (Sorted by Quality 1 -> 10)",
-            "Defensive": "2. Defensive (1 Item in Base Defence: Armor OR Shield OR Reactive Defense)",
-            "Other": "3. Other (Utility / Apparatus — OR 2nd Offensive / 2nd Defensive Item)",
-        }[cat]
-        add_section_bar(doc, label, pal, space_before=3.0)
-        add_compact_table(
-            doc,
-            ["Q", "Item", "Key Stats & Notes"],
-            rows,
-            [0.45, 2.55, 4.70],
-            pal,
-            font_pt=7.0,
-            pad_v=12,
-            bold_cols=(0, 1),
-            center_cols=(0,),
-        )
+        if cat in ("Offensive", "Defensive", "Other"):
+            label = {
+                "Offensive": "1. Offensive (Sorted by Quality 1 -> 10)",
+                "Defensive": "2. Defensive (1 Item in Base Defence: Armor OR Shield OR Reactive Defense)",
+                "Other": "3. Other (Utility / Apparatus — OR 2nd Offensive / 2nd Defensive Item)",
+            }[cat]
+            add_section_bar(doc, label, pal, space_before=3.0)
+            add_compact_table(
+                doc,
+                ["Q", "Item", "Key Stats & Notes"],
+                [r[:3] for r in rows],
+                [0.45, 2.55, 4.70],
+                pal,
+                font_pt=7.0,
+                pad_v=12,
+                bold_cols=(0, 1),
+                center_cols=(0,),
+            )
+        else:
+            add_section_bar(doc, cat, pal, space_before=3.0)
+            ncols = len(rows[0])
+            if ncols >= 5:
+                widths = [2.25, 0.90, 0.95, 1.15, 2.45]
+                hdrs = ["Item", "Mundane", "+1", "+1 Str / Res", "Notes"]
+                add_compact_table(doc, hdrs, [r[:5] for r in rows], widths, pal, font_pt=6.7, pad_v=12, bold_cols=(0,))
+            elif ncols == 4:
+                widths = [2.40, 1.35, 1.25, 2.70]
+                hdrs = ["Item", "Typical Cost", "Bulk", "Notes"]
+                add_compact_table(doc, hdrs, [r[:4] for r in rows], widths, pal, font_pt=6.8, pad_v=12, bold_cols=(0,))
+            else:
+                add_compact_table(
+                    doc,
+                    ["Item", "Typical Cost", "Notes"],
+                    [r[:3] for r in rows],
+                    [2.50, 1.40, 3.80],
+                    pal,
+                    font_pt=6.8,
+                    pad_v=12,
+                    bold_cols=(0,),
+                )
 
     if consumables:
         add_section_bar(doc, "4. Consumables (For Consumables Slots)", pal, space_before=3.0)
@@ -133,7 +159,7 @@ def main() -> int:
     args = parser.parse_args()
 
     out_dir = Path(args.out)
-    md_files = sorted(LISTS_DIR.glob("ItemList_*.md"))
+    md_files = sorted(LISTS_DIR.glob("ItemList_*.md")) + sorted(LISTS_DIR.glob("Generic_*.md"))
     if not md_files:
         print(f"[ERROR] No ItemList_*.md files found in {LISTS_DIR}")
         return 1
