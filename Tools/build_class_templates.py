@@ -701,22 +701,12 @@ def _extract_structured_profs(raw_profs: str) -> Dict[str, str]:
 
 
 def _condense_resources(raw_res: str) -> str:
-    """Turn verbose resource modifier sentence into crisp, never-truncated chips."""
+    """Turn verbose resource access sentence into crisp, never-truncated chips."""
     s = clean_md(raw_res)
-    s = re.sub(r"^Modifies your Social Class resource baseline(?:\s*by)?\s*:?\s*", "", s, flags=re.I)
-    # Strip any leaked relative markdown paths like (../../Rules/04_EquipmentAndTech/EquipmentCatalog.md §8)
-    s = re.sub(r"\(\.\./[^)]*EquipmentCatalog\.md[^)]*\)", "(EquipmentCatalog §8)", s)
-    s = re.sub(r"\.\./[^\s)]+", "", s)
-    # Trim trailing commentary after numeric modifiers
-    s = re.split(
-        r"(?:,\s*(?:providing|supporting|funding|covering|reflecting|enabling|giving|adding|helping)\b|\.\s+(?:Reflects|Gives|In frontier|Mandatory Ranged Slot)\b)",
-        s,
-        maxsplit=1,
-        flags=re.I,
-    )[0]
-    # Re-append concise Mandatory Ranged Slot reminder if present in source
-    if "mandatory ranged slot" in raw_res.lower():
-        s = s.rstrip(" .;") + " (-1 Eq Slot if carrying no ranged weapon)"
+    s = re.sub(r"^Role Focus:\s*", "", s, flags=re.I)
+    s = re.sub(r"^Uses the unified Share & Item / Quality progression below\s*", "", s, flags=re.I)
+    s = re.sub(r"\s*See the Resource Progression table below;.*$", "", s, flags=re.I)
+    s = re.sub(r"\s*Add your Starting Social Base Quality.*$", "", s, flags=re.I)
     return re.sub(r"\s+", " ", s).strip(" .;")
 
 
@@ -788,7 +778,7 @@ def parse_class_doc(md_path: Path, custom_lookup: Dict[str, str]) -> Dict[str, A
                 key_attr = clean_md(notes)
             elif "initial proficiencies" in feat_l and not raw_profs:
                 raw_profs = notes
-            elif "resource modifiers" in feat_l and not raw_res:
+            elif ("resource access" in feat_l or "resource modifiers" in feat_l) and not raw_res:
                 raw_res = notes
             elif ("starting social" in feat_l or "understanding" in feat_l) and not raw_soc:
                 raw_soc = notes
@@ -807,7 +797,7 @@ def parse_class_doc(md_path: Path, custom_lookup: Dict[str, str]) -> Dict[str, A
             prof_chunks.append("Saves: " + ", ".join(f"{k}: {clean_md(v)}" for k, v in saves))
         prof_chunks.append("Class DC: Trained in Scholar class DC")
         raw_profs = "; ".join(prof_chunks)
-        mr = re.search(r"-\s*\*\*Class Resource Modifiers[^*]*\*\*\s*(.+)", sec_hp)
+        mr = re.search(r"-\s*\*\*Class Resource (?:Access|Modifiers)[^*]*\*\*\s*(.+)", sec_hp)
         raw_res = mr.group(1) if mr else ""
         ms = re.search(r"Starting Social Skills[\s\S]+", sec_hp)
         raw_soc = ms.group(0) if ms else ""
@@ -1209,47 +1199,30 @@ def build_generic_feats_and_edges(out_dir: Path, pal: Dict[str, Any]) -> Path:
         pal,
     )
 
-    add_section_bar(doc, "1. Social Status (0–100) → Base Resource Budgets & Edge Cost (Add Your Class Modifiers!)", pal, space_before=2.5)
-    _, res_rows = extract_first_table_after(res_text, r"^###\s+B\.\s+Social Class Base Resource Table")
+    add_section_bar(doc, "1. Starting Social Resource Table (Cost 0–9 / Status 0–90 — Add Your Core Class Row!)", pal, space_before=2.5)
+    _, res_rows = extract_first_table_after(res_text, r"^###\s+C\.\s+Starting Social Resource Table")
     fmt_res = []
     for r in res_rows:
-        if len(r) >= 7:
-            bracket = clean_md(r[0])
-            st_range = clean_md(r[1])
-            # Compute Edge cost hint: ceil(MinStatus/10), Freeman fixed 5, +1 Sword Rights surcharge for 65+ Standard Noble/Wall/Great
-            m_min = re.search(r"(\d+)", st_range)
-            if "≤" in st_range or "0" == st_range.strip():
-                edge_c = "0 pt"
-            elif "freemen" in bracket.lower():
-                edge_c = "5 pts"
-            elif m_min:
-                min_s = int(m_min.group(1))
-                base_c = (min_s + 9) // 10
-                if any(k in bracket.lower() for k in ("standard nobility", "wall merchant", "great house")):
-                    edge_c = f"{base_c}+1*"
-                else:
-                    edge_c = f"{base_c} pt{'s' if base_c != 1 else ''}"
-            else:
-                edge_c = "—"
-            fmt_res.append([bracket, st_range, edge_c, clean_md(r[2]), clean_md(r[3]), clean_md(r[4]), clean_md(r[5])])
+        if len(r) >= 9:
+            fmt_res.append([clean_md(c) for c in r[:9]])
     add_compact_table(
         doc,
-        ["Social Class Bracket", "Status", "Edge*", "Equip Budget", "Monthly Cash", "Eq Slots", "Cons Slots"],
+        ["Cost", "Status", "Share", "Defence (Q)", "Offence (Q)", "Other (Q)", "Consumables", "Retainers", "Servants"],
         fmt_res,
-        [2.25, 0.72, 0.60, 1.30, 1.25, 0.75, 0.83],
+        [0.50, 0.62, 0.85, 0.95, 0.95, 0.90, 0.98, 0.98, 0.97],
         pal,
         font_pt=6.8,
         pad_v=12,
-        bold_cols=(0,),
-        center_cols=(1, 2, 5, 6),
+        bold_cols=(0, 1),
+        center_cols=(0, 1, 3, 4, 5, 6, 7, 8),
     )
 
     add_section_bar(doc, "2. Joining at Higher Level (Lv 2–10) & Character Sheet Transfer Formulas", pal, space_before=3.0)
     hl_rows = [
-        ["Transfer Math", "Proficiency Bonus = Lv + 2(T) / +4(E) / +6(M) / +8(L)  |  AC = 10 + DEX(cap) + Armor Item + Prof  |  Wound Step = floor(HP/4) (3/3 if HP≤16)."],
-        ["Lv 1 Start", "Use Social Class Base + Class Modifiers above. Baseline lifestyle, quarters, meals, ward tolls & mundane 1d4 knife (1d6 sword if Sword Rights*) are free."],
-        ["Lv 4–7 Start", "Lv 4: +1 Striking weapon via Standard Group Writ (1 Equip Slot). Lv 5–7: +1 Armor (or weave lining) + 1–2 Standard Group Writs for level-appropriate gear."],
-        ["Lv 8–10 Start", "Lv 8–10: +2 Striking weapon (E10 retail cap, Item Lv ≤ 10) + +1 Resilient Armor via Standard Writs / Royal Decree (0 Slots). Item Lv 11–12 = Capstone Relics only."],
+        ["Transfer Math", "Proficiency = Lv + 2(T)/4(E)/6(M)/8(L)  |  AC = 10 + DEX(cap) + Armor + Prof  |  Wound Step = floor(HP/4) (3/3 if HP≤16)."],
+        ["Lv 1 Start", "Starting Social + Core Class Lv 1 row (Share & Item/Quality). Lifestyle, quarters, meals, 1d4 knife (rapier if Sword Rights*) are free."],
+        ["Lv 4–7 Start", "Add Core Class Lv 4–7 row (Item 4–7 / +Quality) to Starting Social Base Quality. Retainers/Servants scale at ceil(PC Lv / 2)."],
+        ["Lv 8–10 Start", "Add Core Class Lv 8–10 row (E10 retail cap: Item ≤ 10, Quality ≤ 10). Writs (+2 Item/+3 Q/+1 slot) & Royal Decrees (Item 11–12 / slot-free Q10) are rare rewards."],
     ]
     add_compact_table(doc, ["Guide", "Rule"], hl_rows, [1.15, 6.55], pal, font_pt=6.8, pad_v=12, bold_cols=(0,))
 

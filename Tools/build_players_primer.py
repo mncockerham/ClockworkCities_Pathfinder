@@ -338,7 +338,7 @@ def build_primer(date_str: str) -> Path:
     add_bullet(c_left, "Ward Entry & The Brutal Fall:", "Enter upper wards via a qualifying companion (Sponsorship) or Summons. Unpaid debts or crime cause instant eviction—no grace period.", font_pt=7.5, space_after=0.5)
 
     card_header(c_right, "4. Civil Spire Law & Survival Reality")
-    add_bullet(c_right, "Hard Weapon Law (Zero Loopholes):", "Inside civil Spire wards, civilians may carry ONLY fists and 1d4 mundane knives. ONLY Standard Nobles (65+), Wall Merchants, Great Nobles, and their retainers may carry a 1d6 mundane dueling blade—zero exotic metals, runes, or clockwork mods.", font_pt=7.5)
+    add_bullet(c_right, "Hard Weapon Law (Zero Loopholes):", "Inside civil Spire wards, civilians may carry ONLY fists and 1d4 mundane knives. ONLY Standard Nobles (65+), Wall Merchants, Great Nobles, and their retainers may carry a normal 1d6 weapon (zero exotic metals, runes, or clockwork mods): entitled peers carry rapiers almost exclusively, while retainers in livery may carry any normal 1d6 weapon EXCEPT a rapier.", font_pt=7.5)
     add_bullet(c_right, "Contraband Ordnance:", "Military cartridges, radiant weapon converters, gunpowder, and volatile offensive solutions are strictly banned inside civil wards (stored at Gate Exchange Depots).", font_pt=7.5)
     add_bullet(c_right, "Armor Law:", "Only Padded & Leather armor are legal for everyday civil wear; heavier armor requires a departure pass.", font_pt=7.5)
     add_bullet(c_right, "Spire Combat = Escalation:", "Urban fights are never isolated. Ward Constables arrive in 1–3 rounds; King's Guard responds to ordnance or noble threats. End it fast, keep it quiet, or flee.", font_pt=7.5)
@@ -361,7 +361,7 @@ def build_primer(date_str: str) -> Path:
     add_bullet(ccc, "Step 2 — Social Class & Background:", "Select starting Social Class (12-Point Edge Budget if active) + a 1-sentence personal reason.", font_pt=7.5, space_after=1.0)
     add_bullet(ccc, "Step 3 — Core Class (15 Options):", "Chirurgeon, Clockwork Engineer, Clockwork Rifleman, Grey Marketeer, Marksman, Merchant, Noble, Officer, Pugilist, Rake, Scholar, Scout, Soldier, Survivor, or WarRider.", font_pt=7.5, space_after=1.0)
     add_bullet(ccc, "Step 4 — Skills & Understanding:", "Assign standard skills plus starting Social Skills (2 Auto + Class Base + CHA Mod; pick Broad Group + Specificity).", font_pt=7.5, space_after=1.0)
-    add_bullet(ccc, "Step 5 — Gear, Wounds & E10 Cap:", "Record 4 Resource Stats (Equipment Budget, Monthly Spending, Equipment/Consumable Slots; Writs = 1 slot, Royal Decrees = 0 slots), coin parity (1 Sl=1 cp, 1 W=1 sp, 1 L=1 gp, 1 N=10 gp, 1 Roy=100 gp, 1 Pr=1k gp, 1 Sov=10k gp), and HP steps. Vertical levels cap at Lv 10; post-10 play grants horizontal Capstone Mastery.", font_pt=7.5, space_after=0.0)
+    add_bullet(ccc, "Step 5 — Gear, Wounds & E10 Cap:", "Combine Starting Social + Core Class rows (Share & Item / Quality; Writs = internal grants, Decrees = external grants up to Royal Decrees), coin parity (1 Sl=1 cp, 1 W=1 sp, 1 L=1 gp, 1 N=10 gp, 1 Roy=100 gp, 1 Pr=1k gp, 1 Sov=10k gp), and HP steps. Vertical levels cap at Lv 10; post-10 play grants Capstone Mastery.", font_pt=7.5, space_after=0.0)
 
     # =======================================================================
     # EXPLICIT PAGE BREAK -> PAGE 2 (SIDE B — BACK): AT-THE-TABLE REFERENCE
@@ -451,9 +451,9 @@ def build_primer(date_str: str) -> Path:
 
     card_header(l_right, "5. Downtime: Automatic Social Class Reset")
     add_bullet(l_right, "Zero Player Bookkeeping:", "Between adventures, downtime is an automatic reset to your Social Class and House/Institutional standing—no ledger management required.", font_pt=7.4)
-    add_bullet(l_right, "Surplus Goods Consumed:", "Excess coin and unslotted loot beyond your Equipment/Consumable Slots, Group Writs, and Royal Decrees are spent or returned to your sponsor off-screen.", font_pt=7.4)
-    add_bullet(l_right, "Budget & Spending Refreshed:", "Damaged/lost gear within Equipment Budget and Standard Writs/Decrees auto-repairs (Lesser = no replace; Greater = converts to Standard ≤ gp); Monthly Spending refreshes.", font_pt=7.4)
-    add_bullet(l_right, "What Persists:", "Status & Standing, Permanent Wealth, Slot counts, Group Writs & Royal Decrees, Level/XP, and Obligations.", font_pt=7.4, space_after=0.5)
+    add_bullet(l_right, "Surplus Goods Consumed:", "Excess coin and unslotted loot beyond your swappable slots (Defence, Offence, Other, Class Other), Consumables, Group Writs, and Decrees are spent or returned to your sponsor off-screen.", font_pt=7.4)
+    add_bullet(l_right, "Slot Gear & Share Refreshed:", "Damaged/lost baseline slot gear and Standard Writs/Decrees auto-repair (Lesser = no replace; Greater = converts to Standard ≤ gp); Share and Consumables refresh.", font_pt=7.4)
+    add_bullet(l_right, "What Persists:", "Status & Standing, Permanent Wealth, Honors & Positions, Group Writs & Decrees, Level/XP, and Obligations.", font_pt=7.4, space_after=0.5)
 
     add_spacer(doc, 3.5)
 
