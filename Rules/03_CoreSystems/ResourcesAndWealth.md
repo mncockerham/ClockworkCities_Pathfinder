@@ -223,36 +223,20 @@ Because your **Social + Class** line handles normal `Level` to `Level - 2` swapp
 
 ### H. Equipment Lists (`Item 1–10`)
 
-Each **Item (`1`–`10`)** corresponds to one Equipment List below (aligned to Pathfinder Item Levels `1–10`). A character may freely swap in any item from **their slot's Item List (or any lower Item List)** up to their slot's **Quality (`1`–`10`)**.
+Each **Item (`1`–`10`)** corresponds to one dedicated Equipment List file below (aligned to Pathfinder Item Levels `1–10`, organized by **Offensive**, **Defensive**, **Other** [usable for a 2nd Offensive or 2nd Defensive item], and **Consumables**, sorted by **Quality `1 → 10`**). A character may freely swap in any item from **their slot's Item List (or any lower Item List)** up to their slot's **Quality (`1`–`10`)**.
 
-#### Item List 1 — Mundane & Level 1 Gear *(Starter List)*
-
-| Quality | Defence | Offence | Other |
-|:---:|---|---|---|
-| **1** | Padded coat, basic leather, scrap buckler | Dagger, club, brass knuckles, sling, improvised melee | Basic rations, rope, crude lantern, scavenged tools |
-| **2** | Studded leather, hide armor, wooden shield | Full Simple weapons, mining pick, axe, shortbow, light crossbow | Basic work kits, standard lantern, crude breather mask |
-| **3** | Chain shirt, scale mail, steel shield | Martial melee weapons, longbow, heavy crossbow | Commercial tools, climbing/disguise kits, `1–2 gp` gadgets |
-| **4** | Steel breastplate, Constable/Riot shield, reinforced work duster | Base Neither Cartridge pistol, Service Arc Rifle, full Martial arms | Calibrated respirator, surgical/guild/forensic kit, Acoustic Resonator |
-| **5** | **Full Plate (Standard)**, Heavy Hazmat suit | Heavy Cartridge arms (Arquebus, Force Breaker), Rotary pistol | Spire compass, surveyor/diagnostic tools, Reaction Manifold (base) |
-| **6** | Fluted Plate, tailored armored frock coat | Precision Martial & Guild-tuned firearms | Collegium/University field kits, `3–4 gp` commercial gadgets |
-| **7** | Masterwork Plate, fine concealed weave | Masterwork Fair Steel dueling blade (`Hardness 9`) | High-society/estate apparatuses, premium field supplies |
-| **8** | Elite cartel/military ceremonial plate | Elite-tuned ordnance & bespoke firearm fittings | Master diagnostic gear, luxury travel & salon kits |
-| **9** | Custom Great House plate & heraldic pavise | Custom masterwork blades (`Hardness 10`) & heirloom arms | Royal-patent tools, Aither revitalizing tonics |
-| **10** | Unrestricted Item 1 Spire retail | Elven Aither imports *(Aither only)* & unrestricted Item 1 retail | Unrestricted Item 1 Spire retail |
-
-#### Item Lists 2–10 — Working Scaffold
-
-| Item List | Pathfinder / Clockwork Benchmark | Defence Focus | Offence Focus | Other Focus |
-|:---:|---|---|---|---|
-| **List 2** | **Lv 2** — `+1 Niracrest` Weapons & Early Tools | Enhanced mundane & early shields | `+1 Niracrest` weapons (by Quality tier) | Quick-Change Rig, early `+1` tools |
-| **List 3** | **Lv 3** — Resist 1 Suits & Tier 1 Reactive | Resist 1 Protection Suits, Tier 1 Reactive Defense, Parrying Vane | Pneumatic Reels, early calibrated munitions | Gyro Boots, Assay Meter, Auto-Siphon |
-| **List 4** | **Lv 4** — `+1 Striking` & Tier 1 Powered Rigs | Tier 1 Limited Powered Rigs (*Hydraulic Brute / Gyro-Agile*) | **`+1 Striking Niracrest`** weapons | Surgical Gauntlets, Rigger Harness, Compressed Trunk |
-| **List 5** | **Lv 5** — `+1` Armor & Mid Apparatuses | **`+1 Ebon / Niracrest` Armor**, Baffled Silent-Joints | Specialized `+1 Striking` variants | Phosphor-Infrared Lenses, Articulated Pick-Comb, Sonic Discharger |
-| **List 6** | **Lv 6** — Articulated Mods & Advanced Kits | Specialized `+1` Armor & reinforced shields | Clockwork Articulated Chassis weapons | Advanced Guild/Collegium field kits |
-| **List 7** | **Lv 7** — Resist 2 Suits & Tier 2 Reactive | Resist 2 Protection Suits, Tier 2 Reactive Defense, Steam Canopy | Pneumatic Impactor Gauntlet, advanced ranged | Chromatic Mantle, Nutrient Auto-Infuser, Focused Arc Emitter, Turbine |
-| **List 8** | **Lv 8** — `+1 Resilient` & Elemental Mods | **`+1 Resilient` Armor** | Elemental Clockwork Modules (*Phosphorus / Frost / Piezo*) | Pneumatic Piton Spike, Refractive Aerosol, high apparatuses |
-| **List 9** | **Lv 9** — Tier 2 Powered Exoskeletons | **Tier 2 Powered Exosuits** (*Iron Titan / Reflex Weave*) | Masterwork `+1 Striking` + Mod combos | High-tier `+2` skill & diagnostic apparatuses |
-| **List 10** | **Lv 10** — `+2 Striking Mitheral` *(Retail Cap)* | Apex Lv 10 Armor, Exosuits & Shields | **`+2 Striking Mitheral`** weapons | Pneumatic Piston Greaves (*Boots of Speed*), apex retail kits |
+| Item List | Printable File | Pathfinder / Clockwork Benchmark |
+|:---:|---|---|
+| **List 1** | [ItemList_01.md](../04_EquipmentAndTech/EquipmentLists/ItemList_01.md) | **Lv 1** — Mundane & Level 1 Gear *(Starter List)* |
+| **List 2** | [ItemList_02.md](../04_EquipmentAndTech/EquipmentLists/ItemList_02.md) | **Lv 2** — `+1 Niracrest` Weapons & Early Tools |
+| **List 3** | [ItemList_03.md](../04_EquipmentAndTech/EquipmentLists/ItemList_03.md) | **Lv 3** — Resist 1 Suits, Tier 1 Reactive & Pneumatic Reels |
+| **List 4** | [ItemList_04.md](../04_EquipmentAndTech/EquipmentLists/ItemList_04.md) | **Lv 4** — `+1 Striking` Weapons & Tier 1 Powered Rigs |
+| **List 5** | [ItemList_05.md](../04_EquipmentAndTech/EquipmentLists/ItemList_05.md) | **Lv 5** — `+1` Armor, Silent-Joints & Mid Apparatuses |
+| **List 6** | [ItemList_06.md](../04_EquipmentAndTech/EquipmentLists/ItemList_06.md) | **Lv 6** — Articulated Chassis & Advanced Guild Kits |
+| **List 7** | [ItemList_07.md](../04_EquipmentAndTech/EquipmentLists/ItemList_07.md) | **Lv 7** — Resist 2 Suits & Tier 2 Reactive Defense |
+| **List 8** | [ItemList_08.md](../04_EquipmentAndTech/EquipmentLists/ItemList_08.md) | **Lv 8** — `+1 Resilient` Armor & Elemental Clockwork Mods |
+| **List 9** | [ItemList_09.md](../04_EquipmentAndTech/EquipmentLists/ItemList_09.md) | **Lv 9** — Tier 2 Powered Exosuits & Radiant Heavy Arms |
+| **List 10** | [ItemList_10.md](../04_EquipmentAndTech/EquipmentLists/ItemList_10.md) | **Lv 10** — `+2 Striking Mitheral` *(Spire Retail Cap)* |
 
 ---
 

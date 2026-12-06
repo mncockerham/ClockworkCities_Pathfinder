@@ -12,7 +12,7 @@
   "perception": 10,
   "speed": 25,
   "max_ap": 0,
-  "status": 40,
+  "status": 50,
   "civil_spire_legal": false,
   "civil_ac_penalty": -4,
   "unarmed_damage_dice": "1d4",

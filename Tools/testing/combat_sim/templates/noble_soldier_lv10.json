@@ -9,7 +9,7 @@
   "will": 17,
   "speed": 20,
   "max_ap": 1,
-  "status": 72,
+  "status": 70,
   "civil_spire_legal": false,
   "civil_ac_penalty": -5,
   "unarmed_damage_dice": "1d4",
@@ -61,11 +61,11 @@
     "shield_hp": 45,
     "shield_raised_ac_bonus": 2,
     "armed_retainers": true,
-    "retainer_count": 1,
-    "retainer_hp": 20,
-    "retainer_attack": 8,
-    "retainer_damage_dice": "1d6",
-    "retainer_flat_damage": 2
+    "retainer_count": 4,
+    "retainer_hp": 55,
+    "retainer_attack": 13,
+    "retainer_damage_dice": "2d8",
+    "retainer_flat_damage": 4
   },
   "entity_type": "pc"
 }

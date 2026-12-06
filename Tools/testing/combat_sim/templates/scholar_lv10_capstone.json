@@ -9,7 +9,7 @@
   "will": 21,
   "speed": 25,
   "max_ap": 10,
-  "status": 55,
+  "status": 50,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",

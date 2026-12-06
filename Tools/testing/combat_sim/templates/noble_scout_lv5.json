@@ -9,7 +9,7 @@
   "will": 11,
   "speed": 30,
   "max_ap": 1,
-  "status": 72,
+  "status": 70,
   "civil_spire_legal": false,
   "civil_ac_penalty": -4,
   "unarmed_damage_dice": "1d4",
@@ -77,11 +77,11 @@
   "abilities": {
     "damage_resistance_physical": 1,
     "armed_retainers": true,
-    "retainer_count": 1,
-    "retainer_hp": 16,
-    "retainer_attack": 6,
-    "retainer_damage_dice": "1d6",
-    "retainer_flat_damage": 2
+    "retainer_count": 3,
+    "retainer_hp": 30,
+    "retainer_attack": 9,
+    "retainer_damage_dice": "1d8",
+    "retainer_flat_damage": 3
   },
   "entity_type": "pc"
 }

@@ -9,7 +9,7 @@
   "will": 7,
   "speed": 25,
   "max_ap": 2,
-  "status": 82,
+  "status": 70,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -176,7 +176,7 @@
   ],
   "abilities": {
     "armed_retainers": true,
-    "retainer_count": 1,
+    "retainer_count": 2,
     "retainer_hp": 12,
     "retainer_attack": 4,
     "retainer_damage_dice": "1d6",

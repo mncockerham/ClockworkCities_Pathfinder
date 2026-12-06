@@ -106,6 +106,7 @@ def main() -> int:
     parser.add_argument("--skip-books", action="store_true", help="Skip Tools/build_printable_books.py.")
     parser.add_argument("--skip-primer", action="store_true", help="Skip Tools/build_players_primer.py.")
     parser.add_argument("--skip-templates", action="store_true", help="Skip Tools/build_class_templates.py.")
+    parser.add_argument("--skip-equipment", action="store_true", help="Skip Tools/build_equipment_lists.py.")
     parser.add_argument(
         "--no-latest",
         action="store_true",
@@ -147,6 +148,14 @@ def main() -> int:
                     [py, str(TOOLS_DIR / "build_class_templates.py"), "--bw"],
                 )
             )
+
+    if not args.skip_equipment:
+        steps.append(
+            (
+                "10 Printable Equipment List Handouts",
+                [py, str(TOOLS_DIR / "build_equipment_lists.py")],
+            )
+        )
 
     if not steps:
         print("Nothing to run (all steps skipped).")

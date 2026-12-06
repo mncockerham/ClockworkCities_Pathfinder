@@ -9,7 +9,7 @@
   "will": 12,
   "speed": 25,
   "max_ap": 2,
-  "status": 82,
+  "status": 70,
   "civil_spire_legal": true,
   "civil_ac_penalty": 0,
   "unarmed_damage_dice": "1d4",
@@ -105,9 +105,9 @@
   "abilities": {
     "armed_retainers": true,
     "retainer_count": 2,
-    "retainer_hp": 16,
+    "retainer_hp": 20,
     "retainer_attack": 7,
-    "retainer_damage_dice": "1d8",
+    "retainer_damage_dice": "1d6",
     "retainer_flat_damage": 2,
     "bombardier_throw_bonus": 7
   },

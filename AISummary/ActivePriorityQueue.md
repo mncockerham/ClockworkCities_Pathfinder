@@ -10,7 +10,7 @@
   - First wound condition trigger starts at **1 point** of wound damage (applied post-combat per adrenaline buffer). Field facility care restores full Regular HP.
 
 ## 3. Unified Resource System (`Item / Quality`) — Open Tuning & Build Items
-1. **Build Out Equipment Lists `2–10` (`ResourcesAndWealth.md §2.H`):** Populate Lists `2–10` using a hybrid layout (base mundane weapons/armor keep List 1 Quality tiers + the List's enhancement tier, while level-specific hardware—Resist Suits, Powered Rigs, Reactive Defense, Clockwork Mods, apparatuses—maps across `Quality 1–10`) and structure cleanly for printable player shopping/equip handouts (`Tools/`).
+1. **Equipment Lists `1–10` (`Rules/04_EquipmentAndTech/EquipmentLists/`):** Built as level-specific player handouts (`ItemList_01.md`–`ItemList_10.md`) organized by Offensive, Defensive, Other, and Consumables, sorted by Quality `1 → 10`. Remaining: optional tuning as catalog items expand.
 2. **Equipment Catalog Pricing Pass (`Rules/04_EquipmentAndTech/EquipmentCatalog.md`):** Adjust permanent gear prices upward beyond normal `Share` cash flow, tag items/tiers cleanly for Lists `1–10`, and document the social-prestige penalty for spending `Share` on combat gear.
 3. **Finalize `Consumables` `X` of Level `Y` Representation:** Decide whether the `Consumables` column explicitly displays **`Count / Max Level`** (e.g., `2 / Lv 3`) or keeps a single count and derives `Y` globally (`Other` Item Level or Character Level).
 4. **Playtest Watchlist:**
