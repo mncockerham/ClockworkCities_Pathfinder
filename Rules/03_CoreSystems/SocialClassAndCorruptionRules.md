@@ -27,7 +27,7 @@ Social class is **not purely linear**: each social class (and each sub-rank with
 
 | Status Range | Social Category | Typical Social Roles | Voting Weight | Housing & Lifestyle Standard |
 |:---:|---|---|:---:|---|
-| **$\le 0$** | **Non-Citizens & Warrens** | Slum-dwellers, escaped debtors, goblins, outcasts | 0 | Subsistence: barter, scarce Pins, vat-work flophouse bunk |
+| **$\le 0$** | **Non-Citizens & Warrens** | Slum-dwellers, escaped debtors, goblins, outcasts; **Status 0 PCs** are nearly impossible to play and **must be a bonded servant to another PC** *(see below)* | 0 | Subsistence: barter, scarce Pins, vat-work flophouse bunk, or bond-holder's quarters |
 | **1–10** | **Penal Restraint** | Hard labor convicts & court bondsmen (1–5), contractual indentured servants in respected workshops/households (6–10) | 0 | Barracks cell, workhouse bunk, guarded compound, or master's attic quarters |
 | **6–18** | **Physical Labor (Unskilled)** | Ditch diggers, rubble movers, field weeders, scrap haulers (6–12); veteran work-gang leads & reliable heavy haulers (13–18) | 1/10 | Tenement flophouse or modest shared room in Lower Industrial Wards |
 | **10–30** | **Servant** | Full-time domestic & estate staff of Status 50+ employers (must buy Status within 30 pts of employer; uses `()` Quality replacement) | 1/10 | Employer's household quarters or modest ward lodging |
@@ -54,6 +54,12 @@ Social class is **not purely linear**: each social class (and each sub-rank with
 - **Baseline Lineage:** For the vast majority of citizens (laborers, freemen, craftsmen, soldiers, junior merchants, academics), children start at the **exact same rank as their parents**.
 - **The Leadership Caveat:** When parents hold a **leadership role** in an organization, dynasty, or guild (e.g. Grand Guildmaster, House Patriarch, Fortress Commandant, Merchant Baron), the PC **starts just below them** (reflecting junior family/cadet standing rather than unearned apex executive control).
 - **Marriage & Adoption:** Characters who buy higher status through Edge Points are canonically explained via marriage, formal adoption, or parental standing; unaffiliated characters need only a simple one-sentence explanation.
+- **Status 0 Playability Restriction (Bonded Servant to a PC Only):** Playing a **Status 0** character is nearly impossible because you are **not even a citizen**—for some reason you escaped execution, though it was close. Your **only viable option** is to be a **bonded servant to another PC**:
+  - **Life in the Bond-Holder's Hands:** Your life belongs to the PC who holds your bond, and they can **kill you or have you killed at will** without legal consequence.
+  - **Zero Margin for Crime:** Any crime you commit—even one that would normally carry only a minor loss of Status—is **punished by execution**, **unless the PC who owns your bond is willing to take the penalty upon themselves**.
+- **Low-Status Playability Warnings (Status 1–30):**
+  - **Status 1–20:** Difficult to play unless you have arranged for another PC to take you on as a **Servant**. These social classes are considered **untrustworthy** and will be **closely watched in polite society**, even while serving another PC.
+  - **Status 21–30:** Somewhat more trusted and eligible to serve as **either Servants or Retainers**, though unless another PC is willing to sponsor/employ them in that role, they will still have difficulty participating in most Spire-focused stories.
 - **Servants & Retainers:**
   - *Servants:* Full-time employees of individuals with Status 50+ who can afford to employ them. Must purchase a Status within 30 points of the people they serve. When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.
   - *Retainers:* The most trusted employees and associates of a house or group. Must purchase a Status within 20 points of the group they serve. When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.

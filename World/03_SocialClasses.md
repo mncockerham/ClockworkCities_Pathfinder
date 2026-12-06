@@ -170,7 +170,7 @@ Social class is **not purely linear**: each social class (and each rank band wit
 
 | Status | Station & Classification | Legal Standing & Setting Realities |
 | :---: | :--- | :--- |
-| **$\le 0$** | **Non-Citizen / Warrens Outcast** | Residents of the Warrens, unregistered slum-dwellers, escaped debtors, and wild outlanders. Zero civil rights, no court representation, no legal property ownership. Can be arrested or cleared without municipal inquiry. |
+| **$\le 0$** | **Non-Citizen / Warrens Outcast** | Residents of the Warrens, unregistered slum-dwellers, escaped debtors, and wild outlanders. Zero civil rights, no court representation, no legal property ownership. Can be arrested or cleared without municipal inquiry. **Status 0 PCs** are nearly impossible to play (escaped execution narrowly); their only option is serving as a **bonded servant to another PC** whose holder can kill them at will, and any offense—even one normally carrying a minor loss of Status—is **punished by execution** unless the bond-holding PC accepts the penalty themselves. |
 | **1** | **Lifetime Prisoner** | Convicts condemned to permanent hard labor in the toxic subterranean sump-mines. Civil death; stripped of all personal property. |
 | **2** | **Long-Term Prisoner** | Multi-year penal sentences under armed guard; civil rights suspended during sentence. |
 | **3** | **Short-Term Prisoner** | Municipal sentences of 1 year or less; debtor workhouse terms, pending discharge. |

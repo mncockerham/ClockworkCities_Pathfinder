@@ -10,7 +10,7 @@
 - **Population Weight:** Arclean (~45%) is slightly smaller than Derdore (~30%) and Feydial (~25%) combined. Arclean can defeat **any single rival 1-on-1**, making it the premier regional industrial and military hegemon.
 - **The 2.5-Front War Trap:** Arclean cannot survive a multi-front war—committing elsewhere invites Feydial (Channel/Hampshire), Derdore (Scotland/North Sea), and coastal European powers (Normandy). This produces a paranoid **Victorian Cold War** of covert ops, privateers, and proxy skirmishes.
 - **The Orc Strategic Ceiling ("1v1 Rule"):** Pulling garrison divisions for anything larger than a localized 1v1 war causes catastrophic Orc breakthroughs along border fortresses.
-- **Air Borders vs. Ground Reality:** Map borders mark **claimed Zone airspace only**. Beneath the Zone, **Orc-controlled surface territory is in violent flux and ~50% larger** than royal air-maps admit.
+- **Zone & Sea Borders vs. Ground Reality:** National borders are **fairly accurate in the Zone and at sea** (where airships and navies easily enforce control). On the ground, authority fades outside each Spire's `30–60 mi` ring and **patrolled military road corridors (~1 mi wide)**—and beneath the Zone, **Orc-controlled surface territory is in violent flux and ~50% larger** than royal air-maps admit.
 - **Doctrine of the Isles (*"Me Against My Brother..."*):** Despite constant covert warfare among Arclean, Derdore, and Feydial, any continental empire landing an invasion force on the British Isles would trigger instantaneous, unified retaliation from all three fleets.
 - **Spire Spacing Rule:** Spires stand **≥ 50 miles apart** (only exception: Derdore's Dutch Twin Spires, *The Hague* & *Rotterdam*).
 

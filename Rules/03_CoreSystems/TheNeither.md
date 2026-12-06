@@ -102,7 +102,7 @@ Crossing the Zone is inherently perilous: the energy and atmospheric reaction bu
 - **Altitude / Location:** Underground shafts, foundational quarries, and deep caverns situated between 100 and 5,000 feet below the surface.
 - **Physical Environment:** Total, pitch-black darkness saturated by heavy Neither condensation, mineral dust, and explosive sump gases. Direct unfiltered sunlight causes severe pain (*Dazzled*).
 - **Native Population:** **Dwarves (Type 5)**.
-- **Environmental Realities:** Low-light cat-optic vision operates perfectly off faint bioluminescent mosses. Neither Storms lose intensity underground (at 300+ ft depth, storms deal zero mechanical damage, reduced to an audible subterranean groan).
+- **Environmental Realities:** Low-light cat-optic vision operates perfectly off faint bioluminescent mosses. Neither Storms lose intensity underground (after about **200 ft** depth, mines and tunnels cancel Neither Storm effects entirely, though **normal Neither rules still apply**).
 
 ### Layer 6: The Deep / The Mist (The Boiling Depths)
 - **Altitude / Location:** Deep geothermal trenches between 5,000 and 12,000 feet beneath the earth.
@@ -302,15 +302,26 @@ When a character leaves a hostile atmospheric layer or foreign diet and returns 
 
 ---
 
-## 6. Environmental Mitigations & Medical Protection
+## 6. Neither Storms, Mitigations & Medical Protection
 
-Civilized survival in the Clockwork Cities relies on mitigating Air and Food scores:
+Civilized survival in the Clockwork Cities relies on weathering Neither Storms and mitigating Air and Food scores:
+
+### Neither Storms (Severity, Zone Surge & Overland Hurricanes)
+**Neither Storms** are violent concentrations of the Neither surging past normal baseline density.
+- **Air Shift Escalation (`+1` to `+3` Levels — 50 / 30 / 20 Split):** Below the Zone, a Neither Storm increases effective **Air Shift** by **+1 Level (Minor Storm, 50%)**, **+2 Levels (Storm, 30%)**, or **+3 Levels (Greater Storm, 20%)** on top of the local atmospheric layer. *(Orcs delay storm onset by 6 hours and reduce effective storm severity by 1 Level due to native physiology.)*
+- **Frequency, Size & Warning:** Usually occur **1 to 6 times per year**, though some years see **0 storms** and extreme years see up to **15**. Footprint varies from localized storms covering as little as **100 square miles** up to massive systems **affecting an entire country**. **Warning systems** vary in use and equipment: **larger communities with power** get **1 to 12 hours' warning**, **portable warning systems** get **1/2** that (**30 minutes to 6 hours**), and **unassisted individuals with no gear** get **1/4** (**15 minutes to 3 hours**).
+- **Duration:** Most storms last **3 to 4 days**, though brief squalls can pass in **1 hour** and severe storms can persist for up to **9 days**.
+- **Two Storm Forms (50 / 50):**
+  - **Density Surges (~50%):** Purely an invisible or hazy concentration spike in the Neither with no conventional wind or rain—deadly primarily through elevated Air Shift.
+  - **Neither Hurricanes (~50%):** Accompanied by violent **hurricane-force weather** (use standard PF2e severe weather rules). Unlike normal coastal hurricanes, **these storms do not weaken or stop at the coast—they sweep straight across the land**.
+- **Zone Surge & Airship Docks:** During storms, the **Zone rises beyond its normal altitude**, interfering with or submerging **airship docks** (halting departures and landings). **The deeper the Neither beneath the Zone, the greater the surge**—so the shift is **very minor where the Zone meets mountains or the sea**, and largest over low-lying land with deep Neither below.
 
 ### Structural & Equipment Mitigations
 - **Permanent Neithercrete Architecture:** Being inside a standard residential ward, sealed stone hamlet, or enclosed vehicle reduces effective Air Shift Distance by **1 Level** (to a minimum of 0).
 - **Hermetically Sealed Deep Chambers:** Operating inside airtight, filter-scrubbed vaults (such as the King's palace, luxury research labs, or medical cleanrooms) reduces effective Air Shift Distance by **2 Levels**.
 - **Sealed Breather Apparatus (Airship / Gas Mask):** Wearing an oiled leather respirator fitted with catalytic Neither scrubbers reduces effective Air Shift Distance by **1 Level** for up to 8 hours before filters require replacement or cleaning.
-- **Mine Depth Storm Mitigation:** For subterranean miners and Dwarves, every 100 feet of solid rock depth reduces external storm severity by **1 Level** (at 300+ feet, storm damage is completely negated).
+- **Sealed Spires & Generator-Backed Buildings (Non-Stacking Storm Mitigation):** **All Spires decrease Neither Storm intensity by 2 Levels** when they seal their connections to the outside (the Spire itself serves as the sealed, generator-backed structure). Outside Spires, larger settlements may maintain reinforced buildings fitted with Neither-dampening generators that reduce storm intensity by **1 Level** (and **rarely 2 Levels**). *Storm mitigations only reduce the storm's `+1` to `+3` intensity (minimum `0`, returning to the layer's normal baseline).*
+- **Mine Depth Storm Mitigation:** For subterranean miners and Dwarves, every 100 feet of solid rock depth reduces external storm severity by **1 Level**; **after about 200 feet**, mines and tunnels **cancel the effect of Neither Storms entirely**, though **normal Neither rules still apply** to those locations.
 
 ### Medical Convalescence & Dietary Recovery
 - **Natural Convalescence:** Resting in your native atmospheric layer and consuming native rations requires **1 week (7 days) to stabilize**, after which you naturally shed **1 point of Air penalties and 1 point of Food penalties per full week** of clean living.
