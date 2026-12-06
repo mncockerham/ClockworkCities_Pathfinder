@@ -75,14 +75,16 @@ Inner Warrens Nameless (0 vote) → Serfs & Debtors (0; <5% freed, 95% via 10 yr
 ## 5. Four-Category Refreshing Resource Model Summary `[CANON]`
 *Full tables & rules in [Rules/03_CoreSystems/ResourcesAndWealth.md](../../Rules/03_CoreSystems/ResourcesAndWealth.md). By explicit design, **players never micromanage leases, square footage, or macro business spreadsheets**.*
 
+- **No Personal Ownership (Group Stewardship):** True personal ownership is not a thing—possessions are **resources your sponsoring group has granted you access to use**. Your baseline resource access is set by **Social Class** and **Character Class / Level**. **Writs** represent your group granting additional resources beyond that baseline; your group can **add to, subtract from, or completely revoke any of these resources** (base or Writ-granted) whenever they feel justified to do so.
 - **Automatic Lifestyle:** Housing, meals, clothes, ward tolls, and legal `1d4` knife are free/automatic for your Social Class; Downtime resets wealth/gear to Social Class baseline automatically.
 - **4 Monthly-Refreshing Stats (Social Base + Class Modifiers):**
   1. **Equipment Budget (`8–80 gp`):** Total cap across non-Writ permanent gear (intentionally prevents buying `100+ gp` `Striking`/`+1 Armor` out of pocket; damaged baseline gear auto-restores at Downtime).
   2. **Monthly Spending `(Max Item)` (`1 (1) gp` to `75 (4) gp`):** Discretionary cash for consumables, bribes, living above station; parenthetical `(Max Item)` = `max(1, round(∛Base Monthly))` caps the maximum `gp` cost of any single consumable bought for a Consumable Slot, anchored strictly to Social Class (cannot pool with Equipment Budget; resets at Downtime).
   3. **Equipment Slots (`2–3` base + martial bonuses):** Permanent gear slots (*Marksmen* & *Clockwork Riflemen* also get 1 free mundane base ranged weapon at `0 gp` taking `1` slot, losing `1` slot if carrying zero ranged weapons).
   4. **Consumable Slots (`0–4` base):** Single-use items bought from Monthly Spending, each `≤ (Max Item)` (Influence classes Noble/Merchant/Grey Marketeer gain `+50%/+50%/+25%` Monthly Spending [total pool only] and `+4/+6/+4` Consumable Slots).
-- **Group Writs & Royal Decrees (3 Tiers for `100–2,000+ gp` Gear):**
-  - **Group Writ:** Exempts item from `gp` Budget; uses `1 Equipment Slot`.
-  - **Royal Decree (*"In the King's Name"*):** Exempts item from **both** Budget and Slots (`0` slots).
+- **Group Writs & Decrees (External Grants & `100–2,000+ gp` Gear):**
+  - **Group Writ:** Resource granted by your own sponsoring group (e.g., exempts item from `gp` Budget; uses `1 Equipment Slot`). Can be added to, subtracted from, or revoked by your group at will.
+  - **Decree (External Group Grant):** Any resource granted by an **external group**, revocable at any time by the grantor when justified. **Hierarchy & Diplomacy:** If the granting group is **higher status**, your group cannot remove it without permission (though your group can **appeal** to the higher-status group to justify removal); if your group is **higher status**, your group can remove it at will or hold it in abatement for any amount of time. Removing or blocking a Decree can create political friction between the two groups.
+  - **Royal Decree (*"In the King's Name"*):** Apex Crown Decree; exempts item from **both** Budget and Slots (`0` slots), and outranks all House/Guild/Faction authority.
   - **3 Tiers:** *Lesser* (1 item, no replacement if lost), *Standard* (level-appropriate catalog gear, auto-replaced), *Greater* (unique/overpowered item with explicit `gp` cap; if lost, converts to Standard Writ/Decree up to that `gp` value).
 - **Retainers (`Rules/05_MountsAndRetainers/retainers.md`):** Zero cost/untracked; Social track gets `1–2` (`Lv = PC/4`); Influence classes get `2–4` across Lv 1–10 (`Lv = PC/2`, up to `6` via Capstone); 1 slot can employ 2 fellow PCs part-time.
