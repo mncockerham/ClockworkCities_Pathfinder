@@ -48,7 +48,7 @@
 | 1 | Hit Points | `[Player Core 2 p.176]` | **Unchanged** | 10 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core 2 p.176]` | **Unchanged** | Dexterity. |
 | 1 | Initial Proficiencies | `[Player Core 2 p.176]` | **Unchanged** | Perception: Expert.<br>Fortitude: Trained, Reflex: Expert, Will: Expert.<br>Skills: Trained in Acrobatics, plus style skill, plus 4 + Int mod.<br>Attacks: Trained in simple, martial, and unarmed attacks.<br>Defenses: Trained in light armor and unarmored defense.<br>Class DC: Trained in Rake (Swashbuckler) class DC. |
-| 1 | Class Resource Modifiers | `[ResourcesAndWealth.md §2]` | **New** | Modifies your Social Class resource baseline: **+25% Monthly Spending**, **+1 Equipment Slot**, and **+1 Consumable Slot** (`+0` Equipment Budget), funding salon wagers, dueling sidearms, and concealed parlor escapes (*Pocket Smoke-Fan*). |
+| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), elevated `Share` & `Consumables`. See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 2 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Nobility & High Society** (*High-Society Salons, Gentlemen's Clubs & Patronage*, *Lesser & Middle Noble Houses*, or *Wall Merchant Dynasties & Nouveau Riche*).<br>• **Selectable Starting Broad Groups:** Choose your `2 + CHA Mod` entries from **Nobility & High Society**, **Criminal Underworld** (*Ward 13 Vice Syndicates — "Las Vegas" Underworld*), **Trade Guilds & Commercial Houses** (*Artisans & Luxury Tailors*, *Merchant Houses*), **Bureaucracy & University Connections** (*University Collegium*, *Courts & Assizes*), or **Labor Organizations** (*Domestic Servants, Footmen & Belowstairs Staff*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific dueling club/house/vice ring), **3) Specific Place** (`+2`, single salon/ward/casino), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 2 Social Advancement Track (Separate from Skill Increases):** As a premier salon & society class, Rakes gain **5 Social Advancements** across Levels 1–10 (+ Capstone) (**every even level: `2, 4, 6, 8, 10`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 6+, **Legendary** at Lv 10+; max 2 Legendary entries). May swap up to **3** entries per level-up. |
 | 1 | Panache | `[Player Core 2 p.177]` | **Unchanged** | Gain Panache by performing bold, flamboyant style actions or high-stakes maneuvers in combat. While you have Panache, you gain Vivacious Speed bonuses and can execute Finishers. |
 | 1 | Swashbuckler's Style | `[Player Core 2 p.177]` | **Modified** | Choose an aristocratic or salon style: **Battledancer** (Courtly Dance / Performance), **Braggart** (Aristocratic Bravado / Demoralize), **Fencer** (Salon Fencing / Create a Diversion), **Gymnast** (Acrobatic / Athletics), or **Wit** (Courtly Satire / Bon Mot). |
@@ -67,6 +67,38 @@
 | Capstone *(was 13)* | Evasion | `[Player Core 2 p.180]` | **Unchanged** | Reflex saves increase to Master; success becomes critical success. |
 | Capstone *(was 13)* | Weapon Mastery | `[Player Core p.180]` | **Unchanged** | Simple, martial, and unarmed attacks increase to Master. |
 
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), elevated `Share` & `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +10 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +15 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | — |
+| 3 | +20 gp | 2 / +1 | 3 / +2 | 2 / +2 | +2 | — |
+| 4 | +25 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | — |
+| 5 | +35 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | — |
+| 6 | +40 gp | 5 / +2 | 6 / +3 | 5 / +3 | +3 | — |
+| 7 | +50 gp | 6 / +3 | 7 / +4 | 6 / +4 | +3 | — |
+| 8 | +60 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | — |
+| 9 | +70 gp | 8 / +4 | 9 / +5 | 8 / +5 | +4 | — |
+| 10 | +80 gp | 9 / +4 | 10 / +5 | 9 / +5 | +4 | — |
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), elevated `Share` & `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +10 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +15 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | — |
+| 3 | +20 gp | 2 / +1 | 3 / +2 | 2 / +2 | +2 | — |
+| 4 | +25 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | — |
+| 5 | +35 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | — |
+| 6 | +40 gp | 5 / +2 | 6 / +3 | 5 / +3 | +3 | — |
+| 7 | +50 gp | 6 / +3 | 7 / +4 | 6 / +4 | +3 | — |
+| 8 | +60 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | — |
+| 9 | +70 gp | 8 / +4 | 9 / +5 | 8 / +5 | +4 | — |
+| 10 | +80 gp | 9 / +4 | 10 / +5 | 9 / +5 | +4 | — |
 ---
 
 ## 3. Class Feats

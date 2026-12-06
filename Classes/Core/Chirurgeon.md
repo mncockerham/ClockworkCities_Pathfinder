@@ -122,7 +122,7 @@ While instant mid-combat surgery remains impossible, the Chirurgeon possesses th
 | 1 | Initial Proficiencies & Analytical Defense | `[Player Core 2 p.44]` | **Modified** | **Caster Proficiency Chassis.**<br>• Perception: Trained.<br>• Saves: Fortitude: Expert, Reflex: Trained, Will: Expert.<br>• Skills: Trained in Crafting, Medicine, plus 3 + Int mod.<br>• Attacks: Trained in simple weapons and unarmed attacks (advances to Expert via Capstone Mastery).<br>• Defenses: Trained in **unarmored defense only** (advances to Expert via Capstone Mastery: Veteran Defensive Polish).<br>• Class DC: Trained in Chirurgeon class DC (scales with INT).<br>• **Analytical Defense:** You calculate physical threat vectors analytically. You use your **Intelligence modifier in place of Dexterity** for your **Armor Class (AC)**: $\text{AC} = 10 + \text{Proficiency} + \text{INT Modifier}$ (no Dex cap unarmored).<br>• **Neither-Bio Resonance:** In the Neither, Warrens, or Wilds, replace **Dexterity with Intelligence** for all DEX skills (Stealth, Thievery, Acrobatics), and replace **Strength with Wisdom** for all STR skills (Athletics).<br>• **All Enemy Effects Trigger Saves:** Offensive concoctions, solvents, neuro-spores, and drone injections do not use attack rolls; they trigger **Fortitude or Reflex saves** against your **Class DC** ($10 + \text{Prof} + \text{INT}$). |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 2 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Bureaucracy & University Connections** (*Sanatoriums, Chirurgery & Public Health*, *University Collegium & Natural Philosophy*) or **Trade Guilds & Commercial Houses** (*Alchemists, Apothecaries & Spore-Brewers*).<br>• **Selectable Starting Broad Groups:** Choose your `2 + CHA Mod` entries from **Bureaucracy & University Connections** (*Public Health/Sanatoriums/Coroners*), **Trade Guilds & Commercial Houses** (*Apothecaries/Spore-Brewers*), **Military** (*Crown Army Regiments / Field Hospitals*), **Labor Organizations** (*Agricultural Combines & Mela Vat Workers*, *Subterranean Miners & Sump Crews*), or **Criminal Underworld** (*Fences, Pawnshops & Back-Alley Stitchers*, *Warrens Rookeries*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific apothecary guild/medical faculty), **3) Specific Place** (`+2`, single hospital/sanatorium/ward clinic), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 3 Social Advancement Track (Separate from Skill Increases):** Gain **4 Social Advancements** across Levels 1–10 (**at Levels `3, 5, 8, 10`**, plus more via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 4+, **Master** at Lv 7+, **Legendary** at Lv 10+; max 1 Legendary entry in your core sphere). May swap up to **2** entries per level-up. |
 | 1 | Biomedical Autonomy (0 AP Cost) | New | **New** | All personal healing tonics, restorative sera, auto-injectors, and medical concoctions you prepare, self-administer, or ingest cost **0 Active Surge AP** (and 1 action to self-administer). Administering tonics to an external ally in combat follows standard rules: a 2-Action activity [AA] via direct application or directed micro-drone delivery. |
-| 1 | Class Resource Modifiers | `[ResourcesAndWealth.md §2]` | **New** | Modifies your Social Class resource baseline: **+1 Equipment Slot** and **+2 Consumable Slots** (`+0` Equipment Budget, `+0` Monthly Spending), adding surgical/clinical instrument space and extra off-the-shelf restorative or antidote slots on top of your daily infused concoctions. |
+| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Other` (`L`), high `Consumables`, `Defence`/`Offence` (`L-2`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Galvanic Ward Rig | New | **New** | **Personal Emergency Force Field (1/Hour).** A compact waist-mounted clockwork condenser pack. Once per hour as a Single Action [A] (or Reaction [R] when targeted by an attack), you activate the ward to gain Temporary Hit Points equal to **$\\text{Level} \\times \\text{INT modifier}$** (min  \\times \\text{INT}$ at Level 1; lasts 1 minute or until depleted). Incoming damage drains Temporary HP first; while this barrier holds, damage cannot puncture downward into Critical or Mortal wound thresholds (AISummary/20_Healing.md). |
 | 1 | Hemostatic Coagulants | New | **New** | **Combat Bleed Removal.** Pressurized fibrin foam / carbolic spray. As a Single Action [A] (or Reaction [R] when an adjacent ally takes piercing or slashing damage), you apply rapid coagulant to stop active bleeding. Attempt a **First Aid (Medicine or Crafting) check against $\text{DC } 15 + \text{Bleed Rate}$** (e.g., stopping 1d6 bleed has a DC of $15 + 6 = 21$; a flat 3 bleed has a DC of $15 + 3 = 18$).<br>• **Success:** The persistent bleed damage ends immediately.<br>• **Critical Success:** The bleed ends immediately, and the target gains 5 Temporary HP from cellular sealing.<br>• **Failure:** The coagulant fails to seal the laceration; the bleed persists, but the target gains a +2 circumstance bonus to their next end-of-turn recovery flat check.<br>• **Critical Failure:** The wound site is aggravated; no effect. |
 | 1 | Active Convalescence (Wound Healing) | New | **New** | **Accelerated Downtime Healing (`AISummary/20_Healing.md §3.D`).** During extended camp rest with low-to-no activity, your specialized clinical care restores deep trauma:<br>• **Critical Wounds (1 Full Day of No Strenuous Activity; Shift <= 2.0):** Roll **1d6 per point of INT modifier** to heal Critical Wound HP (usable once per day per patient).<br>• **Mortal Wounds (1 Full Week of No Strenuous Activity; Shift <= 2.0):** Roll **1d6 per point of INT modifier** to heal Mortal Wound HP (usable once per week per patient).<br>*(Note: Archetype/Dedication versions roll 1d4 per INT modifier).* |
@@ -138,6 +138,38 @@ While instant mid-combat surgery remains impossible, the Chirurgeon possesses th
 | 9 | Double Brew | [Player Core 2 p.48] | **Unchanged** | Spend 2 actions and 2 vials to rapidly prepare 2 concoctions simultaneously. |
 | Capstone *(was 13)* | Greater Field Discovery | `[Player Core 2 p.48]` | **Modified** | When creating healing or restorative concoctions using Advanced Concoctions, you gain additional batches per reagent. |
 
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Other` (`L`), high `Consumables`, `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +0 gp | 1 / +0 | 1 / +0 | 1 / +1 | +2 | — |
+| 2 | +0 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | — |
+| 3 | +5 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | — |
+| 4 | +5 gp | 2 / +1 | 2 / +1 | 4 / +2 | +3 | — |
+| 5 | +5 gp | 3 / +1 | 3 / +1 | 5 / +3 | +4 | — |
+| 6 | +10 gp | 4 / +1 | 4 / +1 | 6 / +3 | +4 | — |
+| 7 | +10 gp | 5 / +2 | 5 / +2 | 7 / +4 | +5 | — |
+| 8 | +15 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
+| 9 | +15 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
+| 10 | +20 gp | 8 / +3 | 8 / +3 | 10 / +6 | +6 | — |
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Other` (`L`), high `Consumables`, `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +0 gp | 1 / +0 | 1 / +0 | 1 / +1 | +2 | — |
+| 2 | +0 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | — |
+| 3 | +5 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | — |
+| 4 | +5 gp | 2 / +1 | 2 / +1 | 4 / +2 | +3 | — |
+| 5 | +5 gp | 3 / +1 | 3 / +1 | 5 / +3 | +4 | — |
+| 6 | +10 gp | 4 / +1 | 4 / +1 | 6 / +3 | +4 | — |
+| 7 | +10 gp | 5 / +2 | 5 / +2 | 7 / +4 | +5 | — |
+| 8 | +15 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
+| 9 | +15 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
+| 10 | +20 gp | 8 / +3 | 8 / +3 | 10 / +6 | +6 | — |
 ---
 
 ## 3. Class Feats

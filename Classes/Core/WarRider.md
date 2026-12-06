@@ -47,7 +47,7 @@
 | **1** | **Hit Points** | `[Player Core p.138]` | **Unchanged** | **10 + Constitution modifier** per level. |
 | **1** | **Key Attribute** | `[Player Core p.138]` | **Unchanged** | **Strength** or **Dexterity**. |
 | **1** | **Active Surge AP Tier** | `[NeitherTeckRules.md §4]` | **New** | **Tier 0 (Dedicated Martials — Lowest AP):** **+0 Base AP** at Level 1 (+1 AP at Level 10). All WarRider features and feats cost **0 AP**. |
-| **1** | **Class Resource Modifiers** | `[ResourcesAndWealth.md §2]` | **New** | Modifies your Social Class resource baseline: **+10 gp Equipment Budget** and **+2 Equipment Slots** (`+0` Monthly Spending, `+0` Consumable Slots), covering lances, carbines, shields, and mount barding/tack alongside your Bonded War-Mount. |
+| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | **1** | **Initial Proficiencies & Automatic Riding Progression** | `[Player Core p.138]` | **Modified** | • **Perception:** Expert.<br>• **Saving Throws:** Expert in Fortitude and Reflex; Trained in Will.<br>• **Skills & Automatic Riding Track:** Trained in **Riding** (which automatically advances for free to **Expert at Lv 3**, **Master at Lv 7**, and **Legendary via Capstone Mastery**!), plus **Aither Nature** or **Survival** (of your native stratum), plus **3 + Int modifier** additional skills.<br>• **Attacks:** Trained in all simple, martial, and unarmed attacks (**Expert** while mounted with your chosen Doctrine weapons; see *Mounted Weapon Expertise*).<br>• **Defenses:** Trained in light armor, medium armor, and unarmored defense (*Spire Cavalier Doctrine* also grants **Heavy Armor** and *Shield Block*).<br>• **Class DC:** Trained in WarRider class DC. |
 | **1** | **Starting Social Skills (`Understanding`) & Social Advancement** | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Crown Army Cavalry Regiments*, *Outland Rangers & Frontier Forts*), **Nobility & High Society** (*Lesser/Middle Nobles*, *The 25 Great Houses* — for Spire Cavaliers), **Trade Guilds** (*Caravan & Shipping Brokers*), or **Law Enforcement** (*Frontier Marshals*).<br>• **Tier 4 Social Advancement Track:** Gain **3 Social Advancements** across Levels 1–10 (+ Capstone) (**every 3 levels: `3, 6, 9`**; **Expert** at Lv 4+, **Master** at Lv 8+; capped at **Master**). |
 | **1** | **Bonded War-Mount & Instinctive Spur** | `[PC1 p.214 / PC2 p.200]` | **Modified** | You gain a **Young Animal Companion** with the **Mount** special ability adapted to your native atmospheric stratum (see Section 2.B).<br>• **Bonus Feat:** You gain the **Ride** general feat `[PC1 p.262]`.<br>• **Instinctive Spur (Level 1 Free Stride):** Even at 1st level, if you do not spend an action to Command your War-Mount on your turn, it can still use **1 action to Stride or Step** at the start or end of your turn. When you spend **1 Action `[one-action]`** to Command your War-Mount, it gains **2 actions** as normal. |
@@ -65,6 +65,22 @@
 | Capstone | **Greater Doctrine Mastery** | — | **New** | Gain the Capstone Mastery pinnacle benefit of your **Rider's Doctrine**. Weapon Specialization damage doubles (+4 / +6 / +8). |
 | Capstone | **Supreme Cavalier** | — | **New** | When you spend 1 Action `[one-action]` to Command your War-Mount, it gains **3 actions** instead of 2! |
 
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | — |
+| 2 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +0 | — |
+| 3 | +5 gp | 3 / +2 | 3 / +2 | 1 / +0 | +0 | — |
+| 4 | +5 gp | 4 / +2 | 4 / +2 | 2 / +1 | +1 | — |
+| 5 | +5 gp | 5 / +3 | 5 / +3 | 3 / +1 | +1 | — |
+| 6 | +10 gp | 6 / +3 | 6 / +3 | 4 / +1 | +1 | — |
+| 7 | +10 gp | 7 / +4 | 7 / +4 | 5 / +2 | +1 | — |
+| 8 | +15 gp | 8 / +5 | 8 / +5 | 6 / +2 | +2 | — |
+| 9 | +15 gp | 9 / +5 | 9 / +5 | 7 / +2 | +2 | — |
+| 10 | +20 gp | 10 / +6 | 10 / +6 | 8 / +3 | +2 | — |
 ---
 
 ### A. The Three Rider's Doctrines (Choose One at 1st Level)

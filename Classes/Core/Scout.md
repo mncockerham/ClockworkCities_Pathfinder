@@ -46,7 +46,7 @@
 | 1 | Hit Points | `[Player Core p.152]` | **Unchanged** | 10 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.152]` | **Unchanged** | Dexterity or Strength. |
 | 1 | Initial Proficiencies | `[Player Core p.152]` | **Modified** | Perception: Expert.<br>Fortitude: Expert, Reflex: Expert, Will: Trained.<br>Skills: Trained in Survival, plus Nature, Lore (Mining), or Lore (Subterranean), plus 4 + Int mod.<br>Attacks: Trained in simple weapons, martial weapons (including bows, crossbows, picks, and hammers), and unarmed attacks.<br>Defenses: Trained in light armor, medium armor, and unarmored defense.<br>Class DC: Trained in Scout (Ranger) class DC. |
-| 1 | Class Resource Modifiers | `[ResourcesAndWealth.md §2]` | **New** | Modifies your Social Class resource baseline: **+5 gp Equipment Budget**, **+1 Equipment Slot**, and **+1 Consumable Slot** (`+0` Monthly Spending), supporting expedition survival gear, respirators, and field flares/antitoxins. |
+| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), solid `Consumables`. See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Outland Rangers, Foresters & Frontier Forts*, *Arms Bunker Quartermasters*) or **Labor Organizations** (*Subterranean Miners, Sappers & Sump Crews*, *Agricultural Combines & Mela Vat Workers*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military** (*Outland Rangers / Perimeter Bunkers*), **Labor Organizations** (*Miners/Sappers*, *Agricultural Combines*, *Dockers & Caravan Teamsters*), **Trade Guilds & Commercial Houses** (*Merchant Houses & Caravan Brokers*, *Artisans & Neithercrete Masons*), or **Criminal Underworld** (*Smugglers, Blockade Runners & Tunnel Runners*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire & Outlands), **2) Singular Sub-Group** (`+1`, specific sapper union/caravan line/ranger company), **3) Specific Place** (`+2`, single mine shaft/outer gate/fort), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **3 Social Advancements** across Levels 1–10 (+ Capstone) (**every 3 levels: `3, 6, 9`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 4+, **Master** at Lv 8+; capped at **Master**). May swap up to **1** entry per level-up. |
 | 1 | Hunt Prey | `[Player Core p.153]` | **Modified** | Designate a single creature (or structural fault / subterranean passage) as your hunted prey. Gain bonuses to Seek, Track, and ignore second range increment penalties. Subterranean Scouts refer to this as *Survey Quarry*. **Free at Initiative:** You can use *Hunt Prey* as a **Free Action** when rolling Initiative. |
 | 1, 6, Capstone | **Declared Environment (`Favored Stratum`)** | `[Skills.md]` | **New** | At 1st level, declare **1 Primary Environment** from the 6 Survival Strata (**Aither**, **The Zone**, **Upper Neither / Spire**, **Lower Neither / Outlands**, **Subterranean / Mines**, or **The Deep**). You declare a **2nd Environment at 6th level** and a **3rd Environment via Capstone Mastery**. While in any of your Declared Environments, you gain a **+2 circumstance bonus to Survival, Stealth, and Perception (Seek & Initiative)** checks, and you ignore natural/rubble difficult terrain. |
@@ -67,6 +67,22 @@
 | Capstone *(was 11)* | Wild Stride / Cave Stride | `[Player Core p.155]` | **Unchanged** | Ignore difficult terrain from rubble, Neither sludge, scree, roots, and uneven rock. |
 | Capstone *(was 13)* | Weapon Mastery | `[Player Core p.155]` | **Unchanged** | Simple, martial, and unarmed attacks increase to Master. |
 
+
+### Resource Progression (`Share` & `Item / Quality`)
+*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), solid `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+
+| Level | Share | Defence | Offence | Other | Consumables | Other |
+|---:|---:|:---:|:---:|:---:|---:|:---:|
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 2 | +0 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | — |
+| 3 | +0 gp | 2 / +1 | 3 / +2 | 2 / +2 | +1 | — |
+| 4 | +5 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | — |
+| 5 | +5 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | — |
+| 6 | +5 gp | 5 / +2 | 6 / +3 | 5 / +3 | +2 | — |
+| 7 | +10 gp | 6 / +3 | 7 / +4 | 6 / +4 | +2 | — |
+| 8 | +10 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | — |
+| 9 | +10 gp | 8 / +4 | 9 / +5 | 8 / +5 | +3 | — |
+| 10 | +15 gp | 9 / +4 | 10 / +5 | 9 / +5 | +3 | — |
 ---
 
 ## 3. Class Feats

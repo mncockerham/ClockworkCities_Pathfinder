@@ -38,20 +38,23 @@ Like retainers, their social standing reflects the household they serve:
 - **Reflected Standing in the Markets:** When a Great House maid walks through the Ward 11 market wearing her family crest or badge, shopkeepers rush to serve her first and offer wholesale courtesy—knowing that insulting the maid insults the Great House that employs her.
 
 ### Track A: The Baseline Social Status Track
-*For all characters who hold Noble or Merchant social status, but do not take levels in an Influence class.*
-- **Base Nobles & Base Merchants:**
-  - Receive **1 Retainer** across Levels 1–10 (expandable via Capstone Mastery).
-- **Greater Nobles & Wall Merchants:**
-  - Receive **1 Retainer** at Level 1.
-  - Receive a **2nd Retainer** starting at Level 5.
-- **Level Formula (Social Status Track):**  
-  $$\text{Retainer Level} = \left\lceil \frac{\text{PC Level}}{4} \right\rceil \quad (\text{Minimum Level 1, Cap Level 3 at PC Lv 10})$$
+*For characters with **Status 60+** on the Starting Social Table (`ResourcesAndWealth.md §2.C`).*
+- **Counts by Starting Status:**
+  - **Status 60 (Cost 6):** **1 Retainer**, **2 Servants**
+  - **Status 70 (Cost 7):** **2 Retainers**, **4 Servants**
+  - **Status 80 (Cost 8):** **3 Retainers**, **6 Servants**
+  - **Status 90 (Cost 9):** **4 Retainers**, **8 Servants**
+- **Classes, PC Slots & Role Assignment:** For **NPCs**, **Servants** use **NPC classes** (`Classes/NPC/`) while **Retainers** can be **any class** (Core or NPC). This class restriction applies **only to NPCs**—a Status `60` patron (`1` Retainer + `2` Servants) can grant improved rights to **3 PCs** of any class, with the major restriction that **only 1 (the Retainer) can be armed**. Each Retainer or Servant can either be **assigned to any PC** or **defined by the player as an appropriate person for their role**.
+- **Level Formula (Half Level — Unified Across Both Tracks):**
+  $$\text{Retainer / Servant Level} = \left\lceil \frac{\text{PC Level}}{2} \right\rceil \quad (\text{Minimum Level 1, Cap Level 5 at PC Lv 10})$$
 
-| PC Level | Social Status Retainer Level |
+| PC Level | Retainer / Servant Level |
 |:---:|:---:|
-| **Levels 1–4** | Level 1 |
-| **Levels 5–8** | Level 2 |
-| **Levels 9–10** | Level 3 *(+1 via Capstone Mastery, max Lv 4)* |
+| **Levels 1–2** | Level 1 |
+| **Levels 3–4** | Level 2 |
+| **Levels 5–6** | Level 3 |
+| **Levels 7–8** | Level 4 |
+| **Levels 9–10** | Level 5 *(+1 via Capstone Mastery, max Lv 6)* |
 
 ---
 
@@ -80,10 +83,12 @@ A player character with retainer slots may choose to expend **1 Retainer Slot** 
 
 ### Benefits to the Sponsoring & Employed PCs:
 - **1 Slot = 2 Part-Time PC Retainers:** Expending 1 Retainer slot covers **two (2) other player characters**.
-- **Free Equipment Upgrade to Base Retainer Level:** The two employed PCs can immediately upgrade their baseline mundane gear and arms to the sponsoring PC's base retainer level **completely for free**, outfitted directly from the house or merchant firm's armory and stores.
+- **Mutual Consent & Upward-Only Status & Equipment Access (Never Decreases):** PC-granted Retainer and Servant levels **only apply when both players agree, and either player can remove the arrangement at any time**. Assigning a Servant or Retainer role to a PC **never decreases** their own Status or equipment access:
+  1. **Status Boost (If Higher):** Their effective Status increases to the granting player's Retainer (`Employer Status - 20`) or Servant (`Employer Status - 30`, floor `16`) level **if it is higher than their base Status**.
+  2. **Equipment Access (If Better):** They gain access to better equipment reflecting what that Retainer/Servant would have (using the patron's `()` Quality replacement) for free from the house or merchant firm's armory and stores, with **the granting PC determining what is acceptable** for that character to have access to.
 - **Check-In & Check-Out Protocol for Extra Gear:** If specialized mission hardware, extra weapons, armor, or tactical tools are issued for an assignment, the employed PCs must **report in to the armory/quartermaster, formally check the gear out, and leave it behind when the shift or day is done**. The only items they keep and carry continuously are their **house livery** and their **assigned transportation chit**.
 - **House Livery & Clear Social Backing:** They are issued official house or merchant uniforms/liveries that make it instantly and unmistakably clear to everyone in the Spire that they work for a person of the sponsoring PC's high status.
-- **Legal Weapon Carry Rights (Sword Parity):** If the sponsoring PC's guards have legal authorization to openly carry short swords on duty (e.g. Nobles and Wall Merchants), **the two employed PCs gain that same legal right to carry swords** while wearing the livery.
+- **Legal Weapon Carry Rights (Retainer Armament):** If the sponsoring PC's guards have legal authorization to openly carry weapons on duty (e.g. Standard Nobles and Wall Merchants), **assigned PC Retainers (never Servants—only 1 armed slot per Status 60)** may carry **any normal `1d6` damage weapon in the Spire, except a rapier**, while wearing the livery. (Entitled peers themselves carry **rapiers** almost exclusively.)
 - **Hassle-Free Spire Travel:** Whenever wearing the house livery, the employed PCs enjoy **hassle-free transit across Spire checkpoints and inter-ward lifts**, traveling with the full legal authority of being under active orders from that sponsoring noble or merchant.
 
 ### The Double-Edged Con: Dual Accountability
@@ -116,7 +121,7 @@ Nobles surround themselves with people who keep them physically safe or actively
 - **Domestic & Status Servants:** Valets, personal maids, heraldic couriers, private coachmen. (Ensure immaculate presentation, handle Ward 13 protocol, carry calling cards).
 - **Professional & Advisory Experts:** Scholar Doctors/Chirurgeons, Experts on Government & Civil Protocol, House Accountants, Crown Court Lawyers, genealogists. (Handle legal contracts, advise on Privy Council politics, treat sickness).
 - **Noble Bodyguards:** Sworn household guards tasked with keeping the noble safe.
-  - **Weapon Carry Rights:** While on duty, Noble Bodyguards are legally permitted to carry **short swords** (or other approved defensive sidearms) to protect the noble they attend.
+  - **Weapon Carry Rights:** While on duty, Noble Bodyguards/Retainers are legally permitted to carry **any normal `1d6` damage weapon in the Spire, except a rapier** (which is reserved for entitled peers), to protect the noble they attend.
 
 #### B. Merchant Retainer Options (Safety & Wealth Generation)
 Merchants focus on practical subordinates who either protect their person or actively help generate more wealth:
@@ -189,7 +194,7 @@ These retainers are frontier specialists hired when venturing into the unaligned
 
 ## 5. Retainer Statistics, Builds & The Civilized Tag
 
-All retainers possess an established **Level** ($\lceil \text{PC Level} / 4 \rceil$ for Social Status track, $\lceil \text{PC Level} / 2 \rceil$ for Influence Class track), standard class progressions, and pre-equipped gear appropriate to their station and purpose:
+All retainers and servants possess an established **Level** ($\lceil \text{PC Level} / 2 \rceil$, min 1), standard class progressions (**Servants** use NPC classes; **Retainers** can be any class), and pre-equipped gear appropriate to their station and purpose:
 - **Standardized Builds with Menu Options:** Rather than forcing players or the Storyteller to build full characters from scratch, retainers utilize **standard class templates** (e.g. Soldier, Chirurgeon, Professional/Commoner, Scout, Pugilist) with simple plug-and-play choices for weapon loadout, primary skills, and purpose.
 - **The Civilized Tag Distribution (*Creature Codex: NPCs*):**
   - **Spire Intellectuals & Domestics (Civilized):** Certain interior Spire retainers—such as House Accountants, Lawyers, Valets, Secretaries, and high-society Scribes—possess the **`[Civilized]`** tag. They excel at specialized civilian and institutional knowledge, but suffer from combat hesitation and collapse into near-uselessness if they suffer Mortal damage.
@@ -213,7 +218,7 @@ All retainers possess an established **Level** ($\lceil \text{PC Level} / 4 \rce
 
 ## 7. Standardized Retainer Builds (Plug-and-Play Examples)
 
-All retainers possess standard class chassis appropriate to their level ($\lceil \text{PC Level}/4 \rceil$ for Social Status track, $\lceil \text{PC Level}/2 \rceil$ for Influence Class track). Their gear scales automatically with their level using **standard mundane materials** (fine wool, dark iron, steel, leather, canvas); they carry **no clockwork technology** unless their core class base explicitly requires it (such as a Bombardier's chemical vials or a Chirurgeon's biochemical reagents).
+All retainers and servants possess standard class chassis appropriate to their level ($\lceil \text{PC Level}/2 \rceil$, min 1). Their gear scales automatically with their level using **standard mundane materials** (fine wool, dark iron, steel, leather, canvas); they carry **no clockwork technology** unless their core class base explicitly requires it (such as a Bombardier's chemical vials or a Chirurgeon's biochemical reagents).
 
 Each build focuses on **simple, dedicated skill packages** that directly serve their primary purpose:
 
