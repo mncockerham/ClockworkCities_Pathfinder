@@ -243,61 +243,76 @@ At the out-of-store Relic ceiling (**Item Levels 11–12** under the E10 + Capst
 ### Player Ready-to-Buy Shopping Lists (Flat Costs)
 
 > [!TIP]
-> **No Calculations Required:** The tables below provide complete, ready-to-buy store prices for standard mundane items and their enhanced rare material tiers.
+> **No Calculations Required (`×3` Enhancement Pricing & `Share` Firewall):** The tables below provide complete, ready-to-buy store prices for standard mundane items and their **`×3` enhanced rare-material/tech tiers** (basic mundane gear, rations, and `1–4 gp` consumables stay low).
+> - **Spire `Share` & Expedition Rules:** Inside the Spire, **any `List` items bought with `Share` are immediately turned in to the sponsoring house** (kept only if granted via `Item / Quality` slots or a Writ). On expeditions, PCs may only spend over **`2 × Share`** to replace damaged/destroyed items, and all expedition gear/coin returns to the group (`ResourcesAndWealth.md §2.A`).
 > - **Currency Equivalencies:** **1 Labor (L) = 1 gp = 100 Slivers (Sl)**; **1 Nobel (N) = 10 gp**; **1 Royal (Roy) = 100 gp**; **1 Prince (Pr) = 1,000 gp**; **1 Sovereign (Sov) = 10,000 gp**. All prices are listed in standard currency.
 > - **Bows & Ammunition Rule:** For bows and crossbows, masterwork enhancement applies to the weapon itself, or can be purchased as **bundles of 20 enhanced ammunition rounds / arrows / bolts** using the Ammunition table below.
 
 #### Ready-to-Buy Weapons Shopping List
 
-| Weapon | Mundane Base Price | +1 Niracrest (+1 to hit) | +1 Striking Niracrest (+1 hit / 2 dice) | +2 Greater Striking Mitheral (+2 hit / 3 dice) | Bulk | Hands | Key Traits |
+| Weapon | Mundane Base Price | +1 Niracrest (`×3`) | +1 Striking Niracrest (`×3`) | +2 Greater Striking Mitheral (`×3`) | Bulk | Hands | Key Traits |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Brass Knuckles / Weighted Gloves** | 1 sp (10 Sl) | 35 gp (3 N, 5 L) | 100 gp (1 Roy) | 1,060 gp (1 Pr, 6 N) | L | 1 | Agile, Free-Hand, Nonlethal, 1d4 B |
-| **Constable Club / Truncheon** | 1 sp (10 Sl) | 35 gp (3 N, 5 L) | 100 gp (1 Roy) | 1,060 gp (1 Pr, 6 N) | 1 | 1 | Agile, Nonlethal, 1d6 B |
-| **Dagger / Boot Stiletto** | 2 sp (20 Sl) | 35 gp (3 N, 5 L) | 100 gp (1 Roy) | 1,060 gp (1 Pr, 6 N) | L | 1 | Agile, Concealable, Finesse, Thrown 10 ft, 1d4 P/S *(Note: Only the 2 sp Mundane utility dagger is legal for daily Spire carry; Niracrest/Mitheral or clockwork-modified daggers are classified as weapons of war and must be peace-bonded/boxed in public wards)* |
-| **Walking Sword Cane** | 3 gp (3 L) | 38 gp (3 N, 8 L) | 103 gp (1 Roy, 3 L) | 1,063 gp (1 Pr, 6 N, 3 L) | L | 1 | Agile, Concealable, Finesse, 1d4 P |
-| **Salon Fencing Rapier** | 2 gp (2 L) | 37 gp (3 N, 7 L) | 102 gp (1 Roy, 2 L) | 1,062 gp (1 Pr, 6 N, 2 L) | 1 | 1 | Deadly d8, Disarm, Finesse, 1d6 P |
-| **Broadsword / Military Arming Sword** | 1 gp (1 L) | 36 gp (3 N, 6 L) | 101 gp (1 Roy, 1 L) | 1,061 gp (1 Pr, 6 N, 1 L) | 1 | 1 | Versatile P, 1d8 S |
-| **Heavy Mining Pick** | 1 gp (1 L) | 36 gp (3 N, 6 L) | 101 gp (1 Roy, 1 L) | 1,061 gp (1 Pr, 6 N, 1 L) | 1 | 1 | Fatal d10, 1d6 P |
-| **Trench Breaker Halberd** | 2 gp (2 L) | 37 gp (3 N, 7 L) | 102 gp (1 Roy, 2 L) | 1,062 gp (1 Pr, 6 N, 2 L) | 2 | 2 | Reach, Versatile S, 1d10 P |
-| **Greatsword / Zweihänder** | 2 gp (2 L) | 37 gp (3 N, 7 L) | 102 gp (1 Roy, 2 L) | 1,062 gp (1 Pr, 6 N, 2 L) | 2 | 2 | Versatile P, 1d12 S |
-| **Standard Crossbow** | 3 gp (3 L) | 38 gp (3 N, 8 L) | 103 gp (1 Roy, 3 L) | 1,063 gp (1 Pr, 6 N, 3 L) | 1 | 2 | Crossbow, Reload 1, Range 120 ft, 1d8 P |
-| **Heavy Arbalest Crossbow** | 4 gp (4 L) | 39 gp (3 N, 9 L) | 104 gp (1 Roy, 4 L) | 1,064 gp (1 Pr, 6 N, 4 L) | 2 | 2 | Crossbow, Backstabber, Reload 2, Range 120 ft, 1d10 P |
-| **Shortbow** | 3 gp (3 L) | 38 gp (3 N, 8 L) | 103 gp (1 Roy, 3 L) | 1,063 gp (1 Pr, 6 N, 3 L) | 1 | 1+ | Deadly d10, Range 60 ft, Reload 0, 1d6 P |
-| **Orcish War Bow / Composite Longbow** | 8 gp (8 L) | 43 gp (4 N, 3 L) | 108 gp (1 Roy, 8 L) | 1,068 gp (1 Pr, 6 N, 8 L) | 2 | 1+ | Deadly d10, Propulsive, Volley 30 ft, Range 100 ft, 1d8 P |
-| **Coat Pistol (Gunpowder - Elven)** | 10 gp (1 N) | 45 gp (4 N, 5 L) | 110 gp (1 Roy, 1 N) | 1,070 gp (1 Pr, 7 N) | L | 1 | Concealable, Concussive, Fatal d10, Range 30 ft, 1d6 P |
-| **Dueling Pistol (Gunpowder - Elven)** | 12 gp (1 N, 2 L) | 47 gp (4 N, 7 L) | 112 gp (1 Roy, 1 N, 2 L) | 1,072 gp (1 Pr, 7 N, 2 L) | L | 1 | Concealable, Concussive, Fatal d12, Range 60 ft, 1d8 P |
-| **Neither Arc Pocket Emitter** | 12 gp (1 N, 2 L) | 47 gp (4 N, 7 L) | 112 gp (1 Roy, 1 N, 2 L) | 1,072 gp (1 Pr, 7 N, 2 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12, Range 30 ft, 1d8 Electricity |
-| **Neither Service Arc Pistol** | 12 gp (1 N, 2 L) | 47 gp (4 N, 7 L) | 112 gp (1 Roy, 1 N, 2 L) | 1,072 gp (1 Pr, 7 N, 2 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12, Range 40 ft, 1d8 Electricity |
-| **Neither Force Dueling Pistol** | 15 gp (1 N, 5 L) | 50 gp (5 N) | 115 gp (1 Roy, 1 N, 5 L) | 1,075 gp (1 Pr, 7 N, 5 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12+2, Range 60 ft, 1d10 Force |
-| **Neither Revolving Arc Pistol** | 16 gp (1 N, 6 L) | 51 gp (5 N, 1 L) | 116 gp (1 Roy, 1 N, 6 L) | 1,076 gp (1 Pr, 7 N, 6 L) | L | 1 | Cartridge 9 (Reload 1), Fatal d12, Range 60 ft, 1d8 Electricity |
-| **Neither Service Arc Rifle** | 14 gp (1 N, 4 L) | 49 gp (4 N, 9 L) | 114 gp (1 Roy, 1 N, 4 L) | 1,074 gp (1 Pr, 7 N, 4 L) | 1 | 2 | Cartridge 3 (Reload 2), Fatal d12+2, Range 70 ft, 1d10 Electricity |
-| **Neither Heavy Arc Arquebus** | 28 gp (2 N, 8 L) | 63 gp (6 N, 3 L) | 128 gp (1 Roy, 2 N, 8 L) | 1,088 gp (1 Pr, 8 N, 8 L) | 2 | 2 | Cartridge 3 (Reload 3), Fatal d12+4, Kickback, Range 150 ft, 2d8 Electricity |
-| **Neither Force Breaker** | 20 gp (2 N) | 55 gp (5 N, 5 L) | 120 gp (1 Roy, 2 N) | 1,080 gp (1 Pr, 8 N) | 2 | 2 | Cartridge 3 (Reload 3), Kickback, Range 50 ft, 2d10 Force |
+| **Brass Knuckles / Weighted Gloves** | 1 sp (10 Sl) | 105 gp (1 Roy, 5 L) | 300 gp (3 Roy) | 3,180 gp (3 Pr, 1 Roy, 8 N) | L | 1 | Agile, Free-Hand, Nonlethal, 1d4 B |
+| **Constable Club / Truncheon** | 1 sp (10 Sl) | 105 gp (1 Roy, 5 L) | 300 gp (3 Roy) | 3,180 gp (3 Pr, 1 Roy, 8 N) | 1 | 1 | Agile, Nonlethal, 1d6 B |
+| **Dagger / Boot Stiletto** | 2 sp (20 Sl) | 105 gp (1 Roy, 5 L) | 300 gp (3 Roy) | 3,180 gp (3 Pr, 1 Roy, 8 N) | L | 1 | Agile, Concealable, Finesse, Thrown 10 ft, 1d4 P/S *(Note: Only the 2 sp Mundane utility dagger is legal for daily Spire carry; Niracrest/Mitheral or clockwork-modified daggers are classified as weapons of war and must be peace-bonded/boxed in public wards)* |
+| **Walking Sword Cane** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | L | 1 | Agile, Concealable, Finesse, 1d4 P |
+| **Salon Fencing Rapier** | 2 gp (2 L) | 111 gp (1 Roy, 1 N, 1 L) | 306 gp (3 Roy, 6 L) | 3,186 gp (3 Pr, 1 Roy, 8 N, 6 L) | 1 | 1 | Deadly d8, Disarm, Finesse, 1d6 P |
+| **Broadsword / Military Arming Sword** | 1 gp (1 L) | 108 gp (1 Roy, 8 L) | 303 gp (3 Roy, 3 L) | 3,183 gp (3 Pr, 1 Roy, 8 N, 3 L) | 1 | 1 | Versatile P, 1d8 S |
+| **Heavy Mining Pick** | 1 gp (1 L) | 108 gp (1 Roy, 8 L) | 303 gp (3 Roy, 3 L) | 3,183 gp (3 Pr, 1 Roy, 8 N, 3 L) | 1 | 1 | Fatal d10, 1d6 P |
+| **Trench Breaker Halberd** | 2 gp (2 L) | 111 gp (1 Roy, 1 N, 1 L) | 306 gp (3 Roy, 6 L) | 3,186 gp (3 Pr, 1 Roy, 8 N, 6 L) | 2 | 2 | Reach, Versatile S, 1d10 P |
+| **Greatsword / Zweihänder** | 2 gp (2 L) | 111 gp (1 Roy, 1 N, 1 L) | 306 gp (3 Roy, 6 L) | 3,186 gp (3 Pr, 1 Roy, 8 N, 6 L) | 2 | 2 | Versatile P, 1d12 S |
+| **Gauntlet / Wrist Crossbow** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | L | 0 | Concealable, Free-Hand, Reload 1, 30 ft, 1d4 P |
+| **Hand Crossbow** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | L | 1 | Crossbow, Reload 1, Range 60 ft, 1d6 P |
+| **Standard Crossbow** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | 1 | 2 | Crossbow, Reload 1, Range 120 ft, 1d8 P |
+| **Combat / Ratchet Crossbow** | 4 gp (4 L) | 117 gp (1 Roy, 1 N, 7 L) | 312 gp (3 Roy, 1 N, 2 L) | 3,192 gp (3 Pr, 1 Roy, 9 N, 2 L) | 1 | 2 | Backstabber, Deadly d8, Reload 1, 100 ft, 1d8 P |
+| **Heavy Arbalest Crossbow** | 4 gp (4 L) | 117 gp (1 Roy, 1 N, 7 L) | 312 gp (3 Roy, 1 N, 2 L) | 3,192 gp (3 Pr, 1 Roy, 9 N, 2 L) | 2 | 2 | Crossbow, Backstabber, Reload 2, Range 120 ft, 1d10 P |
+| **Siege / Piercer Arbalest** | 6 gp (6 L) | 123 gp (1 Roy, 2 N, 3 L) | 318 gp (3 Roy, 1 N, 8 L) | 3,198 gp (3 Pr, 1 Roy, 9 N, 8 L) | 2 | 2 | Deadly d10, Kickback, Reload 2, 150 ft, 1d10 P |
+| **Repeating Hand Crossbow** | 8 gp (8 L) | 129 gp (1 Roy, 2 N, 9 L) | 324 gp (3 Roy, 2 N, 4 L) | 3,204 gp (3 Pr, 2 Roy, 4 L) | 1 | 1 | Repeating (5-bolt mag), Reload 0, 60 ft, 1d6 P |
+| **Repeating Heavy Crossbow** | 10 gp (1 N) | 135 gp (1 Roy, 3 N, 5 L) | 330 gp (3 Roy, 3 N) | 3,210 gp (3 Pr, 2 Roy, 1 N) | 2 | 2 | Repeating (5-bolt mag), Reload 0, 120 ft, 1d8 P |
+| **Shortbow** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | 1 | 1+ | Deadly d10, Range 60 ft, Reload 0, 1d6 P |
+| **Collapsible Takedown Bow** | 5 gp (5 L) | 120 gp (1 Roy, 2 N) | 315 gp (3 Roy, 1 N, 5 L) | 3,195 gp (3 Pr, 1 Roy, 9 N, 5 L) | 1 | 1+ | Concealable (folded), Deadly d10, Propulsive, 60 ft, 1d6 P |
+| **Orcish War Bow / Composite Longbow** | 8 gp (8 L) | 129 gp (1 Roy, 2 N, 9 L) | 324 gp (3 Roy, 2 N, 4 L) | 3,204 gp (3 Pr, 2 Roy, 4 L) | 2 | 1+ | Deadly d10, Propulsive, Volley 30 ft, Range 100 ft, 1d8 P |
+| **Compound Greatbow** | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | 2 | 1+ | Advanced, Deadly d10, Propulsive, Volley 30 ft, 120 ft, 1d10 P |
+| **Coat Pistol (Gunpowder - Elven)** | 10 gp (1 N) | 135 gp (1 Roy, 3 N, 5 L) | 330 gp (3 Roy, 3 N) | 3,210 gp (3 Pr, 2 Roy, 1 N) | L | 1 | Concealable, Concussive, Fatal d10, Range 30 ft, 1d6 P |
+| **Dueling Pistol (Gunpowder - Elven)** | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | L | 1 | Concealable, Concussive, Fatal d12, Range 60 ft, 1d8 P |
+| **Neither Arc Pocket Emitter** | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12, Range 30 ft, 1d8 Electricity |
+| **Neither Service Arc Pistol** | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12, Range 40 ft, 1d8 Electricity |
+| **Neither Twin-Arc Pistol** | 14 gp (1 N, 4 L) | 147 gp (1 Roy, 4 N, 7 L) | 342 gp (3 Roy, 4 N, 2 L) | 3,222 gp (3 Pr, 2 Roy, 2 N, 2 L) | L | 1 | Cartridge 6 (Reload 1), Fatal d12, Range 30 ft, 1d8 Electricity |
+| **Neither Force Dueling Pistol** | 15 gp (1 N, 5 L) | 150 gp (1 Roy, 5 N) | 345 gp (3 Roy, 4 N, 5 L) | 3,225 gp (3 Pr, 2 Roy, 2 N, 5 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12+2, Range 60 ft, 1d10 Force |
+| **Neither Revolving Arc Pistol** | 16 gp (1 N, 6 L) | 153 gp (1 Roy, 5 N, 3 L) | 348 gp (3 Roy, 4 N, 8 L) | 3,228 gp (3 Pr, 2 Roy, 2 N, 8 L) | L | 1 | Cartridge 9 (Reload 1), Fatal d12, Range 60 ft, 1d8 Electricity |
+| **Neither Slide Pulse Pistol** | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1 | 1 | Cartridge 15 (Reload 2), Fatal d12+2, Range 30 ft, 1d10 Force |
+| **Neither Service Arc Rifle** | 14 gp (1 N, 4 L) | 147 gp (1 Roy, 4 N, 7 L) | 342 gp (3 Roy, 4 N, 2 L) | 3,222 gp (3 Pr, 2 Roy, 2 N, 2 L) | 1 | 2 | Cartridge 3 (Reload 2), Fatal d12+2, Range 70 ft, 1d10 Electricity |
+| **Neither Twin-Arc Rifle** | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1 | 2 | Cartridge 6 (Reload 2), Fatal d12+2, Range 60 ft, 1d10 Electricity |
+| **Neither Shock Cannon / Pulse Blunderbuss** | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1–2 | 2 | Cartridge 3 (Reload 2), Scatter 5–10 ft, 1d10 Elec/Force |
+| **Neither Precision Arc Lance** | 22 gp (2 N, 2 L) | 171 gp (1 Roy, 7 N, 1 L) | 366 gp (3 Roy, 6 N, 6 L) | 3,246 gp (3 Pr, 2 Roy, 4 N, 6 L) | 2 | 2 | Cartridge 3 (Reload 2), Fatal d12+4, Range 90 ft, 1d12 Electricity |
+| **Neither Heavy Arc Arquebus** | 28 gp (2 N, 8 L) | 189 gp (1 Roy, 8 N, 9 L) | 384 gp (3 Roy, 8 N, 4 L) | 3,264 gp (3 Pr, 2 Roy, 6 N, 4 L) | 2 | 2 | Cartridge 3 (Reload 3), Fatal d12+4, Kickback, Range 150 ft, 2d8 Electricity |
+| **Neither Dragon Projector / Force Breaker** | 20–24 gp | 165–177 gp | 360–372 gp | 3,240–3,252 gp | 2 | 2 | Cartridge 3 (Reload 3), Kickback, `2d8–2d10 Force` |
+| **Radiant Grid Arms *(Spire Grid Only)*** | 45–120 gp *(Grid)* | 240–465 gp | 435–660 gp | 3,315–3,540 gp | 1–3 | 1–2 | *Light Pistol* (`1d8`), *Defense Carbine* (`1d10`), *Pulse Projector* (`1d10`), *Precision Lance* (`1d12`), *Heavy Arquebus* (`2d8`), *Force Breaker* (`2d10`), *Great Spire Arc Cannon* (`2d12`, Lv 10) |
 
 #### Bow & Crossbow Ammunition (Bundles of 20)
 
-| Ammunition Type | Quantity | Mundane Standard | +1 Niracrest Tipped (+1 hit) | +1 Striking Niracrest (+1 hit / 2 dice) | +2 Greater Striking Mitheral (+2 hit / 3 dice) | Bulk | Notes |
+| Ammunition Type | Quantity | Mundane Standard | +1 Niracrest Tipped (`×3`) | +1 Striking Niracrest (`×3`) | +2 Greater Striking Mitheral (`×3`) | Bulk | Notes |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Standard Arrows (Quiver)** | 20 arrows | 1 sp (10 Sl) | 7 gp (7 L) | 20 gp (2 N) | 212 gp (2 Roy, 1 N, 2 L) | L | Hand-fletched pine with tempered steel tips. |
-| **Crossbow Bolts (Case)** | 20 bolts | 1 sp (10 Sl) | 7 gp (7 L) | 20 gp (2 N) | 212 gp (2 Roy, 1 N, 2 L) | L | Short ash-wood quarrels with hardened steel points. |
-| **Orcish Barbed War Arrows** | 20 arrows | 2 sp (20 Sl) | 8 gp (8 L) | 21 gp (2 N, 1 L) | 213 gp (2 Roy, 1 N, 3 L) | L | Heavy spine arrows suited for Orcish war bows. |
-| **Lead Bullets & Gunpowder (Elven)** | 20 shots | 2 sp (20 Sl) | 8 gp (8 L) | 21 gp (2 N, 1 L) | 213 gp (2 Roy, 1 N, 3 L) | L | Cast lead shot & measured powder canisters (Aither/hermetic only). |
+| **Standard Arrows (Quiver)** | 20 arrows | 1 sp (10 Sl) | 21 gp (2 N, 1 L) | 60 gp (6 N) | 636 gp (6 Roy, 3 N, 6 L) | L | Hand-fletched pine with tempered steel tips. |
+| **Crossbow Bolts (Case)** | 20 bolts | 1 sp (10 Sl) | 21 gp (2 N, 1 L) | 60 gp (6 N) | 636 gp (6 Roy, 3 N, 6 L) | L | Short ash-wood quarrels with hardened steel points. |
+| **Orcish Barbed War Arrows** | 20 arrows | 2 sp (20 Sl) | 24 gp (2 N, 4 L) | 63 gp (6 N, 3 L) | 639 gp (6 Roy, 3 N, 9 L) | L | Heavy spine arrows suited for Orcish war bows. |
+| **Lead Bullets & Gunpowder (Elven)** | 20 shots | 2 sp (20 Sl) | 24 gp (2 N, 4 L) | 63 gp (6 N, 3 L) | 639 gp (6 Roy, 3 N, 9 L) | L | Cast lead shot & measured powder canisters (Aither/hermetic only). |
 
 #### Ready-to-Buy Armor Shopping List
 
 > [!IMPORTANT]
 > **Spire Daily-Wear Armor Law:** Padded and Leather are the only armors allowed for everyday wear inside civilized Spire wards, and **they must look as close to normal civilian clothing as possible**. Visibly tactical/combat clothing and **most items with clockwork attachments** (such as external servos, powered exoskeletons, or visible tubing) are **not allowed** in public wards. However, **over-garments can hide material changes**, meaning *Ebon/Gildrod Leather* and *Niracrest/Mitheral Weave* linings remain permissible for daily Spire wear as long as they are concealed beneath normal civilian attire without external clockwork attachments.
 
-| Armor Suit | Mundane Base Price | +1 Ebon Leather / Niracrest Plating (+1 AC) | +1 Resilient Armor (+1 AC / +1 Saves) | +2 Greater Resilient Mitheral (+2 AC / +2 Saves) | AC / Dex Cap | Check / Speed Penalty | Bulk | Setting Context & Construction |
+| Armor Suit | Mundane Base Price | +1 Ebon / Niracrest (`×3`) | +1 Resilient Armor (`×3`) | +2 Greater Resilient Mitheral (`×3`) | AC / Dex Cap | Check / Speed Penalty | Bulk | Setting Context & Construction |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Armored Frock Coat (Padded)** | 2 gp (2 L) | 162 gp (1 Roy, 6 N, 2 L) | 502 gp (5 Roy, 2 L) | 2,102 gp (2 Pr, 1 Roy, 2 L) | +1 / +3 | 0 / — | L | Niracrest/Mitheral spun weave. Disguised as salon clothing. |
-| **Leather Duster / Trench Hide** | 2 gp (2 L) | 162 gp (1 Roy, 6 N, 2 L) | 502 gp (5 Roy, 2 L) | 2,102 gp (2 Pr, 1 Roy, 2 L) | +1 / +3 | –1 / — | 1 | Cured Ebon/Gildrod leather; rugged, oil-treated Neither hide. |
-| **Constable Studded Vest** | 3 gp (3 L) | 163 gp (1 Roy, 6 N, 3 L) | 503 gp (5 Roy, 3 L) | 2,103 gp (2 Pr, 1 Roy, 3 L) | +2 / +3 | –1 / — | 1 | Boiled leather reinforced with hardened Niracrest studs. |
-| **Chain Shirt / Wire Hauberk** | 5 gp (5 L) | 165 gp (1 Roy, 6 N, 5 L) | 505 gp (5 Roy, 5 L) | 2,105 gp (2 Pr, 1 Roy, 5 L) | +2 / +2 | –1 / — | 1 | Interlocking Niracrest/Mitheral wire links worn under tunics. |
-| **Steel Breastplate (King's Guard)** | 8 gp (8 L) | 168 gp (1 Roy, 6 N, 8 L) | 508 gp (5 Roy, 8 L) | 2,108 gp (2 Pr, 1 Roy, 8 L) | +4 / +1 | –2 / –5 ft | 2 | Fluted Niracrest or feather-light Mitheral breastplate. |
-| **Neither Heavy Hazmat Suit** | 15 gp (1 N, 5 L) | 175 gp (1 Roy, 7 N, 5 L) | 515 gp (5 Roy, 1 N, 5 L) | 2,115 gp (2 Pr, 1 Roy, 1 N, 5 L) | +4 / +0 | –3 / –10 ft | 3 | Leaded canvas with integrated brass rebreather and Niracrest plates. |
-| **Full Plate Harness (Heavy Infantry)** | 30 gp (3 N) | 190 gp (1 Roy, 9 N) | 530 gp (5 Roy, 3 N) | 2,130 gp (2 Pr, 1 Roy, 3 N) | +6 / +0 | –3 / –10 ft | 4 | Complete articulated knight/infantry suit of articulated Niracrest/Mitheral. |
-| **Reinforced Riot Shield (Tower Shield)** | 10 gp (1 N) | 45 gp (4 N, 5 L) | — | 1,070 gp (1 Pr, 7 N) | +2 (+4 Raise)| –2 / –5 ft | 4 | Heavy sheet with vision slit and gunport (+1 or +2 Shield hardness). |
+| **Armored Frock Coat (Padded)** | 2 gp (2 L) | 486 gp (4 Roy, 8 N, 6 L) | 1,506 gp (1 Pr, 5 Roy, 6 L) | 6,306 gp (6 Pr, 3 Roy, 6 L) | +1 / +3 | 0 / — | L | Niracrest/Mitheral spun weave. Disguised as salon clothing. |
+| **Leather Duster / Trench Hide** | 2 gp (2 L) | 486 gp (4 Roy, 8 N, 6 L) | 1,506 gp (1 Pr, 5 Roy, 6 L) | 6,306 gp (6 Pr, 3 Roy, 6 L) | +1 / +3 | –1 / — | 1 | Cured Ebon/Gildrod leather; rugged, oil-treated Neither hide. |
+| **Constable Studded Vest** | 3 gp (3 L) | 489 gp (4 Roy, 8 N, 9 L) | 1,509 gp (1 Pr, 5 Roy, 9 L) | 6,309 gp (6 Pr, 3 Roy, 9 L) | +2 / +3 | –1 / — | 1 | Boiled leather reinforced with hardened Niracrest studs. |
+| **Chain Shirt / Wire Hauberk** | 5 gp (5 L) | 495 gp (4 Roy, 9 N, 5 L) | 1,515 gp (1 Pr, 5 Roy, 1 N, 5 L) | 6,315 gp (6 Pr, 3 Roy, 1 N, 5 L) | +2 / +2 | –1 / — | 1 | Interlocking Niracrest/Mitheral wire links worn under tunics. |
+| **Steel Breastplate (King's Guard)** | 8 gp (8 L) | 504 gp (5 Roy, 4 L) | 1,524 gp (1 Pr, 5 Roy, 2 N, 4 L) | 6,324 gp (6 Pr, 3 Roy, 2 N, 4 L) | +4 / +1 | –2 / –5 ft | 2 | Fluted Niracrest or feather-light Mitheral breastplate. |
+| **Neither Heavy Hazmat Suit** | 15 gp (1 N, 5 L) | 525 gp (5 Roy, 2 N, 5 L) | 1,545 gp (1 Pr, 5 Roy, 4 N, 5 L) | 6,345 gp (6 Pr, 3 Roy, 4 N, 5 L) | +4 / +0 | –3 / –10 ft | 3 | Leaded canvas with integrated brass rebreather and Niracrest plates. |
+| **Full Plate Harness (Heavy Infantry)** | 30 gp (3 N) | 570 gp (5 Roy, 7 N) | 1,590 gp (1 Pr, 5 Roy, 9 N) | 6,390 gp (6 Pr, 3 Roy, 9 N) | +6 / +0 | –3 / –10 ft | 4 | Complete articulated knight/infantry suit of articulated Niracrest/Mitheral. |
+| **Reinforced Riot Shield (Tower Shield)** | 10 gp (1 N) | 135 gp (1 Roy, 3 N, 5 L) | — | 3,210 gp (3 Pr, 2 Roy, 1 N) | +2 (+4 Raise)| –2 / –5 ft | 4 | Heavy sheet with vision slit and gunport (+1 or +2 Shield hardness). |
 
 ---
 
@@ -305,16 +320,16 @@ At the out-of-store Relic ceiling (**Item Levels 11–12** under the E10 + Capst
 
 Clockwork modifications are precision modules fitted into weapon fullers, pommels, or armor joints:
 
-| Clockwork Component | Flat Store Cost | Level | Applicable Gear | Physical Mechanism & Tactical Benefit |
+| Clockwork Component | Flat Store Cost (`×3`) | Level | Applicable Gear | Physical Mechanism & Tactical Benefit |
 |---|:---:|:---:|---|---|
-| **Phosphorus Strike Chamber** | 500 gp (5 Roy) | 8 | Any Melee/Ranged Weapon | Spring-fed white phosphorus capsule: strikes deal **+1d6 Fire damage**; critical hits cause 1d10 persistent fire. |
-| **Endothermic Siphon Valve** | 500 gp (5 Roy) | 8 | Any Melee/Ranged Weapon | Freon-salt decompression nozzle: strikes deal **+1d6 Cold damage**; critical hits apply –10 ft Speed penalty. |
-| **Piezo-Capacitive Contact Studs** | 500 gp (5 Roy) | 8 | Any Melee/Ranged Weapon | Galvanic kinetic flywheel pommel: strikes deal **+1d6 Electricity damage**; critical arc jumps to an adjacent foe. |
-| **Pneumatic Reel & Cable Gyro** | 55 gp (5 N, 5 L) | 3 | Any Thrown Weapon | Spring-wound micro-winch and tungsten line: weapon automatically reels back to your hand after a Strike. |
-| **Clockwork Articulated Chassis** | 225 gp (2 Roy, 2 N, 5 L) | 6 | Any 1-Handed/2-Handed Weapon | Geared tracks and release switches: change weapon into another weapon of identical hands with 1 Interact action. |
-| **Kinetic Inertia Buffers** | 2,000 gp (2 Pr) | 12 | Medium or Heavy Armor | Counterweighted shock absorbers: **20% chance (DC 17 flat check)** to reduce an incoming Critical Hit to a regular hit. |
-| **Escapement Overclock Governor** | 3,000 gp (3 Pr) | 14 | Any Martial Weapon | High-tension momentum mainspring: weapon grants **Quickened 1** (Strike only) for 1 minute once per day. |
-| **Baffled Silent-Joints** | 160 gp (1 Roy, 6 N) | 5 | Any Armor Suit | Oil-soaked felt seals and friction dampeners: grants **+1 item bonus to Stealth** checks. |
+| **Phosphorus Strike Chamber** | 1,500 gp (1 Pr, 5 Roy) | 8 | Any Melee/Ranged Weapon | Spring-fed white phosphorus capsule: strikes deal **+1d6 Fire damage**; critical hits cause 1d10 persistent fire. |
+| **Endothermic Siphon Valve** | 1,500 gp (1 Pr, 5 Roy) | 8 | Any Melee/Ranged Weapon | Freon-salt decompression nozzle: strikes deal **+1d6 Cold damage**; critical hits apply –10 ft Speed penalty. |
+| **Piezo-Capacitive Contact Studs** | 1,500 gp (1 Pr, 5 Roy) | 8 | Any Melee/Ranged Weapon | Galvanic kinetic flywheel pommel: strikes deal **+1d6 Electricity damage**; critical arc jumps to an adjacent foe. |
+| **Pneumatic Reel & Cable Gyro** | 165 gp (1 Roy, 6 N, 5 L) | 3 | Any Thrown Weapon | Spring-wound micro-winch and tungsten line: weapon automatically reels back to your hand after a Strike. |
+| **Clockwork Articulated Chassis** | 675 gp (6 Roy, 7 N, 5 L) | 6 | Any 1-Handed/2-Handed Weapon | Geared tracks and release switches: change weapon into another weapon of identical hands with 1 Interact action. |
+| **Kinetic Inertia Buffers** | 6,000 gp (6 Pr) | 12 | Medium or Heavy Armor | Counterweighted shock absorbers: **20% chance (DC 17 flat check)** to reduce an incoming Critical Hit to a regular hit. |
+| **Escapement Overclock Governor** | 9,000 gp (9 Pr) | 14 | Any Martial Weapon | High-tension momentum mainspring: weapon grants **Quickened 1** (Strike only) for 1 minute once per day. |
+| **Baffled Silent-Joints** | 480 gp (4 Roy, 8 N) | 5 | Any Armor Suit | Oil-soaked felt seals and friction dampeners: grants **+1 item bonus to Stealth** checks. |
 
 ---
 
@@ -331,12 +346,12 @@ Specialized military, engineering, and industrial armor suites can be constructe
 
 | Armor Model | Tier & Level | Base Armor Type | In the Neither / Zone (Strata 2–6) | In Pure Aither (Strata 1 Hazard) | Bulk | Price (Nobels / gp) | Setting Context & Engineering Notes |
 |---|:---:|---|---|---|:---:|:---:|---|
-| **Limited Powered Rig: Hydraulic Brute** | Tier 1 (Lv 4) | Constable Vest or Breastplate | **+1 STR / –1 DEX** (Modifier) | **–1 STR and –1 DEX** | 2 | **140 gp (1 Roy, 4 N)** | Heavy bronze hydraulic pistons along spine and arms; boosts lifting/striking torque while restricting rapid dodging. |
-| **Limited Powered Rig: Gyro-Agile** | Tier 1 (Lv 4) | Armored Coat or Trench Duster | **+1 DEX / –1 STR** (Modifier) | **–1 STR and –1 DEX** | 1 | **140 gp (1 Roy, 4 N)** | Micro-ratchet balance escapements and assisted knee pivots; aids evasion and aim while dampening muscle leverage. |
-| **Powered Exoskeleton: Iron Titan** | Tier 2 (Lv 9) | Steel Breastplate or Full Plate | **+2 STR / –2 DEX** (Modifier) | **–2 STR and –2 DEX** | 3 | **700 gp (7 Roy)** | Reinforced steam-valved pneumatic frame and articulated knee-braces; massive blunt force power, but visibly lumbering. |
-| **Powered Exoskeleton: Reflex Weave** | Tier 2 (Lv 9) | Niracrest Frock Coat or Wire Shirt | **+2 DEX / –2 STR** (Modifier) | **–2 STR and –2 DEX** | 1 | **700 gp (7 Roy)** | Micro-wound clockwork hairsprings along every seam; hyper-accelerates reflexes while absorbing personal muscle drive. |
-| **Greater Powered Exosuit: Colossus Rig** | Relic Tier (Lv 12)| Articulated Mitheral Full Plate | **+2 STR / –1 DEX** (Modifier) | **–3 STR and –3 DEX** | 4 | **4,500 gp (4 Pr, 5 Roy)** | Precision high-pressure hydraulic accumulators; bespoke Capstone/Era 1 Vault masterwork. |
-| **Greater Powered Exosuit: Phantom Mirage** | Relic Tier (Lv 12)| Tailored Mitheral Weave Suit | **+2 DEX / –1 STR** (Modifier) | **–3 STR and –3 DEX** | 1 | **4,500 gp (4 Pr, 5 Roy)** | Masterwork escapement governor and feather-light Mitheral flex-cables; bespoke Capstone/Era 1 Vault masterwork. |
+| **Limited Powered Rig: Hydraulic Brute** | Tier 1 (Lv 4) | Constable Vest or Breastplate | **+1 STR / –1 DEX** (Modifier) | **–1 STR and –1 DEX** | 2 | **420 gp (4 Roy, 2 N)** | Heavy bronze hydraulic pistons along spine and arms; boosts lifting/striking torque while restricting rapid dodging. |
+| **Limited Powered Rig: Gyro-Agile** | Tier 1 (Lv 4) | Armored Coat or Trench Duster | **+1 DEX / –1 STR** (Modifier) | **–1 STR and –1 DEX** | 1 | **420 gp (4 Roy, 2 N)** | Micro-ratchet balance escapements and assisted knee pivots; aids evasion and aim while dampening muscle leverage. |
+| **Powered Exoskeleton: Iron Titan** | Tier 2 (Lv 9) | Steel Breastplate or Full Plate | **+2 STR / –2 DEX** (Modifier) | **–2 STR and –2 DEX** | 3 | **2,100 gp (2 Pr, 1 Roy)** | Reinforced steam-valved pneumatic frame and articulated knee-braces; massive blunt force power, but visibly lumbering. |
+| **Powered Exoskeleton: Reflex Weave** | Tier 2 (Lv 9) | Niracrest Frock Coat or Wire Shirt | **+2 DEX / –2 STR** (Modifier) | **–2 STR and –2 DEX** | 1 | **2,100 gp (2 Pr, 1 Roy)** | Micro-wound clockwork hairsprings along every seam; hyper-accelerates reflexes while absorbing personal muscle drive. |
+| **Greater Powered Exosuit: Colossus Rig** | Relic Tier (Lv 12)| Articulated Mitheral Full Plate | **+2 STR / –1 DEX** (Modifier) | **–3 STR and –3 DEX** | 4 | **13,500 gp (1 Sov, 3 Pr, 5 Roy)** | Precision high-pressure hydraulic accumulators; bespoke Capstone/Era 1 Vault masterwork. |
+| **Greater Powered Exosuit: Phantom Mirage** | Relic Tier (Lv 12)| Tailored Mitheral Weave Suit | **+2 DEX / –1 STR** (Modifier) | **–3 STR and –3 DEX** | 1 | **13,500 gp (1 Sov, 3 Pr, 5 Roy)** | Masterwork escapement governor and feather-light Mitheral flex-cables; bespoke Capstone/Era 1 Vault masterwork. |
 
 > [!WARNING]
 > **Aither Seizure:** Wearing a Powered Exosuit into Strata 1 (Pure Aither) without an active, specialized sealed generator causes immediate servo seizure. Wearers take the listed Aither penalty to all attack rolls, damage rolls, Athletics checks, Acrobatics checks, Reflex saves, and AC dexterity caps.
@@ -384,9 +399,9 @@ Pulse and reactive defense devices are specialized, unarmored personal counterme
    - *Attack Attrition Tradeoff:* High-tier devices consume a massive portion of a character's per-round AP pool (2 to 4 AP per trigger), forcing players to balance offensive attacks on their turn against defending during enemy barrages.
 6. **Store Price Scaling with Tier & Crafting Complexity:**
    - Base gold cost scales exponentially across item levels according to standard equipment progression:
-     - **Tier 1 (Lv 3):** 60 to 85 gp (Nobels).
-     - **Tier 2 (Lv 7):** 360 to 520 gp (Nobels).
-     - **Relic Tier 3 (Lv 11–12, Out-of-Store Commission):** 2,000 to 2,400 gp (Nobels).
+     - **Tier 1 (Lv 3):** 180 to 255 gp (`×3`).
+     - **Tier 2 (Lv 7):** 1,080 to 1,560 gp (`×3`).
+     - **Relic Tier 3 (Lv 11–12, Out-of-Store Commission):** 6,000 to 7,200 gp (`×3`).
 7. **Civil Spire Ban (Strictly Illegal in Civilized Wards):**
    - Visibly mechanized combat respirators, subdermal auto-syringes, and active neither resonators trip municipal grid sensors and violate civil dress codes. They are **illegal in Civil Spire public wards** and confiscated/deactivated by ward gates along with weapons of war.
 
@@ -394,23 +409,23 @@ Pulse and reactive defense devices are specialized, unarmored personal counterme
 
 | Device Model | Tier & Level | Base Surge AP | Tagged AP (–2 Cost) | Reactive Saving Throw & Targeted DR | Applicable Threat Profile (Limited Vector) | Bulk | Price (Nobels / gp) | Physical Mechanism, Setting Context & Engineering |
 |---|:---:|:---:|:---:|---|---|:---:|:---:|---|
-| **Pneumatic Drop-Visor Respirator** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Fortitude Save / DR 2 Poison/Bio** | Toxic & Biochemical (1/3 of saves: Spores, Mists)| L | **75 gp (7 N, 5 L)** | Spring-loaded brow mechanism: drops a hermetic tinted glass face-shield and discharges a pressurized burst of compressed purified air into the mouth/nostrils upon detecting caustic vapors. |
-| **Vascular Auto-Injector Harness** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Fortitude Save / DR 2 Poison/Bio** | Toxic & Biochemical (1/3 of saves: Venoms, Sump Toxins)| L | **75 gp (7 N, 5 L)** | Collar-mounted spring micro-cannula resting over the carotid/subclavian vein; trips on physiological shock to inject broad-spectrum antitoxin solution directly into the bloodstream. |
-| **Reactive Alkaline Gel Dispenser** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Reflex Save / DR 2 Acid/Blast** | Caustic & Area Blasts (1/3 of saves: Acid Spitters)| L | **75 gp (7 N, 5 L)** | Forearm or chest canister packed with hyper-alkaline effervescent gel; an escapement release floods skin and clothes with neutralizing foam that rapidly binds and quenches incoming acids. |
-| **Harmonic Mind-Anchor Brooch** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Will Save / DR 2 Psychic/Mental** | Psychic & Mental (1/3 of saves: Disorientors) | L | **75 gp (7 N, 5 L)** | Tuned quartz-neither tuning fork brooch worn at the lapel; resonates in inverse phase to ground neural shockwaves and quell disorientation. |
-| **Balanced Ward Node** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+1 Fort/Ref/Will / DR 1 Broad Non-Phys** | Broad Non-Physical Spectrum (Reduced DR) | L | **85 gp (8 N, 5 L)** | Multi-channel micro-resonator spreading baseline save resistance across all vectors. |
-| **Pressurized Bio-Sterilizer Mask**| Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+4 Fortitude Save / DR 4 Poison/Bio** | Apex Environmental Shield (1/3 of saves) | 1 | **450 gp (4 Roy, 5 N)** | Heavy brass rebreather delivering rapid ozone-rich flushes and dual-stage catalytic filters against apex airborne blights. |
-| **Thermal/Alkaline Foam Emitter** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+4 Reflex Save / DR 4 Acid/Blast** | High-Yield Area Dampener (1/3 of saves) | 1 | **450 gp (4 Roy, 5 N)** | Pressurized CO2 and reactive borate foam canister enveloping the user in a momentary ablative thermal shell. |
-| **Cognitive Bulwark Node** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+4 Will Save / DR 4 Psychic/Mental** | Advanced Psychic Ward (1/3 of saves) | L | **450 gp (4 Roy, 5 N)** | High-output resonant coil completely grounding disorientation pulses and mental shockwaves. |
-| **Tri-Resonant Matrix** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+2 Fort/Ref/Will / DR 2 Broad Non-Phys**| Enhanced Omni-Save Field (Reduced DR) | 1 | **520 gp (5 Roy, 2 N)** | Synchronized three-core field generator stabilizing all non-physical saves. |
-| **Highland Gyro-Stabilized Leg Braces** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Reflex Save / Ignore Difficult Terrain** | Balance & Trip/Shove defense (Highland slopes) | 1 | **80 gp (8 N)** | Brass flywheels and ratcheting knee struts; reacts instantly to footing slips or trip attempts on rocky heather slopes, locking joints to maintain upright balance. |
-| **Pneumatic Kinetic Impactor Gauntlet** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+2 Attack / +1d6 Force B on Strike** | Offensive Melee Kinetic Surge | 1 | **480 gp (4 Roy, 8 N)** | Heavy brass forearm gauntlet with spring-cocked pneumatic piston; releases on impact to shatter shields, break through natural carapaces, or drive foes 5 ft back. |
-| **Ablative Steam Shield Canopy** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+3 AC vs Ranged / DR 4 Piercing/Ballistic** | Ranged Ambush & Volley Protection | 1 | **500 gp (5 Roy)** | Backpack boiler manifold with dual discharge jets; violently vents a pressurized expanding cone of dense steam that deflects incoming arrows, bolts, and shrapnel. |
-| **Mitheral Kinetic Buffer Core** | Tier 3 (Lv 12)| **5 AP** | **3 AP** | **Reaction: Halve Physical Damage from 1 Hit** | Apex Kinetic Shock Absorber | 1 | **2,200 gp (2 Pr, 2 Roy)** | Bespoke Mitheral flywheel assembly woven into chest rig; instantly spins up under sudden impact shock, absorbing kinetic energy and halving incoming physical bludgeoning/piercing/slashing damage. |
-| **Pneumatic Rebreather & Neutralizer Dome**| Tier 3 (Lv 12)| **5 AP** | **3 AP** | **+5 Fortitude Save / DR 6 Poison/Bio** | Legendary Toxic & Biological Ward | 1 | **2,000 gp (2 Pr)**| Full-neck pressurized collar and oxygen recycling cell; completely neutralizes apex lethal plagues and neurotoxic gas clouds. |
-| **High-Volume Ablative Gel Manifold** | Tier 3 (Lv 12)| **5 AP** | **3 AP** | **+5 Reflex Save / DR 6 Acid/Blast** | Legendary Caustic & Explosion Quencher | 1 | **2,000 gp (2 Pr)**| Multi-chamber hydraulic manifold firing pressurized fire-retardant and base-neutralizing slurry across the entire body in milliseconds. |
-| **Cerebral Resonant Crown** | Tier 3 (Lv 12)| **5 AP** | **3 AP** | **+5 Will Save / DR 6 Psychic/Mental** | Legendary Neural Fortress | L | **2,000 gp (2 Pr)**| Filigree Mitheral headpiece tuned to sovereign mental frequencies; shunts psychic shockwaves into harmless kinetic hums. |
-| **Apex Spatial Dissipator** | Relic Tier (Lv 12)| **5 AP** | **3 AP** | **+4 Fort/Ref/Will / DR 3 Broad Non-Phys**| Supreme Multi-Save Field (Harmonic Cap DR) | 1 | **2,400 gp (2 Pr, 4 Roy)**| Masterwork Mitheral-filament dynamo bending incoming non-physical vectors across all saves. |
+| **Pneumatic Drop-Visor Respirator** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Fortitude Save / DR 2 Poison/Bio** | Toxic & Biochemical (1/3 of saves: Spores, Mists)| L | **225 gp (2 Roy, 2 N, 5 L)** | Spring-loaded brow mechanism: drops a hermetic tinted glass face-shield and discharges a pressurized burst of compressed purified air into the mouth/nostrils upon detecting caustic vapors. |
+| **Vascular Auto-Injector Harness** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Fortitude Save / DR 2 Poison/Bio** | Toxic & Biochemical (1/3 of saves: Venoms, Sump Toxins)| L | **225 gp (2 Roy, 2 N, 5 L)** | Collar-mounted spring micro-cannula resting over the carotid/subclavian vein; trips on physiological shock to inject broad-spectrum antitoxin solution directly into the bloodstream. |
+| **Reactive Alkaline Gel Dispenser** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Reflex Save / DR 2 Acid/Blast** | Caustic & Area Blasts (1/3 of saves: Acid Spitters)| L | **225 gp (2 Roy, 2 N, 5 L)** | Forearm or chest canister packed with hyper-alkaline effervescent gel; an escapement release floods skin and clothes with neutralizing foam that rapidly binds and quenches incoming acids. |
+| **Harmonic Mind-Anchor Brooch** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Will Save / DR 2 Psychic/Mental** | Psychic & Mental (1/3 of saves: Disorientors) | L | **225 gp (2 Roy, 2 N, 5 L)** | Tuned quartz-neither tuning fork brooch worn at the lapel; resonates in inverse phase to ground neural shockwaves and quell disorientation. |
+| **Balanced Ward Node** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+1 Fort/Ref/Will / DR 1 Broad Non-Phys** | Broad Non-Physical Spectrum (Reduced DR) | L | **255 gp (2 Roy, 5 N, 5 L)** | Multi-channel micro-resonator spreading baseline save resistance across all vectors. |
+| **Pressurized Bio-Sterilizer Mask**| Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+4 Fortitude Save / DR 4 Poison/Bio** | Apex Environmental Shield (1/3 of saves) | 1 | **1,350 gp (1 Pr, 3 Roy, 5 N)** | Heavy brass rebreather delivering rapid ozone-rich flushes and dual-stage catalytic filters against apex airborne blights. |
+| **Thermal/Alkaline Foam Emitter** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+4 Reflex Save / DR 4 Acid/Blast** | High-Yield Area Dampener (1/3 of saves) | 1 | **1,350 gp (1 Pr, 3 Roy, 5 N)** | Pressurized CO2 and reactive borate foam canister enveloping the user in a momentary ablative thermal shell. |
+| **Cognitive Bulwark Node** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+4 Will Save / DR 4 Psychic/Mental** | Advanced Psychic Ward (1/3 of saves) | L | **1,350 gp (1 Pr, 3 Roy, 5 N)** | High-output resonant coil completely grounding disorientation pulses and mental shockwaves. |
+| **Tri-Resonant Matrix** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+2 Fort/Ref/Will / DR 2 Broad Non-Phys**| Enhanced Omni-Save Field (Reduced DR) | 1 | **1,560 gp (1 Pr, 5 Roy, 6 N)** | Synchronized three-core field generator stabilizing all non-physical saves. |
+| **Highland Gyro-Stabilized Leg Braces** | Tier 1 (Lv 3) | **3 AP** | **1 AP** | **+3 Reflex Save / Ignore Difficult Terrain** | Balance & Trip/Shove defense (Highland slopes) | 1 | **240 gp (2 Roy, 4 N)** | Brass flywheels and ratcheting knee struts; reacts instantly to footing slips or trip attempts on rocky heather slopes, locking joints to maintain upright balance. |
+| **Pneumatic Kinetic Impactor Gauntlet** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+2 Attack / +1d6 Force B on Strike** | Offensive Melee Kinetic Surge | 1 | **1,440 gp (1 Pr, 4 Roy, 4 N)** | Heavy brass forearm gauntlet with spring-cocked pneumatic piston; releases on impact to shatter shields, break through natural carapaces, or drive foes 5 ft back. |
+| **Ablative Steam Shield Canopy** | Tier 2 (Lv 7) | **4 AP** | **2 AP** | **+3 AC vs Ranged / DR 4 Piercing/Ballistic** | Ranged Ambush & Volley Protection | 1 | **1,500 gp (1 Pr, 5 Roy)** | Backpack boiler manifold with dual discharge jets; violently vents a pressurized expanding cone of dense steam that deflects incoming arrows, bolts, and shrapnel. |
+| **Mitheral Kinetic Buffer Core** | Tier 3 (Lv 12)| **5 AP** | **3 AP** | **Reaction: Halve Physical Damage from 1 Hit** | Apex Kinetic Shock Absorber | 1 | **6,600 gp (6 Pr, 6 Roy)** | Bespoke Mitheral flywheel assembly woven into chest rig; instantly spins up under sudden impact shock, absorbing kinetic energy and halving incoming physical bludgeoning/piercing/slashing damage. |
+| **Pneumatic Rebreather & Neutralizer Dome**| Tier 3 (Lv 12)| **5 AP** | **3 AP** | **+5 Fortitude Save / DR 6 Poison/Bio** | Legendary Toxic & Biological Ward | 1 | **6,000 gp (6 Pr)**| Full-neck pressurized collar and oxygen recycling cell; completely neutralizes apex lethal plagues and neurotoxic gas clouds. |
+| **High-Volume Ablative Gel Manifold** | Tier 3 (Lv 12)| **5 AP** | **3 AP** | **+5 Reflex Save / DR 6 Acid/Blast** | Legendary Caustic & Explosion Quencher | 1 | **6,000 gp (6 Pr)**| Multi-chamber hydraulic manifold firing pressurized fire-retardant and base-neutralizing slurry across the entire body in milliseconds. |
+| **Cerebral Resonant Crown** | Tier 3 (Lv 12)| **5 AP** | **3 AP** | **+5 Will Save / DR 6 Psychic/Mental** | Legendary Neural Fortress | L | **6,000 gp (6 Pr)**| Filigree Mitheral headpiece tuned to sovereign mental frequencies; shunts psychic shockwaves into harmless kinetic hums. |
+| **Apex Spatial Dissipator** | Relic Tier (Lv 12)| **5 AP** | **3 AP** | **+4 Fort/Ref/Will / DR 3 Broad Non-Phys**| Supreme Multi-Save Field (Harmonic Cap DR) | 1 | **7,200 gp (7 Pr, 2 Roy)**| Masterwork Mitheral-filament dynamo bending incoming non-physical vectors across all saves. |
 
 ---
 
@@ -432,21 +447,33 @@ In place of muscle-assisting servos, armor suits can be engineered with speciali
 
 | Protection Suit Model | Level | Armor Base | Targeted Damage Type & Resistance Value | First 10-Min Hazard Absorption (Fresh Seal) | Subsequent / Flat Combat Resistance | Appearance & Coverage | Bulk | Price (Nobels / gp) | Engineering & Setting Details |
 |---|:---:|---|---|:---:|:---:|---|:---:|:---:|---|
-| **Furnace Tender's Wool Coat** | Lv 3 | Padded Frock Coat | **Resistance 1 Fire** | **Negates 1d6 Fire Hazard** | **Resist 1 Fire** | Normal Appearance | L | **50 gp (5 N)** | Borax-treated heavy wool and asbestos felt lining; favored by Spire boiler workers. |
-| **Zone Frost Trench Duster** | Lv 3 | Leather Trench Duster | **Resistance 1 Cold** | **Negates 1d6 Cold Hazard** | **Resist 1 Cold** | Normal Appearance | 1 | **50 gp (5 N)** | Double-quilted shearling with wax sealant; standard outerwear for SkyShip deck watchmen. |
-| **Insulated Sump Vest** | Lv 3 | Constable Studded Vest | **Resistance 1 Electricity** | **Negates 1d6 Elec Hazard** | **Resist 1 Elec** | Normal Appearance | 1 | **50 gp (5 N)** | Vulcanized rubber backing behind brass studs, grounding static arcs into copper heel-spikes. |
-| **Apothecary's Acid Linothorax** | Lv 3 | Constable Studded Vest | **Resistance 1 Acid** | **Negates 1d6 Acid Hazard** | **Resist 1 Acid** | Normal Appearance | 1 | **50 gp (5 N)** | Multi-layered lacquered canvas and paraffin seals neutralizing industrial vitriol spills. |
-| **Miner's Dust-Filter Overcoat** | Lv 3 | Padded Frock Coat | **Resistance 1 Dust** | **Negates 1d6 Dust Hazard** | **Resist 1 Dust** | Normal Appearance | L | **50 gp (5 N)** | Dense electro-spun felt trapping abrasive coal, silica, and ash dust; prevents lung abrasion. |
-| **Under-Spire Gas Smock** | Lv 3 | Leather Trench Duster | **Resistance 1 Airborne Toxins**| **Negates 1d6 Gas Hazard** | **Resist 1 Gas** | Normal Appearance | 1 | **50 gp (5 N)** | Waxed canvas with high-collared charcoal-mesh veil neutralizing low-lying sump fumes. |
-| **Slag-Handler's Heavy Cuirass** | Lv 7 | Steel Breastplate | **Resistance 2 Fire** | **Negates 2d6 Fire Hazard** | **Resist 2 Fire** | Normal Appearance | 2 | **340 gp (3 Roy, 4 N)** | Ceramic-lined fluted steel breastplate reflecting intense radiant heat from smelting furnaces. |
-| **Grounded Line Guard Armor** | Lv 7 | Wire Hauberk / Cuirass | **Resistance 2 Electricity** | **Negates 2d6 Elec Hazard** | **Resist 2 Elec** | Normal Appearance | 2 | **340 gp (3 Roy, 4 N)** | Braided copper mesh and heavy rubber under-tunic dispersing generator arc overloads. |
-| **Ballistic Puncture Rig** | Lv 7 | Studded Vest / Linothorax| **Resistance 2 Piercing** | **Negates 2d6 Hazard Shrapnel**| **Resist 2 Pierce** | Normal Appearance | 1 | **340 gp (3 Roy, 4 N)** | Overlapping high-density Niracrest scales stopping flechettes, shrapnel, and needles. |
-| **Deep Excavator's Ash Harness** | Lv 7 | Constable Studded Vest | **Resistance 2 Dust** | **Negates 2d6 Dust Hazard** | **Resist 2 Dust** | Normal Appearance | 1 | **340 gp (3 Roy, 4 N)** | Baffled kinetic particulate seals protecting joints and respiratory intake from volcanic pumice. |
-| **Caustic Siphon Hazmat Enclosure**| Lv 11| Sealed Leaded Canvas | **Resistance 3 Acid** | **Negates 3d6 Acid Hazard** | **Resist 3 Acid** | **100% Full Enclosure** | 3 | **1,300 gp (1 Pr, 3 Roy)** | Thick vulcanized Neoprene suit, sealed brass helmet, chemical-resistant glass viewport. |
-| **Zone Blizzard Atmospheric Suit** | Lv 11| Sealed Fur & Rubber | **Resistance 3 Cold** | **Negates 3d6 Cold Hazard** | **Resist 3 Cold** | **100% Full Enclosure** | 3 | **1,300 gp (1 Pr, 3 Roy)** | Electrically heated copper filaments within hermetic down-padding, closed rebreather dome. |
-| **Bio-Hazard Spore Enclosure** | Lv 11| Sealed Rubberized Suit | **Resistance 3 Biological** | **Negates 3d6 Spore Hazard**| **Resist 3 Bio** | **100% Full Enclosure** | 3 | **1,300 gp (1 Pr, 3 Roy)** | Total barrier suit with positive-pressure air manifold; complete immunity to inhalation spores. |
-| **Industrial Toxic Gas Rig** | Lv 11| Sealed Leaded Canvas | **Resistance 3 Airborne Toxins**| **Negates 3d6 Gas Hazard** | **Resist 3 Gas** | **100% Full Enclosure** | 3 | **1,300 gp (1 Pr, 3 Roy)** | Pressurized canister rebreather scrubbing chlorine, Neither-sulfur, and weaponized nerve vapor. |
-| **Apex Abyssal Vanguard Suit** | Relic Lv 12 | Articulated Mitheral Plate| **Resistance 4 (Choice of 2 Types)**| **Negates 4d6 Hazard (Both)**| **Resist 4 (Both)**| **100% Full Enclosure** | 4 | **4,000 gp (4 Pr)** | Bespoke Capstone/Era 1 pressurized diving harness with lead/gold-leaf visor and internal oxygen recycler. |
+| **Furnace Tender's Wool Coat** | Lv 3 | Padded Frock Coat | **Resistance 1 Fire** | **Negates 1d6 Fire Hazard** | **Resist 1 Fire** | Normal Appearance | L | **150 gp (1 Roy, 5 N)** | Borax-treated heavy wool and asbestos felt lining; favored by Spire boiler workers. |
+| **Zone Frost Trench Duster** | Lv 3 | Leather Trench Duster | **Resistance 1 Cold** | **Negates 1d6 Cold Hazard** | **Resist 1 Cold** | Normal Appearance | 1 | **150 gp (1 Roy, 5 N)** | Double-quilted shearling with wax sealant; standard outerwear for SkyShip deck watchmen. |
+| **Insulated Sump Vest** | Lv 3 | Constable Studded Vest | **Resistance 1 Electricity** | **Negates 1d6 Elec Hazard** | **Resist 1 Elec** | Normal Appearance | 1 | **150 gp (1 Roy, 5 N)** | Vulcanized rubber backing behind brass studs, grounding static arcs into copper heel-spikes. |
+| **Apothecary's Acid Linothorax** | Lv 3 | Constable Studded Vest | **Resistance 1 Acid** | **Negates 1d6 Acid Hazard** | **Resist 1 Acid** | Normal Appearance | 1 | **150 gp (1 Roy, 5 N)** | Multi-layered lacquered canvas and paraffin seals neutralizing industrial vitriol spills. |
+| **Miner's Dust-Filter Overcoat** | Lv 3 | Padded Frock Coat | **Resistance 1 Dust** | **Negates 1d6 Dust Hazard** | **Resist 1 Dust** | Normal Appearance | L | **150 gp (1 Roy, 5 N)** | Dense electro-spun felt trapping abrasive coal, silica, and ash dust; prevents lung abrasion. |
+| **Under-Spire Gas Smock** | Lv 3 | Leather Trench Duster | **Resistance 1 Airborne Toxins**| **Negates 1d6 Gas Hazard** | **Resist 1 Gas** | Normal Appearance | 1 | **150 gp (1 Roy, 5 N)** | Waxed canvas with high-collared charcoal-mesh veil neutralizing low-lying sump fumes. |
+| **Slag-Handler's Heavy Cuirass** | Lv 7 | Steel Breastplate | **Resistance 2 Fire** | **Negates 2d6 Fire Hazard** | **Resist 2 Fire** | Normal Appearance | 2 | **1,020 gp (1 Pr, 2 N)** | Ceramic-lined fluted steel breastplate reflecting intense radiant heat from smelting furnaces. |
+| **Grounded Line Guard Armor** | Lv 7 | Wire Hauberk / Cuirass | **Resistance 2 Electricity** | **Negates 2d6 Elec Hazard** | **Resist 2 Elec** | Normal Appearance | 2 | **1,020 gp (1 Pr, 2 N)** | Braided copper mesh and heavy rubber under-tunic dispersing generator arc overloads. |
+| **Ballistic Puncture Rig** | Lv 7 | Studded Vest / Linothorax| **Resistance 2 Piercing** | **Negates 2d6 Hazard Shrapnel**| **Resist 2 Pierce** | Normal Appearance | 1 | **1,020 gp (1 Pr, 2 N)** | Overlapping high-density Niracrest scales stopping flechettes, shrapnel, and needles. |
+| **Deep Excavator's Ash Harness** | Lv 7 | Constable Studded Vest | **Resistance 2 Dust** | **Negates 2d6 Dust Hazard** | **Resist 2 Dust** | Normal Appearance | 1 | **1,020 gp (1 Pr, 2 N)** | Baffled kinetic particulate seals protecting joints and respiratory intake from volcanic pumice. |
+| **Caustic Siphon Hazmat Enclosure**| Lv 11| Sealed Leaded Canvas | **Resistance 3 Acid** | **Negates 3d6 Acid Hazard** | **Resist 3 Acid** | **100% Full Enclosure** | 3 | **3,900 gp (3 Pr, 9 Roy)** | Thick vulcanized Neoprene suit, sealed brass helmet, chemical-resistant glass viewport. |
+| **Zone Blizzard Atmospheric Suit** | Lv 11| Sealed Fur & Rubber | **Resistance 3 Cold** | **Negates 3d6 Cold Hazard** | **Resist 3 Cold** | **100% Full Enclosure** | 3 | **3,900 gp (3 Pr, 9 Roy)** | Electrically heated copper filaments within hermetic down-padding, closed rebreather dome. |
+| **Bio-Hazard Spore Enclosure** | Lv 11| Sealed Rubberized Suit | **Resistance 3 Biological** | **Negates 3d6 Spore Hazard**| **Resist 3 Bio** | **100% Full Enclosure** | 3 | **3,900 gp (3 Pr, 9 Roy)** | Total barrier suit with positive-pressure air manifold; complete immunity to inhalation spores. |
+| **Industrial Toxic Gas Rig** | Lv 11| Sealed Leaded Canvas | **Resistance 3 Airborne Toxins**| **Negates 3d6 Gas Hazard** | **Resist 3 Gas** | **100% Full Enclosure** | 3 | **3,900 gp (3 Pr, 9 Roy)** | Pressurized canister rebreather scrubbing chlorine, Neither-sulfur, and weaponized nerve vapor. |
+| **Apex Abyssal Vanguard Suit** | Relic Lv 12 | Articulated Mitheral Plate| **Resistance 4 (Choice of 2 Types)**| **Negates 4d6 Hazard (Both)**| **Resist 4 (Both)**| **100% Full Enclosure** | 4 | **12,000 gp (1 Sov, 2 Pr)** | Bespoke Capstone/Era 1 pressurized diving harness with lead/gold-leaf visor and internal oxygen recycler. |
+
+### Passive Tactical Rigs & Utility Apparatuses (`×3` Enhancement Pricing)
+
+| Apparatus / Rig | Level | Cost (`×3`) | Bulk | Notes & Mechanical Function |
+|---|:---:|---:|:---:|---|
+| **Biochemical Filter Respirator** | Lv 5 | **150 gp** | L | Immunity to ambient Neither Fog respiratory toxicity; `+2` vs. inhaled poisons. |
+| **Subterranean Acoustic Scanner** | Lv 5 | **150 gp** | L | `+2` item bonus to Perception to detect underground tremors or shifting tunnels. |
+| **High-Altitude Airship Rig** | Lv 5 | **225 gp** | 1 | Halves falling damage; `+2` Acrobatics aboard flying vessels. |
+| **Kinetic Recoil Dampener** | Lv 6 | **240 gp** | L | Ignores Kickback penalty on heavy rifles without needing a bipod/tripod. |
+| **Pneumatic Assist Harness** | Lv 6 | **360 gp** | 1 | `+10 ft` status bonus to Speed; `+1` Athletics to High/Long Jump. |
+| **Reinforced Ballistic Linothorax** | Lv 4 | **180 gp** | 1 | `+1` circumstance bonus to AC vs. projectile attacks. |
+| **Ergonomic Resilient Shock Harness** | Lv 6 | **420 gp** | 1 | `+1` item bonus to all Saving Throws (Fortitude, Reflex, Will). |
 
 
 ### Environmental Degradation & Decay (Neither vs. Aither Items)
@@ -564,7 +591,7 @@ These items give high-resource, non-martial characters reliable tactical options
 5. **Standard Setting Restrictions Apply:**
    - **Environmental Physics:** Neither-catalyzed chemical/galvanic vials operate at **100% in the Neither**, **½ damage/duration in the Zone**, and **fail completely in pure Aither** (purely mechanical spring/bola/foam items function anywhere and still benefit from veteran mechanical timing and spring-tension calibration).
    - **Civil Spire Law (*World Guide: Law & Enforcement*):** Ward Constables make **zero distinction** between military grenades and commercial offensive vials. Carrying volatile acid, fire, poison, shock, or blast consumables openly inside Civil Spire wards is illegal contraband; only harmless defensive escapes (*Pocket Smoke-Fan*, *Emergency Impact-Foam*) are tolerated in civil wards.
-   - **Consumable Slots, Per-Item Cap & Downtime Refresh (*Resources, Wealth & Currency Rules* §2):** Purchased out of your **Monthly Spending** up to your **Consumable Slots** ceiling (`Social Class Base + Class Modifier`); each individual consumable must cost **`≤` your Social Class's `(Max Item)` cube-root cap** (`1 gp` to `4 gp` across Social Classes). Unexpended consumables reset and restock during the automatic Downtime Reset (preventing cross-adventure hoarding).
+   - **Consumables Slots & Downtime Refresh (*Resources, Wealth & Currency Rules* §2):** Auto-restocked inside your Spire / influence area up to your **`Consumables`** count (separate from `Share`, which never buys `Consumables` slots). Unexpended consumables reset and restock during the automatic Downtime Reset.
 
 ### Commercial Battle Consumables & Gadgets Catalog (`1–4 gp` Tier Ladder; `1 gp = 1 Labor [L]`)
 

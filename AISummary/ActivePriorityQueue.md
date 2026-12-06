@@ -11,7 +11,7 @@
 
 ## 3. Unified Resource System (`Item / Quality`) — Open Tuning & Build Items
 1. **Equipment Lists `1–10` (`Rules/04_EquipmentAndTech/EquipmentLists/`):** Built as level-specific player handouts (`ItemList_01.md`–`ItemList_10.md`) organized by Offensive, Defensive, Other, and Consumables, sorted by Quality `1 → 10`. Remaining: optional tuning as catalog items expand.
-2. **Equipment Catalog Pricing Pass (`Rules/04_EquipmentAndTech/EquipmentCatalog.md`):** Adjust permanent gear prices upward beyond normal `Share` cash flow, tag items/tiers cleanly for Lists `1–10`, and document the social-prestige penalty for spending `Share` on combat gear.
+2. **Equipment Catalog Pricing Pass (`Rules/04_EquipmentAndTech/EquipmentCatalog.md`):** **[RESOLVED]** Applied `×3` enhancement pricing across permanent weapons, armor, shields, mods, powered rigs, reactive defense, and protection suits (while keeping mundane gear/food/consumables low), added missing `RangedWeapons.md` and `NeitherTeck` catalog entries, and documented the Spire `Share` turn-in and `2 × Share` expedition rules.
 3. **Finalize `Consumables` `X` of Level `Y` Representation:** Decide whether the `Consumables` column explicitly displays **`Count / Max Level`** (e.g., `2 / Lv 3`) or keeps a single count and derives `Y` globally (`Other` Item Level or Character Level).
 4. **Playtest Watchlist:**
    - **Soldier Shield Access via `Other`:** Observe whether low-Status shield Soldiers (`Other` = `L-2`, `+0→+3`) feel right or if sturdy shields should sit at `Q2–Q3` / Soldier `Other` Quality should scale faster.
