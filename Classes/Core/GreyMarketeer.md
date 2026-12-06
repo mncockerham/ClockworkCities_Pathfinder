@@ -94,7 +94,7 @@ When dealing with stolen luxury goods, heirlooms, and precious art, Grey Markete
 | 1 | Hit Points | `[Player Core p.94]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.94]` | **Modified** | Charisma or Intelligence. |
 | 1 | Initial Proficiencies | `[Player Core p.94]` | **Modified** | Perception: Expert.<br>Fortitude: Trained, Reflex: Expert, Will: Trained.<br>Skills: Trained in Deception, Thievery, one Underworld Lore (Smuggling, Warrens Factions, Contraband, or Counterfeiting), plus **6 + Int modifier** additional skills.<br>Attacks: Trained in simple weapons, martial weapons, daggers, hand crossbows, and pocket Neither weapons.<br>Defenses: **Trained in light armor, medium armor, and unarmored defense** (improves to Expert via Capstone Mastery: Veteran Defensive Polish).<br>Class DC: Trained in Grey Marketeer class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 4 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Criminal Underworld** (*Ward 13 Vice Syndicates*, *Warrens Rookeries, Street Gangs & Footpads*, *Smugglers, Blockade Runners & Illicit Air-Drops*, *Bootleg Tech, Jammer & Converter Forgers*, or *Fences, Pawnshops & Legitimate Fronts*).<br>• **Selectable Starting Broad Groups (70/30 Rule):** Choose your `4 + CHA Mod` entries primarily (**~70%**) from **Criminal Underworld** and **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Spire Transit & Lift Riggers*, *Subterranean Miners, Sappers & Sump Crews*), with up to **~30%** from **Law Enforcement** (*Ward Constabulary & Precinct Watch*, *Customs, Gate & Transit Checkpoints*) or **Trade Guilds & Commercial Houses** (*Merchant Houses*, *Neither-Tech & Cartridge Factors*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific syndicate/gang/union), **3) Specific Place** (`+2`, single ward/rookery/checkpoint), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 1 Social Advancement Track (Separate from Skill Increases):** Gain **7 Social Advancements** across Levels 1–10 (+ Capstone) (**every even level: `2, 4, 6, 8, 10` + bonus at `3, 7`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 5+, **Legendary** at Lv 9+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within your 70% primary sphere). |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Focused + Open Split (Trained; Replaces 70/30):**<br>• **Focused Slots *(Class-Aligned Spheres Only, Fixed by Level)*:** **Lv 1–2:** `5` \| **Lv 3–4:** `6` \| **Lv 5:** `7` \| **Lv 6–7:** `8` \| **Lv 8–9:** `9` \| **Lv 10:** `10`. Choose from **Criminal Underworld** (*Ward 13 Vice Syndicates, Warrens Rookeries, Smugglers, Bootleg Tech, Fences/Fronts*) and **Labor Organizations** (*Dockers, Stevedores, Spire Transit Riggers, Miners & Sump Crews*).<br>• **Open Slots *(Any Broad Social Sphere)*:** **`CHA + 1`** at Levels 1–5 (min `1`), increasing to **`CHA + 2`** at Levels 6–10 (min `2`).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`), **2) Singular Sub-Group** (`+1`), **3) Specific Place** (`+2`), or **4) Specific Person** (`+3` & auto-Phase 1 intel).<br>• **Tier 1 Social Advancement Track (Proficiency Upgrades Only):** Gain **7 Social Advancements** across Levels 1–10 (**levels `2, 3, 4, 6, 7, 8, 10`**, plus Capstone Mastery). Spend each to **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 5+, **Legendary** at Lv 9+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within **Focused** spheres). |
 | 1 | Accelerated Skills | `[Player Core p.170]` | **New (from Rogue)** | Gain an additional skill increase and skill feat at 2nd level and **every level thereafter** (skill increase and skill feat every level up to Level 10). |
 | **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
 | 1 | Syndicate Enterprise | `[Player Core p.97]` | **Replaced (Muse)** | Your primary criminal operation and network:<br>• **Cartridge & Converter Smuggler:** Trafficks in charged Neither weapon cells and bootleg low-power converters (Thievery/Engineering Lore).<br>• **Warrens Fence:** Moves high-value stolen goods, salvaged jewelry, and noble family heirlooms (Appraisal/Deception).<br>• **Extortion Syndicate:** Controls protection rackets, dock muscle, and illegal gambling pits (Intimidation/Streetwise).<br>• **Doc & Chute Fixer:** Controls secret passages, toll bribes, and unrecorded vertical lift shafts (Stealth/Warrens Lore). |
@@ -115,16 +115,16 @@ When dealing with stolen luxury goods, heirlooms, and precious art, Grey Markete
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +10 gp | 1 / +0 | 1 / +1 | 1 / +1 | +2 | — |
+| 1 | +10 gp | 1 / +0 | 1 / +1 | 1 / +1 | +1 | — |
 | 2 | +15 gp | 1 / +0 | 1 / +1 | 2 / +1 | +2 | — |
 | 3 | +25 gp | 1 / +0 | 2 / +1 | 3 / +2 | +3 | — |
-| 4 | +35 gp | 2 / +1 | 3 / +2 | 4 / +2 | +3 | — |
-| 5 | +45 gp | 3 / +1 | 4 / +2 | 5 / +3 | +4 | — |
-| 6 | +55 gp | 4 / +1 | 5 / +2 | 6 / +3 | +4 | — |
-| 7 | +65 gp | 5 / +2 | 6 / +3 | 7 / +4 | +5 | — |
-| 8 | +75 gp | 6 / +2 | 7 / +3 | 8 / +5 | +5 | — |
-| 9 | +85 gp | 7 / +2 | 8 / +4 | 9 / +5 | +6 | — |
-| 10 | +100 gp | 8 / +3 | 9 / +4 | 10 / +6 | +6 | — |
+| 4 | +35 gp | 2 / +1 | 3 / +2 | 4 / +2 | +4 | — |
+| 5 | +45 gp | 3 / +1 | 4 / +2 | 5 / +3 | +5 | — |
+| 6 | +55 gp | 4 / +1 | 5 / +2 | 6 / +3 | +6 | — |
+| 7 | +65 gp | 5 / +2 | 6 / +3 | 7 / +4 | +7 | — |
+| 8 | +75 gp | 6 / +2 | 7 / +3 | 8 / +5 | +8 | — |
+| 9 | +85 gp | 7 / +2 | 8 / +4 | 9 / +5 | +9 | — |
+| 10 | +100 gp | 8 / +3 | 9 / +4 | 10 / +6 | +10 | — |
 ---
 
 ## 3. Class Feats (The 70/30 Split)
@@ -138,8 +138,10 @@ Class feats are divided into **70% Underworld/Warrens/Smuggling** and **30% Cros
 | **1st** | **Commercial Front** | Cross-Sphere (30% Merchant) | Launder contraband through a pawnshop or tea merchant; access basic legal trade networks. |
 | **2nd** | **Bootleg Converter Hookup** | Underworld (70%) | Craft or procure bootleg low-power converter modules at half standard market cost. |
 | **2nd** | **Aristocratic Blackmail** | Cross-Sphere (30% Noble) | Hold compromising secrets on noble family scions; force entry into high-society salons. |
+| **4th** | **Cosmopolitan Broker** | Open / Cross-Sphere | When swapping **Open** Understanding contacts on level-up, retain your **full proficiency rank** (instead of dropping 1 tier), matching your **Focused** sphere privilege. |
 | **4th** | **Warrens Safehouse** | Underworld (70%) | Establish secure hiding spots completely invisible to ward constables and search dogs. |
 | **4th** | **Underworld Enforcer Retainer** | Underworld (70%) | Contract 2 rough-and-tumble Pugilist or Brute enforcers to escort you through the Warrens. |
+| **6th** | **Inner-Circle Patronage** | Influence Only | Gain **+1 bonus Social Advancement** to deepen an existing Understanding entry toward Expert, Master, or Legendary. |
 | **6th** | **Vicious Intimidation** | Underworld (70%) | Threaten a target's family or criminal livelihood; demoralize all foes within 30 feet (frightened 1). |
 | **6th** | **Calculated Trajectory (Bombardier)** | Influence Only | **Prerequisite:** Trained in Bombardier.<br>Your tactical ballistic calculation and throwing technique grant a **+3 status bonus to your Bombardier throwing rolls** vs. the flat DC 10 toss check (greatly minimizing scatter/miss distance). |
 | **6th** | **Smuggler's Manifest** | Cross-Sphere (30% Merchant) | Slip illicit cargo crates aboard licensed airships or freight elevators without customs inspection. |

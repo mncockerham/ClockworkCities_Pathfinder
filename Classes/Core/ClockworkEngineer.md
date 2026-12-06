@@ -5,10 +5,6 @@
 - **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Clockwork Technology (Devices, Mechanisms & Hardware)
 
-<!-- design:start -->
-> [!WARNING]
-> **Balance Flag (`combat_sim` 15×15 PvP Audit):** Strong in `High Radiant` (`38%–68%`), but underperforms in **3 environments** at Levels 5 and 10 (`Civil 1.8%`, `Low 19.1%–24.5%`, `Neither 10.9%–16.6%`). Review non-grid weapon/rig fallbacks and level modifiers when adjusting class level scaling.
-<!-- design:end -->
 
 ---
 
@@ -29,13 +25,13 @@
 
 | Level | Class Features Gained |
 |:---:|---|
-| **1** | Ancestry and background, initial proficiencies, Clockwork Innovation (Armor or Weapon), Explode, Overdrive, Peerless Inventor, 1st-level Clockwork Engineer feat |
+| **1** | Ancestry and background, initial proficiencies, Clockwork Innovation (Armor or Weapon), Explode, Overdrive, Peerless Inventor, **Deflection Flare**, 1st-level Clockwork Engineer feat |
 | **2** | Clockwork Engineer feat, skill feat |
-| **3** | Expert Overdrive, **Clockwork Mount Synchronization (–1 AP & +1 Extra Mount)**, general feat, skill increase |
+| **3** | Expert Overdrive, **Kinetic / Thermal Buffer**, **Clockwork Mount Synchronization (–1 AP & +1 Extra Mount)**, general feat, skill increase |
 | **4** | Clockwork Engineer feat, skill feat |
-| **5** | Attribute boosts (4 attributes), skill increase, Weapon Expertise |
+| **5** | Attribute boosts (4 attributes), skill increase, Weapon Expertise, **Deflection Flare (`+2` Ally AC)** |
 | **6** | **Clockwork Mount Synchronization (–2 AP & +2 Extra Mounts)**, Clockwork Engineer feat, skill feat |
-| **7** | Breakthrough Modification, general feat, Lightning Reflexes, skill increase, Weapon Specialization |
+| **7** | Breakthrough Modification, **Kinetic / Thermal Buffer (`2 × INT`)**, general feat, Lightning Reflexes, skill increase, Weapon Specialization |
 | **8** | Clockwork Engineer feat, skill feat |
 | **9** | Clockwork Engineer Expertise (class DC to Expert), **Clockwork Mount Synchronization (–3 AP & +3 Extra Mounts)**, Juggernaut, skill increase |
 | **10** | Attribute boosts (4 attributes), Clockwork Engineer feat, skill feat |
@@ -53,6 +49,8 @@
 | 3, 6, 9, Capstone | Clockwork Mount Synchronization & Squadron Maintenance | `[mounts.md §8]` | **New** | **Progressive –4 AP Maintenance Discount (Levels `3, 6, 9`, & Capstone — 15 AP Max Mount Cap):** You reduce the Daily Maintenance AP threshold of any **Clockwork Horse** (`4 AP` Mark I, `6 AP` Mark II, `8 AP` Mark III, plus `+1/+2 AP` Modular Components, up to the **15 AP maximum total mount value**) by **–1 AP at 3rd level**, **–2 AP at 6th level**, **–3 AP at 9th level**, and **–4 AP via Capstone Mastery** (minimum 0 AP).<br>**Squadron Maintenance (+1 Extra Mount per 3 Levels):** In addition to maintaining your own Clockwork Horse, you can maintain **1 additional Clockwork Horse for an ally (using your current discount and your Base AP Capacity) for every 3 Clockwork Engineer levels you possess** (+1 mount at Lv 3, +2 at Lv 6, +3 at Lv 9, and +4 via Capstone Mastery). Allies riding a Clockwork Horse you maintain require **0 AP** to ride and Command it for 24 hours.<br>**Clockwork Creature Repair (Shop vs. Field):** In an **equipped workshop**, you can roll a **DC 15 Crafting check** (1 hour) to heal a Clockwork Creature by **the amount your roll exceeds 15** ($\text{Roll} - 15$). **Field repairs** take **1 hour**, require a **DC 20 Crafting check**, and heal $\text{Roll} - 20$ up to a **maximum of 10 HP per hour**. |
 | 1 | Explode | `[G&G p.16]` | **Unchanged** | Vent pent-up kinetic or electrical energy from your innovation in a 5-ft emanation (or 10-ft with Unstable). |
 | 1 | Overdrive | `[G&G p.16]` | **Unchanged** | Temporarily supercharge your mechanism with a Crafting check for bonus damage. |
+| 1, 5 | **Deflection Flare** | — | **New** | **Reaction `[reaction]` (Toolkit Required; Legal in Civil Spires):** Using non-combat repair/troubleshooting gear (arc-flash caps, grounding straps) from your **repair toolkit** (which you must be carrying), trigger after an attack roll is made (before damage) to grant **`+2` circumstance bonus to AC for yourself** or **`+1` circumstance bonus to AC for any ally within 20 feet** (increasing to **`+2` circumstance bonus to AC for both yourself and any ally within 20 feet at 5th level**). Because it is purely defensive and built from legal maintenance tools, this does **not** violate Civil Spire Law. |
+| 3, 7 | **Kinetic / Thermal Buffer** | — | **New** | **No Action (`INT` Mod Times/Day; Toolkit Required; Legal in Civil Spires):** While carrying your **repair toolkit**, up to **`INT modifier` times per day**, you can vent a pressure-bleed or grounding buffer at **no action cost** (`[free-action]`) to reduce the damage of 1 incoming attack against **yourself or any ally within 20 feet** by **`INT modifier`** (increasing to **`2 × INT modifier` at 7th level**). Once used, it cannot be used again until the start of your next turn. Purely defensive maintenance gear—does **not** violate Civil Spire Law. |
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
@@ -62,14 +60,14 @@
 |---:|---:|:---:|:---:|:---:|---:|:---:|
 | 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
 | 2 | +0 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | — |
-| 3 | +5 gp | 2 / +1 | 2 / +1 | 3 / +2 | +1 | — |
+| 3 | +5 gp | 2 / +1 | 2 / +1 | 3 / +2 | +2 | — |
 | 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | — |
-| 5 | +5 gp | 4 / +2 | 4 / +2 | 5 / +3 | +2 | — |
-| 6 | +10 gp | 5 / +2 | 5 / +2 | 6 / +3 | +2 | — |
-| 7 | +10 gp | 6 / +3 | 6 / +3 | 7 / +4 | +2 | — |
-| 8 | +15 gp | 7 / +3 | 7 / +3 | 8 / +5 | +3 | — |
-| 9 | +15 gp | 8 / +4 | 8 / +4 | 9 / +5 | +3 | — |
-| 10 | +20 gp | 9 / +4 | 9 / +4 | 10 / +6 | +3 | — |
+| 5 | +5 gp | 4 / +2 | 4 / +2 | 5 / +3 | +3 | — |
+| 6 | +10 gp | 5 / +2 | 5 / +2 | 6 / +3 | +3 | — |
+| 7 | +10 gp | 6 / +3 | 6 / +3 | 7 / +4 | +4 | — |
+| 8 | +15 gp | 7 / +3 | 7 / +3 | 8 / +5 | +5 | — |
+| 9 | +15 gp | 8 / +4 | 8 / +4 | 9 / +5 | +6 | — |
+| 10 | +20 gp | 9 / +4 | 9 / +4 | 10 / +6 | +7 | — |
 ---
 
 

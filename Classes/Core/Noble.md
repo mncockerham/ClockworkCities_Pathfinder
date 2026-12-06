@@ -54,7 +54,7 @@
 | 1 | Hit Points | `[Player Core p.94]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.94]` | **Modified** | Charisma or Intelligence. |
 | 1 | Initial Proficiencies | `[Player Core p.94]` | **Modified** | Perception: Expert.<br>Fortitude: Trained, Reflex: Trained, Will: Expert.<br>Skills: Trained in Society, Diplomacy, one Noble Lore (Heraldry, Court Intrigue, High Arts, or Jurisprudence), plus **6 + Int modifier** additional skills.<br>Attacks: Trained in simple weapons, rapiers, dueling swords, and hand crossbows.<br>Defenses: Trained in light armor and unarmored defense.<br>Class DC: Trained in Noble class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 4 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Nobility & High Society** (*The 25 Great Houses & Royal Court*, *Lesser & Middle Noble Houses*, *High-Society Salons, Gentlemen's Clubs & Patronage*, or *Foreign Embassies & Sky-Dock Enclaves*).<br>• **Selectable Starting Broad Groups (70/30 Rule):** Choose your `4 + CHA Mod` entries primarily (**~70%**) from **Nobility & High Society**, **Bureaucracy & University Connections** (*Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*, *University Collegium*), and **Military** (*Crown Army Regiments*, *Royal Sky Navy*), with up to **~30%** from **Law Enforcement** (*The King's Guard*, *Private House Guards*) or **Trade Guilds & Commercial Houses** (*Wall Merchant Dynasties*, *Merchant Houses*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific house/ministry/club), **3) Specific Place** (`+2`, single ward/court/enclave), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 1 Social Advancement Track (Separate from Skill Increases):** Gain **7 Social Advancements** across Levels 1–10 (+ Capstone) (**levels `2, 4, 5, 6, 8, 9, 10`**, plus additional advancements via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 5+, **Legendary** at Lv 9+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within your 70% primary sphere). |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Focused + Open Split (Trained; Replaces 70/30):**<br>• **Focused Slots *(Class-Aligned Spheres Only, Fixed by Level)*:** **Lv 1–2:** `5` \| **Lv 3–4:** `6` \| **Lv 5:** `7` \| **Lv 6–7:** `8` \| **Lv 8–9:** `9` \| **Lv 10:** `10`. Choose from **Nobility & High Society** (*25 Great Houses, Lesser/Middle Nobles, High-Society Salons, Foreign Embassies*), **Bureaucracy & University** (*Municipal/Crown Bureaucracy, Courts/Assizes, University Collegium*), and **Military** (*Crown Army Regiments, Royal Sky Navy*).<br>• **Open Slots *(Any Broad Social Sphere)*:** **`CHA + 1`** at Levels 1–5 (min `1`), increasing to **`CHA + 2`** at Levels 6–10 (min `2`).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`), **2) Singular Sub-Group** (`+1`), **3) Specific Place** (`+2`), or **4) Specific Person** (`+3` & auto-Phase 1 intel).<br>• **Tier 1 Social Advancement Track (Proficiency Upgrades Only):** Gain **7 Social Advancements** across Levels 1–10 (**levels `2, 3, 4, 6, 7, 8, 10`**, plus Capstone Mastery). Spend each to **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 5+, **Legendary** at Lv 9+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within **Focused** spheres). |
 | 1 | Accelerated Skills | `[Player Core p.170]` | **New (from Rogue)** | Gain an additional skill increase and skill feat at 2nd level and **every level thereafter** (skill increase and skill feat every level up to Level 10). |
 | 1 | Aristocratic Pedigree | `[Player Core p.97]` | **Replaced (Muse)** | Your lineage, political faction, and cultural focus:<br>• **Privy Councilor:** Master of municipal law, zoning charters, and crown decrees (Society/Legal Lore).<br>• **University Chancellor:** Benefactor of scientific expeditions, libraries, and archeological digs (Academia Lore/Scholarship).<br>• **Patron of the High Arts:** Cultivator of grand opera, painting, architecture, and high salon culture (Performance/Art Lore).<br>• **Landed Scion (High Aither):** Ancient bloodline with private estate holdings, estate ammunition warrants, and sovereign retainers (Diplomacy/Heraldry). |
 | 1 | Sovereign Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Non-magical commands of aristocratic authority and unshakeable poise:<br>• ***Imperial Poise*** (1 Action; replaces *Courageous Anthem*): You project sovereign confidence and high-status defiance. Allies within 60 feet who hear your voice gain a +1 status bonus to attack rolls, damage rolls, and saving throws against fear and mental effects for 1 round.<br>• ***Imperious Rebuke*** (1 Action; replaces *Rallying Anthem*): You command immediate discipline and defensive bearing; allies within 60 feet gain a +1 status bonus to AC and Reflex saves for 1 round. |
@@ -74,16 +74,16 @@
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +15 gp | 1 / +0 | 1 / +0 | 1 / +1 | +2 | — |
+| 1 | +15 gp | 1 / +0 | 1 / +0 | 1 / +1 | +1 | — |
 | 2 | +25 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | — |
 | 3 | +35 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | — |
-| 4 | +45 gp | 2 / +1 | 2 / +1 | 4 / +2 | +3 | — |
-| 5 | +60 gp | 3 / +1 | 3 / +1 | 5 / +3 | +4 | — |
-| 6 | +75 gp | 4 / +1 | 4 / +1 | 6 / +3 | +4 | — |
-| 7 | +90 gp | 5 / +2 | 5 / +2 | 7 / +4 | +5 | — |
-| 8 | +110 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
-| 9 | +130 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
-| 10 | +150 gp | 8 / +3 | 8 / +3 | 10 / +6 | +6 | — |
+| 4 | +45 gp | 2 / +1 | 2 / +1 | 4 / +2 | +4 | — |
+| 5 | +60 gp | 3 / +1 | 3 / +1 | 5 / +3 | +5 | — |
+| 6 | +75 gp | 4 / +1 | 4 / +1 | 6 / +3 | +6 | — |
+| 7 | +90 gp | 5 / +2 | 5 / +2 | 7 / +4 | +7 | — |
+| 8 | +110 gp | 6 / +2 | 6 / +2 | 8 / +5 | +8 | — |
+| 9 | +130 gp | 7 / +2 | 7 / +2 | 9 / +5 | +9 | — |
+| 10 | +150 gp | 8 / +3 | 8 / +3 | 10 / +6 | +10 | — |
 ---
 
 ## 3. Class Feats (The 70/30 Split)
@@ -97,8 +97,10 @@ Class feats are divided into **70% High Society/Governance/Arts** and **30% Cros
 | **1st** | **Commercial Investment** | Cross-Sphere (30% Merchant) | Invest private estate capital to gain a Merchant's Line of Credit at half your level. |
 | **2nd** | **Court Immunity** | High Society (70%) | Constables require formal magistrate review before questioning or inspecting your entourage. |
 | **2nd** | **Deniable Cutout** | Cross-Sphere (30% Black Market) | Recruit Warrens runners and street informants; gain access to low-level contraband fences. |
+| **4th** | **Cosmopolitan Broker** | Open / Cross-Sphere | When swapping **Open** Understanding contacts on level-up, retain your **full proficiency rank** (instead of dropping 1 tier), matching your **Focused** sphere privilege. |
 | **4th** | **Patron's Commission** | High Society (70%) | Fund artists or scholars to produce unique cultural works or expedite research formulas. |
 | **4th** | **Estate Bodyguard Warrant** | High Society (70%) | Legally retain 2 armed Soldier or Pugilist bodyguards with open carry rights under your family crest. |
+| **6th** | **Inner-Circle Patronage** | Influence Only | Gain **+1 bonus Social Advancement** to deepen an existing Understanding entry toward Expert, Master, or Legendary. |
 | **6th** | **Aristocratic Disdain** | High Society (70%) | Demoralize foes within 30 feet using haughty authority; targets become frightened 1. |
 | **6th** | **Calculated Trajectory (Bombardier)** | Influence Only | **Prerequisite:** Trained in Bombardier.<br>Your tactical ballistic calculation and throwing technique grant a **+3 status bonus to your Bombardier throwing rolls** vs. the flat DC 10 toss check (greatly minimizing scatter/miss distance). |
 | **6th** | **Monopoly Charter** | Cross-Sphere (30% Merchant) | Use Privy Council leverage to secure trade tariffs favoring allied merchant caravans. |

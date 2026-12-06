@@ -73,16 +73,16 @@
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +10 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
-| 2 | +15 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | — |
-| 3 | +20 gp | 2 / +1 | 3 / +2 | 2 / +2 | +2 | — |
-| 4 | +25 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | — |
-| 5 | +35 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | — |
-| 6 | +40 gp | 5 / +2 | 6 / +3 | 5 / +3 | +3 | — |
-| 7 | +50 gp | 6 / +3 | 7 / +4 | 6 / +4 | +3 | — |
-| 8 | +60 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | — |
-| 9 | +70 gp | 8 / +4 | 9 / +5 | 8 / +5 | +4 | — |
-| 10 | +80 gp | 9 / +4 | 10 / +5 | 9 / +5 | +4 | — |
+| 1 | +10 gp | 1 / +1 | 1 / +1 | 1 / +1 | +0 | — |
+| 2 | +15 gp | 1 / +1 | 2 / +1 | 1 / +1 | +0 | — |
+| 3 | +20 gp | 2 / +1 | 3 / +2 | 2 / +2 | +0 | — |
+| 4 | +25 gp | 3 / +2 | 4 / +2 | 3 / +2 | +0 | — |
+| 5 | +35 gp | 4 / +2 | 5 / +3 | 4 / +3 | +0 | — |
+| 6 | +40 gp | 5 / +2 | 6 / +3 | 5 / +3 | +0 | — |
+| 7 | +50 gp | 6 / +3 | 7 / +4 | 6 / +4 | +0 | — |
+| 8 | +60 gp | 7 / +3 | 8 / +4 | 7 / +4 | +0 | — |
+| 9 | +70 gp | 8 / +4 | 9 / +5 | 8 / +5 | +0 | — |
+| 10 | +80 gp | 9 / +4 | 10 / +5 | 9 / +5 | +0 | — |
 ---
 
 ## 3. Class Feats
@@ -92,7 +92,7 @@
 | Level | Feats Available | Base Reference | Status | Notes |
 |---|---|---|---|---|
 | **1st** | Disarming Flair, Dueling Parry, Focused Fascination, Flying Blade, Goading Strike, One-For-All, You're Next | `[Player Core 2 p.180–181]` | **Unchanged** | Salon dueling and witty banter baseline. |
-| **2nd** | **Cutting Mockery**, After You, Antagonize, Charmed Life, Finishing Follow-Through, Tumble Behind, Unbalancing Finisher | [Player Core 2 p.181] | **Modified** | **Cutting Mockery [AA] (New):** Shared language required. Roll Diplomacy, Deception, or Intimidation vs. target's Will DC. On Success/Crit, subtract your Charisma modifier from all social checks/challenges the target attempts for the encounter, and gain Panache.<br>• **Storyteller Nemesis Escalation (Story Beat & Feud Engine):** In the Spire hierarchy, public humiliation is an unforgivable offense. Using Cutting Mockery immediately gifts the Storyteller a **dedicated NPC Adversary**. Repeated uses on the same individual (or within the same faction/house) escalate their vengeful obsession: Tier 1 (harassment at checkpoints, refused service), Tier 2 (hiring toughs, sabotaging party leases/supplies, dedicated legal prosecution), Tier 3 (blood vendetta, ambush squads, and framing the Rake/party for capital crimes). The adversary dedicates significant time, coin, and resources to thwarting the Rake specifically and the party generally until formal amends or blood honor are satisfied. |
+| **2nd** | **Salon & Street Network**, **Cutting Mockery**, After You, Antagonize, Charmed Life, Finishing Follow-Through, Tumble Behind, Unbalancing Finisher | [Player Core 2 p.181] | **Modified** | **Salon & Street Network (New):** Gain **+2 Open Understanding entries** (any Broad Social Sphere, Trained) and **+1 bonus Social Advancement**.<br>**Cutting Mockery [AA] (New):** Shared language required. Roll Diplomacy, Deception, or Intimidation vs. target's Will DC. On Success/Crit, subtract your Charisma modifier from all social checks/challenges the target attempts for the encounter, and gain Panache.<br>• **Storyteller Nemesis Escalation (Story Beat & Feud Engine):** In the Spire hierarchy, public humiliation is an unforgivable offense. Using Cutting Mockery immediately gifts the Storyteller a **dedicated NPC Adversary**. Repeated uses on the same individual (or within the same faction/house) escalate their vengeful obsession: Tier 1 (harassment at checkpoints, refused service), Tier 2 (hiring toughs, sabotaging party leases/supplies, dedicated legal prosecution), Tier 3 (blood vendetta, ambush squads, and framing the Rake/party for capital crimes). The adversary dedicates significant time, coin, and resources to thwarting the Rake specifically and the party generally until formal amends or blood honor are satisfied. |
 | **4th** | **Center of Attention**, Flamboyant Athlete, Fane's Escape, Guardian's Deflection, Impaling Finisher, Swaggering Initiative, Twin Parry | [Player Core 2 p.182] | **Modified** | **Center of Attention [A] (New):** Call out a single foe within 30 ft. Your relentless insults, feints, and bravado make focusing on anyone else infuriatingly difficult: while challenged, **attacks the foe makes against your allies can never result in a critical hit** (any critical success against an ally is treated as a normal regular hit instead). If the foe makes an attack targeting an ally instead of you, you can make an immediate **Reaction Strike** against them if they are within your reach.<br>• **10th Level Free Auto-Scaling:** Your commanding presence expands—you can issue this challenge to **up to two foes** with the same Single Action. |
 | **6th** | **Humiliating Flourish**, Agile Feint, Blinding Salvo, Combination Finisher, Dueling Dance, Vexing Tumble | `[Player Core 2 p.183]` | **Modified** | **Humiliating Flourish [A] (New Finisher):** Strike + target makes Will save vs. Class DC or becomes Fascinated with you and takes a -2 status penalty to Perception and Will saves for 1 minute as their composure shatters. |
 | **8th** | Bleeding Finisher, Dazzling Display, Flamboyant Leap, Nimble Roll, Stave Off | `[Player Core 2 p.184]` | **Unchanged** | Acrobatics and theatrical swordplay. |

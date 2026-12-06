@@ -5,10 +5,6 @@
 - **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Knowledge / Skill / Intellect
 
-<!-- design:start -->
-> [!WARNING]
-> **Balance Flag (`combat_sim` 15×15 PvP Audit):** Solid at Lv 1 (`44.7%` avg), but drops in `Low/Neither` at Lv 5 (`31.4% / 21.4%`) and Lv 10 (`Low 24.8%`, `Neither 11.8%`, `30.3%` avg). Review non-grid/outland offensive level modifiers when adjusting class level scaling.
-<!-- design:end -->
 
 ---
 
@@ -35,11 +31,11 @@
 <!-- design:start -->
 > **Core Design Balance (Scholar AP Economy):**
 > - **Self-Investment Makes You Better, Not Dominant:** Dumping all AP into yourself (+1 to +3 AC, self-attack bonuses, Hardness bypass, Arc Deflection reactions) gives the Scholar solid survivability and respectable combat presence, transforming them from a fragile academic into a competent, slippery combatant. However, a self-focused Scholar is fundamentally **never dominant or a substitute for dedicated martials** (Soldiers, Riflemen, Pugilists possess superior base HP, master weapon proficiencies, higher damage dice, and persistent reactive feats).
-> - **Party Synergy is Where Scholars Truly Shine:** For just **+1 additional AP**, a Scholar transforms their calculations from a modest personal buff into an exponential party force-multiplier—stripping 10–15 Hardness for the entire frontline, granting +2 or +3 attack bonuses to high-damage allies, or broadcasting defensive trajectory warnings that save the party.
-> - **The Tactical Play:** Round-to-round play is defined by **how to allocate your AP pool**:
+> - **Party Synergy is Where Scholars Truly Shine:** On Round 1 of combat, **Tactical Briefing** costs **0 AP** and turns your Knowledge check into an encounter-long `+1` Strike + precision damage aura for the entire party within 30 feet, while your AP pool remains free for `Arc Deflection` shields or specialty diagnostics (*Structural Diagnostic*, *Actuarial Risk Assessment*).
+> - **The Tactical Play:** Round-to-round play is defined by **Tactical Briefing** (Round 1) plus **how to allocate your AP pool**:
 >   - *Full Defense:* Hold 4–6 AP in reserve to guarantee multiple Arc Deflection reactions against retaliatory strikes.
->   - *Self-Offense:* Spend 1–2 AP on personal telemetry + 3 AP on Arc Resonator discharge to fight competently on your own.
->   - *Tactical Commander:* Invest 3–4 AP into broad party telemetry, turning the rest of your party into a lethally synchronized machine, but leaving yourself vulnerable if an enemy breaks through.
+>   - *Self-Offense:* Rely on Tactical Briefing's `+1/+2` Strike & `1d4–1d8` precision damage + 3 AP on Arc Resonator discharge to fight competently on your own.
+>   - *Tactical Commander:* Combine Tactical Briefing's fight-long party buff with specialty AP diagnostics (Hardness bypass, AC/save trajectory warnings) to turn the party into a synchronized machine.
 <!-- design:end -->
 
 ---
@@ -50,16 +46,16 @@
 
 | Level | Class Features |
 |:---:|---|
-| **1** | Scholar's Field, Academic Specialty, Analytical Assessment, Calculated Strike, Skill Feat, Scholar Feat |
+| **1** | Scholar's Field, Academic Specialty, **Tactical Briefing**, Analytical Assessment, Calculated Strike, Skill Feat, Scholar Feat |
 | **2** | Scholar Feat, Skill Feat, Encyclopedic Recall |
 | **3** | General Feat, Skill Increase, Academic Peerage (expert in 2 Lore skills) |
-| **4** | Scholar Feat, Skill Feat |
-| **5** | Ability Boosts, Ancestry Feat, Skill Increase, Expert Academic Strike, Keener Intellect, Tier 2 Telemetry (+2 Bonuses / 10 Hardness) |
+| **4** | Scholar Feat, Skill Feat, **Tactical Briefing (`+1d4 / +1d6` damage)** |
+| **5** | Ability Boosts, Ancestry Feat, Skill Increase, Expert Academic Strike, Keener Intellect |
 | **6** | Scholar Feat, Skill Feat |
 | **7** | General Feat, Skill Increase, Master Scholar's Field (advanced specialty bonuses) |
-| **8** | Scholar Feat, Skill Feat |
+| **8** | Scholar Feat, Skill Feat, **Tactical Briefing (`+1d6 / +1d8` damage)** |
 | **9** | Ancestry Feat, Skill Increase, Predictive Trajectory (reaction to warn allies) |
-| **10** | Ability Boosts, Scholar Feat, Skill Feat, Tier 3 Telemetry (+3 Bonuses / 15 Hardness) |
+| **10** | Ability Boosts, Scholar Feat, Skill Feat |
 | **10+ (Capstone)** | **Capstone Mastery Milestones** *(every 1,000 XP / story arc)*: choose Capstone Feat (Lv ≤ 10 or up to 2 approved Lv 12–14 Capstone feats), Institutional & Social Mastery, Masterwork/Relic Calibration, or Veteran Defensive Polish (`createacharacter.md` Step 9) |
 
 ---
@@ -94,29 +90,29 @@
 | 2 | +5 gp | 1 / +0 | 1 / +0 | 2 / +1 | +1 | — |
 | 3 | +10 gp | 1 / +0 | 1 / +0 | 3 / +2 | +2 | — |
 | 4 | +15 gp | 2 / +1 | 2 / +1 | 4 / +2 | +2 | — |
-| 5 | +20 gp | 3 / +1 | 3 / +1 | 5 / +3 | +2 | — |
+| 5 | +20 gp | 3 / +1 | 3 / +1 | 5 / +3 | +3 | — |
 | 6 | +25 gp | 4 / +1 | 4 / +1 | 6 / +3 | +3 | — |
-| 7 | +30 gp | 5 / +2 | 5 / +2 | 7 / +4 | +3 | — |
-| 8 | +35 gp | 6 / +2 | 6 / +2 | 8 / +5 | +3 | — |
-| 9 | +40 gp | 7 / +2 | 7 / +2 | 9 / +5 | +4 | — |
-| 10 | +50 gp | 8 / +3 | 8 / +3 | 10 / +6 | +4 | — |
+| 7 | +30 gp | 5 / +2 | 5 / +2 | 7 / +4 | +4 | — |
+| 8 | +35 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
+| 9 | +40 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
+| 10 | +50 gp | 8 / +3 | 8 / +3 | 10 / +6 | +7 | — |
 ---
 
 ### 1st Level Features
 
-#### Unified AP Scaling Metric: Personal vs. Party Telemetry
-All active Scholar analytical abilities follow a standardized **Personal vs. Party AP Scaling Model**:
+#### Tactical Briefing (Round 1 Knowledge Check — Replaces Telemetry)
+On **Round 1 of combat**, spend **`[one-action]`** *(or `[free-action]` at initiative)* to make an **INT-based Recall Knowledge / Lore check** against the primary foe's **Knowledge Target Number**:
+- **Knowledge Target Numbers:** **Common** `DC 10` | **Well Known** `DC 15` | **Unknown** `DC 20` | **Mystery** `DC 25`
+- **Duration & Cost:** **0 AP**; once granted, the briefing lasts for the **entire encounter** as you call out anatomy, armor seams, and movement tells.
+- **Eligible Attacks:** Applies **only to melee and direct ranged weapon/unarmed Strikes** (`Consumables`, `Bombardier` munitions, and `Active Surge AP` devices do **not** gain this bonus). All bonuses are **circumstance** bonuses.
 
-$$\begin{aligned}
-\textbf{Level 1–4:} &\quad \mathbf{1\text{ AP}}\text{ for personal benefit } (\mathbf{+1}\text{ bonus / } \mathbf{5}\text{ Hardness bypassed}) \\
-&\quad \mathbf{2\text{ AP}}\text{ to broadcast to entire party within 30 ft } (\mathbf{+1}\text{ bonus / } \mathbf{5}\text{ Hardness bypassed}) \\
-\textbf{Level 5–9:} &\quad \mathbf{2\text{ AP}}\text{ for personal benefit } (\mathbf{+2}\text{ bonus / } \mathbf{10}\text{ Hardness bypassed}) \\
-&\quad \mathbf{3\text{ AP}}\text{ to broadcast to entire party within 30 ft } (\mathbf{+2}\text{ bonus / } \mathbf{10}\text{ Hardness bypassed}) \\
-\textbf{Level 10+:} &\quad \mathbf{3\text{ AP}}\text{ for personal benefit } (\mathbf{+3}\text{ bonus / } \mathbf{15}\text{ Hardness bypassed}) \\
-&\quad \mathbf{4\text{ AP}}\text{ to broadcast to entire party within 30 ft } (\mathbf{+3}\text{ bonus / } \mathbf{15}\text{ Hardness bypassed})
-\end{aligned}$$
+| Level | Knowledge Roll Result | Scholar Bonus *(Self)* | Party Bonus *(Allies within 30 ft)* |
+|:---:|---|---|---|
+| **1+** | **Success**<br>**Critical Success** | **`+1`** to Strikes<br>**`+2`** to Strikes | **`+1`** to Strikes<br>**`+1`** to Strikes *(+`1` precision damage)* |
+| **4+** | **Success**<br>**Critical Success** | **`+1`** to Strikes, **`+1d4`** damage<br>**`+2`** to Strikes, **`+1d6`** damage | **`+1`** to Strikes *(+`1` precision damage)*<br>**`+1`** to Strikes *(+`2` precision damage)* |
+| **8+** | **Success**<br>**Critical Success** | **`+1`** to Strikes, **`+1d6`** damage<br>**`+2`** to Strikes, **`+1d8`** damage | **`+1`** to Strikes *(+`2` precision damage)*<br>**`+1`** to Strikes *(+`4` precision damage)* |
 
-*(Note: When using an ability at a higher level, the Scholar can always choose to spend fewer AP to deploy a lower tier if managing a depleted AP pool).*
+*(Specialty AP abilities below—such as Structural Diagnostic Hardness bypass and Actuarial Risk Assessment AC/save bonuses—still use the Personal `1/2/3 AP` vs. Party `2/3/4 AP` scaling at Levels `1–4 / 5–9 / 10+`.)*
 
 ---
 
@@ -170,6 +166,7 @@ You use intellect and empirical observation rather than brute muscle or instinct
   - **Party Broadcast (+1 AP more: 2 AP at Lv1 / 3 AP at Lv5 / 4 AP at Lv10):** All allies within 30 feet ignore difficult terrain for 1 round (and gain the Speed bonus at higher tiers).
 
 ### 2nd Level
+- **Expanded Network:** Gain **+2 Open Understanding entries** (any Broad Social Sphere, Trained) and **+1 bonus Social Advancement** (usable immediately to deepen a contact or saved for a later level gate).
 - **Encyclopedic Recall:** You can roll any Recall Knowledge check using your Intelligence modifier, even for skills in which you are only trained, and can attempt checks untrained for academic/civic topics.
 - **Tactical Instruction ([one-action]):** If you succeeded on an *Analytical Assessment* against a target, you call out its defense blind-spot.
   - **Single Ally (1 AP at Lv2 / 2 AP at Lv5 / 3 AP at Lv10):** One ally within 30 feet gains a **+1 / +2 / +3** circumstance bonus on their next attack roll against that target before your next turn.

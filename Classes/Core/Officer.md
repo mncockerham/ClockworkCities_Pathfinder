@@ -5,10 +5,6 @@
 - **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial (Heavy Armor Mastery, Defensive Reactions & Tactical Authority)
 
-<!-- design:start -->
-> [!WARNING]
-> **Balance Flag (`combat_sim` 15×15 PvP Audit):** Strong at Lv 1 (`60.1%` avg) and Lv 5 (`49.7%` avg), but dips at Lv 10 outside Civil Spire (`High 25.5%`, `Low 29.8%`, `Neither 33.2%`). Review Lv 10 offensive/defensive level modifiers when adjusting class level scaling.
-<!-- design:end -->
 
 ---
 
@@ -64,20 +60,20 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Defence` (`L`), strong `Offence`/`Other` (`L-1`), solid `Share` & `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* Full `Defence` (`L`), strong `Offence`/`Other` (`L-1`), solid `Share` & `Consumables`, plus a Level 5+ `Other (Shield / Sidearm)` slot (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Other |
+| Level | Share | Defence | Offence | Other | Consumables | Other *(Shield / Sidearm)* |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +5 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 1 | +5 gp | 1 / +1 | 1 / +1 | 1 / +1 | +0 | — |
 | 2 | +5 gp | 2 / +1 | 1 / +1 | 1 / +1 | +1 | — |
 | 3 | +10 gp | 3 / +2 | 2 / +2 | 2 / +1 | +1 | — |
-| 4 | +15 gp | 4 / +2 | 3 / +2 | 3 / +2 | +2 | — |
-| 5 | +20 gp | 5 / +3 | 4 / +3 | 4 / +2 | +2 | — |
-| 6 | +25 gp | 6 / +3 | 5 / +3 | 5 / +2 | +2 | — |
-| 7 | +30 gp | 7 / +4 | 6 / +4 | 6 / +3 | +2 | — |
-| 8 | +35 gp | 8 / +4 | 7 / +4 | 7 / +3 | +3 | — |
-| 9 | +40 gp | 9 / +5 | 8 / +5 | 8 / +4 | +3 | — |
-| 10 | +50 gp | 10 / +5 | 9 / +5 | 9 / +4 | +3 | — |
+| 4 | +15 gp | 4 / +2 | 3 / +2 | 3 / +2 | +1 | — |
+| 5 | +20 gp | 5 / +3 | 4 / +3 | 4 / +2 | +2 | 3 / +1 |
+| 6 | +25 gp | 6 / +3 | 5 / +3 | 5 / +2 | +2 | 4 / +1 |
+| 7 | +30 gp | 7 / +4 | 6 / +4 | 6 / +3 | +2 | 5 / +2 |
+| 8 | +35 gp | 8 / +4 | 7 / +4 | 7 / +3 | +3 | 6 / +2 |
+| 9 | +40 gp | 9 / +5 | 8 / +5 | 8 / +4 | +3 | 7 / +2 |
+| 10 | +50 gp | 10 / +5 | 9 / +5 | 9 / +4 | +4 | 8 / +3 |
 ---
 
 ## 3. Class Feats
@@ -87,7 +83,7 @@
 | Level | Feats Available | Base Reference | Status | Notes / Officer Adaptation |
 |---|---|---|---|---|
 | **1st** | Desperate Prayer, Unimpeded Step, Weight of Guilt | `[Player Core 2 p.25–26]` | **Modified** | Replaced with tactical footwork, authoritative shouts, and disciplinary focus. |
-| **2nd** | Fiendish Resilience, Inspiring Strike, Provocative Stance | `[Player Core 2 p.26–27]` | **Unchanged** | Authoritative challenges and defensive positioning. |
+| **2nd** | **Garrison & Civic Liaison**, Fiendish Resilience, Inspiring Strike, Provocative Stance | `[Player Core 2 p.26–27]` | **Modified** | **Garrison & Civic Liaison (New):** Gain **+2 Open Understanding entries** (any Broad Social Sphere, Trained) and **+1 bonus Social Advancement**. Other feats: authoritative challenges and defensive positioning. |
 | **4th** | Aura of Courage, Defensive Reposition, Quick Block | `[Player Core 2 p.27–28]` | **Unchanged** | Steadying men against panic; instant shield reactions. |
 | **6th** | Loyal Companion, Shield Warden, Smite | `[Player Core 2 p.28–29]` | **Modified** | Shield Warden: protect adjacent allies with Shield Block. Smite: *Tactical Focus Strike*. |
 | **8th** | Advanced Revelation, Quick Shield Block, Second Ally | `[Player Core 2 p.29–30]` | **Unchanged** | Extra shield reactions and gear fortification. |

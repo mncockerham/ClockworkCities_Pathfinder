@@ -3,14 +3,14 @@
 - **Location:** `AISummary/30_ClassEnvironments.md`
 - **Precedence:** Setting canon in `AISummary/WorldSummary.md`, rules in `AISummary/00_RulesFoundation.md`, `AISummary/10_Magic.md`, `World/02_WorldAndLaw.md`, and `Rules/04_EquipmentAndTech/NeitherTeck/`.
 - **Purpose:** AI and GM design guidance establishing intended class balance, tactical niches, and natural strengths/weaknesses across the five primary gameplay environments under the updated Municipal Laws, Cartridge/Radiant Weapon rules, E10 + Capstone Mastery progression, and the **15-Class roster**.
-- **Balance Philosophy (Diagnostic Radar, Not Flat Parity):** Every class should feel viable across the campaign with clear environments where it naturally shines and environments where it has natural weaknesses—except generalist martials (**Soldier**, **Officer**), which trade a single extreme peak for broad multi-environment reliability. Players can always tweak feats, attributes, mounts, and gear to shore up weak environments (or lean further into strengths); Pure Aither and The Deep are intentionally excluded from class balance tuning.
+- **Balance Philosophy (Diagnostic Radar, Not Flat Parity):** Every class should feel viable across the campaign with clear environments where it naturally shines and environments where it has natural weaknesses—except generalist martials (**Soldier**, **Officer**), which trade a single extreme peak for broad multi-environment reliability. Players can always tweak feats, attributes, mounts, and gear to shore up weak environments (or lean further into strengths); **Pure Aither** (where Elf/Half-Elf gunpowder tech overwhelms outsiders and gameplay shifts from dominance to survival) and **The Deep** are intentionally excluded from class balance tuning.
 
 ---
 
 ## 1. The Five Primary Gameplay Environments
 
 Campaign balance and class design are tuned across five core operational environments:
-*(Note: Atmospheric **Level 1: Pure Aither** and **Level 6: The Deep / The Mist** are extreme environmental hazards and narrative setpieces; they are **NOT tracked or tuned for class balance**).*
+*(Note: Atmospheric **Level 1: Pure Aither** — "land of the gods," where Elf/Half-Elf gunpowder tech overwhelms Spire/Neither forces and play shifts to survival — and **Level 6: The Deep / The Mist** are extreme environmental hazards and narrative setpieces; they are **NOT tracked or tuned for class balance**).*
 
 1. **Civilized Society (The Spire Interior / Civil Wards):**
    - **Rarity & Multi-Group Escalation (Never 1-on-1):** Open combat within the Spire is exceptionally rare. Any violent conflict (PC vs. Anything Else) **will almost never stay one group on one group**: noise and visual chaos instantly alert the ward. Within moments, whistle-blowing citizens, **Ward Constables**, and potentially even **The King's Guard** arrive on scene in overwhelming force, transforming any fight into a multi-faction crisis where escape and de-escalation are the only viable victories.

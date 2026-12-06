@@ -5,10 +5,6 @@
 - **Availability:** **Primary PC Class** (Levels 1–10 + Capstone Mastery)
 - **Discipline / Trait:** Martial / Skill (Tracking, Neither Navigation & Ranged Combat)
 
-<!-- design:start -->
-> [!WARNING]
-> **Balance Flag (`combat_sim` 15×15 PvP Audit):** Solid at Lv 1 (`42.2%` avg), but drops off by Lv 10 (`25.3%` avg; `Civil 11.8%`, `High 22.9%`, `Low 31.4%`, `Neither 35.0%`). Review Lv 5–10 offensive/defensive level modifiers when adjusting class level scaling.
-<!-- design:end -->
 
 ---
 
@@ -74,20 +70,20 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), solid `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), solid `Consumables`, plus a Level 5+ `Other (2nd Weapon / Field Rig)` slot (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
-| Level | Share | Defence | Offence | Other | Consumables | Other |
+| Level | Share | Defence | Offence | Other | Consumables | Other *(2nd Weapon / Field Rig)* |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +0 | — |
 | 2 | +0 gp | 1 / +1 | 2 / +1 | 1 / +1 | +1 | — |
 | 3 | +0 gp | 2 / +1 | 3 / +2 | 2 / +2 | +1 | — |
-| 4 | +5 gp | 3 / +2 | 4 / +2 | 3 / +2 | +2 | — |
-| 5 | +5 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | — |
-| 6 | +5 gp | 5 / +2 | 6 / +3 | 5 / +3 | +2 | — |
-| 7 | +10 gp | 6 / +3 | 7 / +4 | 6 / +4 | +2 | — |
-| 8 | +10 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | — |
-| 9 | +10 gp | 8 / +4 | 9 / +5 | 8 / +5 | +3 | — |
-| 10 | +15 gp | 9 / +4 | 10 / +5 | 9 / +5 | +3 | — |
+| 4 | +5 gp | 3 / +2 | 4 / +2 | 3 / +2 | +1 | — |
+| 5 | +5 gp | 4 / +2 | 5 / +3 | 4 / +3 | +2 | 3 / +1 |
+| 6 | +5 gp | 5 / +2 | 6 / +3 | 5 / +3 | +2 | 4 / +1 |
+| 7 | +10 gp | 6 / +3 | 7 / +4 | 6 / +4 | +2 | 5 / +2 |
+| 8 | +10 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | 6 / +2 |
+| 9 | +10 gp | 8 / +4 | 9 / +5 | 8 / +5 | +3 | 7 / +2 |
+| 10 | +15 gp | 9 / +4 | 10 / +5 | 9 / +5 | +4 | 8 / +3 |
 ---
 
 ## 3. Class Feats

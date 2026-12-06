@@ -70,16 +70,16 @@
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
-| 2 | +5 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | — |
-| 3 | +5 gp | 2 / +1 | 2 / +2 | 3 / +2 | +1 | — |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | — |
-| 5 | +10 gp | 4 / +2 | 4 / +3 | 5 / +3 | +2 | — |
-| 6 | +10 gp | 5 / +2 | 5 / +3 | 6 / +3 | +2 | — |
-| 7 | +15 gp | 6 / +3 | 6 / +4 | 7 / +4 | +2 | — |
-| 8 | +15 gp | 7 / +3 | 7 / +4 | 8 / +4 | +3 | — |
-| 9 | +20 gp | 8 / +4 | 8 / +5 | 9 / +5 | +3 | — |
-| 10 | +25 gp | 9 / +4 | 9 / +5 | 10 / +5 | +3 | — |
+| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +0 | — |
+| 2 | +5 gp | 1 / +1 | 1 / +1 | 2 / +1 | +0 | — |
+| 3 | +5 gp | 2 / +1 | 2 / +2 | 3 / +2 | +0 | — |
+| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +0 | — |
+| 5 | +10 gp | 4 / +2 | 4 / +3 | 5 / +3 | +0 | — |
+| 6 | +10 gp | 5 / +2 | 5 / +3 | 6 / +3 | +0 | — |
+| 7 | +15 gp | 6 / +3 | 6 / +4 | 7 / +4 | +0 | — |
+| 8 | +15 gp | 7 / +3 | 7 / +4 | 8 / +4 | +0 | — |
+| 9 | +20 gp | 8 / +4 | 8 / +5 | 9 / +5 | +0 | — |
+| 10 | +25 gp | 9 / +4 | 9 / +5 | 10 / +5 | +0 | — |
 ---
 
 ## 3. Class Feats
@@ -89,7 +89,7 @@
 | Level | Feats Available | Base Reference | Status | Notes |
 |---|---|---|---|---|
 | **1st** | Nimble Dodge, Overextending Feint, Trap Finder, Twin Feint, You're Next | `[Player Core p.173–174]` | **Unchanged** | Slum evasion, trap spotting, and underhanded tactics. |
-| **2nd** | Clever Improviser, Distracting Feint, Mobility, Quick Draw, Minor Magic *(TBD)* | `[Player Core p.174–175]` | **Modified** | Standard rogue movement and drawing feats. *(Minor Magic: reflavored to basic gizmo or pocket concoction).* |
+| **2nd** | **Informant Ring**, Clever Improviser, Distracting Feint, Mobility, Quick Draw, Minor Magic *(TBD)* | `[Player Core p.174–175]` | **Modified** | **Informant Ring (New):** Gain **+2 Open Understanding entries** (any Broad Social Sphere, Trained) and **+1 bonus Social Advancement**. Standard rogue movement and drawing feats. *(Minor Magic: reflavored to basic gizmo or pocket concoction).* |
 | **4th** | Dread Striker, Mug, Poison Weapon, Sabotage, Scout's Warning, Twin Distraction | `[Player Core p.175–176]` | **Unchanged** | Warrens muggings, gear tampering, and fungal toxin coating. |
 | **6th** | Analyze Weakness, Gang Up, Light Step, Skirmish Strike, Twist the Knife | `[Player Core p.176–177]` | **Unchanged** | Mob-tactics, alleyway skirmishing, and dirty fighting. |
 | **8th** | Blind-Fight, Bullseye, Delay Trap, Kneecap, Nimble Roll, Opportune Backstab, Sidestep | `[Player Core p.177–178]` | **Unchanged** | Opportunistic strikes and narrow escapes in tight corridors. |

@@ -71,13 +71,10 @@
 
 ---
 
-## 4. Consumables & Emergency Gadgets *(Expedition Stock)*
+## 4. Clockwork Weapon Modifications *(Expedition Outfitting)*
+
+> **Consumables Restriction:** Commercial battle consumables, serums, and emergency gadgets are **not available for open expedition purchase**. They are issued strictly by your sponsoring House or Guild via your **`Consumables` slots** (or a Group Writ) to control party supply.
 
 | Item | Typical Cost (`gp` / Coin) | Notes |
 |---|---:|:---|
-| **Pocket Smoke-Fan / Flare / Shrapnel Pod** | **1 gp** (`1 L`) | Commercial Lv 1 single-use battle consumables |
-| **Tangle-Vial / Vitriol / Spore / Phosphor Vial** | **2 gp** (`2 L`) | Commercial `1d6`–`1d4` damage or `-10 ft` Speed |
-| **Sulfur / Chime-Cracker / Bolas / Impact-Foam** | **3 gp** (`3 L`) | Control (`Prone`, `Deafened`) or `25+ ft` fall cushion |
-| **Musk Vial / Galvanic Snap-Cell / Cryomister** | **4 gp** (`4 L`) | `Sickened 1`, `Off-Guard`, or `10-ft` ice patch |
-| **Cellular Coagulant Serum (Minor / Moderate)** | **1–4 gp** (`1–4 L`) | Field Regular-HP recovery serum |
 | **Clockwork Weapon Mods (`Reel` / `Chassis` / `Elemental`, `×3`)** | **165 / 675 / 1,500 gp** | `Returning` (`Lv 3`), `Shifting` (`Lv 6`), `+1d6` Elem (`Lv 8`) |

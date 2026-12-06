@@ -17,4 +17,6 @@
    - **Soldier Shield Access via `Other`:** Observe whether low-Status shield Soldiers (`Other` = `L-2`, `+0→+3`) feel right or if sturdy shields should sit at `Q2–Q3` / Soldier `Other` Quality should scale faster.
    - **Class Hardware vs. `Other` Slot:** Check whether **WarRider** (mount/barding), **Bombardier** (Reaction Manifold), and Technicals (**Chirurgeon**, **Clockwork Engineer**, **Scholar**) keep signature class gear outside slots or need an entry in the final `Other` column.
    - **Rifleman Lv 1 Breakpoint:** Verify whether `Cartridge Pistol` (`Q3` vs `Q4`) and `Service Arc Rifle` (`Q4`) sit at the intended List 1 Quality tiers relative to Rifleman's `+4` starting Quality.
+   - **Scholar `Tactical Briefing` (`10 / 15 / 20 / 25`):** Watch how often a Lv 6–10 Scholar critically succeeds on the static `DC 20/25` tiers (`+2` Strikes + `1d6/1d8` damage) and whether unique Neither threats ever need a `DC 30` tier.
+   - **Consumables Overload Turns (`2/turn` Tech, `3/turn` Influence):** Watch how `Template 3` *Smoke-Fan* / *Sulfur Fume* and `1–6` round durations feel alongside Bombardier's `6–10` round sustained zones.
 5. **Honors, Positions & Punishments Examples:** Optionally add a short Storyteller reference table of sample Honors, Positions, and Punishments (`+1 Quality`, `±Share`, temporary slot, armory restriction).

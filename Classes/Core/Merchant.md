@@ -54,7 +54,7 @@
 | 1 | Hit Points | `[Player Core p.94]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.94]` | **Modified** | Charisma or Intelligence. |
 | 1 | Initial Proficiencies | `[Player Core p.94]` | **Modified** | Perception: Expert.<br>Fortitude: Trained, Reflex: Trained, Will: Expert.<br>Skills: Trained in Diplomacy, Society, one mercantile Lore (Trade, Accounting, Banking, or Appraisal), plus **6 + Int modifier** additional skills.<br>Attacks: Trained in simple weapons, light crossbows, and pistols.<br>Defenses: Trained in light armor and unarmored defense.<br>Class DC: Trained in Merchant class DC. |
-| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 4 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Trade Guilds & Commercial Houses** (*Merchant Houses, Counting Houses & Exchanges*, *Neither-Tech & Cartridge Factors*, *Sky-Shipwrights, Aeronauts & Zone Riggers*, or *Clockwork Machinists & Gearwrights*).<br>• **Selectable Starting Broad Groups (70/30 Rule):** Choose your `4 + CHA Mod` entries primarily (**~70%**) from **Trade Guilds & Commercial Houses**, **Bureaucracy & University Connections** (*Municipal & Crown Bureaucracy*, *Courts, Barristers & Assizes*), and **Labor Organizations** (*Dockers, Stevedores & Sea-Corridor Unions*, *Spire Transit & Lift Riggers*), with up to **~30%** from **Nobility & High Society** (*Wall Merchant Dynasties*, *Foreign Embassies & Sky-Dock Enclaves*) or **Criminal Underworld** (*Smugglers & Blockade Runners*, *Fences, Pawnshops & Legitimate Fronts*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific guild/syndicate branch), **3) Specific Place** (`+2`, single ward/exchange/dockyard), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 1 Social Advancement Track (Separate from Skill Increases):** Gain **7 Social Advancements** across Levels 1–10 (+ Capstone) (**levels `2, 4, 5, 6, 8, 9, 10`**, plus additional advancements via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 5+, **Legendary** at Lv 9+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within your 70% primary sphere). |
+| 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Focused + Open Split (Trained; Replaces 70/30):**<br>• **Focused Slots *(Class-Aligned Spheres Only, Fixed by Level)*:** **Lv 1–2:** `5` \| **Lv 3–4:** `6` \| **Lv 5:** `7` \| **Lv 6–7:** `8` \| **Lv 8–9:** `9` \| **Lv 10:** `10`. Choose from **Trade Guilds & Commercial Houses** (*Merchant Houses, Counting Houses, Cartridge Factors, Sky-Shipwrights, Machinists*), **Bureaucracy & University** (*Municipal/Crown Bureaucracy, Courts/Assizes*), and **Labor Organizations** (*Dockers, Stevedores, Spire Transit & Lift Riggers*).<br>• **Open Slots *(Any Broad Social Sphere)*:** **`CHA + 1`** at Levels 1–5 (min `1`), increasing to **`CHA + 2`** at Levels 6–10 (min `2`).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`), **2) Singular Sub-Group** (`+1`), **3) Specific Place** (`+2`), or **4) Specific Person** (`+3` & auto-Phase 1 intel).<br>• **Tier 1 Social Advancement Track (Proficiency Upgrades Only):** Gain **7 Social Advancements** across Levels 1–10 (**levels `2, 3, 4, 6, 7, 8, 10`**, plus Capstone Mastery). Spend each to **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 5+, **Legendary** at Lv 9+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within **Focused** spheres). |
 | 1 | Accelerated Skills | `[Player Core p.170]` | **New (from Rogue)** | Gained from Rogue: Gain an additional skill increase and an additional skill feat at 2nd level and **every level thereafter** (skill increase and skill feat every level up to Level 10). |
 | 1 | Commercial Syndicate | `[Player Core p.97]` | **Replaced (Muse)** | Your commercial background and business network:<br>• **Wall Merchant Dynast:** Focuses on airship logistics, capital investment, and high society contracts (Diplomacy/Society).<br>• **Guild Factor:** Focuses on artisan contracts, material supplies, and guild politics (Crafting/Appraisal).<br>• **Caravan Outfitter:** Focuses on long-haul transport, road security, and trade routes (Survival/Trade).<br>• **Free Broker:** Focuses on fast coin, middleman arbitrage, and warehouse distribution (Deception/Streetwise). |
 | 1 | Commercial Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Non-magical leadership commands and financial incentives (replaces Composition cantrips):<br>• ***Lucrative Incentive*** (1 Action; replaces *Courageous Anthem*): You promise a concrete bonus, bonus wage, or tactical payout to your companions. Allies within 60 feet who hear your directive gain a +1 status bonus to attack rolls, damage rolls, and saves against fear for 1 round.<br>• ***Contractual Defense*** (1 Action; replaces *Rallying Anthem*): You bark defensive positioning clauses; allies within 60 feet gain a +1 status bonus to AC and physical resistance for 1 round. |
@@ -73,16 +73,16 @@
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +20 gp | 1 / +0 | 1 / +0 | 1 / +1 | +3 | — |
-| 2 | +30 gp | 1 / +0 | 1 / +0 | 2 / +1 | +3 | — |
-| 3 | +45 gp | 1 / +0 | 1 / +0 | 3 / +2 | +4 | — |
+| 1 | +20 gp | 1 / +0 | 1 / +0 | 1 / +1 | +1 | — |
+| 2 | +30 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | — |
+| 3 | +45 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | — |
 | 4 | +60 gp | 2 / +1 | 2 / +1 | 4 / +2 | +4 | — |
 | 5 | +75 gp | 3 / +1 | 3 / +1 | 5 / +3 | +5 | — |
 | 6 | +95 gp | 4 / +1 | 4 / +1 | 6 / +3 | +6 | — |
-| 7 | +115 gp | 5 / +2 | 5 / +2 | 7 / +4 | +6 | — |
-| 8 | +135 gp | 6 / +2 | 6 / +2 | 8 / +5 | +7 | — |
-| 9 | +155 gp | 7 / +2 | 7 / +2 | 9 / +5 | +7 | — |
-| 10 | +180 gp | 8 / +3 | 8 / +3 | 10 / +6 | +8 | — |
+| 7 | +115 gp | 5 / +2 | 5 / +2 | 7 / +4 | +7 | — |
+| 8 | +135 gp | 6 / +2 | 6 / +2 | 8 / +5 | +8 | — |
+| 9 | +155 gp | 7 / +2 | 7 / +2 | 9 / +5 | +9 | — |
+| 10 | +180 gp | 8 / +3 | 8 / +3 | 10 / +6 | +10 | — |
 ---
 
 ## 3. Class Feats (The 70/30 Split)
@@ -96,8 +96,10 @@
 | **1st** | **Underworld Contact** | Cross-Sphere (30% Black Market) | Secure a fence in the Warrens for discounted emergency supplies and illicit coin conversion. |
 | **2nd** | **Connections & Glad-Hand** | Commerce (70%) | High-volume trade connections, expedited contracts, and commercial introductions. |
 | **2nd** | **Aristocratic Lobbying** | Cross-Sphere (30% Noble) | Donate commercial capital to a noble faction; gain temporary audience rights with city magistrates. |
+| **4th** | **Cosmopolitan Broker** | Open / Cross-Sphere | When swapping **Open** Understanding contacts on level-up, retain your **full proficiency rank** (instead of dropping 1 tier), matching your **Focused** sphere privilege. |
 | **4th** | **Predictive Purchase** `[PC1 p.175]` | Commerce (70%) | *From Rogue:* Spend an action to reveal you foresaw the need and already purchased a vital item. |
 | **4th** | **Armed Escort Retainer** | Commerce (70%) | Contract 2 veteran Soldier or Pugilist guards with open carry permits along commercial transit paths. |
+| **6th** | **Inner-Circle Patronage** | Influence Only | Gain **+1 bonus Social Advancement** to deepen an existing Understanding entry toward Expert, Master, or Legendary. |
 | **6th** | **Foreclosure Threat / Hostile Leverage** | Commerce (70%) | Demoralize foes within 30 feet with threats of financial ruin or debt seizure (frightened 1). |
 | **6th** | **Calculated Trajectory (Bombardier)** | Influence Only | **Prerequisite:** Trained in Bombardier.<br>Your tactical ballistic calculation and throwing technique grant a **+3 status bonus to your Bombardier throwing rolls** vs. the flat DC 10 toss check (greatly minimizing scatter/miss distance). |
 | **6th** | **Smuggler Partnership** | Cross-Sphere (30% Black Market) | Partner with a Warrens smuggler to bypass customs tariffs on high-value cargo crates. |
