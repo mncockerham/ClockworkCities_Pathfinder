@@ -7,24 +7,52 @@
 ---
 
 ## 1. The Canonical 0–100 Overlapping Social Scale `[CANON]`
+
 Status = wealth = backing. You must spend at your station or fall; group/house backing matters far more than personal coin.
 
-- **Character Creation Budget:** **12 Edge Points** (`Rules/_drafts/edges.md`); starting class costs $\lceil \text{Min Status}/10 \rceil$ (Freemen fixed at `5`; `+1` Sword Rights surcharge for Standard Nobles, Wall Merchants, Great Houses).
-- **Non-Linear Overlap:** Neighboring classes overlap by 10–15 points (e.g., top Unskilled Labor `18` > bottom Freeman `16`; top Lesser Noble `68` overlaps Standard Noble `65`), but **legal privileges (votes, Sword Rights) stay strictly bound to legal title/class**, never raw score alone.
-- **Tier I — Non-Citizens & Penal Restraint ($\le 0$ to `10`):** $\le 0$ Non-Citizens / Inner Warrens; `1–10` Penal (`1` Lifetime Prisoner, `2` Long-Term, `3` Short-Term ≤1 yr, `4` Court Bondsman, `5` Common Indentured, `6–10` Contractual Indentured Servants in respected workshops/households).
-- **Low-Status Playability (0–30):** **Status 0** is nearly unplayable (non-citizen spared execution; must be a PC's bonded servant, killable at will, executed for any Status-loss crime unless the bond-holder absorbs the penalty). **Status 1–20** is hard to play without another PC taking you as a Servant (viewed as untrustworthy and closely watched in polite society even as a PC's servant). **Status 21–30** is somewhat more trusted and eligible as either Servant or Retainer, though still faces difficulty in most stories unless another PC sponsors them.
-- **Tier II — Free Citizens & Household Staff (`6` to `50`, overlapping):** `6–18` Unskilled Physical Labor; `10–30` Servants (within 30 Status of Status 50+ employer); `11–24` Trusted Laborers; `16–30` Freemen/Freewomen (unaffiliated); `20–50` Retainers (within 20 Status of employer); `21–33` Apprentices & Military Recruits.
-- **Tier III — Overlapping Institutions (`26` to `70`):** Guild Craftsmen (`26–55`); Military & Constabulary (`26–65`, retired = ½ active Status); Standard Merchants (`30–70`); Professional Organizations (`35–60`, retired = ½ active Status); Crown Servants (`40–60`, active employment only); Academia & University (`45–70`, retired = ½ active Status).
-- **The 10-Point Institutional Gap (`71–79`):** Strictly separates Standard Merchants (cap `70`) from Wall Merchants (floor `80`).
-- **Tier IV — High Nobility & Concession Barons (`55` to `95`, overlapping):** Lesser Nobility (`55–68`, working gentry/magistrates, **no sword rights** even at `65–68`); Noble House Specialists (`55–85`, role-attached to Standard Noble+ house); Standard Nobility (`65–80`, sword rights); Wall Merchants (`80–90`, sword rights & armed retainers); Great House Nobles (`85–95`, sword rights & retainers).
-- **Tier V — Sovereign Apex (`96` to `100`):** `96` Royal Ministries; `97` Great House Heads; `98` Royalty backup lines; `99` Royal Family (~40 NPCs); `100` The King.
+| Social Class | Start | End | Other |
+| --- | :---: | :---: | --- |
+| **Non-Citizens / Inner Warrens/Bonded** | `≤ 0` | `0` | No vote; see Low-Status Playability below |
+| **Penal & Indentured Restraint** | `1` | `10` | `1` Lifetime, `2` Long-Term, `3` Short-Term ≤1 yr, `4` , `5` Common Indentured, `6–10` Contractual Indentured Servants in respected workshops/households |
+| **Unskilled Physical  Day Labor** | `5` | `15` | |
+| **Trusted Laborers** | `11` | `25` | |
+| **Freemen / Freewomen** | `15` | `30` | |
+| **Apprentices & Military Recruits** | `20` | `30` | |
+| **Active Duty** | `25` | `35` | `30 Retired` |
+| **Officers** | `35` | `45` | `40 Retired` |
+| **Comanders** | `55` | `65` | `50 Retired` |
+| **Guild Craftsmen** | `25` | `40` | |
+| **Constabulary** | `40` | `50` | `Retiered 40` |
+| **Consta Officers** | `50` | `60` | `Retiered 45` |
+| **Standard Merchants** | `30` | `45` | |
+| **Professional Organizations** | `45` | `60` | |
+| **Crown Servants** | `50` | `65` | |
+| **Academia & Students** | `40` | `50` | |
+| **Academia & Instructors** | `55` | `60` | |
+| **Academia & Administrators** | `60` | `65` | |
+| **Academia & Resarchers** | `60` | `70` | |
+| **Lesser Nobility** | `55` | `65` | |
+| **Noble House Specialists** | `55` | `85` | |
+| **Standard Nobility** | `65` | `80` | Sword Right |
+| **Wall Merchants** | `80` | `90` | Sword Right |
+| **Great House Nobles** | `85` | `95` | Sword Right |
+| **Sovereign Apex** | `96` | `100` | NPC; `96` Royal Ministries, `97` Great House Heads, `98` Royalty backup lines, `99` Royal Family (~40 NPCs), `100` The King |
 
-**Narrative Hierarchy & Vote Weight:**
-Inner Warrens Nameless (0 vote) → Serfs & Debtors (0; <5% freed, 95% via 10 yrs military) → Foreigners → Freeman/woman (`1/10` vote; incl. enlisted & constables) → Guild man/woman (`½` vote; junior officers, students) → Merchant/Educated (`1` vote; BA or 3+ servants, mid officers, active King's Guard; lowest tier nobles socialize with) → Lesser Nobles (`1` vote; single city) → Guild Masters / College ranks / Privy Council / Major Merchants / Top Military (high deference, not lineage Noble) → Middle Nobility (noble quarter estate) → Upper Nobility (multi-city) → **25 Great Houses** (5–6+ cities) → Royal Family → King.
+### Notes
+
+- **Character Creation Budget:** **12 Edge Points** (`Rules/_drafts/edges.md`); starting class costs $\lceil \text{Min Status}/10 \rceil$ (Freemen fixed at `5`; `+1` Sword Rights surcharge for Standard Nobles, Wall Merchants, Great Houses).
+- **Non-Linear Overlap & Institutional Gap:** Neighboring classes overlap by 10–15 points (e.g., top Unskilled Labor `18` > bottom Freeman `16`; top Lesser Noble `68` overlaps Standard Noble `65`), but **legal privileges (votes, Sword Rights) stay strictly bound to legal title/class**, never raw score alone. The **10-Point Institutional Gap (`71–79`)** strictly separates Standard Merchants (cap `70`) from Wall Merchants (floor `80`).
+- **Low-Status Playability (`0–30`):**
+  - **Status `0`:** Nearly unplayable (non-citizen spared execution; must be a PC's bonded servant, killable at will, executed for any Status-loss crime unless the bond-holder absorbs the penalty).
+  - **Status `1–20`:** Hard to play without another PC taking you as a Servant (viewed as untrustworthy and closely watched in polite society even as a PC's servant).
+  - **Status `21–30`:** Somewhat more trusted and eligible as either Servant or Retainer, though still faces difficulty in most stories unless another PC sponsors them.
+- **Narrative Hierarchy & Vote Weight:**
+  Inner Warrens Nameless (0 vote) → Serfs & Debtors (0; <5% freed, 95% via 10 yrs military) → Foreigners → Freeman/woman (`1/10` vote; incl. enlisted & constables) → Guild man/woman (`½` vote; junior officers, students) → Merchant/Educated (`1` vote; BA or 3+ servants, mid officers, active King's Guard; lowest tier nobles socialize with) → Lesser Nobles (`1` vote; single city) → Guild Masters / College ranks / Privy Council / Major Merchants / Top Military (high deference, not lineage Noble) → Middle Nobility (noble quarter estate) → Upper Nobility (multi-city) → **25 Great Houses** (5–6+ cities) → Royal Family → King.
 
 ---
 
 ## 2. Class Membership, Mobility & Restrictions `[CANON]`
+
 - **How Class Is Held:** Noble/Royal = hereditary (birth, marriage, or explicit Royal Decree—wealth or office alone never grants nobility). Base Merchant = owning significant commercial assets (inn, warehouse, skyship—not a tiny stall or artisan craft shop). Wall Merchants = usually dynastic robber barons (fleets, multiple warhorses, Crown leases); rarely a qualifying house replaces a failing one. Military/University/Government depend on active service or enrollment/instruction.
 - **Parental Status & Leadership Caveat:** Children normally start at their parents' exact rank; if a parent holds an executive leadership post (Grand Guildmaster, House Patriarch, Commandant), the PC starts **just below** them. Marriage or formal adoption can confer any Edge-purchased status.
 - **Dual Status & Buying Higher Status:** On active duty, operational rank governs (a Duke's son enlisted as a private = Status `28` on duty); off duty, the PC chooses which status to present. Buying higher Status offers two paths: **Disowned/Unknown** (no group obligation, resources from assumed played Status) or **Serving** (resources from purchased Status, bound by both groups' rules). PCs who retire/discharge drop to retired Status (`½` active), unless they bought higher birth Status at creation.
@@ -41,6 +69,7 @@ Inner Warrens Nameless (0 vote) → Serfs & Debtors (0; <5% freed, 95% via 10 yr
 ---
 
 ## 3. Social Culture, `Understanding` vs. `Obligation` & Grey Market `[CANON]`
+
 - **Prejudice Is Civilizational, Not Biological:** Spire citizens despise savage frontier raiders regardless of ancestry; an Orc born in the Spire or wearing a guild/military uniform is accepted by rank and standing.
 - **Victorian Sexism vs. Exceptionalism (Cancellation Rule):** Strong gender norms exist in-world (e.g., constables 95% male), but Victorian exceptionalism grants equal respect to anyone excelling against norms—**mechanically these always cancel out** so players play any gender/class freely.
 - **`Understanding` vs. `Obligation`:**
@@ -51,9 +80,11 @@ Inner Warrens Nameless (0 vote) → Serfs & Debtors (0; <5% freed, 95% via 10 yr
 ---
 
 ## 4. Currency, "Unit" Pricing & Visual Signaling `[CANON]`
+
 **Industrial Hard-Alloy Currency** (high-temp pressed, brittle under heavy impact; distinct alloy per tier):
+
 | Coin | Abbr. | Value (PF2e Equiv.) | Alloy & Typical Ward Usage |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Pin** | `P` | `0.1 cp` (`1/10 Sl`) | Unofficial scrip; slum/Warrens small change (>200 P draws attention; street vendors may hold ~200 P). Never accepted by standard merchants. |
 | **Sliver** | `Sl` | `1 cp` | Dark-slate gunmetal. Slum standard; Worker-ward small change; Noble tips for children. |
 | **Worker** | `W` | `1 sp` (`10 Sl`) | Dark iron. Worker Wards (7–9) meals & daily wages. Refused as change by Wall Merchants/Greater Nobles. |
@@ -74,6 +105,7 @@ Inner Warrens Nameless (0 vote) → Serfs & Debtors (0; <5% freed, 95% via 10 yr
 ---
 
 ## 5. Unified Resource Access (`Item / Quality` & `Share`) Summary `[CANON]`
+
 *Full tables & rules in [Rules/03_CoreSystems/ResourcesAndWealth.md](../../Rules/03_CoreSystems/ResourcesAndWealth.md). By explicit design, **players never micromanage leases, square footage, or macro business spreadsheets**.*
 
 - **No Personal Ownership (Group Stewardship):** True personal ownership is not a thing—possessions are **resources your sponsoring group has granted you access to use**. Your baseline resource access is set by **Social Class** and **Character Class / Level**. **Writs** represent your group granting additional resources beyond that baseline; your group can **add to, subtract from, or completely revoke any of these resources** (base or Writ-granted) whenever they feel justified to do so.
