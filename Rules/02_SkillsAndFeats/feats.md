@@ -195,18 +195,20 @@ Purchased during Step 2 of character creation using your **12 Edge Point Budget*
 
 ### Starting Status by Edge Cost
 
+Each Edge Cost buys **`Status = 10 × Edge Cost`**. For **Status `40–90` (`4–9 pts`)**, only Social Classes with **at least 5 points of advancement headroom remaining** (`Group Max ≥ Status + 5`) are listed; **Status `0–30` (`0–3 pts`)** may join any group covering that Status even without remaining advancement room:
+
 | Status *(Edge Cost = Status ÷ 10)* | Eligible Social Classes |
 |:---:|---|
 | **0** *(0 pts)* | Non-Citizens / Inner Warrens / Bonded (`≤ 0`) |
 | **10** *(1 pt)* | Penal & Indentured Restraint (`1–10`), Unskilled Physical Day Labor (`5–15`) |
 | **20** *(2 pts)* | Trusted Laborers (`11–25`), Freemen / Freewomen (`15–30`), Apprentices & Military Recruits (`20–30`) |
 | **30** *(3 pts)* | Freemen / Freewomen (`15–30`), Apprentices & Military Recruits (`20–30`), Active Duty (`25–35`), Guild Craftsmen (`25–40`), Standard Merchants (`30–50`), Municipal / Ward Workers (`30–40`) |
-| **40** *(4 pts)* | Officers (`35–45`), Guild Craftsmen (`25–40`), Master Artisans (`40–50`), Constabulary (`40–50`), Standard Merchants (`30–50`), Municipal / Ward Workers (`30–40`), Municipal / Ward Managers (`40–50`), Academia & Students (`40–50`) |
-| **50** *(5 pts)* | Senior Officers (`45–55`), Master Artisans (`40–50`), Guildmasters (`45–55`), Constabulary (`40–50`), Constabulary Officers (`50–60`), King's Guard (`50–60`), Standard Merchants (`30–50`), Professional Organizations (`45–60`), Municipal / Ward Managers (`40–50`), Crown Servants (`50–65`), Academia & Students (`40–50`) |
-| **60** *(6 pts)* | Commanders (`55–65`), Constabulary Officers (`50–60`), King's Guard (`50–60`), King's Guard Officers (`60–70`), Merchant Houses & Factors (`55–70`), Professional Organizations (`45–60`), Crown Servants (`50–65`), Academia & Instructors (`55–60`), Academia & Administrators (`60–65`), Academia & Researchers (`60–70`), Lesser Nobility (`55–65`), Noble House Specialists (`55–85`) |
-| **70** *(7 pts)* | King's Guard Officers (`60–70`), Merchant Houses & Factors (`55–70`), Academia & Researchers (`60–70`), Noble House Specialists (`55–85`), Standard Nobility (`65–80`) |
-| **80** *(8 pts)* | Noble House Specialists (`55–85`), Standard Nobility (`65–80`), Wall Merchants (`80–90`) |
-| **90** *(9 pts)* | Wall Merchants (`80–90`), Great House Nobles (`85–95`) |
+| **40** *(4 pts)* | Officers (`35–45`), Master Artisans (`40–50`), Constabulary (`40–50`), Standard Merchants (`30–50`), Municipal / Ward Managers (`40–50`), Academia & Students (`40–50`) |
+| **50** *(5 pts)* | Senior Officers (`45–55`), Guildmasters (`45–55`), Constabulary Officers (`50–60`), King's Guard (`50–60`), Professional Organizations (`45–60`), Crown Servants (`50–65`), Academia & Instructors (`50–60`) |
+| **60** *(6 pts)* | Commanders (`55–65`), King's Guard Officers (`60–70`), Merchant Houses & Factors (`55–70`), Crown Servants (`50–65`), Academia & Administrators (`60–65`), Academia & Researchers (`60–70`), Lesser Nobility (`55–65`), Noble House Specialists (`55–85`) |
+| **70** *(7 pts)* | Standard Nobility (`65–80`), Noble House Specialists (`55–85`) |
+| **80** *(8 pts)* | Wall Merchants (`80–90`), Noble House Specialists (`55–85`) |
+| **90** *(9 pts)* | Great House Nobles (`85–95`) |
 
 > **Note:** Players may choose any Status value **lower** than what was purchased (and select any eligible Social Class that fits), giving players full freedom to explain why they hold the Status they purchased.
 

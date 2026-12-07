@@ -1207,9 +1207,9 @@ def build_generic_feats_and_edges(out_dir: Path, pal: Dict[str, Any]) -> Path:
             fmt_res.append([clean_md(c) for c in r[:9]])
     add_compact_table(
         doc,
-        ["Cost", "Status", "Share", "Defence (Q)", "Offence (Q)", "Other (Q)", "Consumables", "Retainers", "Servants"],
+        ["Cost", "Status", "Share (+/pt)", "Defence (Q)", "Offence (Q)", "Other (Q)", "Consumables", "Retainers", "Servants"],
         fmt_res,
-        [0.50, 0.62, 0.85, 0.95, 0.95, 0.90, 0.98, 0.98, 0.97],
+        [0.48, 0.56, 1.15, 0.90, 0.90, 0.85, 0.96, 0.95, 0.95],
         pal,
         font_pt=6.8,
         pad_v=12,

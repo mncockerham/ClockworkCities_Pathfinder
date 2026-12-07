@@ -36,7 +36,7 @@ Status = wealth = backing. You must spend at your station or fall; group/house b
 | **Municipal / Ward Managers** | `40` | `50` | |
 | **Crown Servants** | `50` | `65` | |
 | **Academia & Students** | `40` | `50` | |
-| **Academia & Instructors** | `55` | `60` | |
+| **Academia & Instructors** | `50` | `60` | |
 | **Academia & Administrators** | `60` | `65` | |
 | **Academia & Researchers** | `60` | `70` | |
 | **Lesser Nobility** | `55` | `65` | |
@@ -116,7 +116,7 @@ Status = wealth = backing. You must spend at your station or fall; group/house b
 - **No Personal Ownership (Group Stewardship):** True personal ownership is not a thing—possessions are **resources your sponsoring group has granted you access to use**. Your baseline resource access is set by **Social Class** and **Character Class / Level**. **Writs** represent your group granting additional resources beyond that baseline; your group can **add to, subtract from, or completely revoke any of these resources** (base or Writ-granted) whenever they feel justified to do so.
 - **Automatic Lifestyle & Recognition:** Housing, meals, clothes, ward tolls, legal `1d4` knife, and Fair Steel `1d6` dueling blade (with Sword Rights) are free/automatic; home-ward expenses run on recognition (or house-reimbursed coin outside home wards). **Livery, Badges & Signet Rings** (`Status > 60` personal signets; false status = shame/fines/prison/execution) never take gear slots.
 - **Unified `Item / Quality` + `Share` Model (Starting Social + Core Class):**
-  1. **Starting Social (`Cost 0–9`, `Status 0–90`):** Sets starting **`Share`** (`2–200 gp/mo`), base **`Quality`** (`floor(Cost / 2)` = `0–4`; Cost `6+` uses `Q(Q-1)` where Servants/Retainers take the `()` value), starting **`Consumables`** (`0–4`), and **`Retainers / Servants`** (`0/0` at Cost `0–5`; `1/2` at `60`, `2/4` at `70`, `3/6` at `80`, `4/8` at `90`).
+  1. **Starting Social (`Cost 0–9`, `Status 0–90`):** Sets starting **`Share`** (`2–200 gp/mo`, scaling **per Status point** by `+5 W` to `+5 gp / pt` so every Status change is tangible), base **`Quality`** (`floor(Cost / 2)` = `0–4`; Cost `6+` uses `Q(Q-1)` where Servants/Retainers take the `()` value), starting **`Consumables`** (`0–4`), and **`Retainers / Servants`** (`0/0` at Cost `0–5`; `1/2` at `60`, `2/4` at `70`, `3/6` at `80`, `4/8` at `90`).
   2. **Core Class Row (`Lv 1–10`):** Adds **`Share`**, **`Item / +Quality`** (`1–10` / `1–10`, min `1`, cap `10`; `Item` selects *Equipment List 1–10*, `Quality` caps tier access) across **Base Defence** (`1` item only: Armor *or* Shield *or* Reactive Defense), **Offence**, **Other**, and **Class `Other`** (Soldier 2nd weapon; Rifleman/Marksman ranged slot), plus **`Consumables`** (`X` auto-restocked items of Lv `≤ Y`).
   3. **`Share` Firewall & Expedition Rules:** Pure discretionary prestige/bribe/travel cash—never pays for `Consumables`. Inside the Spire, **any `List` items bought with `Share` are immediately turned in to the house** (not kept personally unless granted via slots/Writ). Weapon/armor **enhancements** cost **`×3`** baseline (basic gear/food stay low). On expeditions, PCs may only spend **over `2 × Share`** on items if **replacing damaged/destroyed items** (if no high-status PC is present, the Storyteller assigns an NPC leader whose limit governs purchases; all expedition gear/coin returns to the group).
 - **Group Writs, Decrees, Honors, Positions & Punishments:**

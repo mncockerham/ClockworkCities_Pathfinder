@@ -49,7 +49,7 @@ Social standing is tracked on the canonical **0–100 Social Class Hierarchy** (
 | **Municipal / Ward Managers** | `40` | `50` | |
 | **Crown Servants** | `50` | `65` | |
 | **Academia & Students** | `40` | `50` | |
-| **Academia & Instructors** | `55` | `60` | |
+| **Academia & Instructors** | `50` | `60` | |
 | **Academia & Administrators** | `60` | `65` | |
 | **Academia & Researchers** | `60` | `70` | |
 | **Lesser Nobility** | `55` | `65` | |

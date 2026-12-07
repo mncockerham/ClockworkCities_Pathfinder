@@ -78,7 +78,7 @@ A character's equipment and spending resources represent **what they can reliabl
 
 Each equipment slot uses **two separate `1–10` numbers: `Item / Quality`**:
 
-1. **Copy your Starting Social row** (based on starting Status `0–90`; if your Status sits between tens, round down to the nearest 10). This gives your starting **Share**, base **Quality** (`0`–`4`), and starting **Consumables**.
+1. **Copy your Starting Social row** (based on starting Status `0–90`; for **Base Quality**, **Consumables**, **Retainers**, and **Servants**, if your Status sits between tens, round down to the nearest 10; for **`Share`**, add the listed **`+/pt`** rate for each Status point above the row's base). This gives your starting **Share**, base **Quality** (`0`–`4`), and starting **Consumables**.
 2. **Add your Core Class row** for your current **Character Level (`1–10`)** (from your Core Class page; NPC Civilian Classes add `+0`).
 3. **Calculate Each Number Independently (`min 1`, `max 10`):**
    - **`Item` (`1`–`10`, cap `10`):** Which **Equipment List (`List 1`–`List 10`)** you can draw from, matching Pathfinder Item Levels `1–10`. Across classes, slots scale between **`Level`** (primary role), **`Level - 1`** (secondary role, min `1`), and **`Level - 2`** (off-role, min `1`). Item `10` is the hard Spire retail ceiling.
@@ -105,22 +105,22 @@ Each equipment slot uses **two separate `1–10` numbers: `Item / Quality`**:
 
 ### C. Starting Social Resource Table
 
-Use the **Cost** column (`12 Edge Points` budget) to determine starting Status. **Share** is the free monthly spending gold provided by your Status; **Defence**, **Offence**, and **Other** list your starting **Base Quality** (`floor(Cost / 2)`).
+Use the **Cost** column (`12 Edge Points` budget) to determine starting Status. **Share** is the free monthly spending gold provided by your Status—and **scales with every single Status point** using the parenthetical **`+/pt`** rate (e.g., Status `20` = `10 gp`, Status `21` = `11 gp`, Status `25` = `15 gp`, Status `30` = `20 gp`), so players feel an immediate, tangible shift whenever their group's Status rises or falls. **Defence**, **Offence**, and **Other** list your starting **Base Quality** (`floor(Cost / 2)`).
 
 > **Servants & Retainers Quality Replacement `()`:** For Social Cost `6` or higher (`Status 60–90`), the number in parentheses—`3(2)` or `4(3)`—is a **replacement Base Quality used by Servants and Retainers** serving that patron or house when calculating their gear quality (one tier below their employer's personal access).
 
-| Cost | Status | Share | Defence (Quality) | Offence (Quality) | Other (Quality) | Consumables | Retainers | Servants |
+| Cost | Status | Share (+/pt) | Defence (Quality) | Offence (Quality) | Other (Quality) | Consumables | Retainers | Servants |
 |---:|---:|---:|:---:|:---:|:---:|---:|---:|---:|
-| 0 | 0 | 2 gp | 0 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 10 | 5 gp | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2 | 20 | 10 gp | 1 | 1 | 1 | 1 | 0 | 0 |
-| 3 | 30 | 20 gp | 1 | 1 | 1 | 1 | 0 | 0 |
-| 4 | 40 | 35 gp | 2 | 2 | 2 | 2 | 0 | 0 |
-| 5 | 50 | 55 gp | 2 | 2 | 2 | 2 | 0 | 0 |
-| 6 | 60 | 80 gp | 3(2) | 3(2) | 3(2) | 2 | 1 | 2 |
-| 7 | 70 | 110 gp | 3(2) | 3(2) | 3(2) | 3 | 2 | 4 |
-| 8 | 80 | 150 gp | 4(3) | 4(3) | 4(3) | 3 | 3 | 6 |
-| 9 | 90 | 200 gp | 4(3) | 4(3) | 4(3) | 4 | 4 | 8 |
+| 0 | 0 | 2 gp *(flat)* | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 10 | 5 gp (+5 W/pt) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2 | 20 | 10 gp (+1/pt) | 1 | 1 | 1 | 1 | 0 | 0 |
+| 3 | 30 | 20 gp (+2/pt) | 1 | 1 | 1 | 1 | 0 | 0 |
+| 4 | 40 | 40 gp (+2/pt) | 2 | 2 | 2 | 2 | 0 | 0 |
+| 5 | 50 | 60 gp (+3/pt) | 2 | 2 | 2 | 2 | 0 | 0 |
+| 6 | 60 | 90 gp (+3/pt) | 3(2) | 3(2) | 3(2) | 2 | 1 | 2 |
+| 7 | 70 | 120 gp (+4/pt) | 3(2) | 3(2) | 3(2) | 3 | 2 | 4 |
+| 8 | 80 | 160 gp (+4/pt) | 4(3) | 4(3) | 4(3) | 3 | 3 | 6 |
+| 9 | 90 | 200 gp (+5/pt) | 4(3) | 4(3) | 4(3) | 4 | 4 | 8 |
 
 ### D. Livery, Badges, Signet Rings & Recognition
 
