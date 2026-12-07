@@ -20,15 +20,11 @@ Follow these 7 steps in order for the smoothest character creation experience:
 ```
 
 > [!WARNING]
-> **The Mandatory Class Status Restrictions: Noble & Merchant Only**
-> Across the entire game, **only the Noble and Merchant character classes have mandatory social class prerequisites and loss-of-ability penalties**. All other classes (Soldier, Scout, Clockwork Engineer, Scholar, Chirurgeon, Clockwork Rifleman, Bombardier, Pugilist, Rake, Survivor, Officer) can be played freely across any social stratum from Status $\le 0$ to 95 without losing class abilities or features.
-> - **Noble (Mandatory Floor Status 55+):** Must start at Status 55–68 (Lesser Noble) or higher. If a Noble's status falls below this threshold during play, they retain general combat feats, but **immediately lose 3/4 (75%) of their high-society contacts and council favors** (the player chooses the 25% that remain loyal). If stripped of Standard Nobility rank or falling below Status 65, **they immediately forfeit their legal sword rights** (openly carrying a dueling blade in public becomes an arrestable crime).
-> - **Merchant (Mandatory Floor Status 30+ / Wall Merchant Floor 80+):** Must start at Status 30–70 (Standard Merchant) or Status 80–90 (Wall Merchant). If a Merchant falls below Status 30 (bankruptcy/blacklisting), they retain combat feats, but **immediately lose 3/4 (75%) of their trade credit, supplier networks, and commercial connections** (the player chooses the 25% that remain loyal). If a Wall Merchant falls below Status 80, **they immediately forfeit both their legal sword rights and the right to field armed corporate retainers** in Spire wards.
-> - **Grey Marketeer (Enterprise Scope, Not a Status Restriction):** The Grey Marketeer does not have a hard status minimum (they can start at Status $\le 0$), but their clientele is bounded: your personal status cannot be **more than 3 class tiers lower** than the target social bracket of your primary clientele:
->   - *Selling to Standard Merchants (Status 30–70):* Minimum **Status $\le 0$ (Non-Citizen / Warrens Outcast)**.
->   - *Selling to Lesser Nobles (Status 55–68):* Minimum **Status 6–18 (Physical Labor)**.
->   - *Selling to Standard Nobles (Status 65–80):* Minimum **Status 21–33 (Apprentices / Recruits)**.
->   - *Selling to Wall Merchants (Status 80–90) & Great Houses (Status 85–95):* Minimum **Status 30+ (Established Merchant / Master Broker)**.
+> **Class Social Prerequisites: Noble & Merchant Only**
+> Only the **Noble** and **Merchant** Core classes have Social Class prerequisites (see [Noble.md](../../Classes/Core/Noble.md) and [Merchant.md](../../Classes/Core/Merchant.md) for full details):
+> - **Noble:** Must be **Standard Nobility (`65–80`)** or **Great House Nobles (`85–95`)**.
+> - **Merchant:** Must be **Merchant Houses & Factors (`55–70`)**, **Wall Merchants (`80–90`)**, or **any Noble** (Lesser, Standard, or Great House).
+> - **All Other Classes:** May be played across any social stratum without losing class abilities. *(Grey Marketeers define their primary clientele and must stay within 3 class tiers of their buyers; see [GreyMarketeer.md](../../Classes/Core/GreyMarketeer.md)).*
 
 ---
 
@@ -43,22 +39,10 @@ Before opening menus, determine who your character is and where they fit in the 
 ## Step 2: Allocate Your 12 Edge Points (Social Rank & Personal Edges)
 Every character starts with **12 Edge Points** (see *Feats, Edges & Archetypes* §3). Spend them now:
 
-1. **Choose Your Starting Social Class Rank:**
-   - Through **parental lineage** (starting at the same rank as your parents, or just below them if the parent is an organizational/dynasty leader), **marriage, or formal adoption**, characters can hold any social status they purchase. If you are not born, adopted, or married into a recognized house, firm, or guild, you need only provide a simple 1-sentence in-world explanation for how you hold that rank.
-   - **Dormant Higher Status & Player Control of Restoration:** A character **can buy a higher social status than the station they currently inhabit** (e.g. purchasing Noble or Wall Merchant status while currently living in the Warrens as a disowned heir). Reclaiming lost or dormant status that was paid for is **vastly easier than climbing unearned ranks**, and **the player retains total control over how and when their character reclaims their proper status** during the campaign.
-   - **Non-Citizen / Warrens Outcast ($\le 0$):** 0 Points (12 pts remaining)
-   - **Physical Labor (Unskilled / Zero Trust, Status 6–18):** 1 Point (11 pts remaining)
-   - **Trusted Laborer (Status 11–24):** 2 Points (10 pts remaining)
-   - **Freeman / Freewoman (Unaffiliated, Status 16–30):** 5 Points (7 pts remaining — *high income, no guild/feudal obligations*)
-   - **Apprentice / Military Recruit (Status 21–33):** 3 Points (9 pts remaining)
-   - **Guild Craftsman / Artisan (Status 26–55):** 3 Points (9 pts remaining)
-   - **Military Regular / Beat Constable (Status 26–65):** 3 Points (9 pts remaining)
-   - **Standard Merchant (Status 30–70):** 3 Points (9 pts remaining)
-   - **Academia / University Collegium (Status 45–70):** 5 Points (7 pts remaining)
-   - **Lesser Nobility (Working Gentry, Status 55–68):** 6 Points (6 pts remaining — *no sword rights*)
-   - **Standard Nobility (Landed Peers, Status 65–80):** 8 Points (4 pts remaining — *includes sword rights*)
-   - **Wall Merchant (Status 80–90):** 9 Points (3 pts remaining — *includes sword rights & retainers*)
-   - **Great House Noble (Status 85–95):** 10 Points (2 pts remaining — *includes sword rights & retainers*)
+1. **Choose Your Starting Social Status (`10 × Edge Cost`):**
+   - Spend **0 to 9 Edge Points** to set your starting Status at **`10 × Edge Cost`** (`0` to `90`), then select an eligible Social Class whose band includes that Status (see `World/03_SocialClasses.md` and `AISummary/World/06_SocialStatus.md`). Children operate at `Parent Status - 5` for social interactions only (otherwise treated at their parents' Status).
+   - **Dormant Higher Status:** A character may purchase a higher Status than the station they currently inhabit and controls when and how to reclaim it during play.
+   - **Rising Status in Play:** You may gain up to **`+9` Status** within your current 10-point band whenever allowed by your current group and the story. Crossing each full **10-point Status threshold** costs **1 Standard Royal Decree** (`10` through `50`) or **1 Greater Royal Decree** (`60+`), separate from the cost/requirements of joining a new group.
 
 2. **Spend Remaining Points on Personal Edges (Single-Purchase Only):**
    - **Tactical Edges:** Armor Step-Up (3 pts, max Expert), AP Battery Surge (4 pts: +1 AP at Lv 1, 5, 10), Hardened Frame (+HP / Diehard, 2 pts).

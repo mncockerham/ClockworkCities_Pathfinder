@@ -1,6 +1,6 @@
-# Social Class Equipment: Guild Craftsmen & Artisans (Status 26–55)
+# Social Class Equipment: Guild Craftsmen & Artisans (Status 25–55)
 
-- **Social Standing:** Master smiths, stonecutters, mechanists, clockmakers, apothecaries, and journeymen (Apprentices start at Status 21–33) in Ward 11 (Craft) and Ward 13.
+- **Social Standing:** Guild Craftsmen (Status 25–40), Master Artisans (Status 40–50), Guildmasters (Status 45–55), and Apprentices (Status 20–30) in Ward 11 (Craft) and Ward 13.
 - **Backing / Source of Supply:** Fully backed and equipped by their Trade Guild (e.g., Blacksmiths' Guild, Clockmakers' League, Apothecaries' Guild). High access to specialized precision tools, conditioned metals, and guild patents.
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 

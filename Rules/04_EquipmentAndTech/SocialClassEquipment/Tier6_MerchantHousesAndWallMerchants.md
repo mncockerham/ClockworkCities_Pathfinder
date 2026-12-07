@@ -1,6 +1,6 @@
 # Social Class Equipment: Merchant Houses & Wall Merchants (Status 30–90)
 
-- **Social Standing:** Standard Merchants (Status 30–70), mercantile federation masters, Wall Merchants (Status 80–90), trade house scions, and shipping fleet factors in Ward 13 (Luxury), the Merchant Ward, and sky-dock quarters.
+- **Social Standing:** Standard Merchants (Status 30–50, single business), Merchant Houses & Factors (Status 55–70, multiple businesses), and Wall Merchants (Status 80–90, multi-Spire businesses & outside holdings) in Ward 13 (Luxury), the Merchant Ward, and sky-dock quarters.
 - **Backing / Source of Supply:** Massive liquid family wealth, international trade cartels, and merchant fleet armories. Access to the finest luxury gear, imported goods, and private security retinues.
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 

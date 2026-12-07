@@ -12,69 +12,74 @@ Status = wealth = backing. You must spend at your station or fall; group/house b
 
 | Social Class | Start | End | Other |
 | --- | :---: | :---: | --- |
-| **Non-Citizens / Inner Warrens/Bonded** | `≤ 0` | `0` | No vote; see Low-Status Playability below |
-| **Penal & Indentured Restraint** | `1` | `10` | `1` Lifetime, `2` Long-Term, `3` Short-Term ≤1 yr, `4` , `5` Common Indentured, `6–10` Contractual Indentured Servants in respected workshops/households |
-| **Unskilled Physical  Day Labor** | `5` | `15` | |
+| **Non-Citizens / Inner Warrens / Bonded** | `≤ 0` | `0` | No vote; see Low-Status Playability below |
+| **Penal & Indentured Restraint** | `1` | `10` | `1` Lifetime, `2` Long-Term, `3` Short-Term ≤1 yr, `4` Court Bondsman, `5` Common Indentured, `6–10` Contractual Indentured Servants in respected workshops/households |
+| **Unskilled Physical Day Labor** | `5` | `15` | |
 | **Trusted Laborers** | `11` | `25` | |
 | **Freemen / Freewomen** | `15` | `30` | |
 | **Apprentices & Military Recruits** | `20` | `30` | |
-| **Active Duty** | `25` | `35` | `30 Retired` |
-| **Officers** | `35` | `45` | `40 Retired` |
-| **Comanders** | `55` | `65` | `50 Retired` |
+| **Active Duty** | `25` | `35` | `Retired 30` |
+| **Officers** | `35` | `45` | `Retired 40` |
+| **Senior Officers** | `45` | `55` | `Retired 45` |
+| **Commanders** | `55` | `65` | `Retired 50` |
 | **Guild Craftsmen** | `25` | `40` | |
-| **Constabulary** | `40` | `50` | `Retiered 40` |
-| **Consta Officers** | `50` | `60` | `Retiered 45` |
-| **Standard Merchants** | `30` | `45` | |
+| **Master Artisans** | `40` | `50` | |
+| **Guildmasters** | `45` | `55` | |
+| **Constabulary** | `40` | `50` | `Retired 40` |
+| **Constabulary Officers** | `50` | `60` | `Retired 45` |
+| **King's Guard** | `50` | `60` | `Retired 50` |
+| **King's Guard Officers** | `60` | `70` | `Retired 55` |
+| **Standard Merchants** | `30` | `50` | Runs a single business |
+| **Merchant Houses & Factors** | `55` | `70` | Runs multiple businesses, possibly across multiple Spires |
 | **Professional Organizations** | `45` | `60` | |
+| **Municipal / Ward Workers** | `30` | `40` | |
+| **Municipal / Ward Managers** | `40` | `50` | |
 | **Crown Servants** | `50` | `65` | |
 | **Academia & Students** | `40` | `50` | |
 | **Academia & Instructors** | `55` | `60` | |
 | **Academia & Administrators** | `60` | `65` | |
-| **Academia & Resarchers** | `60` | `70` | |
+| **Academia & Researchers** | `60` | `70` | |
 | **Lesser Nobility** | `55` | `65` | |
 | **Noble House Specialists** | `55` | `85` | |
-| **Standard Nobility** | `65` | `80` | Sword Right |
-| **Wall Merchants** | `80` | `90` | Sword Right |
-| **Great House Nobles** | `85` | `95` | Sword Right |
+| **Standard Nobility** | `65` | `80` | Sword Rights |
+| **Wall Merchants** | `80` | `90` | Sword Rights; runs businesses across multiple Spires and may hold property/holdings outside the Spires |
+| **Great House Nobles** | `85` | `95` | Sword Rights |
 | **Sovereign Apex** | `96` | `100` | NPC; `96` Royal Ministries, `97` Great House Heads, `98` Royalty backup lines, `99` Royal Family (~40 NPCs), `100` The King |
 
 ### Notes
 
-- **Character Creation Budget:** **12 Edge Points** (`Rules/_drafts/edges.md`); starting class costs $\lceil \text{Min Status}/10 \rceil$ (Freemen fixed at `5`; `+1` Sword Rights surcharge for Standard Nobles, Wall Merchants, Great Houses).
-- **Non-Linear Overlap & Institutional Gap:** Neighboring classes overlap by 10–15 points (e.g., top Unskilled Labor `18` > bottom Freeman `16`; top Lesser Noble `68` overlaps Standard Noble `65`), but **legal privileges (votes, Sword Rights) stay strictly bound to legal title/class**, never raw score alone. The **10-Point Institutional Gap (`71–79`)** strictly separates Standard Merchants (cap `70`) from Wall Merchants (floor `80`).
 - **Low-Status Playability (`0–30`):**
   - **Status `0`:** Nearly unplayable (non-citizen spared execution; must be a PC's bonded servant, killable at will, executed for any Status-loss crime unless the bond-holder absorbs the penalty).
   - **Status `1–20`:** Hard to play without another PC taking you as a Servant (viewed as untrustworthy and closely watched in polite society even as a PC's servant).
   - **Status `21–30`:** Somewhat more trusted and eligible as either Servant or Retainer, though still faces difficulty in most stories unless another PC sponsors them.
-- **Narrative Hierarchy & Vote Weight:**
-  Inner Warrens Nameless (0 vote) → Serfs & Debtors (0; <5% freed, 95% via 10 yrs military) → Foreigners → Freeman/woman (`1/10` vote; incl. enlisted & constables) → Guild man/woman (`½` vote; junior officers, students) → Merchant/Educated (`1` vote; BA or 3+ servants, mid officers, active King's Guard; lowest tier nobles socialize with) → Lesser Nobles (`1` vote; single city) → Guild Masters / College ranks / Privy Council / Major Merchants / Top Military (high deference, not lineage Noble) → Middle Nobility (noble quarter estate) → Upper Nobility (multi-city) → **25 Great Houses** (5–6+ cities) → Royal Family → King.
+- **Children's Functional Status (`Parent Status - 5`):** Children within each band have a functional Status **5 points lower than their parents** until they earn their own Status. **This functional Status is used only for interactions; for all other purposes (group membership, legal privileges, and resources), treat them as their parents' Status** (even if `Parent Status - 5` numerically falls below the band's starting floor).
+- **Strongly Hereditary Status:** Status in the Spire is strongly hereditary, even when it takes time to reach. For instance, the child of a Military Officer still starts as a Recruit, but will rapidly rise in rank to match their parent so long as they do not fail badly; conversely, the child of an Active Duty soldier must be truly exceptional to rise to Officer.
+- **Legal Visitors (Foreigners):** Legal, documented visitors are assigned a Status relative to their Status in their own country.
 
 ---
 
 ## 2. Class Membership, Mobility & Restrictions `[CANON]`
 
-- **How Class Is Held:** Noble/Royal = hereditary (birth, marriage, or explicit Royal Decree—wealth or office alone never grants nobility). Base Merchant = owning significant commercial assets (inn, warehouse, skyship—not a tiny stall or artisan craft shop). Wall Merchants = usually dynastic robber barons (fleets, multiple warhorses, Crown leases); rarely a qualifying house replaces a failing one. Military/University/Government depend on active service or enrollment/instruction.
-- **Parental Status & Leadership Caveat:** Children normally start at their parents' exact rank; if a parent holds an executive leadership post (Grand Guildmaster, House Patriarch, Commandant), the PC starts **just below** them. Marriage or formal adoption can confer any Edge-purchased status.
-- **Dual Status & Buying Higher Status:** On active duty, operational rank governs (a Duke's son enlisted as a private = Status `28` on duty); off duty, the PC chooses which status to present. Buying higher Status offers two paths: **Disowned/Unknown** (no group obligation, resources from assumed played Status) or **Serving** (resources from purchased Status, bound by both groups' rules). PCs who retire/discharge drop to retired Status (`½` active), unless they bought higher birth Status at creation.
+- **How Class Is Held:** Noble/Royal = hereditary (birth, marriage, or explicit Royal Decree—wealth or office alone never grants nobility). Merchant tiers reflect intentional major leaps in scale: **Standard Merchants** (`30–50`) run a single business, **Merchant Houses** (`55–70`) run multiple businesses (possibly across multiple Spires), and **Wall Merchants** (`80–90`) run businesses across multiple Spires and may hold property/holdings outside the Spires. Military, University, and Government depend on active service or employment.
+- **Parental Status:** Children within each band hold a functional Status **5 points below their parents** until they earn their own Status—used **only for interactions**; for all other purposes (group membership, privileges, and resources), treat them at their parents' Status. Marriage or formal adoption can confer any Edge-purchased Status.
+- **Dual Status & Buying Higher Status:** On active duty, operational rank governs; off duty, the PC chooses which Status to present. Buying higher Status offers two paths: **Disowned/Unknown** (no group obligation, resources from assumed played Status) or **Serving** (resources from purchased Status, bound by both groups' rules). PCs who complete long-term service retire to their chart's Retired Status, unless they bought higher birth Status at creation.
 - **Reflected Status:** Full-time retainers = `Employer Status - 20`; domestic household servants = `Employer Status - 30` (floor `Status 16`).
 - **Residential Mobility:** Citizens may live in Ward 13 or lower if they afford lease and upkeep; changing residence does not itself change legal class.
-- **Reclaiming Dormant Status vs. Rising in Class:** Players may buy higher Edge status than currently used and control when/how to reclaim it. Permanently **rising into an unearned higher class** requires concrete story justification **plus** paying every crossed tier's warrant cost (`1 Standard Group Writ`/step up to ~35; `1 Standard Royal Decree`/step into University `45+` / Lesser Noble `55+` / Standard Noble `65+`; `1 Greater Royal Decree` into Wall Merchant `80+` / Great House `85+`), with multi-tier jumps absorbing future rewards in escrow. Rising is admired; falling is scorned as moral/family failure.
-- **Two Forms of the Fall (Swift & Public):** (1) **Social Censure** (crime or severe taboo → disavowal & stripped titles), or (2) **Unpaid Bills & Complete Abandonment** (circle refuses to float debts → forced liquidation & move to a lower ward). Fallen Nobles may drop into Merchant class (noble title ceases to exist) and usually relocate to another Spire.
-- **Mandatory Class Restrictions (Noble & Merchant Only):** Out of all 15 Core Classes, **only Noble and Merchant have Status floors**:
-  - *Noble:* `< Status 55` loses 75% of high-society contacts (player keeps 25%); `< Status 65` revokes Sword Rights.
-  - *Merchant:* `< Status 30` loses 75% of commercial contacts/credit; Wall Merchant `< Status 80` revokes Sword Rights & armed retainers.
-- **70/30 Influence Class Rule:** **Noble** (High Society, Councils, University), **Merchant** (Commerce, Guilds, Banking, Freight), and **Grey Marketeer** (Warrens, Underworld, Smuggling, Fences) devote ~70% of networks to their primary sphere and ~30% cross-sphere.
+- **Starting & Rising Status:** Players buy starting Status at **`10 × Edge Cost`**. During play, a PC may rise up to **`+9` Status** (within their current 10-point band) whenever allowed by their current group and supported by the story. Crossing each full **10-point Status threshold** costs **1 Standard Royal Decree** from **`10` to `50`**, and **1 Greater Royal Decree** at **`60` and above** (multi-step jumps absorb future Decrees in escrow until paid). This Decree cost covers Status only and **does not include the cost or requirements of joining a new group**. Players who bought higher dormant Status at creation control when and how to reclaim it. Rising is admired; falling is scorned.
+- **Two Forms of the Fall (Swift & Public):** (1) **Social Censure** (crime or severe taboo → disavowal & stripped titles), or (2) **Unpaid Bills & Complete Abandonment** (circle refuses to float debts → forced liquidation & move to a lower ward). Fallen Nobles may drop into Merchant class (noble title ends) and usually relocate to another Spire.
+- **Focused + Open Influence Networks:** **Noble**, **Merchant**, and **Grey Marketeer** use the **Focused + Open** `Understanding` split (`5→10` class-aligned Focused slots + `CHA + 1/2` Open slots; see `Rules/02_SkillsAndFeats/Skills.md`).
 - **Ward Access & Escort:** Anyone accompanied by a companion meeting a ward's entry status (or holding a formal summons) enters freely if group tolls/fees are covered.
 
 ---
 
 ## 3. Social Culture, `Understanding` vs. `Obligation` & Grey Market `[CANON]`
 
-- **Prejudice Is Civilizational, Not Biological:** Spire citizens despise savage frontier raiders regardless of ancestry; an Orc born in the Spire or wearing a guild/military uniform is accepted by rank and standing.
-- **Victorian Sexism vs. Exceptionalism (Cancellation Rule):** Strong gender norms exist in-world (e.g., constables 95% male), but Victorian exceptionalism grants equal respect to anyone excelling against norms—**mechanically these always cancel out** so players play any gender/class freely.
+- **Prejudice Is Civilizational, Not Biological:** Spire citizens despise savage frontier raiders regardless of ancestry; citizens born in the Spire or serving in a guild/military are judged by rank and standing.
+- **Victorian Sexism vs. Exceptionalism (Cancellation Rule):** Strong gender norms exist in-world, but Victorian exceptionalism grants equal respect to anyone excelling against norms—**mechanically these always cancel out** so players play any gender/class freely.
 - **`Understanding` vs. `Obligation`:**
   - *`Understanding` (Intel & Access):* Knows what groups do (legal/illegal), who members are, and how to approach safely. Status opens doors; getting sensitive intel still needs `Understanding` or leverage. Pushing boundaries for a d20 roll triggers an **Inquisitive Ripple** (Storyteller always warns players first).
   - *`Obligation` (Compelled Behavior, No Roll):* Recognized debts (`Tier 1 Trivial` to `Tier 5 Life Debt`). Targets comply even if they resent you, because defaulting inflicts catastrophic Social Standing loss. Max-tier call discharges it; 1 tier below steps down by 1; 2+ tiers below is reusable ~1/week.
+  - **`[Politician]` NPC Tag (`CreatureCodex/02_NPCs.md`):** Applicable to any NPC (standalone or with `[Civilized]`/`[Protected]`): (1) must be **one of the 4 highest-Status individuals** in their area, (2) **owes 3 Obligations** to the person they report to, and (3) **is owed at least 4 Obligations** from people in their community.
 - **Grey Market Canon:** Sells legal goods illegally; capped at **80%** (one-off) and **90%** (bulk) of retail to avoid guild retaliation.
 
 ---
@@ -120,4 +125,4 @@ Status = wealth = backing. You must spend at your station or fall; group/house b
   - **Royal Decree (*"In the King's Name"*):** Apex Crown Decree; grants Item `11–12` relics or slot-free `Q10` items, outranking all House/Guild/Faction authority.
   - **3 Tiers:** *Lesser* (1 item, no replacement if lost), *Standard* (level-appropriate catalog gear, auto-replaced), *Greater* (unique/overpowered item with explicit `gp` cap; if lost, converts to Standard Writ/Decree up to that `gp` value).
   - **Honors, Positions & Punishments:** Directly add to or penalize any `Share` / `Item / Quality` / `Consumables` / slot value (capped at `Item 10`/`Quality 10` without Royal Decree; min `1/1`, `0 gp` `Share`).
-- **Retainers & Servants (`Rules/05_MountsAndRetainers/retainers.md`):** Zero cost/untracked. **Levels & HP:** Core-Class Retainers = $\lceil \text{PC Level} / 3 \rceil$ (min `1`); NPC-Class Retainers = $\max(1, \text{PC Level} - 2)$; Servants = $\lceil \text{PC Level} / 2 \rceil$; all **Servants and NPC-Class Retainers** use **`[Civilized]` HP generation**. **Pre-Story & Trade-Out:** Retainers/Servants not assigned as a PC boost must be assigned **before a story starts** and take **1 week** to trade out when unavailable. Social Status `60–90` grants `1–4` Retainers and `2–8` Servants, assignable to any PC or defined by the player for their role (**NPC-only class limit:** NPC Servants use NPC classes and NPC Retainers can be any class; PCs of any class may fill Servant or Retainer slots, allowing e.g. Status `60` to grant improved rights to **3 PCs**, with the major restriction that **only 1 [the Retainer] can be armed**). Influence classes (`Noble`, `Merchant`, `Grey Marketeer`) gain **+1 / +2 / +3** bonus Retainers at Lv `1 / 5 / 10`. **GM-Played & No Damage Soak:** Retainers are loyal to the owning player, **played by the GM** (player gives **free voice orders** for the GM to implement), and **never passively soak incoming damage**; 1 slot can employ 2 fellow PCs part-time. **Assigned PCs (Mutual Consent, Upward-Only):** PC-granted Retainer/Servant levels **only apply when both players agree, and either player can remove it at any time**; they **never decrease** the PC's Status or equipment—(1) raising effective Status to the role's reflected Status (`-20` Retainer / `-30` Servant, min `16`) if higher than base, and (2) granting better Retainer/Servant-tier equipment (`()` replacement) as approved by the granting PC. **Sword Rights:** Entitled peers (`65–95`) should carry **rapiers** almost exclusively (carrying anything else draws notice/judgment); **Retainers** in livery may carry **any normal `1d6` weapon except a rapier**.
+- **Retainers & Servants (`Rules/05_MountsAndRetainers/retainers.md`):** Zero cost/untracked. **Levels & HP:** Core-Class Retainers = $\lceil \text{PC Level} / 3 \rceil$ (min `1`); NPC-Class Retainers = $\max(1, \text{PC Level} - 2)$; Servants = $\lceil \text{PC Level} / 2 \rceil$; all **Servants and NPC-Class Retainers** use **`[Civilized]` HP generation**. **Pre-Story & Trade-Out:** Retainers/Servants not assigned as a PC boost must be assigned **before a story starts** and take **1 week** to trade out when unavailable. Social Status `60–90` grants `1–4` Retainers and `2–8` Servants, assignable to any PC or defined by the player for their role (**NPC-only class limit:** NPC Servants use NPC classes and NPC Retainers can be any class; PCs of any class may fill Servant or Retainer slots, allowing e.g. Status `60` to grant improved rights to **3 PCs**, with the major restriction that **only 1 [the Retainer] can be armed**). Influence classes (`Noble`, `Merchant`, `Grey Marketeer`) gain **+1 / +2 / +3** bonus Retainers at Lv `1 / 5 / 10`. **GM-Played & No Damage Soak:** Retainers are loyal to the owning player, **played by the GM** (player gives **free voice orders** for the GM to implement), and **never passively soak incoming damage**; 1 retainer slot can employ **1 fellow PC** part-time. **Assigned PCs (Mutual Consent, Upward-Only):** PC-granted Retainer/Servant levels **only apply when both players agree, and either player can remove it at any time**; they **never decrease** the PC's Status or equipment—(1) raising effective Status to the role's reflected Status (`-20` Retainer / `-30` Servant, min `16`) if higher than base, and (2) granting better Retainer/Servant-tier equipment (`()` replacement) as approved by the granting PC. **Sword Rights:** Entitled peers (`65–95`) should carry **rapiers** almost exclusively (carrying anything else draws notice/judgment); **Retainers** in livery may carry **any normal `1d6` weapon except a rapier**.

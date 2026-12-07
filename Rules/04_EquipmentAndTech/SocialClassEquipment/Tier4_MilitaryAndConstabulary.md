@@ -1,6 +1,6 @@
-# Social Class Equipment: Military, Constabulary & King's Guard (Status 26–65)
+# Social Class Equipment: Military, Constabulary & King's Guard (Status 25–70)
 
-- **Social Standing:** Enlisted recruits (Status 21–33), line soldiers in Ward 2 (Military), precinct constables, city fortress sentries, military officers, and elite King's Guard (Status 26–65).
+- **Social Standing:** Enlisted recruits (Status 20–30), Active Duty & Military Officers/Commanders (Status 25–65), Constabulary & Constabulary Officers (Status 40–60), and elite King's Guard & Officers (Status 50–70).
 - **Backing / Source of Supply:** Fully armed, armored, and provisioned by the Crown, Ward Magistrates, and Municipal Armories. High-standard military-spec gear, standardized Neither munitions, and legal authority to bear heavy arms in public.
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 

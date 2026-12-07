@@ -42,7 +42,7 @@ Holding high social status provides undeniable physical and social access, but d
 ### Sword Rights: Firm Law & Custom (No Workarounds)
 In Spire jurisprudence, the division of **Sword Rights** is absolute:
 - **Firm Law & Custom (Zero Loopholes):** Custom and Spire statutes are rigid and unwavering. There are **no clever legal workarounds, special registry loopholes, or backdoor exceptions**—Sword Rights belong strictly to legal title/class, never merely to raw Status score:
-  - **Lesser Nobility (Status 55–68):** Do **NOT** have sword rights under any circumstances—even if a prestigious ward governor or magistrate reaches Status 65–68 and overlaps the lower edge of Standard Nobility. They cannot carry dueling blades (rapiers, smallswords, court sabers) in public wards.
+  - **Lesser Nobility (Status 55–65):** Do **NOT** have sword rights under any circumstances. They cannot carry dueling blades (rapiers, smallswords, court sabers) in public wards.
   - **Standard Nobility (Status 65–80), Wall Merchants (80–90), and Great Houses (85–95):** Hold full legal sword rights and the recognized right to open-carry dueling swords in public wards.
 - **No Compromise on Class Prerogatives:** Lesser nobles who attempt to carry a dueling blade by buying honorary military titles, claiming civil magistrate exemptions, or inventing novel pretexts will have the weapon confiscated on the spot and face public censure from the King's Guard. Class privileges are jealously guarded by the higher nobility, and the Crown permits no blurring of these lines.
 
@@ -51,13 +51,11 @@ Status is fundamentally tied to the household and family unit:
 - If a humble guild craftsman (Status 30) somehow manages to marry a lesser noble's daughter (Status 60), **and they move into the manor house of his new wife**, the craftsman and his children are socially acknowledged and treated as **Lesser Nobility (Status 60)**.
 - Conversely, if that same noble daughter moves down into the craftsman's cramped tenement in Ward 11, the household's effective daily standing drops to reflect the artisan quarter they inhabit.
 
-### Parental Conferred Status Rule (Parental & Institutional Standing)
+### Parental Conferred Status Rule (`Parent Status - 5`)
 A character's baseline social standing is derived directly from their parents' standing within their household, lineage, or institution:
-- **Standard Baseline (Same Rank as Parents):** For the vast majority of society (laborers, freemen, craftsmen, soldiers, junior merchants, academics), children **start at the exact same rank as their parents**. A carpenter's or beat constable's child holds the recognized social standing of that family and community stratum.
-- **The Leadership Caveat (Children Start Below Leaders):** When parents hold a **leadership role** in an organization, dynasty, or guild (e.g., Guildmasters, Fortress Commandants, Merchant Barons, House Patriarchs, or titled Nobles), the PC **cannot start at that apex leadership rank**. Instead, the PC starts **just below the parent** (typically within the same broad class bracket or 1–5 points lower), reflecting junior family or junior officer standing:
-  - *Example (Guildmaster Parent, Status 52):* The child does not start as a Grand Guildmaster; they start just below as a respected Master Artisan or Senior Craftsman (Status 45–50).
-  - *Example (Great House Patriarch, Status 95):* The child does not hold sovereign patriarch status; they start as a recognized Great House scion (Status 85–90).
-- **Institutional Weight:** The child enjoys the legal protections, household privileges, and social deference of their family's standing by default, unless formally disowned, cast out, or bankrupted.
+- **Children's Functional Status:** Children within each band have a functional Status **5 points lower than their parents** until they earn their own Status.
+- **Interactions Only:** **This functional Status is used only for social interactions; for all other purposes (group membership, legal privileges, and resources), treat them at their parents' Status**—even if `Parent Status - 5` numerically falls below the band's starting floor.
+- **Strongly Hereditary Advancement:** Status in the Spire is strongly hereditary, even when it takes time to reach. For instance, if a character's parent is a Military Officer, they still start as a Recruit, but will rapidly rise in rank to match their parent so long as they do not fail badly. On the other hand, if their parent was Active Duty, they must be truly exceptional to rise to Officer.
 
 
 ### Retainer Social Status (The -20 Reflected Status Rule)
@@ -103,24 +101,20 @@ When a character holds dual statuses, the following rules apply:
 - **Purchasing a Higher Dormant Status (Player Control of Narrative Arc):**
   - A player character **can deliberately purchase a higher Social Class at character creation than the station they currently inhabit** (e.g. paying the Edge Points for Wall Merchant or Noble while starting play living in the Warrens or serving as an enlisted private).
   - **Player Controls How & When Proper Status is Reclaimed:** The player retains complete control over how and when their character reclaims their proper status. Whenever the player decides their character's redemption arc reaches its turning point (producing a hidden signet ring, settling an old family debt, or revealing their true heritage), their full purchased status is restored without Storyteller gatekeeping.
-- **Rising Into an Unearned Higher Social Class During Play (3-Step Warrant Gate + Escrow Rule):**
-  - Climbing into a **new, previously unearned Social Class** during a campaign requires **concrete in-story justification** (marriage into a recognized house, acquiring qualifying commercial vessels/warehouses, senior regimental/collegium appointment, or an explicit royal patent) **plus paying the warrant cost for every tier crossed** (see *Resources & Wealth* in the *Rules Book*): **1 Standard Group Writ** per step for working/entry guild-military climbs (`Status ≤ 0` up to `~35`), **1 Standard Royal Decree** per step for upper institutional and noble climbs (`University 45+`, `Lesser Noble 55+`, `Standard Noble 65+`), and **1 Greater Royal Decree** to enter the apex (`Wall Merchant 80+` or `Great House 85+`).
-  - **No Free Rung-Skipping (Escrow Rule):** If a major story event vaults a character across multiple tiers at once, their Social Status updates immediately in the story, **but future earned Writs and Royal Decrees are automatically absorbed in escrow** until every crossed rung is paid off.
+- **Starting & Rising Status (Decree Gate & Escrow Rule):**
+  - Players buy starting Status at **`10 × Edge Cost`** (`0–90`). During play, a PC may rise up to **`+9` Status** within their current 10-point band whenever allowed by their current group and supported by the story.
+  - Crossing each full **10-point Status threshold** costs **1 Standard Royal Decree** from **`10` to `50`**, and **1 Greater Royal Decree** at **`60` and above** (multi-step jumps absorb future Decrees **in escrow** until paid). This Decree cost covers Status only and **does not include the cost or requirements of joining a new group**. *(Reclaiming dormant Status already paid for at character creation requires no Decree).*
 
-### Mandatory Class Restrictions: Noble & Merchant Only
-Across the entire Spire setting and class system:
-- **The Only Restricted Classes:** **Noble** and **Merchant** are the **only two character classes with mandatory social class requirements**. All other 13 core classes (Chirurgeon, Clockwork Engineer, Clockwork Rifleman, Grey Marketeer, Marksman, Officer, Pugilist, Rake, Scholar, Scout, Soldier, Survivor, and WarRider) can be played freely across any social stratum (Status $\le 0$ to 100) without losing class features, combat abilities, or directives.
-- **Consequences of Falling Below Class Thresholds:**
-  - **Noble (Floor Status 55):** If a Noble falls below Status 55 (or is stripped of title/disowned), they retain general combat feats, but **immediately lose 3/4 (75%) of all high-society connections, patrons, and council favors** (the player chooses which 25% remains loyal), and sovereign writs/retinues are suspended. Crucially, if falling below Status 65, **they immediately forfeit their legal sword rights**; openly carrying a dueling blade becomes an arrestable crime.
-  - **Merchant (Floor Status 30 / Wall Merchant Floor 80):** If a Merchant defaults, goes bankrupt, or is blacklisted below Status 30, they **immediately lose 3/4 (75%) of commercial connections, lines of credit, and guild favors** (the player chooses which 25% remains loyal). For Wall Merchants who fall below Status 80, **they immediately forfeit both legal sword rights and the legal right to field armed corporate retainers** in public wards.
+### Class Social Prerequisites
+Only the **Noble** and **Merchant** Core classes have Social Class prerequisites—see the **Classes Book** (*Noble* and *Merchant* chapters) for exact eligibility and loss-of-status rules. All other Core classes may be played freely across any social stratum.
 
 ## 2. Institutional Departures: Retirement, Cause & Disgrace
 
 Because institutional backing anchors status, leaving a service or guild alters your standing:
 
 ### 1. Military, Constabulary & King's Guard Departures
-- **Honorable Retirement (-10 Status Shift):** When a soldier, watch officer, or King's Guard veteran steps down honorably, they lose the active coercive authority of the uniform but retain deep civic deference and veteran standing. They reduce their active service status by **-10 points** (e.g., an active Captain at Status 55 retires honorably to Status 45).
-- **Discharge With Cause (-10 Status Shift + Loss of Honors):** Dismissal for incompetence, administrative failure, or mutual parting drops the character by **-10 points** and forfeits veteran pensions and official letters of recommendation.
+- **Honorable Long-Term Retirement (Chart Retired Status):** Long-term veterans who retire honorably transition to the **Retired Status** listed for their rank on the Social Scale below (`Active Duty → 30`, `Officers → 40`, `Senior Officers → 45`, `Commanders → 50`, `Constabulary → 40`, `Constabulary Officers → 45`, `King's Guard → 50`, `King's Guard Officers → 55`)—a civic reward for long-term service.
+- **Discharge With Cause:** Dismissal for incompetence or administrative failure forfeits retirement status, pensions, and letters of recommendation.
 - **Dishonorable Discharge (Court-Martial to Prisoner or Bondsman):** Serious offenses (desertion, insubordination, theft, or mutiny) strip all previous status immediately:
   - *Dereliction & Theft of Property:* Drops to **Status 4 (Bondsman)**, serving an adjudicated term of forced labor.
   - *Violence & Mutiny:* Drops to **Status 2 or 3 (Prisoner)**, serving multi-year or 1-year hard labor in the penal sump-mines.
@@ -137,36 +131,47 @@ Because institutional backing anchors status, leaving a service or guild alters 
 
 ## 3. The 0–100 Social Class Hierarchy
 
-Social class is **not purely linear**: each social class (and each rank band within major institutions) spans a **10 to 15 point range** with intentional overlap across neighboring strata. While the overall societal order does not change, personal reputation, reliability, and prosperity create overlap at the margins—the most respected **Unskilled Physical Laborer (`18`)** carries slightly more standing than the least respected **Freeman (`16`)**, a veteran **Trusted Laborer (`24`)** outranks a raw **Apprentice/Recruit (`21`)**, and a premier **Lesser Noble** municipal governor (`68`) holds greater daily social weight than an impoverished **Standard Noble** baron (`65`), even though legal privileges (votes, Sword Rights) stay strictly bound to legal class and title.
+Neighboring bands overlap across the 0–100 scale, while hard legal prerogatives (votes, guild charters, Sword Rights) stay strictly bound to legal title and class.
 
-```
-[  <= 0  ] Non-Citizens (Warrens Outcasts, Unregistered Migrants, Outlaws)
-[  1 - 10] Levels of Restraint & Penal Bondage (Convicts 1–5; Respected Indentured 6–10)
-[  6 - 18] Physical Labor (Unskilled — Ditch Diggers 6–12 to Veteran Work-Gang Leads 13–18)
-[ 11 - 24] Trusted Laborers (Dock Stevedores, Boiler Stokers, Master Riggers)
-[ 16 - 30] Freemen & Freewomen (Skilled, Unaffiliated — Struggling 16 to Prosperous 30)
-[ 21 - 33] Apprentices & Enlisted Military Recruits (First-Year 21 to Senior 33)
-─────────────────────────── [ OVERLAPPING SECTORS ] ───────────────────────────
-[ 26 - 55] Guild Craftsmen & Artisans
-[ 26 - 65] Military & Constabulary Career Ladder
-[ 30 - 70] Standard Merchants (Shopkeeper to Large Merchant House Factor)
-           [ 10-POINT MERCHANT INSTITUTIONAL GAP: 71–79 ]
-[ 45 - 70] Academia & University Collegium
-[ 55 - 68] Lesser Nobility (Working Gentry, Governors & Magistrates — No Sword Rights)
-[ 65 - 80] Standard Nobility (Landed Barons, Shire Lords & Viscounts — Sword Rights)
-[ 80 - 90] Wall Merchants (Ultra-Wealth Dynasties & Sky-Shipping Barons)
-[ 85 - 95] Great House Nobles (Scions, Heirs & Patriarchs/Matriarchs)
-───────────────────────────── [ THE APEX: 96–100 ] ────────────────────────────
-[   96   ] Royal Ministry Appointed (Cabinet Ministers & High Judges while serving)
-[   97   ] Great House Heads (The 25 Sovereign Spire Patriarchs/Matriarchs)
-[   98   ] Royalty (Dynastic backup lines, 2nd & 3rd generation of previous King)
-[   99   ] The Royal Family (The Sovereign's Immediate Household & Crown Prince)
-[  100   ] The King of Arclean (Absolute Sovereign)
-```
+| Social Class | Start | End | Other |
+| --- | :---: | :---: | --- |
+| **Non-Citizens / Inner Warrens / Bonded** | `≤ 0` | `0` | No vote; see Low-Status Playability |
+| **Penal & Indentured Restraint** | `1` | `10` | `1` Lifetime, `2` Long-Term, `3` Short-Term ≤1 yr, `4` Court Bondsman, `5` Common Indentured, `6–10` Contractual Indentured Servants in respected workshops/households |
+| **Unskilled Physical Day Labor** | `5` | `15` | |
+| **Trusted Laborers** | `11` | `25` | |
+| **Freemen / Freewomen** | `15` | `30` | |
+| **Apprentices & Military Recruits** | `20` | `30` | |
+| **Active Duty** | `25` | `35` | `Retired 30` |
+| **Officers** | `35` | `45` | `Retired 40` |
+| **Senior Officers** | `45` | `55` | `Retired 45` |
+| **Commanders** | `55` | `65` | `Retired 50` |
+| **Guild Craftsmen** | `25` | `40` | |
+| **Master Artisans** | `40` | `50` | |
+| **Guildmasters** | `45` | `55` | |
+| **Constabulary** | `40` | `50` | `Retired 40` |
+| **Constabulary Officers** | `50` | `60` | `Retired 45` |
+| **King's Guard** | `50` | `60` | `Retired 50` |
+| **King's Guard Officers** | `60` | `70` | `Retired 55` |
+| **Standard Merchants** | `30` | `50` | Runs a single business |
+| **Merchant Houses & Factors** | `55` | `70` | Runs multiple businesses, possibly across multiple Spires |
+| **Professional Organizations** | `45` | `60` | |
+| **Municipal / Ward Workers** | `30` | `40` | |
+| **Municipal / Ward Managers** | `40` | `50` | |
+| **Crown Servants** | `50` | `65` | |
+| **Academia & Students** | `40` | `50` | |
+| **Academia & Instructors** | `55` | `60` | |
+| **Academia & Administrators** | `60` | `65` | |
+| **Academia & Researchers** | `60` | `70` | |
+| **Lesser Nobility** | `55` | `65` | |
+| **Noble House Specialists** | `55` | `85` | |
+| **Standard Nobility** | `65` | `80` | Sword Rights |
+| **Wall Merchants** | `80` | `90` | Sword Rights; runs businesses across multiple Spires and may hold property/holdings outside the Spires |
+| **Great House Nobles** | `85` | `95` | Sword Rights |
+| **Sovereign Apex** | `96` | `100` | NPC; `96` Royal Ministries, `97` Great House Heads, `98` Royalty backup lines, `99` Royal Family (~40 NPCs), `100` The King |
 
 ---
 
-### Tier I: Non-Citizens & Penal Restraint ($\le 0$ to 10)
+### Non-Citizens & Penal Restraint ($\le 0$ to 10)
 
 | Status | Station & Classification | Legal Standing & Setting Realities |
 | :---: | :--- | :--- |
@@ -179,110 +184,72 @@ Social class is **not purely linear**: each social class (and each rank band wit
 
 ---
 
-### Tier II: Working Free Citizens (6 to 33, Overlapping Ranges)
+### Working Free Citizens (5 to 30)
 
 | Status | Station & Classification | Legal Standing & Setting Realities |
 | :---: | :--- | :--- |
-| **6–18** | **Physical Labor (Unskilled / Zero Trust)** | Pure brute muscle with no sensitive trust: ditch diggers, rubble movers, scrap carriers, field weeders, basic hand-carters (`6–12`), rising to veteran, reliable work-gang leads and heavy haulers (`13–18`). Full free citizen status; the most respected unskilled laborers (`16–18`) match or slightly exceed the least respected unaffiliated Freemen (`16`). |
-| **11–24** | **Trusted Laborers** | Labor requiring tool familiarity, machinery care, or personal reliability: dock stevedores/cargo haulers, high-pressure boiler stokers, warehouse inventory movers, Spire cable riggers. Entry hands (`11–18`) overlap Unskilled Labor, while veteran head stevedores and boiler chiefs (`19–24`) overlap Freemen and newly enlisted Apprentices/Recruits. |
-| **16–30** | **Freemen / Freewomen (Unaffiliated)** | Skilled individuals (carpenters, independent smiths, seamstresses, freelance mechanics, caravan teamsters) who **lack guild or house backing**. Struggling or disreputable freelancers (`16–18`) sit at or slightly below the most respected Unskilled Laborers, while prosperous, locally renowned independent tradesfolk (`25–30`) overlap Apprentices/Recruits and entry Guild Journeymen/Shopkeepers. |
-| **21–33** | **Apprentices & Recruits** | Registered trade guild apprentices (clockmakers, masons, apothecaries) and enlisted recruits in the Crown Army or Ward Watch. **Formal institutional backing officially begins here.** First-year apprentices and raw recruits (`21–26`) sit below veteran Trusted Laborers and thriving Freemen, while final-year master's apprentices and senior recruits (`27–33`) overlap newly licensed Journeymen and Beat Constables. |
+| **5–15** | **Unskilled Physical Day Labor** | Brute muscle with no sensitive trust: ditch diggers, rubble movers, scrap carriers, field weeders, hand-carters. Full free citizen status. |
+| **11–25** | **Trusted Laborers** | Labor requiring tool familiarity, machinery care, or personal reliability: dock stevedores, boiler stokers, warehouse inventory movers, Spire cable riggers. |
+| **15–30** | **Freemen / Freewomen (Unaffiliated)** | Independent skilled tradesfolk (carpenters, seamstresses, freelance mechanics, teamsters) who lack guild or house backing. |
+| **20–30** | **Apprentices & Military Recruits** | Registered trade guild apprentices and enlisted recruits in the Crown Army or Ward Watch. Formal institutional backing begins here. |
 
 ---
 
-### Tier III: Overlapping Middle Institutions (26 to 70)
+### Overlapping Middle Institutions (25 to 70)
 
-#### 1. Guild Craftsmen & Artisans (Floor 26 — Ceiling 55)
-*Craft status is permanent once earned; craftsmen always retain their status. Rank bands overlap by 5–7 points:*
-- **26–38:** Registered Guild Journeyman (licensed craftsperson, full livery voting rights).
-- **33–45:** Senior Craftsman / Workshop Foreman (operates an authorized shop, trains apprentices).
-- **40–52:** Master Craftsman / Guild Warden (recognized master artisan, technical patent holder).
-- **45–55:** Grand Guildmaster (commands an entire trade livery company within a Ward).
+#### 1. Guilds (25 to 55)
+*Craft status is permanent once earned; craftsmen always retain their status:*
+- **25–40 — Guild Craftsmen:** Registered guild journeymen and workshop craftspeople.
+- **40–50 — Master Artisans:** Recognized master artisans, shop foremen, and technical patent holders.
+- **45–55 — Guildmasters:** Leaders commanding an entire trade livery company within a Ward.
 
-#### 2. Military & Constabulary Career Ladder (Floor 26 — Ceiling 65)
-*Active service standing; drops -10 points upon honorable retirement. Rank bands overlap:*
-- **26–38:** Military Regular / Beat Constable (completed recruit training, authorized service sidearm).
-- **33–45:** Corporal / Sergeant / Watch Sergeant (squad command, precinct gate authority).
-- **40–52:** Commissioned Lieutenant / Precinct Inspector (ward investigatory lead, garrison command).
-- **48–60:** Army Captain / Constabulary Commander (commands fortified redoubts, garrison forts, or ward watch).
-- **55–65:** Colonel / Fortress Commandant / King's Guard Senior Officer (regimental command; prestige equals lesser and middle nobility).
+#### 2. Military, Constabulary & King's Guard (25 to 70)
+*Long-term service retires to the Retired Status shown on the chart:*
+- **Military:** **Active Duty (`25–35`, Retired `30`)**, **Officers (`35–45`, Retired `40`)**, **Senior Officers (`45–55`, Retired `45`)**, **Commanders (`55–65`, Retired `50`)**.
+- **Constabulary:** **Constabulary (`40–50`, Retired `40`)**, **Constabulary Officers (`50–60`, Retired `45`)**.
+- **King's Guard:** **King's Guard (`50–60`, Retired `50`)**, **King's Guard Officers (`60–70`, Retired `55`)**.
 
-#### 3. Academia & University Collegium (Floor 45 — Ceiling 70)
-*Transitions into civil office or drops -10 points upon emeritus retirement. Rank bands overlap:*
-- **45–56:** University Graduate / Licensed Solicitor / Sanatorium Resident Physician.
-- **51–63:** Senior Academic Fellow / Crown Magistrate / Hospital Chief of Surgery.
-- **58–70:** Collegium Chair / Assize Circuit Judge / Research Director / Chancellor of the University Collegium.
+#### 3. Professional Organizations, Crown Servants & Academia (40 to 70)
+- **Professional Organizations (`45–60`):** Licensed surveyors, barristers, assayers, and chartered specialists.
+- **Crown & Municipal Officials (`30–65`):** **Municipal / Ward Workers (`30–40`)**, **Municipal / Ward Managers (`40–50`)**, and **Crown Servants (`50–65`)** (active employment only).
+- **Legal Visitors (Foreigners):** Legal, documented visitors are assigned a Status relative to their Status in their own country.
+- **Academia (`40–70`):** **Students (`40–50`)**, **Instructors (`55–60`)**, **Administrators (`60–65`)**, **Researchers (`60–70`)**.
 
 ---
 
-### Tier IV: The Merchant Spectrum (Standard Merchants vs. Wall Merchants)
+### The Merchant Spectrum (Three Intentional Scale Jumps)
 
-There are two completely distinct categories of Merchants separated by an unbridgeable **10-Point Institutional Gap (Status 71–79)**:
+The jumps between **Standard Merchants (`30–50`)**, **Merchant Houses (`55–70`)**, and **Wall Merchants (`80–90`)** are intentional—each marks a major structural leap in commercial scale:
 
-#### 1. Standard Merchants (Floor 30 — Ceiling 70)
-*Covers all standard commercial trade, from small stalls to multi-vessel trading operations, with overlapping 15-point rank bands:*
-
-| Status | Mercantile Role & Assets Owned | Economic Scope & Reach |
+| Status | Merchant Tier | Economic Scope & Scale |
 | :---: | :--- | :--- |
-| **30–45** | **Corner Shopkeeper & Rug Merchant** | Operates a small retail stall, street-corner carpet shop, or small trade counter. Modest liquid capital; overlaps thriving Freemen at `30`. |
-| **42–57** | **Innkeeper, Town Trader & Wholesale Factor** | Owns a permanent municipal inn, neighborhood tavern, livery stable, warehouse storage, or regional river/caravan freight line. |
-| **55–70** | **Shipmaster & Merchant House Factor** | Owns and operates **their own functional airship or sea cargo vessel**; directs a licensed commercial house and holds local import supply contracts. |
-
-> [!IMPORTANT]
-> **The 10-Point Institutional Gap (Status 71 to 79):**
-> Standard Merchants **cap out at Status 70**. Between Status 71 and 79 sits an insurmountable legal and aristocratic gulf. Standard commercial trade—no matter how profitable—cannot simply "drift" into Wall Merchant status. Wall Merchants belong to an exclusive, sovereign-chartered financial caste holding private arms bunkers, outer-spire land concessions, and multi-airship fleets.
-
-#### 2. Wall Merchants (Floor 80 — Ceiling 90)
-*The nouveau riche robber barons who hold private arms bunkers, outer-spire mining concessions, and continent-spanning air fleets:*
-
-| Status | Station & Dynasty Scope | Economic & Political Authority |
-| :---: | :--- | :--- |
-| **80–85** | **Wall Merchant Junior Scion & House Factor** | Member of a recognized Wall Merchant family; oversees major Spire shipping yards and regional commodity monopolies. |
-| **84–90** | **Wall Merchant Dynasty Partner & Leader** | Direct partner or ruling robber baron of a Wall Merchant firm; commands multi-spire airship fleets, finances Great Noble estates, and holds Crown mining leases, overlapping Great House Nobles (`85–90`). |
+| **30–50** | **Standard Merchants** | Runs a **single business** (shop, inn, trade counter, or single local route). |
+| **55–70** | **Merchant Houses & Factors** | Runs **multiple businesses**, possibly spanning multiple Spires, holding wholesale contracts and cargo fleets. |
+| **80–90** | **Wall Merchants** | Sovereign-chartered dynasties running **businesses across multiple Spires** and holding **property/holdings outside the Spires** (land concessions, mines, airship armadas). Holds **Sword Rights**. |
 
 ---
 
-### Tier V: Nobility Ladder (Lesser, Standard & Great House Nobles)
+### Nobility Ladder (55 to 95)
 
-Nobles hold ancient blood prestige and crown land stewardship, structured into three overlapping brackets:
+#### 1. Lesser Nobility (55 to 65) & Noble House Specialists (55 to 85)
+- **Lesser Nobility (`55–65`):** Working gentry, estate bailiffs, rent collectors, and municipal appointees who must work an active post to maintain standing. **Do NOT hold Sword Rights.**
+- **Noble House Specialists (`55–85`):** Specialists attached to a Standard Noble or higher-status household for a defined institutional role.
 
-#### 1. Lesser Nobility (Status 55 to 68)
-*Nobles who must work for a living—not by choice, but out of financial and family necessity:*
+#### 2. Standard Nobility (65 to 80)
+- Landed barons, viscounts, and hereditary peers managing Spire residential circles or provincial shires. Holds **Sword Rights**.
 
-Lesser nobles are the working executive arm of the aristocracy. Unlike standard landed peers who live off rents and leisure, **lesser nobles must work an active profession to maintain their lifestyle and standing**:
-- **Administrative & Political Appointees:** They serve as municipal governors, crown magistrates, precinct adjudicators, and ward registrars.
-- **Estate & Rent Managers:** They are the individuals assigned by senior Nobles or Great Houses to do the gritty, day-to-day work of **managing holdings, inspecting tenants, auditing accounts, and collecting the rent**.
-- **Working Commissions:** They serve as career military officers, naval attachés, or bureaucratic overseers for crown combines.
-
-| Status | Noble Rank & Estate Scope | Societal Privileges & Authority |
-| :---: | :--- | :--- |
-| **55–68** | **Lesser Noble (Working Gentry & Appointees)** | Working noble executives: impoverished rural gentry (`55–58`), estate bailiffs and rent collectors (`58–63`), up to prestigious municipal ward governors and senior magistrates (`64–68`). Highly respected Lesser Nobles overlap low-standing Standard Nobles (`65–68`), **but do NOT hold sword rights under any circumstances** (open sword carry is strictly reserved for Standard Nobility peerage, Wall Merchants, Great Houses, and commissioned military/guard officers). |
-
-#### 2. Standard Nobility (Status 65 to 80)
-*Landed peers, barons, viscounts, and shire lords managing major crown agricultural territories or Spire residential districts:*
-
-| Status | Noble Rank & Estate Scope | Societal Privileges & Authority |
-| :---: | :--- | :--- |
-| **65–74** | **Landed Barons & Spire Landlords** | Managing landlords overseeing whole municipal Spire residential circles or productive rural shires; commands local retainers and holds hereditary sword rights. Impoverished minor barons (`65–68`) can be outshone socially by eminent Lesser Noble governors, yet retain their legal peerage sword rights. |
-| **71–80** | **Viscounts & Senior Landed Peers** | Senior provincial landlords and historical court peers; holds significant tax collection charters and high court voting privileges, with the most eminent Viscounts (`80`) matching entry Wall Merchant scions. |
-
-#### 3. Great House Nobles (Floor 85 — Ceiling 95)
-*The dynastic bloodlines of the 25 Great Noble Houses of Arclean—stewards of the Spires and provincial lands, overlapping and sitting above Wall Merchants (80–90):*
-
-| Status | Great House Rank | Societal Privileges & Sovereign Authority |
-| :---: | :--- | :--- |
-| **85–91** | **Great House Cadets & Scions** | Recognized family bloodlines and scions of the 25 Great Houses. Commands instant court deference; overlaps senior Wall Merchants (`85–90`). |
-| **89–95** | **Great House Heirs, Inner Council & Patriarchs** | Direct heirs, council stewards, and senior patriarchs/matriarchs of the 25 Great Houses. Governs Spire sectors and historical family regiments. |
+#### 3. Great House Nobles (85 to 95)
+- Dynastic scions, heirs, and patriarchs of the 25 Great Houses of Arclean. Holds **Sword Rights**.
 
 ---
 
-### Tier VI: The Sovereign Apex (96 to 100)
+### The Sovereign Apex (96 to 100)
 
 | Status | Title & Office | Sovereign Scope & Authority |
 | :---: | :--- | :--- |
-| **96** | **Royal Ministry Appointed** *(While Serving)* | High Chancellor of the Exchequer, Lord Chief Justice, Minister of War. Their word carries sovereign administrative weight across all Spires while holding royal office. |
-| **97** | **Great House Heads (Sovereign Stewards)** | The premier hereditary rulers of the 25 Great Houses of Arclean; royal stewards of the Spires and provincial lands. |
-| **98** | **Royalty (Dynastic Backup Lines)** | Aunts, uncles, and 2nd/3rd-generation scions of previous monarchs; sovereign dynastic insurance. |
+| **96** | **Royal Ministry Appointed** *(While Serving)* | High Chancellor of the Exchequer, Lord Chief Justice, Minister of War. |
+| **97** | **Great House Heads (Sovereign Stewards)** | Premier hereditary rulers of the 25 Great Houses of Arclean. |
+| **98** | **Royalty (Dynastic Backup Lines)** | Extended royal bloodlines of previous monarchs. |
 | **99** | **The Royal Family** | The Queen/Consort, Crown Prince/Princess, and immediate royal siblings. |
 | **100** | **The King of Arclean** | King Macelus Wilheart; absolute sovereign owner of all lands, spires, and titles. |
 
@@ -290,9 +257,6 @@ Lesser nobles are the working executive arm of the aristocracy. Unlike standard 
 
 ## 4. Social Class & Character Class Integration
 
-Social Class (wealth, standing, family backing) and Character Class (skills, training, combat discipline) are completely independent:
-- **Universal Freedom:** Any social class can play any character class (a Great Noble can be a rough-fighting Soldier or stealthy Survivor; a Freeman can be a master Clockwork Engineer).
-- **The Rank Prerequisite Exception:**
-  - **Nobles** must hold **Status 55+ (Lesser Noble)** to access hereditary class features, or **Status 85+** to represent a Great House.
-  - **Merchants** must hold **Status 30+ (Standard Merchant)** for commercial class features and credit lines, or **Status 80+ (Wall Merchant)** for sovereign concession and fleet abilities.
-  - **Grey Marketeers** must define their primary business during character creation; their starting status cannot be more than **30 points (3 tiers) lower** than their primary clientele.
+Social Class and Character Class are independent:
+- **Universal Freedom:** Any social class can play any character class, except **Noble** and **Merchant** (see the *Classes Book* for exact class prerequisites).
+- **Grey Marketeers:** Must define their primary business and clientele during character creation (within 3 class tiers of their buyers).

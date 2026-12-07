@@ -301,7 +301,7 @@ $$\text{Total Understanding Entries} = \text{Automatic Base (2)} + \text{Class B
 
 1. **Automatic Baseline (2 Entries):** Every class grants **2 automatic Broad Understanding entries** selected from their core institutional sphere (reflecting their immediate trade guild, home ward precinct, military branch, or social upbringing).
 2. **Class Base Entries:** In addition to the 2 automatic entries, classes receive a base number of selectable Broad Understanding entries according to their social scope, network reliance, and institutional mobility:
-   - **Focused + Open Split (The Influence Trio — Tier 1):** **Merchant**, **Noble**, and **Grey Marketeer** replace the standard `2 + Class Base + CHA` formula with a clean two-bucket level track (eliminating the legacy 70/30 percentage rule):
+   - **Focused + Open Split (The Influence Trio — Tier 1):** **Merchant**, **Noble**, and **Grey Marketeer** use a clean two-bucket level track:
      - **Focused Slots *(Class-Aligned Spheres Only, Fixed by Level)*:** **Lv 1–2:** `5` | **Lv 3–4:** `6` | **Lv 5:** `7` | **Lv 6–7:** `8` | **Lv 8–9:** `9` | **Lv 10:** `10`.
      - **Open Slots *(Any Broad Social Sphere)*:** **`CHA + 1`** at Levels 1–5 (min `1`) and **`CHA + 2`** at Levels 6–10 (min `2`).
    - **3 Entries (Social, Institutional & Maritime Leaders):** **Rake**, **Scholar**, and NPC **Sailor (Air & Sea)**.

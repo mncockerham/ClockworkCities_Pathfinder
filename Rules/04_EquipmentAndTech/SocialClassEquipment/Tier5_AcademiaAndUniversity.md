@@ -1,6 +1,6 @@
-# Social Class Equipment: Academia & University Collegium (Status 45–70)
+# Social Class Equipment: Academia & University Collegium (Status 40–70)
 
-- **Social Standing:** University professors, architectural fellows, medical anatomists, legal scholars, and student researchers residing in the University Ward.
+- **Social Standing:** Academia Students (Status 40–50), Instructors (Status 55–60), Administrators (Status 60–65), and Researchers (Status 60–70) residing in the University Ward.
 - **Backing / Source of Supply:** Endowed university faculty, Collegium archives, hospital dispensaries, and academic research grants. High access to scientific apparatuses, medical sera, books, and legal immunity.
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 

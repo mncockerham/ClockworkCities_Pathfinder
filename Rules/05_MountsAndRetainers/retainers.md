@@ -77,10 +77,10 @@ Like retainers, their social standing reflects the household they serve:
 
 ## 2. Alternative Slot Usage: The Part-Time PC Retainer Option
 
-A player character with retainer slots may choose to expend **1 Retainer Slot** to bring fellow party members onto their house or business payroll as **Part-Time Retainers**:
+A player character with retainer slots may choose to expend **1 Retainer Slot** to bring a fellow party member onto their house or business payroll as a **Part-Time Retainer**:
 
-### Benefits to the Sponsoring & Employed PCs:
-- **1 Slot = 2 Part-Time PC Retainers:** Expending 1 Retainer slot covers **two (2) other player characters**.
+### Benefits to the Sponsoring & Employed PC:
+- **1 Slot = 1 Part-Time PC Retainer:** Expending 1 Retainer slot covers **one (1) other player character**.
 - **Mutual Consent & Upward-Only Status & Equipment Access (Never Decreases):** PC-granted Retainer and Servant levels **only apply when both players agree, and either player can remove the arrangement at any time**. Assigning a Servant or Retainer role to a PC **never decreases** their own Status or equipment access:
   1. **Status Boost (If Higher):** Their effective Status increases to the granting player's Retainer (`Employer Status - 20`) or Servant (`Employer Status - 30`, floor `16`) level **if it is higher than their base Status**.
   2. **Equipment Access (If Better):** They gain access to better equipment reflecting what that Retainer/Servant would have (using the patron's `()` Quality replacement) for free from the house or merchant firm's armory and stores, with **the granting PC determining what is acceptable** for that character to have access to.

@@ -85,7 +85,7 @@ The physical devices themselves are **standardized across all individuals traine
 - **Institutional Backing & Sponsorship Requirement (Collegium, Merchant, Noble, or Patron):**
   - Owning, maintaining, and reloading a Reaction Manifold is **strictly restricted** by social and institutional standing. Because the apparatus requires ongoing supplies of expensive volatile salts, pre-formed brass casings, and guild cleanroom calibration, an operator **must possess one of the following institutional backings**:
     1. **University Collegium Standing:** Academic fellows, certified Scholars, Chirurgeons, or Clockwork Engineers backed by university laboratories.
-    2. **Merchant House Standing:** Standard Merchants (Status 30–70) or Wall Merchants (Status 80–90) with commercial credit lines and company armories.
+    2. **Merchant House Standing:** Merchant Houses & Factors (Status 55–70) or Wall Merchants (Status 80–90) with commercial credit lines and company armories.
     3. **Noble Estate Backing:** Nobles (Status 55–80) or Great House Nobles (Status 85–95) with hereditary house armories.
     4. **The Social Patron Edge (For Lower Status PCs):** Characters of lower social rank (Status $\le 30$, such as Warrens survivors or enlisted soldiers) **must purchase the 2-Point Social Patron Edge (Merchant/Noble) or 3-Point Great Patron Edge (Wall Merchant/Great House)** (or be the sworn retainer of a PC Noble/Merchant). Their patron intercedes legally, covers replacement chemical salts/casings, and grants workshop access.
   - **Free Issued Apparatus:** Anyone who meets the institutional training and backing requirements **receives their baseline Reaction Manifold completely for free** from their sponsoring institution. The sponsor views the trained Bombardier as a premier tactical investment.
@@ -114,7 +114,7 @@ While field reloads are bound to the strict 8-hour, 15-minute chemical synthesis
   - However, through long-standing imperial pacts and institutional treaties, these stations are **formally shared with and accessible to the primary power blocs**:
     1. **The Military:** Frontline tactical units, ordnance officers, and heavy suppression platoons.
     2. **Noble Houses:** High-status Nobility and their sworn retainers/bodyguards, authenticated by hereditary heraldic seal rings and Great House armory manifests.
-    3. **Merchant Consortiums:** Standard Merchants (Status 30–70) and Wall Merchants (Status 80–90) holding licensed military supply charters and commercial transit rights.
+    3. **Merchant Consortiums:** Merchant Houses (Status 55–70) and Wall Merchants (Status 80–90) holding licensed military supply charters and commercial transit rights.
     4. **University Collegium:** Certified Scholars, Chirurgeons, and Clockwork Engineers backed by university laboratories and guild research syndicates.
 - **Confirmed Installation Locations:**
   - **The Spire Military Ward (Base of the Spire):** Located within heavily guarded garrison depots and ordnance vaults at the base of the Spire, shared between military regiments, Noble city guards, and commercial security details.

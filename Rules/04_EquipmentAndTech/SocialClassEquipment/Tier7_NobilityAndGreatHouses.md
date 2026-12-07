@@ -1,6 +1,6 @@
 # Social Class Equipment: Nobility & Great Houses (Status 55–95)
 
-- **Social Standing:** Lesser Nobility (Status 55–68), Standard Nobility / Landed Peers (Status 65–80) with estates in the Noble Quarter, and scions of the 25 Great Houses (Status 85–95).
+- **Social Standing:** Lesser Nobility (Status 55–65), Noble House Specialists (Status 55–85), Standard Nobility / Landed Peers (Status 65–80) with estates in the Noble Quarter, and scions of the 25 Great Houses (Status 85–95).
 - **Backing / Source of Supply:** Generational hereditary estates, Crown patents, royal grants, and personal armories. Access to genuine Elven Aither imports, artisanal masterwork blades, and heirloom armaments.
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 

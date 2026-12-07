@@ -56,7 +56,7 @@ Build a balanced 4-character party following the complete character creation rul
 - **References:** [`Classes/Core/Merchant.md`](../../Classes/Core/Merchant.md), [`Noble.md`](../../Classes/Core/Noble.md), [`GreyMarketeer.md`](../../Classes/Core/GreyMarketeer.md)
 - **Open Tasks:**
   1. **Round-by-Round Combat Directives:** Expand active 1-Action and Reaction directives (e.g., *Bounty Designation*, *Retainer Intercept*, *Credit-Line Surge*, *Distracting Bribery*) so Influence classes have dynamic tactical choices on rounds 2–4 beyond *Lucrative Incentive*.
-  2. **70/30 Contact & 3/4 Status Loss Playtesting:** Stress-test the 70/30 contact network split and the 3/4 connection loss rule when a Noble (Status < 5) or Merchant (Status < 3) loses their required status tier.
+  2. **Focused + Open Contact & 3/4 Status Loss Playtesting:** Stress-test the Focused + Open contact split and the 3/4 connection loss rule when a Noble or Merchant loses their eligible social class.
 
 ### C. The Scholar's Analytical Stratagems & Savage Combatant Playtesting
 - **References:** [`Classes/Core/Scholar.md`](../../Classes/Core/Scholar.md), [`Soldier.md`](../../Classes/Core/Soldier.md), [`Pugilist.md`](../../Classes/Core/Pugilist.md)

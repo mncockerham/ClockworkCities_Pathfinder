@@ -19,41 +19,50 @@ Social class and residence are related, but they are not the same. A person's we
 - **Ward 13 and Lower Residential Mobility:** Citizens may move freely among Ward 13 and lower wards if they can secure a lease and afford the ongoing lifestyle costs appropriate to that residence. Their circumstances may move them upward or downward as those costs become affordable or not. A higher-cost address or lifestyle does not itself confer Merchant, Noble, Royal, Military, or University status.
 - **Residence Does Not Override Access Rules:** Freedom to choose a home within Ward 13 and lower does not waive normal transit fares, security checks, or role-based restrictions on institutional spaces and dedicated routes.
 
-### Status Tiers & Standing (The 0–100 Scale)
+### Status Chart & Standing (The 0–100 Scale)
 
-Social standing is tracked on the canonical **0–100 Social Class Hierarchy** (*World Guide: Social Classes*), with a character's internal faction reputation represented by **Standing (-99 to +99)** within their sponsoring institution.
+Social standing is tracked on the canonical **0–100 Social Class Hierarchy** (*World Guide: Social Classes*), with internal faction reputation represented by **Standing (`-99` to `+99`)**. Neighboring bands overlap, while hard legal prerogatives (votes, guild charters, Sword Rights) stay bound to legal class and title rather than raw score alone.
 
-Social class is **not purely linear**: each social class (and each sub-rank within major institutions) spans a **10 to 15 point range** that overlaps neighboring strata. While the overall social order does not change, personal reputation, reliability, household stability, and prosperity create real overlap at the margins—for example, the most respected **Unskilled Physical Laborer (Status 18)** holds slightly *more* daily standing than the least respected **Freeman (Status 16)**, and a prestigious **Lesser Noble** municipal governor (**Status 68**) carries more social weight than an impoverished backwater **Standard Noble** baron (**Status 65**). Hard legal prerogatives—such as voting weight, guild charters, and **Sword Rights**—remain tied to legal class and title rather than raw Status score alone.
+| Social Class | Start | End | Other |
+| --- | :---: | :---: | --- |
+| **Non-Citizens / Inner Warrens / Bonded** | `≤ 0` | `0` | No vote; see Low-Status Playability below |
+| **Penal & Indentured Restraint** | `1` | `10` | `1` Lifetime, `2` Long-Term, `3` Short-Term ≤1 yr, `4` Court Bondsman, `5` Common Indentured, `6–10` Contractual Indentured Servants in respected workshops/households |
+| **Unskilled Physical Day Labor** | `5` | `15` | |
+| **Trusted Laborers** | `11` | `25` | |
+| **Freemen / Freewomen** | `15` | `30` | |
+| **Apprentices & Military Recruits** | `20` | `30` | |
+| **Active Duty** | `25` | `35` | `Retired 30` |
+| **Officers** | `35` | `45` | `Retired 40` |
+| **Senior Officers** | `45` | `55` | `Retired 45` |
+| **Commanders** | `55` | `65` | `Retired 50` |
+| **Guild Craftsmen** | `25` | `40` | |
+| **Master Artisans** | `40` | `50` | |
+| **Guildmasters** | `45` | `55` | |
+| **Constabulary** | `40` | `50` | `Retired 40` |
+| **Constabulary Officers** | `50` | `60` | `Retired 45` |
+| **King's Guard** | `50` | `60` | `Retired 50` |
+| **King's Guard Officers** | `60` | `70` | `Retired 55` |
+| **Standard Merchants** | `30` | `50` | Runs a single business |
+| **Merchant Houses & Factors** | `55` | `70` | Runs multiple businesses, possibly across multiple Spires |
+| **Professional Organizations** | `45` | `60` | |
+| **Municipal / Ward Workers** | `30` | `40` | |
+| **Municipal / Ward Managers** | `40` | `50` | |
+| **Crown Servants** | `50` | `65` | |
+| **Academia & Students** | `40` | `50` | |
+| **Academia & Instructors** | `55` | `60` | |
+| **Academia & Administrators** | `60` | `65` | |
+| **Academia & Researchers** | `60` | `70` | |
+| **Lesser Nobility** | `55` | `65` | |
+| **Noble House Specialists** | `55` | `85` | |
+| **Standard Nobility** | `65` | `80` | Sword Rights |
+| **Wall Merchants** | `80` | `90` | Sword Rights; runs businesses across multiple Spires and may hold property/holdings outside the Spires |
+| **Great House Nobles** | `85` | `95` | Sword Rights |
+| **Sovereign Apex** | `96` | `100` | NPC; `96` Royal Ministries, `97` Great House Heads, `98` Royalty backup lines, `99` Royal Family (~40 NPCs), `100` The King |
 
-| Status Range | Social Category | Typical Social Roles | Voting Weight | Housing & Lifestyle Standard |
-|:---:|---|---|:---:|---|
-| **$\le 0$** | **Non-Citizens & Warrens** | Slum-dwellers, escaped debtors, goblins, outcasts; **Status 0 PCs** are nearly impossible to play and **must be a bonded servant to another PC** *(see below)* | 0 | Subsistence: barter, scarce Pins, vat-work flophouse bunk, or bond-holder's quarters |
-| **1–10** | **Penal Restraint** | Hard labor convicts & court bondsmen (1–5), contractual indentured servants in respected workshops/households (6–10) | 0 | Barracks cell, workhouse bunk, guarded compound, or master's attic quarters |
-| **6–18** | **Physical Labor (Unskilled)** | Ditch diggers, rubble movers, field weeders, scrap haulers (6–12); veteran work-gang leads & reliable heavy haulers (13–18) | 1/10 | Tenement flophouse or modest shared room in Lower Industrial Wards |
-| **10–30** | **Servant** | Full-time domestic & estate staff of Status 50+ employers (must buy Status within 30 pts of employer; uses `()` Quality replacement) | 1/10 | Employer's household quarters or modest ward lodging |
-| **11–24** | **Trusted Laborers** | Dock stevedores, high-pressure boiler stokers, warehouse inventory movers, senior riggers & boiler chiefs | 1/10 | Modest shared tenement flat or small family room in Worker Wards |
-| **16–30** | **Freemen / Freewomen** | Independent skilled carpenters, seamstresses, teamsters (unaffiliated)—from struggling freelancers (16) to prosperous independent tradesfolk (30) | 1/4 | Private rented room/flat in Ward 11 or lower wards |
-| **20–50** | **Retainer** | Trusted house employees, sworn escorts, and household associates (must buy Status within 20 pts of employer; uses `()` Quality replacement) | 1/4–1/2 | Employer-provided retainer quarters or private ward flat |
-| **21–33** | **Apprentices & Recruits** | Registered trade guild apprentices & raw enlisted recruits (21–26); senior final-year apprentices & decorated senior recruits (27–33) | 1/4 | Guild apprentice hall or military barracks quarters |
-| **26–55** | **Guild Craftsmen & Artisans** | Licensed journeymen (26–38), shop foremen (33–45), master artisans (40–52), grand guildmasters (45–55) | 1/2 | Guild livery lodgings or private Ward 11 flats |
-| **26–65** | **Military & Constabulary** | Beat constables/privates (26–38), sergeants (33–45), lieutenants/inspectors (40–52), captains/commanders (48–60), colonels (55–65) | 1/2 to 1 | Precinct quarters, officer apartments, or subsidized military housing |
-| **30–70** | **Standard Merchants** | Small shopkeepers (30–45), innkeepers/factors/warehouse owners (42–57), shipmasters/merchant house directors (55–70) | 1 | Comfortable townhouse in Commercial Wards |
-| **35–60** | **Professional Organizations** | Licensed surveyors, civil engineers, barristers, assayers, and non-guilded chartered specialists | 1/2 to 1 | Comfortable ward apartments or professional hall quarters |
-| **40–60** | **Crown Servants** | Non-nobles pledged to the Crown serving as lower-level administrators (Status applies only while employed) | 1 | Crown administrative quarters or Ward 11–13 flats |
-| **45–70** | **Academia & University** | Graduate fellows/solicitors (45–56), senior fellows/magistrates (51–63), collegium chairs/assize judges/chancellors (58–70) | 1 (BA+) | Faculty apartments in University Ward |
-| **55–68** | **Lesser Nobility** | Working gentry, ward rent collectors, municipal governors, crown magistrates (*no sword rights, even at 65–68*) | 2 | Gentry townhouse or ward administration manor |
-| **55–85** | **Noble House Specialists** | Specialists attached to a Standard Noble household or higher-status organization to perform a defined job | 1–2 | Noble estate wing or subsidized high-ward quarters |
-| **65–80** | **Standard Nobility** | Landed barons, shire lords, viscounts, hereditary peers (*holds sword rights by peerage title*) | Direct Petition | Private manicured manors in Noble Wards |
-| **80–90** | **Wall Merchants** | Concession barons, airship fleet magnates, sovereign financiers (*sword rights & retainers*) | Privy Voice | Fortified luxury high-Aither estates in Wards 13 & 14 |
-| **85–95** | **Great House Nobles** | Cadets & scions (85–91) and heirs & patriarchs (89–95) of the 25 Great Houses (*sword rights & retainers*) | Privy Seat | Ancestral Great House estates in Summit Wards |
-| **96–100** | **Sovereign Apex** | Royal Ministries (96), Great House Heads (97), Royal Backup Lines (98), Royal Family (99), The King (100) | Sovereign Decree | The Royal Palace, Spire Summit |
-
-*(Note: There is an intentional 10-point institutional gap between Standard Merchants capped at 70 and Wall Merchants starting at 80).*
-
-### Parental Conferred Status & Lineage
-- **Baseline Lineage:** For the vast majority of citizens (laborers, freemen, craftsmen, soldiers, junior merchants, academics), children start at the **exact same rank as their parents**.
-- **The Leadership Caveat:** When parents hold a **leadership role** in an organization, dynasty, or guild (e.g. Grand Guildmaster, House Patriarch, Fortress Commandant, Merchant Baron), the PC **starts just below them** (reflecting junior family/cadet standing rather than unearned apex executive control).
-- **Marriage & Adoption:** Characters who buy higher status through Edge Points are canonically explained via marriage, formal adoption, or parental standing; unaffiliated characters need only a simple one-sentence explanation.
+### Parental Status, Low-Status Playability & Service Roles
+- **Children's Functional Status (`Parent Status - 5`):** Children within each band have a functional Status **5 points lower than their parents** until they earn their own Status. **This functional Status is used only for interactions; for all other purposes (group membership, legal privileges, and resources), treat them at their parents' Status** (even if `Parent Status - 5` numerically falls below the band's starting floor).
+- **Strongly Hereditary Status:** Status in the Spire is strongly hereditary, even when it takes time to reach. For instance, if your parent is a Military Officer, you still start as a Recruit, but will rapidly rise in rank to match your parent so long as you do not fail badly; conversely, if your parent was Active Duty, you must be truly exceptional to rise to Officer.
+- **Marriage & Adoption:** Marriage or formal adoption can confer any Edge-purchased Status.
 - **Status 0 Playability Restriction (Bonded Servant to a PC Only):** Playing a **Status 0** character is nearly impossible because you are **not even a citizen**—for some reason you escaped execution, though it was close. Your **only viable option** is to be a **bonded servant to another PC**:
   - **Life in the Bond-Holder's Hands:** Your life belongs to the PC who holds your bond, and they can **kill you or have you killed at will** without legal consequence.
   - **Zero Margin for Crime:** Any crime you commit—even one that would normally carry only a minor loss of Status—is **punished by execution**, **unless the PC who owns your bond is willing to take the penalty upon themselves**.
@@ -61,10 +70,11 @@ Social class is **not purely linear**: each social class (and each sub-rank with
   - **Status 1–20:** Difficult to play unless you have arranged for another PC to take you on as a **Servant**. These social classes are considered **untrustworthy** and will be **closely watched in polite society**, even while serving another PC.
   - **Status 21–30:** Somewhat more trusted and eligible to serve as **either Servants or Retainers**, though unless another PC is willing to sponsor/employ them in that role, they will still have difficulty participating in most Spire-focused stories.
 - **Servants & Retainers:**
-  - *Servants:* Full-time employees of individuals with Status 50+ who can afford to employ them. Must purchase a Status within 30 points of the people they serve. When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.
-  - *Retainers:* The most trusted employees and associates of a house or group. Must purchase a Status within 20 points of the group they serve. When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.
-- **Crown Servants:** Non-nobles who have pledged primary allegiance to the Crown and serve as lower-level administrators; this Status applies only while employed.
-- **Retired Professionals & PC Retirement/Discharge:** Any non-Merchant, non-Noble professional has a retired Status equal to **half** the active Status of their profession after an honorable retirement or discharge. When a PC retires or is discharged, their Status immediately drops to the new level (unless they purchased higher birth/standing Status at character creation, such as a Lesser Noble serving in the military, who remains judged by their birth Status).
+  - *Servants:* Full-time employees of individuals with Status 50+ who can afford to employ them (reflected Status `Employer - 30`, floor `16`). When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.
+  - *Retainers:* Trusted employees and associates of a house or group (reflected Status `Employer - 20`). When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.
+- **Crown & Municipal Officials:** **Municipal / Ward Workers (`30–40`)**, **Municipal / Ward Managers (`40–50`)**, and **Crown Servants (`50–65`)**; this Status applies while employed.
+- **Legal Visitors (Foreigners):** Legal, documented visitors are assigned a Status relative to their Status in their own country.
+- **Retirement:** PCs who complete long-term service in Military, Constabulary, or King's Guard retire to the **Retired** value listed on the chart above (a reward for long-term service), unless they bought higher birth Status at creation.
 - **Buying Higher Status (Two Options):**
   1. *Disowned / Unknown:* No obligation to the higher-status group, but resources are calculated off their assumed played Status.
   2. *Serving:* Assigned to the new role by the higher-status group. Base resources are calculated off the purchased Status, but the PC must live up to the rules and expectations of both groups (the Storyteller resolves precedence if unclear).
@@ -78,10 +88,10 @@ A fall from social standing is swift, brutal, and completely public—there is n
 1. **Social Censure from Crime or Cultural Violations:** The character commits an illegal act, betrays institutional trust, or violates severe high-caste cultural taboos. Their former class immediately disavows them to safeguard their own reputations, revoking audience, warrants, and civic standing.
 2. **Failure to Pay Bills & Complete Abandonment:** The character cannot pay their debts, ward rents, or guild fees, and their **entire social circle refuses to float or support them any longer**. (If you had friends in that class who truly cared or had the leverage to bail you out, you wouldn't be having this problem). The character is forced to **liquidate their possessions, sell fine gear, and physically move down to a lower ward and level of living**.
 
-### Rising in Social Class (The 3-Step Warrant Gate & Escrow Rule)
-While falling in Spire society is swift and unforgiving, **permanently rising into a higher, previously unearned Social Class** during a campaign requires **both**:
-1. **3-Step Warrant Cost (*Resources, Wealth & Currency Rules* §2.D):** Working & entry guild/military climbs (`Status ≤ 0` up to `~35`) cost **1 Standard Group Writ** per tier step; upper institutional and noble climbs (`University 45+`, `Lesser Noble 55+`, `Standard Noble 65+` w/ Sword Rights) cost **1 Standard Royal Decree** per tier step; entering the apex (`Wall Merchant 80+` or `Great House 85+`) costs **1 Greater Royal Decree**. Multi-tier story leaps update status immediately, **holding future earned Writs and Royal Decrees in escrow** until every crossed rung is paid off.
-2. **Concrete In-Story Justification:** Coin or heroics alone never magically rewrite Spire class lines—the advancement must be anchored in legitimate setting reality (e.g., marriage or formal adoption into a higher house, acquiring qualifying commercial vessels/warehouses for Merchant entry, earning a senior military commission or collegium chair, or receiving an explicit royal patent of nobility from the King). *(Reclaiming a dormant status already paid for with Edge Points at character creation remains exempt from this cost).*
+### Starting & Rising Status (Decree Gate & Escrow Rule)
+- **Starting Status (`10 × Edge Cost`):** Players buy starting Status at **`10 × Edge Cost`** (`0–90`).
+- **Within-Band Growth (`+1` to `+9` Status):** During play, a PC may rise up to **`+9` Status** within their current 10-point band whenever allowed by their current group and supported by the story (no Decree required).
+- **Crossing Full 10-Point Status Thresholds:** Every full **10-point Status threshold** crossed costs **1 Standard Royal Decree** from **`10` to `50`**, and **1 Greater Royal Decree** at **`60` and above** (multi-step jumps hold future Decrees **in escrow** until paid). This Decree cost covers Status only and **does not include the cost or requirements of joining a new group**. *(Reclaiming dormant Status already paid for at character creation requires no Decree).*
 
 ### Status, Access & Understanding: Talking vs. Information
 - **Access Granted by Status:** If sufficient status exists, **doors open automatically**. A high-status character can enter elite salons, private clubs, and council chambers, and high-ranking peers will grant audience and pleasantries without gatekeeping.
@@ -89,25 +99,15 @@ While falling in Spire society is swift and unforgiving, **permanently rising in
 
 ### Sword Rights: Firm Law & Custom (No Workarounds)
 - **Zero Loopholes:** Law and custom regarding Sword Rights are completely firm. **No workarounds exist.** Sword rights are bound strictly to legal title/class, never merely to raw Status score.
-  - **Lesser Nobility (Status 55–68):** Do **NOT** possess sword rights under any legal theory, post, or pretext—even when a prestigious municipal governor or magistrate reaches Status 65–68 and overlaps the lower edge of Standard Nobility.
+  - **Lesser Nobility (Status 55–65):** Do **NOT** possess sword rights under any legal theory, post, or pretext.
   - **Standard Nobility (Status 65–80), Wall Merchants (80–90), and Great Houses (85–95):** Possess full legal sword rights and authorization to open-carry dueling blades in public wards. **Characters of these entitled classes should almost exclusively carry rapiers**; carrying any other `1d6` weapon instead of a rapier will be noticed and judged socially.
   - **Retainers (On Duty / In Livery):** Authorized retainers/bodyguards of entitled classes may carry **any normal `1d6` damage weapon in the Spire, with the single exception of a rapier** (rapiers remain reserved for entitled peers).
   - Any attempt by lesser nobility or unentitled merchants to carry `1d6` weapons via honorary commissions or legal dodges results in immediate weapon confiscation and punitive fines by the King's Guard.
 
 ### Status Mechanics & Upkeep
 - **Lifestyle Upkeep:** Characters must expend wealth commensurate with their status tier each month. Failing to maintain appearances causes a loss of status tier or standing within their house/guild.
-- **Institutional Backing & Downward Reclassification:** If an artisan leaves their guild or a soldier deserts, their status immediately drops to **Freeman (Status 16–30)**, **Unskilled Labor (Status 6–18)**, or **Penal / Indentured (Status 1–10)**, as appropriate. If a Merchant House fails, its members lose the backing and standing tied to it; individuals with enough independent resources may retain or qualify for base Merchant status (Status 30–70), while others fall to Freeman or lower. Nobles whose wealth and standing fall below what their rank can sustain may be reclassified as Merchants; their noble title ceases to exist, and many relocate to another Spire to avoid the shame of their fall.
-- **Class Fluidity vs. Mandatory Status Restrictions (Noble & Merchant Only):**
-  - **The Universal Rule:** Across the entire game, **the only classes with mandatory social class restrictions are the Noble and Merchant**. All other Core Classes (Soldier, Marksman, WarRider, Clockwork Rifleman, Pugilist, Officer, Scout, Survivor, Rake, Clockwork Engineer, Chirurgeon, Scholar, Grey Marketeer) can be played across any social stratum (Status $\le 0$ to 100) without losing class features or combat efficacy.
-  - **Noble & Merchant Ability Loss & Forfeiture of Sword Rights:**
-    - **Nobles (Mandatory Status 55+):** Must maintain Noble status. If stripped of rank, disowned, bankrupted, or demoted below Status 55, they retain combat feats and skills, but suffer:
-      1. **Immediate Loss of 3/4 (75%) Connections:** 75% of high-society patrons, court contacts, and council favors refuse audience. The **player chooses which 1/4 (25%) remains loyal**.
-      2. **Revocation of Legal Sword Rights:** If stripped of Standard Nobility rank or falling below Status 65 (Standard Nobility threshold), their **legal right to openly carry a dueling sword (rapier/smallsword) in public wards is revoked immediately**. Constables will confiscate the weapon or arrest them.
-      3. **Suspension of Sovereign Features:** Writs, high-status directives, and noble retinues become dormant until status is reclaimed.
-    - **Merchants (Mandatory Status 30+ / Wall Merchant 80+):** Must maintain solvency and guild standing. If defaulted, blacklisted, or bankrupted below Status 30 (or below 80 for Wall Merchants), they retain basic feats, but suffer:
-      1. **Immediate Loss of 3/4 (75%) Commercial Connections:** 75% of trade credits, warehouse lines, and guild favors freeze. The **player chooses which 1/4 (25%) remains loyal**.
-      2. **Revocation of Sword Rights & Retainers (Wall Merchants):** If falling below Status 80, **Wall Merchants immediately lose their legal sword rights and the legal right to field armed private retainers** in public wards.
-      3. **Suspension of Credit & Syndicate Abilities:** Lines of Credit, wholesale networks, and commercial retinues freeze until solvency or guild licensure is restored.
+- **Institutional Backing & Downward Reclassification:** If an artisan leaves their guild or a soldier deserts, their status immediately drops to **Freeman (Status 15–30)**, **Unskilled Day Labor (Status 5–15)**, or **Penal / Indentured (Status 1–10)**, as appropriate. If a Merchant House fails, its members lose the backing tied to it; individuals running a single business may retain **Standard Merchant (Status 30–50)**, while others fall lower. Nobles whose wealth and standing fall below what their rank can sustain may be reclassified as Merchants; their noble title ends, and many relocate to another Spire.
+- **Class Social Prerequisites:** Only the **Noble** and **Merchant** Core classes have Social Class prerequisites—see [Noble.md](../../Classes/Core/Noble.md) and [Merchant.md](../../Classes/Core/Merchant.md) for exact eligibility and loss-of-status rules. All other Core classes may be played across any social stratum.
 - **Social Friction:** Characters interacting with social strata significantly above or below their own suffer circumstance penalties to social skill checks (Diplomacy, Deception, Intimidation) proportional to the gap, unless introduced by a recognized patron.
 - **Downtime Reset (Automatic, Zero Player Interaction):** Between adventures, downtime functions as an automatic refresh to your **Unified Resource Baseline (`Share` & `Item / Quality`)** (Starting Social + Core Class; see *Resources, Wealth & Currency Rules* Section 2). Surplus coin and unslotted goods beyond your swappable slots (`Defence`, `Offence`, `Other`, `Class Other`), `Consumables`, **Group Writs**, and **Decrees** are consumed or returned to your sponsor off-screen, while damaged/destroyed baseline slot gear and **Standard** Writs/Decrees are automatically restored (*Lesser* warrants do not replace lost items; *Greater* warrants convert to a Standard warrant up to their listed `gp` value if the unique item is lost) and **Share** / **Consumables** refresh.
 

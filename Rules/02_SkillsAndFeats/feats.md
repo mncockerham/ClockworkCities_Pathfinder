@@ -191,7 +191,26 @@
 
 ## 3. Character Creation Edges
 
-Purchased during Step 2 of character creation using your **12 Edge Point Budget** after paying for your starting Social Class rank (0 to 10 points). **Strict Rule:** Each Edge may only be purchased **once**.
+Purchased during Step 2 of character creation using your **12 Edge Point Budget** after paying for your starting Status (`0` to `9` points, where Starting Status = `10 × Edge Cost`). **Strict Rule:** Each Edge may only be purchased **once**.
+
+### Starting Status by Edge Cost
+
+| Status *(Edge Cost = Status ÷ 10)* | Eligible Social Classes |
+|:---:|---|
+| **0** *(0 pts)* | Non-Citizens / Inner Warrens / Bonded (`≤ 0`) |
+| **10** *(1 pt)* | Penal & Indentured Restraint (`1–10`), Unskilled Physical Day Labor (`5–15`) |
+| **20** *(2 pts)* | Trusted Laborers (`11–25`), Freemen / Freewomen (`15–30`), Apprentices & Military Recruits (`20–30`) |
+| **30** *(3 pts)* | Freemen / Freewomen (`15–30`), Apprentices & Military Recruits (`20–30`), Active Duty (`25–35`), Guild Craftsmen (`25–40`), Standard Merchants (`30–50`), Municipal / Ward Workers (`30–40`) |
+| **40** *(4 pts)* | Officers (`35–45`), Guild Craftsmen (`25–40`), Master Artisans (`40–50`), Constabulary (`40–50`), Standard Merchants (`30–50`), Municipal / Ward Workers (`30–40`), Municipal / Ward Managers (`40–50`), Academia & Students (`40–50`) |
+| **50** *(5 pts)* | Senior Officers (`45–55`), Master Artisans (`40–50`), Guildmasters (`45–55`), Constabulary (`40–50`), Constabulary Officers (`50–60`), King's Guard (`50–60`), Standard Merchants (`30–50`), Professional Organizations (`45–60`), Municipal / Ward Managers (`40–50`), Crown Servants (`50–65`), Academia & Students (`40–50`) |
+| **60** *(6 pts)* | Commanders (`55–65`), Constabulary Officers (`50–60`), King's Guard (`50–60`), King's Guard Officers (`60–70`), Merchant Houses & Factors (`55–70`), Professional Organizations (`45–60`), Crown Servants (`50–65`), Academia & Instructors (`55–60`), Academia & Administrators (`60–65`), Academia & Researchers (`60–70`), Lesser Nobility (`55–65`), Noble House Specialists (`55–85`) |
+| **70** *(7 pts)* | King's Guard Officers (`60–70`), Merchant Houses & Factors (`55–70`), Academia & Researchers (`60–70`), Noble House Specialists (`55–85`), Standard Nobility (`65–80`) |
+| **80** *(8 pts)* | Noble House Specialists (`55–85`), Standard Nobility (`65–80`), Wall Merchants (`80–90`) |
+| **90** *(9 pts)* | Wall Merchants (`80–90`), Great House Nobles (`85–95`) |
+
+> **Note:** Players may choose any Status value **lower** than what was purchased (and select any eligible Social Class that fits), giving players full freedom to explain why they hold the Status they purchased.
+
+### Personal Edges Menu
 
 | Category | Edge Name | Cost | Summary of Scaling Mechanical Effect |
 |---|---|:---:|---|
@@ -534,17 +553,17 @@ Standard Pathfinder 2e Remaster class feats apply at baseline (`[Unchanged]`) ex
 ---
 
 #### 11. The Influence Trio: Noble, Merchant & Grey Marketeer
-*All three Influence classes organize their class feats on the **70/30 Sphere Split** (70% core institutional sphere, 30% cross-sphere expansion) plus Retainer and Bombardier support.*
+*All three Influence classes organize their class feats across **Focused** institutional spheres and **Cross-Sphere** expansion, plus Retainer and Bombardier support.*
 
 | Level | Noble Feats | Merchant Feats | Grey Marketeer Feats |
 |:---:|---|---|---|
-| **1** | • **Commanding Presence** *(Extend Directive 3–4 rds)*<br>• **Privileged Audience** *(Instant magistrate entry)*<br>• **Commercial Investment** *(30% Merchant credit)*<br>• **Aristocratic Retainer** *(50% damage redirect)* | • **Extended Retainer** *(Extend Directive 3–4 rds)*<br>• **Bargain Hunter & Streetwise**<br>• **Underworld Contact** *(30% Warrens fence)*<br>• **Hired Muscle** *(50% damage redirect)* | • **Street Whistle** *(Extend Directive 3–4 rds)*<br>• **Bribe the Guardhouse** *(Routine toll exchange)*<br>• **Commercial Front** *(30% Merchant laundry)*<br>• **Jitter Shunt** *(Reaction: 2 AP for +3 AC)* |
-| **2** | • **Court Immunity** *(Blocks constable search)*<br>• **Deniable Cutout** *(30% Black Market informants)*<br>• **Bodyguard Reaction Intercept** *(+2 AC)* | • **Connections & Glad-Hand**<br>• **Aristocratic Lobbying** *(30% Noble audience)*<br>• **Material Requisition** *(+20% gear fund)* | • **Bootleg Converter Hookup** *(Half-price modules)*<br>• **Aristocratic Blackmail** *(30% Noble salon entry)*<br>• **Fence Stolen Goods / False Papers** |
+| **1** | • **Commanding Presence** *(Extend Directive 3–4 rds)*<br>• **Privileged Audience** *(Instant magistrate entry)*<br>• **Commercial Investment** *(Merchant credit)*<br>• **Aristocratic Retainer** *(50% damage redirect)* | • **Extended Retainer** *(Extend Directive 3–4 rds)*<br>• **Bargain Hunter & Streetwise**<br>• **Underworld Contact** *(Warrens fence)*<br>• **Hired Muscle** *(50% damage redirect)* | • **Street Whistle** *(Extend Directive 3–4 rds)*<br>• **Bribe the Guardhouse** *(Routine toll exchange)*<br>• **Commercial Front** *(Merchant laundry)*<br>• **Jitter Shunt** *(Reaction: 2 AP for +3 AC)* |
+| **2** | • **Court Immunity** *(Blocks constable search)*<br>• **Deniable Cutout** *(Black Market informants)*<br>• **Bodyguard Reaction Intercept** *(+2 AC)* | • **Connections & Glad-Hand**<br>• **Aristocratic Lobbying** *(Noble audience)*<br>• **Material Requisition** *(+20% gear fund)* | • **Bootleg Converter Hookup** *(Half-price modules)*<br>• **Aristocratic Blackmail** *(Noble salon entry)*<br>• **Fence Stolen Goods / False Papers** |
 | **4** | • **Patron's Commission** *(Expedite formulas/art)*<br>• **Estate Bodyguard Warrant** *(2 open-carry guards)* | • **Predictive Purchase** `[PC1 p.175]`<br>• **Armed Escort Retainer** *(2 open-carry guards)* | • **Warrens Safehouse** *(Unsearchable hideout)*<br>• **Underworld Enforcer Retainer** *(2 Warrens toughs)* |
-| **6** | • **Aristocratic Disdain** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Monopoly Charter** *(30% Merchant tariffs)* | • **Foreclosure Threat** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Smuggler Partnership** *(30% bypass tariffs)* | • **Vicious Intimidation** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Smuggler's Manifest** *(30% airship smuggling)* |
+| **6** | • **Aristocratic Disdain** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Monopoly Charter** *(Merchant tariffs)* | • **Foreclosure Threat** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Smuggler Partnership** *(Bypass tariffs)* | • **Vicious Intimidation** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Smuggler's Manifest** *(Airship smuggling)* |
 | **8** | • **University Chairmanship** *(Lab/archive access)* | • **Know-It-All & Harmonize** *(Dual Directives)* | • **Illicit Cartridge Siphon** *(Armory cells)* |
 | **10** | • **Sovereign Intercession** *(Free ally from court)* | • **Quick Negotiation** *(1-action parley/aid)* | • **Alleyway Ambush** *(Allied surprise strike)* |
-| **Capstone *(was 12)*** | • **Royal Ammunition Dispensation** *(Checkpoint pass)* | • **Privy Council Backing** *(30% freeze rivals)* | • **Crown Court Fixer** *(30% erase felony records)* |
+| **Capstone *(was 12)*** | • **Royal Ammunition Dispensation** *(Checkpoint pass)* | • **Privy Council Backing** *(Freeze rivals)* | • **Crown Court Fixer** *(Erase felony records)* |
 | **Capstone *(was 14)*** | • **Imperial Mandate** *(Grant ally reaction Strike)* | • **Haste Clause** *(Grant ally Quickened)* | • **Mob Riot Trigger** *(Incite slum/dock riot)* |
 
 ---

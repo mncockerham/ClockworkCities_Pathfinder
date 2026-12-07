@@ -20,9 +20,9 @@ All combatants, allies, and adversaries in Clockwork Cities are structured under
 3. **Creature Classes Subcategory (CreatureCodex/Templates/):**
    When more powerful adversaries, Neither-mutated monstrosities, wild beasts, or specialized apex predators are needed outside the humanoid class framework, they are built using dedicated **Creature Classes** (such as *Brute*, *Juggernaut*, *Stalker*, *Pack*, *Venomous*, *Biochemical*, *Burrower*, and *Galvanic*).
 
-However, high level or class competence does not inherently mean someone has been hardened by real, life-or-death violence or harsh wilderness survival. To reflect the insulating safety of sheltered urban life versus the grueling brutality of the outside world, NPCs can possess two unique traits/tags: **Civilized** and **Protected**.
+However, high level or class competence does not inherently mean someone has been hardened by real, life-or-death violence or harsh wilderness survival—nor does it capture the web of local political obligations that define civic power brokers. NPCs can possess three unique traits/tags: **Civilized**, **Protected**, and **Politician**.
 
-### The Civilized & Protected Tags
+### NPC Tags: Civilized, Protected & Politician
 
 These tags represent individuals who have led relatively sheltered lives, isolated from extreme physical hardship, mortal peril, or lethal violence. 
 
@@ -69,6 +69,13 @@ These tags represent individuals who have led relatively sheltered lives, isolat
     - **Shock of Violence:** The first time a Protected character takes damage in an encounter (even regular Damage from firearms, concussive blasts, or bladed weapons), they become **Frightened 1** (or increase their Frightened value by 1) as physical panic and disbelief set in.
     - **Fragile Fortitude:** Their wound thresholds and recovery checks against mortal bleeding or infectious exposure suffer a –2 penalty unless treated immediately in a sterile, indoor environment.
     - **Entitled Authority:** Against creatures of equal or lower Social Standing who operate within the same legal or corporate hierarchy, a Protected NPC gains a +1 circumstance bonus to Coerce or Command, relying on institutional power and retinues to enforce compliance.
+
+- **[Politician]** *(Can be applied to any NPC, standalone or alongside `[Civilized]` / `[Protected]`)*
+  - *Context:* Represents a local power broker, ward alderman, guild head, magistrate, frontier mayor, or syndicate boss who sits near the top of a community's hierarchy while answering to a higher authority.
+  - *Requirements & Structural Obligations:*
+    1. **Top 4 Local Status:** Must be **one of the 4 highest-Status individuals** in their area.
+    2. **Upward Accountability (`3` Obligations Owed):** Owes **3 Obligations** to the person or authority they report to.
+    3. **Community Leverage (`4+` Obligations Held):** Is owed **at least 4 Obligations** from people in the community they are in.
 
 <!-- storyteller:start -->
 ### Storyteller / GM Discretion & Individual Dedication

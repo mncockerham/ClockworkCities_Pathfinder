@@ -24,30 +24,27 @@ Every character starts with **12 Edge Points** to build their personal and insti
 > - **Marriage & Adoption (The Open Door):** Through **marriage or formal adoption**, a player character can have **any social status they buy with their Edge Points**. If your character was adopted into a Great House or married into a Wall Merchant dynasty, that purchase is fully legitimate and recognized across the Spire.
 > - **Unaffiliated & Non-Household Characters (The Simple Explanation):** For characters who were **not born, adopted, or married into a recognized house, merchant firm, or guild livery**, you need only **provide a simple, believable in-world explanation for how you hold that social class** (e.g. an exceptional battlefield commission, discovering a lucrative pre-collapse relic that bought a trade charter, or a retired magistrate's mentorship). A single believable sentence or brief anecdote is all that is required.
 
-#### Starting Social Class Edge Cost Table (Budget: 12 Edge Points):
-The cost to purchase a starting Social Class equals:
-$$\text{Cost} = \left\lceil \frac{\text{Lowest Status in Bracket}}{10} \right\rceil$$
-*(Freemen/Women are fixed at 5 points due to high income and zero guild/family debts. Standard Nobles, Wall Merchants, and Great House Nobles include a +1 surcharge for legal sword rights and armed retainers).*
+#### Starting Social Status Edge Cost (`10 × Edge Cost`, Budget: 12 Edge Points):
+Players purchase starting Status directly at **`10 × Edge Cost`** (`0` to `9` Edge Points for Status `0` to `90`):
 
-| Social Class & Category | Status Range | Lowest Status | Base Cost | Surcharge / Reason | **Final Edge Cost** | Points Left (out of 12) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Non-Citizen / Warrens Outcast** | $\le 0$ | 0 | 0 | — | **0 Points** | **12 Remaining** |
-| **Physical Labor (Unskilled / Zero Trust)** | 6–18 | 6 | 1 | — | **1 Point** | **11 Remaining** |
-| **Trusted Laborers** | 11–24 | 11 | 2 | — | **2 Points** | **10 Remaining** |
-| **Freemen / Freewomen (Unaffiliated)** | 16–30 | 16 | 2 | **High income, zero guild/family obligations** | **5 Points** | **7 Remaining** |
-| **Apprentices & Enlisted Recruits** | 21–33 | 21 | 3 | — | **3 Points** | **9 Remaining** |
-| **Guild Craftsmen & Artisans** | 26–55 | 26 | 3 | — | **3 Points** | **9 Remaining** |
-| **Military & Constabulary Regulars** | 26–65 | 26 | 3 | — | **3 Points** | **9 Remaining** |
-| **Standard Merchants** | 30–70 | 30 | 3 | — | **3 Points** | **9 Remaining** |
-| **Academia & University Collegium** | 45–70 | 45 | 5 | — | **5 Points** | **7 Remaining** |
-| **Lesser Nobility (Working Gentry)** | 55–68 | 55 | 6 | **Working gentry; no sword rights** | **6 Points** | **6 Remaining** |
-| **Standard Nobility (Landed Peers)** | 65–80 | 65 | 7 | **+1 Sword Rights (Dueling Blade)** | **8 Points** | **4 Remaining** |
-| **Wall Merchants** | 80–90 | 80 | 8 | **+1 Sword Rights & Retainers** | **9 Points** | **3 Remaining** |
-| **Great House Nobles** | 85–95 | 85 | 9 | **+1 Sword Rights & Retainers** | **10 Points** | **2 Remaining** |
+| Status *(Edge Cost = Status ÷ 10)* | Eligible Social Classes |
+|:---:|---|
+| **0** *(0 pts)* | Non-Citizens / Inner Warrens / Bonded (`≤ 0`) |
+| **10** *(1 pt)* | Penal & Indentured Restraint (`1–10`), Unskilled Physical Day Labor (`5–15`) |
+| **20** *(2 pts)* | Trusted Laborers (`11–25`), Freemen / Freewomen (`15–30`), Apprentices & Military Recruits (`20–30`) |
+| **30** *(3 pts)* | Freemen / Freewomen (`15–30`), Apprentices & Military Recruits (`20–30`), Active Duty (`25–35`), Guild Craftsmen (`25–40`), Standard Merchants (`30–50`), Municipal / Ward Workers (`30–40`) |
+| **40** *(4 pts)* | Officers (`35–45`), Guild Craftsmen (`25–40`), Master Artisans (`40–50`), Constabulary (`40–50`), Standard Merchants (`30–50`), Municipal / Ward Workers (`30–40`), Municipal / Ward Managers (`40–50`), Academia & Students (`40–50`) |
+| **50** *(5 pts)* | Senior Officers (`45–55`), Master Artisans (`40–50`), Guildmasters (`45–55`), Constabulary (`40–50`), Constabulary Officers (`50–60`), King's Guard (`50–60`), Standard Merchants (`30–50`), Professional Organizations (`45–60`), Municipal / Ward Managers (`40–50`), Crown Servants (`50–65`), Academia & Students (`40–50`) |
+| **60** *(6 pts)* | Commanders (`55–65`), Constabulary Officers (`50–60`), King's Guard (`50–60`), King's Guard Officers (`60–70`), Merchant Houses & Factors (`55–70`), Professional Organizations (`45–60`), Crown Servants (`50–65`), Academia & Instructors (`55–60`), Academia & Administrators (`60–65`), Academia & Researchers (`60–70`), Lesser Nobility (`55–65`), Noble House Specialists (`55–85`) |
+| **70** *(7 pts)* | King's Guard Officers (`60–70`), Merchant Houses & Factors (`55–70`), Academia & Researchers (`60–70`), Noble House Specialists (`55–85`), Standard Nobility (`65–80`) |
+| **80** *(8 pts)* | Noble House Specialists (`55–85`), Standard Nobility (`65–80`), Wall Merchants (`80–90`) |
+| **90** *(9 pts)* | Wall Merchants (`80–90`), Great House Nobles (`85–95`) |
+
+*Note: Players may choose any Status value **lower** than what was purchased (and select any eligible Social Class that fits), allowing players to choose why they hold the Status they purchased.*
 
 > [!IMPORTANT]
-> **Closing the "Low-Status Edge Hoarder" Loophole (3-Step Climb Gate & Escrow Rule):**
-> Starting at a low Social Class to spend all 12 Edge Points on combat/attribute boosts and then trying to climb into nobility in play carries a real, equivalent opportunity cost (`../03_CoreSystems/ResourcesAndWealth.md` §2.F). Permanently rising into an **unearned** Social Class requires story justification **plus** sacrificing **1 Standard Group Writ** per step up to Status ~35, **1 Standard Royal Decree** per step into University (`45+`), Lesser Noble (`55+`), or Standard Noble (`65+`), and **1 Greater Royal Decree** to enter Wall Merchant (`80+`) or Great House (`85+`). Rungs cannot be skipped for free: if marriage or a royal act jumps multiple tiers at once, future earned Writs/Decrees are absorbed **in escrow** until every crossed tier is paid off. *(Characters who paid Edge Points at character creation for a higher **Dormant Status** reclaim it for free whenever their story arc turns).*
+> **Rising Status During Play (Decree Gate & Escrow Rule):**
+> During play, a PC may rise up to **`+9` Status** within their current 10-point band whenever allowed by their current group and supported by the story. Crossing each full **10-point Status threshold** costs **1 Standard Royal Decree** from **`10` to `50`**, and **1 Greater Royal Decree** at **`60` and above** (multi-step jumps hold future Decrees **in escrow** until paid). This Decree cost covers Status only and **does not include the cost or requirements of joining a new group**. *(Characters who bought higher **Dormant Status** at character creation reclaim it without paying Decrees).*
 
 
 ## 2. Potential Edge Options (Menu of Working Ideas)

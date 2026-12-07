@@ -27,15 +27,15 @@ All six "peoples" are **one human species** biologically mutated to thrive in th
 
 ### 3. Social Class & Standing (The 0–100 Scale)
 In Spire civilization, **"Worth = Who You Represent and Those Who Judge You."** Social Class (Status `0–100`) and internal faction reputation (**Standing** `-99` to `+99`) govern legal rights, ward access, and lifestyle:
-- **≤ 0–10 (Non-Citizens, Warrens & Penal):** No vote, subsistence/barter, convicts (`1–5`), or respected indentured (`6–10`).
-- **6–33 (Laborers, Freemen & Apprentices, Overlapping 10–15 pt Bands):** Unskilled Labor (`6–18`), Trusted Labor (`11–24`), Freemen (`16–30`), Apprentices/Recruits (`21–33`)—top Unskilled (`18`) exceeds bottom Freeman (`16`).
-- **26–70 (Guilds `26–55`, Military/Constabulary `26–65`, University `45–70`):** Institutional careers & civic rank.
-- **30–70 & 80–90 (Standard Merchants vs. Wall Merchants):** Shopkeepers/factors (`30–70`) vs. skyship-fleet robber barons (`80–90`; sword rights & retainers). *(10-pt institutional gap at `71–79`).*
-- **55–95 (Lesser `55–68`, Standard `65–80`, Great House Nobles `85–95`):** Lesser Nobles work for a living (*no sword rights, even at `65–68`*); Standard & Great House Nobles hold sword rights and retainers. **96–100:** Sovereign Apex & King Macelus Wilheart.
+- **≤ 0–10 (Non-Citizens, Warrens & Penal):** No vote, subsistence/barter (`≤ 0`), or Penal & Indentured Restraint (`1–10`).
+- **5–30 (Laborers, Freemen & Apprentices):** Unskilled Day Labor (`5–15`), Trusted Labor (`11–25`), Freemen (`15–30`), Apprentices/Recruits (`20–30`).
+- **25–70 (Institutions & Careers):** Military (`25–65`: Active Duty `25–35`, Officers `35–45`, Senior Officers `45–55`, Commanders `55–65`), Guilds (`25–55`: Craftsmen `25–40`, Master Artisans `40–50`, Guildmasters `45–55`), Constabulary (`40–60`), King's Guard (`50–70`), Professionals (`45–60`), Crown Servants (`50–65`), Academia (`40–70`).
+- **30–50 / 55–70 / 80–90 (Merchant Scale Jumps):** Standard Merchants (`30–50`, single business), Merchant Houses (`55–70`, multiple businesses), Wall Merchants (`80–90`, multi-Spire + outside holdings; Sword Rights).
+- **55–95 (Nobility):** Lesser Nobility (`55–65`, no Sword Rights), Noble House Specialists (`55–85`), Standard Nobility (`65–80`, Sword Rights), Great House Nobles (`85–95`, Sword Rights). **96–100:** Sovereign Apex & King Macelus Wilheart.
 - **Key Social Rules:**
-  - **Social Class ≠ Character Class:** Any social class can play any character class (*only* the **Noble** and **Merchant** classes require matching Social Status). One believable backstory sentence is always enough—no gatekeeping essays.
+  - **Social Class ≠ Character Class:** Any social class can play any character class (*only* **Noble** [Standard/Great House] and **Merchant** [Merchant House/Wall Merchant/any Noble] have prerequisites). Children operate at `Parent Status - 5` for interactions only (otherwise parents' Status).
   - **Ward Sponsorship:** Lower-status characters may enter upper wards freely alongside a companion whose Status meets that ward's threshold (if tolls are paid) or with a formal Summons.
-  - **The Brutal Fall & Steep Rise:** Criminal censure or unpaid bills force immediate liquidation and downward eviction (zero grace period). Rising into an unearned Social Class requires story justification + **1 Standard Writ** per step ($\le 35$), **1 Standard Royal Decree** per step (University/Noble), and **1 Greater Royal Decree** (Wall Merchant/Great House); multi-tier leaps hold future warrants **in escrow**.
+  - **Starting, Rising & Falling:** Starting Status = **`10 × Edge Cost`**. In play, gain up to **`+9` Status** within your band if allowed by group & story; crossing each full 10-point threshold costs **1 Standard Royal Decree (`10–50`)** or **1 Greater Royal Decree (`60+`)** (separate from joining a new group). Criminal censure or unpaid bills force immediate downward eviction.
 
 ### 4. Civil Spire Law & Survival Reality
 - **Hard Civil Spire Weapon Law (Zero Loopholes):** Inside civil Spire wards, civilians may carry only **fists** and **1d4 mundane utility knives**. Only **Standard Nobles (Status 65+), Wall Merchants, Great Nobles, and their guards/retainers** may carry a **1d6 mundane dueling blade**—with **zero** exotic materials, runes, or clockwork modifications.
