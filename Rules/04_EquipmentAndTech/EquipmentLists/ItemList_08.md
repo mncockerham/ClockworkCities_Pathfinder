@@ -15,14 +15,11 @@
 
 ---
 
-## Defensive *(Sorted by Quality `1 → 10` — `1` Item in Base Defence)*
+## Defensive *(Enhancement Rule: Applies to Any Item List 1 Armor Whose Base Quality You Meet)*
 
 | Quality | Item | Key Stats & Notes |
 |:---:|---|---|
-| **5** | **`+1 Resilient` Armored Frock Coat / Trench Duster** | **`+1 AC, +1 All Saves`** (`+2` total AC, Dex `+3`, `L`/`1` Bulk); concealed civilian wear |
-| **6** | **`+1 Resilient` Constable Vest / Chain Shirt** | **`+1 AC, +1 All Saves`** (`+3` total AC, Dex `+3`/`+2`, `1` Bulk) |
-| **7** | **`+1 Resilient` Steel Breastplate / Heavy Hazmat** | **`+1 AC, +1 All Saves`** (`+5` total AC, Dex `+1`/`+0`, `2`/`3` Bulk) |
-| **8** | **`+1 Resilient` Full Plate Harness** | **`+1 AC, +1 All Saves`** (`+7` total AC, Dex `+0`, `4` Bulk) |
+| **Base Q** | **`+1 Resilient` Armor Enhancement *(Any Eligible Armor)*** | Grants **`+1` AC and `+1` item bonus to all Saving Throws** on **any armor from `Item List 1`** whose base **Quality (`1–10`)** you meet (`Q1` Leather → `Q3` Chain → `Q4` Splint → `Q5` Breastplate → `Q6` Half Plate → `Q7` Full Plate — **no extra Quality required**) |
 | **9–10** | **Masterwork `+1 Resilient` Mitheral-Lined Armor** | Feather-light Mitheral/Gildrod `+1 Resilient` formalwear and heavy harnesses |
 
 ---

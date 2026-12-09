@@ -1,39 +1,24 @@
 # Item List 1 — Mundane & Level 1 Gear
 
-> **How to Use This List:** Characters with **`Item 1+`** in a slot may select any item from this list up to that slot's **Quality (`1–10`)**.
+> **How to Use This List:** **Quality (`1–10`)** determines **what type of equipment** you can access (`Q1–2` peasant levy & bows → `Q3–5` professional mail/breastplate & crossbows → `Q6+` half/full plate & Neither guns). **Item (`1–10`)** unlocks **enhancements** (`+1`, `+1 Striking`, `+1 Armor`, `+1 Resilient`, `+2 Striking`) across **any** equipment type whose base Quality you meet.
 > - **Slot Flexibility (`Other`):** Your **`Other`** slot may be used for a utility/apparatus item **or** for a **2nd Offensive** or **2nd Defensive** item (such as a Shield alongside Armor; remember the Third-Item rule—never equip both a Shield and a Reactive Defense Device).
 > - **Spire Civil Carry Laws:** Only fists and mundane `1d4` knives are legal for everyday civilian carry; entitled peers (`65+`) carry rapiers almost exclusively, and on-duty retainers in livery may carry any normal `1d6` weapon *except* a rapier.
 
 ---
 
-## Offensive *(Sorted by Quality `1 → 10`)*
+## Offensive *(Sorted by Quality `1 → 10` — Equipment Type)*
 
 | Quality | Item | Key Stats & Notes |
 |:---:|---|---|
-| **1** | **Brass Knuckles / Weighted Gloves** | `1d4 B`, Agile, Free-Hand, Nonlethal (`L`, 1 hand) |
-| **1** | **Dagger / Boot Stiletto** | `1d4 P/S`, Agile, Concealable, Finesse, Thrown 10 ft (`L`, 1 hand) |
-| **1** | **Club / Sap / Sling** | `1d6 B` club (`1`, 1 hand) or `1d6 B` sling (`50 ft`, Propulsive, Reload 1) |
-| **1** | **Improvised Melee Tool** | `1d4 B/P/S`, basic scavenged bar or pipe |
-| **2** | **Constable Club / Truncheon** | `1d6 B`, Agile, Nonlethal (`1`, 1 hand) |
-| **2** | **Heavy Mining Pick / Handaxe** | `1d6 P` Fatal d10 (pick) or `1d6 S` Agile, Sweep (handaxe) |
-| **2** | **Shortbow** | `1d6 P`, Range `60 ft`, Reload `0`, Deadly d10 (`1`, 1+ hands) |
-| **2** | **Hand Crossbow / Standard Crossbow** | `1d6 P` (`60 ft`, `L`, 1 hand) or `1d8 P` (`120 ft`, Reload `1`, 2 hands) |
-| **3** | **Broadsword / Military Arming Sword** | `1d8 S`, Versatile P (`1`, 1 hand) |
-| **3** | **Trench Breaker Halberd / Greatsword** | `1d10 P` Reach, Versatile S (halberd) or `1d12 S` Versatile P (greatsword, 2 hands) |
-| **3** | **Longbow / Compound Pulley Longbow** | `1d8 P`, Range `100 ft`, Reload `0`, Deadly d10, Volley 30 ft (`2`, 1+ hands) |
-| **3** | **Heavy Crossbow (Arbalest) / Combat Crossbow** | `1d10 P` (`120 ft`, Reload `2`) or `1d8 P` Backstabber, Deadly d8 (`100 ft`, Reload `1`) |
-| **4** | **Neither Arc Pocket Emitter** | `1d8 Electricity`, Range `30 ft`, Cartridge 3 (Small, Reload `1`), Concealable, Fatal d12 |
-| **4** | **Neither Service Arc Pistol** | `1d8 Electricity`, Range `40 ft`, Cartridge 3 (Small, Reload `1`), Concealable, Fatal d12 |
-| **4** | **Neither Service Arc Rifle** | `1d10 Electricity`, Range `70 ft`, Cartridge 3 (Medium, Reload `2`), Fatal d12+2 (`1`, 2 hands) |
-| **4** | **Compound Greatbow / Repeating Crossbow** | `1d10 P` (`120 ft`, Reload `0`) or Repeating `5`-bolt magazine (`Reload 0`, Advanced) |
-| **5** | **Neither Force Dueling Pistol** | `1d10 Force`, Range `60 ft`, Cartridge 3 (Small, Reload `1`), Concealable, Fatal d12+2 |
-| **5** | **Neither Heavy Arc Arquebus** | `2d8 Electricity`, Range `150 ft`, Cartridge 3 (Large, Reload `3`), Fatal d12+4, Kickback |
-| **5** | **Neither Force Breaker** | `2d10 Force`, Range `50 ft`, Cartridge 3 (Large, Reload `3`), Kickback |
-| **6** | **Neither Revolving Arc Pistol / Slide Pulse** | `1d8 Elec` (9-shot rotary, `60 ft`) or `1d10 Force` (15-shot Medium, `30 ft`) |
-| **6** | **Neither Twin-Arc / Precision Arc Lance** | `1d10 Elec` (6-shot, `60 ft`) or `1d12 Elec` (`90 ft`, Fatal d12+4) |
-| **7** | **Masterwork Fair Steel Dueling Rapier** | `1d6 P`, Deadly d8, Disarm, Finesse; **Hardness 9** (`36 HP`) |
-| **8** | **Elite Cartel / Military Custom Ordnance** | Precision-tuned mundane firearm or heavy martial weapon (`+0` potency, bespoke balance) |
-| **9** | **Custom Great House Masterwork Rapier** | `1d6 P`, Deadly d8, Disarm, Finesse; **Hardness 10** (`40 HP`) |
+| **1** | **Peasant Levy & Simple Arms** | `Brass Knuckles` (`1d4 B` Agile/NL), `Dagger` (`1d4 P/S` Agile/Finesse), `Club / Sap / Sling` (`1d6 B`), **`Spear / Longspear`** (`1d6`/`1d8 P`, Reach), **`Shortsword`** (`1d6 P` Agile/Finesse), **`Shortbow`** (`1d6 P`, `60 ft`, Reload `0`, Deadly d10) |
+| **2** | **Militia & Levy Martial Arms** | `Constable Truncheon` (`1d6 B` Agile/NL), `Mining Pick / Handaxe` (`1d6 P` Fatal d10 / `1d6 S` Agile), **`Broadsword / Arming Sword`** (`1d8 S`, Versatile P), **`Longbow / Pulley Longbow`** (`1d8 P`, `100 ft`, Reload `0`, Deadly d10) |
+| **3** | **Professional Arms & Base Crossbows** | `Trench Breaker Halberd` (`1d10 P` Reach), `Greatsword` (`1d12 S`), `Rapier` (`1d6 P` Deadly d8, Finesse), **`Hand Crossbow / Standard Crossbow`** (`1d6 P`, `60 ft` / `1d8 P`, `120 ft`, Reload `1`) |
+| **4** | **Heavy Crossbows & Specialist Bows** | **`Heavy Crossbow (Arbalest) / Combat Crossbow`** (`1d10 P`, `120 ft`, Reload `2` / `1d8 P`, Backstabber), **`Compound Greatbow / Repeating Crossbow`** (`1d10 P` / `5`-bolt mag, Advanced) |
+| **5** | **Officer & Guild Custom Martial Arms** | Precision-balanced polearms, custom officer sabres, and heavy siege arbalests |
+| **6** | **Neither Base Cartridge Guns *(Status)*** | `Arc Pocket Emitter` (`1d8 Elec`, `30 ft`), `Service Arc Pistol` (`1d8 Elec`, `40 ft`, Fatal d12), `Service Arc Rifle` (`1d10 Elec`, `70 ft`, Fatal d12+2) *(Gun classes use their Class `Other` 4th slot to access early)* |
+| **7** | **Neither Heavy Guns & Fair Steel Rapiers** | `Force Dueling Pistol` (`1d10 Force`, `60 ft`), `Heavy Arc Arquebus` (`2d8 Elec`, `150 ft`, Kickback), `Force Breaker` (`2d10 Force`, `50 ft`), **Masterwork Fair Steel Dueling Rapier** (`Hardness 9`, `36 HP`) |
+| **8** | **Neither Rotary & Multi-Channel Guns** | `Revolving Arc Pistol` (`1d8 Elec`, 9-shot), `Slide Pulse Pistol` (`1d10 Force`, 15-shot), `Twin-Arc Rifle` (`1d10 Elec`, 6-shot), `Precision Arc Lance` (`1d12 Elec`, `90 ft`, Fatal d12+4) |
+| **9** | **Custom Great House Masterwork Arms** | **Custom Great House Rapier** (`Hardness 10`, `40 HP`) & bespoke Wall Merchant cartridge arms |
 | **10** | **Elven Gunpowder Firearms *(Aither Only)*** | Coat Pistol (`1d6 P`), Dueling Pistol (`1d8 P`), Arquebus (`1d10 P`), Musket (`1d8 P`) |
 
 ---
@@ -42,20 +27,15 @@
 
 | Quality | Item | Key Stats & Notes |
 |:---:|---|---|
-| **1** | **Padded Coat / Basic Leather** | `+1 AC`, Dex Cap `+3`, Check `0`/`-1` (`L`/`1`) |
-| **1** | **Scrap Buckler** | `+1 AC` when Raised (`L`, 1 hand) |
-| **2** | **Studded Leather / Hide Armor** | `+2 AC`, Dex Cap `+3`/`+2`, Check `-1` (`1`) |
-| **2** | **Wooden Shield** | `+2 AC` when Raised, Hardness `3`, HP `12` (`1`) |
-| **3** | **Chain Shirt / Scale Mail** | `+2`/`+3 AC`, Dex Cap `+2`, Check `-1`/`-2` (`1`/`2`) |
-| **3** | **Basic Steel Shield** | `+2 AC` when Raised, Hardness `5`, HP `20` (`1`) |
-| **4** | **Steel Breastplate (King's Guard)** | `+4 AC`, Dex Cap `+1`, Check `-2`, Speed `-5 ft` (`2`) |
-| **4** | **Constable / Reinforced Riot Shield** | `+2 AC` (`+4` Tower), Hardness `5`, HP `20` (`4`) |
-| **5** | **Full Plate Harness (Standard)** | `+6 AC`, Dex Cap `+0`, Check `-3`, Speed `-10 ft` (`4`) |
-| **5** | **Neither Heavy Hazmat Suit** | `+4 AC`, Dex Cap `+0`, Check `-3`, Speed `-10 ft`, integrated rebreather (`3`) |
-| **6** | **Fluted Plate / Tailored Armored Frock Coat** | Mundane high-craft plate or disguised salon weave (`+1 AC` padded, Dex `+3`) |
-| **7** | **Masterwork Plate / Fine Concealed Weave** | Superior mundane tailoring and articulated steel |
-| **8** | **Elite Cartel / Ceremonial Plate** | High-prestige mundane heavy armor or reinforced guard shield |
-| **9** | **Custom Great House Plate & Heraldic Pavise** | Custom-fitted mundane noble harness and tower shield |
+| **1** | **Padded Coat / Basic Leather & Scrap Buckler** | `Padded / Leather` (`+1 AC`, Dex `+3`/`+4`, `L`/`1`); `Scrap Buckler` (`+1 AC` Raised, `L`) |
+| **2** | **Studded Leather / Hide Armor & Wooden Shield** | `Studded Leather / Hide` (`+2 AC`, Dex `+3`/`+2`, `1`); `Wooden Shield` (`+2 AC` Raised, Hardness `3`, HP `12`) |
+| **3** | **Chain Shirt / Chain Mail & Basic Steel Shield** | `Chain Shirt` (`+2 AC`, Dex `+2`, `1`) / **`Chain Mail`** (`+4 AC`, Dex `+1`, `2`); `Basic Steel Shield` (`+2 AC` Raised, Hardness `5`, HP `20`) |
+| **4** | **Splint Mail & Constable Riot Shield** | **`Splint Mail`** (`+5 AC`, Dex `+1`, Check `-3`, Speed `-5 ft`, `3`); `Constable / Reinforced Riot Shield` (`+2/+4 AC` Tower, Hardness `5`, HP `20`) |
+| **5** | **Steel Breastplate & Heavy Hazmat Suit** | **`Steel Breastplate`** (`+4 AC`, Dex `+1`, Check `-2`, Speed `-5 ft`, `2`); `Neither Heavy Hazmat Suit` (`+4 AC`, Dex `+0`, integrated rebreather, `3`) |
+| **6** | **Half Plate & Tailored Armored Frock Coat** | **`Half Plate`** (`+5 AC`, Dex `+1`, Bulwark, `3`); `Tailored Armored Frock Coat` (`+1 AC` disguised salon weave, Dex `+3`, `L`) |
+| **7** | **Full Plate Harness & Masterwork Weave** | **`Full Plate Harness`** (`+6 AC`, Dex `+0`, Bulwark, Check `-3`, Speed `-10 ft`, `4`); masterwork concealed salon weave |
+| **8** | **Elite Cartel / Ceremonial Plate** | High-prestige heavy armor and reinforced guard shields |
+| **9** | **Custom Great House Plate & Heraldic Pavise** | Custom-fitted noble harness and tower shield |
 | **10** | **Unrestricted Item 1 Spire Retail** | Any mundane Item 1 armor or shield |
 
 ---

@@ -5,12 +5,11 @@
 
 ---
 
-## Offensive *(Sorted by Quality `1 → 10`)*
+## Offensive *(Enhancement Rule: Applies to Any Item List 1 Weapon Whose Base Quality You Meet)*
 
 | Quality | Item | Key Stats & Notes |
 |:---:|---|---|
-| **7** | **`+2 Striking Mitheral` Simple & Martial Melee** | `+2` attack, **`2` damage dice** (`Dagger`, `Rapier`, `Broadsword`, `Halberd`, `Greatsword`, `Bows`, `Crossbows`) |
-| **8** | **`+2 Striking Mitheral` Cartridge Sidearms & Rifles** | `+2` attack, **`2` damage dice** (`Service Arc Pistol`, `Service Arc Rifle`, `Force Dueling Pistol`, `Rotary`, `Breaker`) |
+| **Base Q** | **`+2 Striking Mitheral` Enhancement *(Any Eligible Weapon)*** | Grants **`+2` attack and `2` weapon damage dice** on **any weapon from `Item List 1`** whose base **Quality (`1–10`)** you meet (`Q1` Spear/Shortsword/Shortbow → `Q6+` Neither Cartridge Arms — **no extra Quality required**) |
 | **9** | **`+2 Striking Mitheral` + Elemental Clockwork** | `+2` attack, **`2` damage dice** + `+1d6` Elemental Clockwork Module |
 | **10** | **Great Spire Arc Cannon *(Grid)* & Unrestricted Retail** | `2d12 Electricity`, `200 ft`, `6 AP` (`4 AP` tagged), Emplacement/Heavy Rig, Fatal d12+4, **Radiant Induction**; or unrestricted Item 10 retail |
 

@@ -134,6 +134,7 @@
 |:---:|---|:---:|---|
 | **1** | **Expanded Adaptability: Orc** | `New` | **1-Shift Tolerance:** Treat yourself as either **Dwarf** (Strata 5) or **Orc** (Strata 4) for surface Lower Neither air and diets. |
 | **1** | **Expanded Adaptability: Deep One** | `New` | **1-Shift Tolerance:** Treat yourself as either **Dwarf** (Strata 5) or **Deep One** (Strata 6) for subterranean heat stress and deep fungal diets. |
+| **1** | **Cellular Density (Blurred Heritage)** | `New` | Gain the Orc *Cellular Density* feature: ancestry base HP increases from 8 to **10**, plus +1 circumstance bonus to saves vs. disease and poison. |
 | **1** | **Stonemason's Ear / Stonecunning** | `Modified` `[PC1 p.38]` | Tap stone/masonry to assess integrity; +2 circumstance bonus to Perception to detect unstable ceilings, secret doors, or stone hazards (rolls automatically even when not actively Seeking). |
 | **1** | **Feline Dilation** | `New` | Recover from being Blinded or Dazzled by sudden bright light in half the standard duration. |
 | **1** | **Dense Stature / Rock Runner** | `Modified` `[PC1 p.38]` | +2 circumstance bonus to Fortitude or Reflex DC against attempts to Shove or Trip you, and ignore difficult terrain from loose mine rubble, gravel, and uneven stone stairs. |
@@ -232,7 +233,6 @@ Each Edge Cost buys **`Status = 10 × Edge Cost`**. For **Status `40–90` (`4�
 | **Physiological (Dwarf)** | **Feline Pupillary Dilation** | **1 pt** | Recover from *Dazzled* or *Blinded* caused by bright light or flashbangs in half normal duration (min 1 round). |
 | **Physiological (Dwarf)** | **Tremor Resonance** | **3 pts** | Gain imprecise **Tremorsense 15 feet** while touching unworked bedrock or Neithercrete masonry. |
 | **Skill & Practical** | **Extra Trained Skill** | **1 pt** | Gain Trained proficiency in 1 additional skill. |
-| **Skill & Practical** | **Bonus 1st-Level General/Skill Feat** | **2 pts** | Gain 1 additional 1st-level general or skill feat. |
 | **Skill & Practical** | **Jury-Rigger / Scrap Savant** | **2 pts** | Field-repair broken/burned-out NeitherTeck devices in 10 minutes instead of hours using half normal scrap. |
 | **Skill & Practical** | **Street Anonymity** | **1 pt** | +2 circumstance bonus to Stealth and Deception when blending into crowds in Wards 1–12 or the Warrens. |
 | **Social Patronage** | **Social Patron** *(Merchant / Noble)* | **2 pts** | Backed by a Merchant firm or Lesser/Middle Noble. Grants legal intercession, transit gate access, and satisfies **Reaction Manifold** institutional maintenance/ordnance sponsorship for low-Status PCs (Status ≤ 30). |
@@ -242,7 +242,7 @@ Each Edge Cost buys **`Status = 10 × Edge Cost`**. For **Status `40–90` (`4�
 
 ## 4. General Feats — Victorian Steampunk & Wild West Reference (`[Player Core]`, `[Player Core 2]`)
 
-General feats are gained at **3rd and 7th level** (plus via Capstone Mastery), as well as at 1st level via the Human *Adaptive Resilience* feature or the 2-Point *Bonus 1st-Level General Feat* Edge (Section 3 above).
+General feats are gained at **3rd and 7th level** (plus via Capstone Mastery), as well as at 1st level via the Human *Adaptive Resilience* feature.
 
 > [!NOTE]
 > **Overlap with Character Creation Edges:**

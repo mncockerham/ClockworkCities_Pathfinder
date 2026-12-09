@@ -5,18 +5,12 @@
 
 ---
 
-## Offensive *(Sorted by Quality `1 → 10`)*
+## Offensive *(Enhancement Rule: Applies to Any Item List 1 Weapon Whose Base Quality You Meet)*
 
 | Quality | Item | Key Stats & Notes |
 |:---:|---|---|
-| **2** | **`+1 Niracrest` Simple Melee / Work Arms** | `+1` item bonus to attack rolls (`Brass Knuckles`, `Dagger`, `Club`, `Truncheon`, `Mining Pick`) |
-| **3** | **`+1 Niracrest` Martial Melee & Bows/Crossbows** | `+1` item bonus to attack rolls (`Rapier`, `Broadsword`, `Halberd`, `Greatsword`, `Shortbow`, `Longbow`, `Crossbows`) |
-| **3** | **`+1 Niracrest-Tipped` Ammunition (20)** | `+1` item bonus to attack rolls for 20 arrows, bolts, or Elven bullets |
-| **4** | **`+1 Niracrest` Base Neither Cartridge Arms** | `+1` item bonus to attack rolls (`Arc Pocket Emitter`, `Service Arc Pistol`, `Service Arc Rifle`) |
-| **5** | **`+1 Niracrest` Heavy & Dueling Cartridge Arms** | `+1` item bonus to attack rolls (`Force Dueling Pistol`, `Heavy Arc Arquebus`, `Force Breaker`) |
-| **6** | **`+1 Niracrest` Rotary & Multi-Channel Arms** | `+1` item bonus to attack rolls (`Revolving Arc Pistol`, `Slide Pulse Pistol`, `Twin-Arc Rifle`, `Precision Arc Lance`) |
-| **7–9** | **Masterwork `+1 Niracrest` Specialist Arms** | `+1` attack bonus with custom Fair-balance hilts or noble/guild calibration |
-| **10** | **`+1` Elven Polymer-Alloy Firearms *(Aither Only)*** | `+1` item bonus to attack rolls on Elven gunpowder arms (decays `-1/day` outside Aither unless sealed) |
+| **Base Q** | **`+1 Niracrest` Enhancement *(Any Eligible Weapon)*** | Grants **`+1` item bonus to attack rolls** on **any weapon from `Item List 1`** whose base **Quality (`1–10`)** you meet (`Q1` Spear/Shortsword/Shortbow, `Q2` Broadsword/Longbow, `Q3` Crossbow/Halberd/Rapier, `Q6` Neither Service Arms, etc. — **no extra Quality required**) |
+| **Base Q** | **`+1 Niracrest-Tipped` Ammunition (20)** | `+1` item bonus to attack rolls for 20 arrows (`Q1–2`), bolts (`Q3–4`), or Elven bullets (`Q10`) |
 
 ---
 

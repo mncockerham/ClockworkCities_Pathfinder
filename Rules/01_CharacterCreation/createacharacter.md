@@ -47,7 +47,7 @@ Every character starts with **12 Edge Points** (see *Feats, Edges & Archetypes* 
 2. **Spend Remaining Points on Personal Edges (Single-Purchase Only):**
    - **Tactical Edges:** Armor Step-Up (3 pts, max Expert), AP Battery Surge (4 pts: +1 AP at Lv 1, 5, 10), Hardened Frame (+HP / Diehard, 2 pts).
    - **Heritage / Biological Edges:** Iron-Gut Poison Immunity (2 pts), Neither-Conditioned Lungs (3 rerolls vs Neither, 2 pts), Attribute Boost (+1 to STR/DEX/CON, 4 pts), Workhorse Bulk (1 pt), Half-Elf Static/Rigging traits (1–2 pts), Dwarf Stone Anchor/Sapper traits (1–3 pts).
-   - **Practical Edges:** Extra Trained Skill (1 pt), Additional 1st-Level Feat (3 pts, excludes Class feats), Two Additional 1st-Level Feats (5 pts, excludes Class feats), Jury-Rigger (2 pts), Street Anonymity (1 pt).
+   - **Practical Edges:** Extra Trained Skill (1 pt), Jury-Rigger (2 pts), Street Anonymity (1 pt), Social Patron (2 pts), Great Patron (3 pts).
 
 ---
 
@@ -59,7 +59,7 @@ Select one of the six human environmental adaptations (*Ancestries & Heritages*)
 - **Dwarf (Lightless Neither):** Subterranean sappers, dense stature, reflective pupil flash recovery.
 - **High Elf (The Aither) / Deep One (The Deep):** Specialized extreme-strata heritages (require life support or closed sanctuaries outside native environments).
 
-*Heritage Details:* Record your base Hit Points (typically 8 HP for Human/Half-Elf, 10 HP for Orc/Dwarf), Size (Medium), Speed (25–30 ft), and initial Ancestry Feat.
+*Heritage Details:* Record your base Hit Points (**8 HP for all six heritages**; Orcs gain `+2 HP` free via *Cellular Density*, and Humans & Dwarves may purchase *Cellular Density* as a 1st-level Ancestry Feat), Size (Medium), Speed (25 ft), and initial Ancestry Feat.
 
 ---
 
@@ -80,7 +80,7 @@ Clockwork Cities uses standard Pathfinder 2e Remaster attribute boosts (`[Player
 1. **Calculate Attributes (STR, DEX, CON, INT, WIS, CHA):**
    - Start with an initial baseline of +0 across all attributes.
    - Apply Ancestry boosts (typically two free boosts or heritage boosts).
-   - Apply Background boosts (one from your trade/origin, one free).
+   - Apply Background boosts (one from your Social Class Background in [Backgrounds.md](Backgrounds.md), one free), plus your Background's trained skill, Lore, and 1st-level skill feat.
    - Apply Class Key Attribute boost (+1 to your class key stat).
    - Apply 4 Free Attribute Boosts (each applied to a different attribute).
    - *(Optional: Apply the +1 Edge Attribute Boost if purchased in Step 2).*

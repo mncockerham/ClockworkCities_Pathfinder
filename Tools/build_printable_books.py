@@ -294,7 +294,7 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
             x for x in all_p1
             if x[0].name.lower() not in ("00_starthere_playersprimer.md", "rareheritages.md")
         ],
-        ["createacharacter.md", "AncestriesAndHeritages.md"],
+        ["createacharacter.md", "AncestriesAndHeritages.md", "Backgrounds.md"],
     )
     if include_drafts:
         edges_p = rules_root / "_drafts" / "edges.md"

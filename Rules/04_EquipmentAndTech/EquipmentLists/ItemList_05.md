@@ -14,16 +14,12 @@
 
 ---
 
-## Defensive *(Sorted by Quality `1 → 10` — `1` Item in Base Defence)*
+## Defensive *(Enhancement Rule: Applies to Any Item List 1 Armor Whose Base Quality You Meet)*
 
 | Quality | Item | Key Stats & Notes |
 |:---:|---|---|
-| **3** | **`+1 Niracrest Weave` Frock Coat / `Ebon` Duster** | **`+1 AC`** (`+2` total item AC, Dex `+3`, `L`/`1` Bulk); legal for daily Spire wear if disguised as civilian attire |
-| **4** | **`+1 Ebon` Constable Vest / `Niracrest` Chain Shirt** | **`+1 AC`** (`+3` total item AC, Dex `+3`/`+2`, `1` Bulk) |
-| **5** | **`+1 Niracrest` Steel Breastplate / Heavy Hazmat** | **`+1 AC`** (`+5` total item AC, Dex `+1`/`+0`, `2`/`3` Bulk) |
-| **6** | **`+1 Niracrest` Full Plate Harness** | **`+1 AC`** (`+7` total item AC, Dex `+0`, `4` Bulk) |
+| **Base Q** | **`+1 Niracrest` Armor Enhancement *(Any Eligible Armor)*** | Grants **`+1` item bonus to AC** on **any armor from `Item List 1`** whose base **Quality (`1–10`)** you meet (`Q1` Padded/Leather, `Q2` Studded Leather/Hide, `Q3` Chain Shirt/Chain Mail, `Q4` Splint Mail, `Q5` Breastplate/Hazmat, `Q6` Half Plate/Frock Coat, `Q7` Full Plate — **no extra Quality required**) |
 | **6** | **Baffled Silent-Joints *(Armor Mod)*** | Oil-soaked felt seals & friction dampeners: grants **`+1` item bonus to Stealth** checks |
-| **7–10** | **Masterwork `+1` Armor & Shield Combinations** | Concealed `+1 Niracrest Weave` formalwear and master-forged `+1` plate |
 
 ---
 

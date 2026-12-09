@@ -5,18 +5,12 @@
 
 ---
 
-## Offensive *(Sorted by Quality `1 → 10`)*
+## Offensive *(Enhancement Rule: Applies to Any Item List 1 Weapon Whose Base Quality You Meet)*
 
 | Quality | Item | Key Stats & Notes |
 |:---:|---|---|
-| **2** | **`+1 Striking Niracrest` Simple Melee Arms** | `+1` attack, **`2` damage dice** (`Brass Knuckles`, `Dagger`, `Club`, `Truncheon`, `Mining Pick`) |
-| **3** | **`+1 Striking Niracrest` Martial Melee & Bows/Crossbows** | `+1` attack, **`2` damage dice** (`Rapier`, `Broadsword`, `Halberd`, `Greatsword`, `Shortbow`, `Longbow`, `Crossbows`) |
-| **3** | **`+1 Striking Niracrest` Ammunition (20)** | `+1` attack, **`2` damage dice** for 20 arrows, bolts, or Elven bullets |
-| **4** | **`+1 Striking Niracrest` Base Neither Cartridge Arms** | `+1` attack, **`2` damage dice** (`Arc Pocket Emitter`, `Service Arc Pistol`, `Service Arc Rifle`) |
-| **5** | **`+1 Striking Niracrest` Heavy & Dueling Cartridge Arms** | `+1` attack, **`2` damage dice** (`Force Dueling Pistol`, `Heavy Arc Arquebus`, `Force Breaker`) |
-| **6** | **`+1 Striking Niracrest` Rotary & Multi-Channel Arms** | `+1` attack, **`2` damage dice** (`Revolving Arc Pistol`, `Slide Pulse Pistol`, `Twin-Arc Rifle`, `Precision Arc Lance`) |
-| **7–9** | **Masterwork `+1 Striking Niracrest` Arms** | `+1` attack, **`2` damage dice** with bespoke noble/guild balance |
-| **10** | **`+1 Striking` Elven Firearms *(Aither Only)*** | `+1` attack, **`2` damage dice** on Elven gunpowder arms (decays `-1/day` outside Aither unless sealed) |
+| **Base Q** | **`+1 Striking Niracrest` Enhancement *(Any Eligible Weapon)*** | Grants **`+1` attack and `2` weapon damage dice** on **any weapon from `Item List 1`** whose base **Quality (`1–10`)** you meet (`Q1` Spear/Shortsword/Shortbow, `Q2` Broadsword/Longbow, `Q3` Crossbow/Halberd/Rapier, `Q6` Neither Service Arms, etc. — **no extra Quality required**) |
+| **Base Q** | **`+1 Striking Niracrest` Ammunition (20)** | `+1` attack, **`2` damage dice** for 20 arrows (`Q1–2`), bolts (`Q3–4`), or Elven bullets (`Q10`) |
 
 ---
 
