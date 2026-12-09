@@ -59,6 +59,20 @@ Social standing is tracked on the canonical **0–100 Social Class Hierarchy** (
 | **Great House Nobles** | `85` | `95` | Sword Rights |
 | **Sovereign Apex** | `96` | `100` | NPC; `96` Royal Ministries, `97` Great House Heads, `98` Royalty backup lines, `99` Royal Family (~40 NPCs), `100` The King |
 
+### Position Within a Status Band
+Where you or your group sit within a social class's Status range shapes how society treats you, even among people who share the same legal class. **Legal rights are never changed** by band position (votes, guild charters, Sword Rights, and resources stay bound to your legal class and base Status):
+
+- **Internal Band Quarters (How Those of Equal or Greater Status See You):** These broad quarters govern how peers in your own class and those of higher Status view you; those of lower Status do not treat you differently based on which quarter you occupy.
+  - **Top Quarter:** The **most respected and powerful members** of that status group—seen as up-and-coming, quality figures looked upon favorably both internally and by higher-Status people.
+  - **Middle Half:** **What most people think of** when they picture a typical, established member of that class—neither marked for rapid ascent nor suspected of slipping.
+  - **Bottom Quarter:** Seen as **not a great person, though nothing majorly wrong**—marginal or lesser within their rank, facing greater friction when working with higher-standing members of their own class/group and with people of higher Status overall.
+- **Extreme Band Edges (`±5 / ±4` Spire-Wide Societal Shift):** Unlike the internal quarters, those at the very top two or bottom two rungs of a Status band are treated differently by **everyone**—higher-Status people treat the top rungs distinctly better than normal members of the group, while the bottom rungs are visibly on the brink of falling out of their class. This shift applies when determining **which wards you can visit**, **what parties you are invited to**, and **arranging meetings with people of Status both above and below you**:
+  - **Max Status (`+5`):** Seen as the **paragon members** of that class, representing the **most powerful** figures in the group.
+  - **Max Status `−1` (`+4`):** Represents the **most important people** in the status band—the **internal leaders** who hold real influence over other members of their class.
+  - **Min Status `+1` (`-4`):** Reserved for those **in disgrace** whose reputation suffers greatly; their misdeeds and damaged standing are recognized across the **entire Spire** as **untrustworthy**.
+  - **Min Status (`-5`):** **Barely considered part of that society** and on the verge of falling out of their class; everyone looks at them with **doubt**, wondering whether they are worth trusting at all.
+  - **Limits & Children:** These societal shifts can **never** produce a value **below `0`** or **above `97`**. The **`-5` Children's Functional Status** interaction offset still applies alongside this shift.
+
 ### Parental Status, Low-Status Playability & Service Roles
 - **Children's Functional Status (`Parent Status - 5`):** Children within each band have a functional Status **5 points lower than their parents** until they earn their own Status. **This functional Status is used only for interactions; for all other purposes (group membership, legal privileges, and resources), treat them at their parents' Status** (even if `Parent Status - 5` numerically falls below the band's starting floor).
 - **Strongly Hereditary Status:** Status in the Spire is strongly hereditary, even when it takes time to reach. For instance, if your parent is a Military Officer, you still start as a Recruit, but will rapidly rise in rank to match your parent so long as you do not fail badly; conversely, if your parent was Active Duty, you must be truly exceptional to rise to Officer.
