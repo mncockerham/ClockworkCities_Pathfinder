@@ -358,10 +358,10 @@ def build_primer(date_str: str) -> Path:
     set_cell_margins(ccc, top=42, bottom=42, left=80, right=80)
     card_header(ccc, "5. Five-Step Quick Character Creation Checklist")
     add_bullet(ccc, "Step 1 — Humanity Heritage:", "Choose native Stratum adaptation (Human, Orc, Half-Elf, Dwarf, High Elf, or Rare Heritage).", font_pt=7.5, space_after=1.0)
-    add_bullet(ccc, "Step 2 — Social Class & Background:", "Select starting Social Class (12-Point Edge Budget if active) + a 1-sentence personal reason.", font_pt=7.5, space_after=1.0)
+    add_bullet(ccc, "Step 2 — Social Class & Background:", "Buy starting Status (10 × Edge Cost, 0–9 pts) + pick matching Social Class Background (Backgrounds.md).", font_pt=7.5, space_after=1.0)
     add_bullet(ccc, "Step 3 — Core Class (15 Options):", "Chirurgeon, Clockwork Engineer, Clockwork Rifleman, Grey Marketeer, Marksman, Merchant, Noble, Officer, Pugilist, Rake, Scholar, Scout, Soldier, Survivor, or WarRider.", font_pt=7.5, space_after=1.0)
     add_bullet(ccc, "Step 4 — Skills & Understanding:", "Assign standard skills plus starting Social Skills (2 Auto + Class Base + CHA Mod; pick Broad Group + Specificity).", font_pt=7.5, space_after=1.0)
-    add_bullet(ccc, "Step 5 — Gear, Wounds & E10 Cap:", "Combine Starting Social + Core Class rows (Share & Item / Quality; Writs = internal grants, Decrees = external grants up to Royal Decrees), coin parity (1 Sl=1 cp, 1 W=1 sp, 1 L=1 gp, 1 N=10 gp, 1 Roy=100 gp, 1 Pr=1k gp, 1 Sov=10k gp), and HP steps. Vertical levels cap at Lv 10; post-10 play grants Capstone Mastery.", font_pt=7.5, space_after=0.0)
+    add_bullet(ccc, "Step 5 — Gear, Wounds & E10 Cap:", "Combine Starting Social + Core Class rows (Share (+/pt) & Item / Quality: Item = Enhancements, Quality = Equipment Type; Writs = internal grants, Decrees = external grants up to Royal Decrees), coin parity (1 Sl=1 cp, 1 W=1 sp, 1 L=1 gp, 1 N=10 gp, 1 Roy=100 gp, 1 Pr=1k gp, 1 Sov=10k gp), and HP steps. Vertical levels cap at Lv 10; post-10 play grants Capstone Mastery.", font_pt=7.5, space_after=0.0)
 
     # =======================================================================
     # EXPLICIT PAGE BREAK -> PAGE 2 (SIDE B — BACK): AT-THE-TABLE REFERENCE

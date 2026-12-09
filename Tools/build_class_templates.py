@@ -1226,7 +1226,7 @@ def build_generic_feats_and_edges(out_dir: Path, pal: Dict[str, Any]) -> Path:
     ]
     add_compact_table(doc, ["Guide", "Rule"], hl_rows, [1.15, 6.55], pal, font_pt=6.8, pad_v=12, bold_cols=(0,))
 
-    add_section_bar(doc, "3. Character Creation Edges (12-Point Budget — Check ☐ Purchases; *+1 Sword Rights Surcharge)", pal, space_before=3.0)
+    add_section_bar(doc, "3. Character Creation Edges (12-Point Budget — Check ☐ Purchases; 1-Time Purchase Each)", pal, space_before=3.0)
     sec3 = split_section(feats_text, r"^##\s+3\.\s+Character Creation Edges")
     edge_items: List[Tuple[str, str, str, str]] = []
     cur_tbl: List[str] = []
