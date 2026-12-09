@@ -1,0 +1,76 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  SURVIVOR (LEVEL 6)
+==============================================================================
+  Character : Vex "Rivet" Mercer                     Level : 6
+  Class     : Survivor                               Key   : DEX
+  Heritage  : Human (Strata 3 — Upper Neither; Orc-passing default)
+  Social    : Trusted Laborer / Warrens Runner (11-25)  [Status 20 | Edge Cost 2]
+  Background: Trusted Laborer (Quick Repair, Dock/Rigging Lore) Speed : 25 ft
+  Languages : Common (Arclean), Warrens Cant, Under-tongue
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +1 (12)   DEX: +4 (18)   CON: +3 (16)   INT: +2 (14)   WIS: +2 (14)   CHA: +1 (12)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 24   (10 + DEX +3 + Armor +3 + Prof(T) +8)
+  Armor      : +1 Studded Leather (List 5 enh. on List 1 Q2) -- +3 AC (+1 item), Dex +3, 1 Bulk
+  Perception : +12  (E)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +11 (T)  |  Ref +14 (E)  |  Will +12 (E)
+  Active AP  : 3 AP / round  (INT +2 + Tier 1 +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 86   |  Step: 21  |  Trauma Ceiling: 9   |  Bio Death: -42 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  86 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 44  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 21  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 21  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Niracrest Rapier / Shortsword (List 4, Q3)
+      Attack: +15 (E)    | Damage: 2d6+4 P      | Agile/Finesse (Thief Racket: DEX to melee dmg!)
+  * +1 Striking Niracrest Dagger (Off-hand, List 4 Q2)
+      Attack: +15 (E)    | Damage: 2d4+4 P      | Agile, Concealable, Finesse, Thrown 10 ft
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - Thief Racket (DEX to melee dmg) | Sneak Attack (+2d6 precision) | Surprise
+    Attack | Deny Advantage (Lv 3: not Off-Guard to hidden/flanking foes of
+    your level or lower).
+  - Weapon Tricks (Lv 5: Expert attacks + crit spec vs. Off-Guard) | Skill
+    increase & Skill Feat EVERY level!
+  - Class Feats: Nimble Dodge (Lv 1), Mobility (Lv 2), Dread Striker (Lv 4:
+    Frightened foes are Off-Guard to you), Gang Up (Lv 6: flank any foe in
+    reach of you + 1 ally).
+  - Ancestry/General/Skill Feats: Natural Skill (Lv 1), Toughness (Lv 3: +6
+    HP), Clever Improviser (Lv 5), Quick Squeeze (Lv 2), Nimble Crawl (Lv 4),
+    Shadow Mark (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [2 pt] Social Status 20 (Trusted Laborer / Warrens Runner)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 rerolls vs. Neither)
+  [2 pt] Jury-Rigger / Scrap Savant (10-min field repair, half scrap)
+  [2 pt] Iron-Gut & Natural Poison Immunity
+  [1 pt] Street Anonymity (+2 Stealth/Deception in Wards 1-12)
+  [1 pt] Extra Trained Skill (Crafting)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Stealth +14 (E)          |   Thievery +14 (E)         |   Acrobatics +14 (E)
+  Deception +11 (E)        |   Athletics +9 (T)         |   Crafting +10 (T)
+  Survival +10 (T)
+  Understanding: 2 Slots: Underworld (Sub-Group: Warrens Runners +1), Laborers
+  (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 20 gp/mo (Social 10 [+1 gp/pt] + Class +10 gp)
+  Slots: Defence 5/Q3  |  Offence 5/Q4  |  Other 6/Q4  |  Consumables: 1
+  - Base Defence   : +1 Studded Leather (List 5 enh. on List 1 Q2)
+  - Offence        : +1 Striking Niracrest Rapier / Shortsword (List 4, Q3)
+  - Other          : Biochemical Filter Respirator (List 5, Q4; immune ambient
+    Neither fog)
+  - Consumables    : Cellular Coagulant Serum (Lesser+)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

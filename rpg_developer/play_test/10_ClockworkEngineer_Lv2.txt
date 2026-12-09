@@ -1,0 +1,73 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  CLOCKWORK ENGINEER (LEVEL 2)
+==============================================================================
+  Character : Master-Apprentice Clara Cogsworth      Level : 2
+  Class     : Clockwork Engineer                     Key   : INT
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Master Artisan / Guild Engineer (40-50)  [Status 40 | Edge Cost 4]
+  Background: Master Artisan (Quick Repair, Engineering Lore) Speed : 25 ft
+  Languages : Common (Arclean), Guild Argot, Northern Elven
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +1 (12)   DEX: +2 (14)   CON: +2 (14)   INT: +4 (18)   WIS: +0 (10)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 19   (10 + DEX +2 + Armor +2 + Prof(T) +4 + Rig +1)
+  Armor      : Chain Shirt (List 1, Q3) -- +2 AC, Dex +2 (+1 AC from Combat Backpack!)
+  Perception : +4   (T)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +8 (E)  |  Ref +6 (T)  |  Will +6 (E)
+  Active AP  : 7 AP / round  (INT +4 + Tier 3 +2 + Edge +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 30   |  Step: 7   |  Trauma Ceiling: 4   |  Bio Death: -14 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  30 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 16  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  7  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  7  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * Combat Backpack Turret Volley (Class Feature)
+      Attack: DC 18      | Damage: 1d8+4 P/E    | Range 60 ft, 1/rd free/1-act (cycles to 1d4+4 NL in Civil Spire)
+  * Broadsword / Wrench-Mace (List 1, Q2)
+      Attack:  +5 (T)    | Damage: 1d8+1 B      | Versatile P, 1 hand (Overdrive adds +2/+4 dmg)
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - Combat Backpack Innovation (Lv 1): Always-active shoulder turret &
+    deflection rig: +1 circumstance to AC, 2xLevel Temp HP/battle (4 at Lv 2;
+    24 at Lv 6 w/ Deflective Mesh), 60-ft autonomous volley (1d8+INT).
+  - Overdrive [1 action]: Crafting check vs. Level DC -> +2 dmg (+4 on Crit)
+    to Strikes for 1 minute.
+  - Explode [2 actions]: 5-ft emanation dealing 2d6 fire/concussion (Ref vs.
+    Class DC); Unstable check.
+  - Class Feats: Tamper (Lv 1), Field Gear Conditioning & Tempering (Lv 2:
+    10-min rest grants +1 armor env saves & ignore 2 Hardness on next 3
+    Strikes for up to 4 allies).
+  - Ancestry/Skill Feats: Natural Skill (Lv 1), Inventor / Quick Repair (Lv
+    2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [4 pt] Social Status 40 (Master Artisan — Clockwork Guild)
+  [4 pt] AP Battery Surge (+1 AP at Lv 1, +1 at Lv 5 -> +2 AP at Lv 6)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Jury-Rigger / Scrap Savant (10-min field repair, half scrap)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Crafting +8 (T)          |   Arcana/Clockwork Tech +8 (T)   |   Society +8 (T)
+  Athletics +5 (T)         |   Acrobatics +6 (T)        |   Engineering Lore +8 (T)
+  Understanding: 2 Slots: Trade Guilds (Sub-Group: Clockwork Guild +1),
+  Academia (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 40 gp/mo (Social 40 [+2 gp/pt] + Class +0 gp)
+  Slots: Defence 1/Q3  |  Offence 1/Q3  |  Other 2/Q3  |  Consumables: 3
+  - Base Defence   : Chain Shirt (List 1, Q3)
+  - Offence        : Combat Backpack Turret Volley (Class Feature)
+  - Other          : Early +1 Artisan Tools (List 2, Q2; +1 Crafting)
+  - Consumables    : Replacement Voltaic Dry-Cell Battery, Scrap-Shrapnel
+    Capsule (1 gp), Cellular Coagulant Serum (Minor)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

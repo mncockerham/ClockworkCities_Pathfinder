@@ -1,0 +1,73 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  NOBLE (LEVEL 2)
+==============================================================================
+  Character : Lord Edmund Ashcroft                   Level : 2
+  Class     : Noble                                  Key   : CHA
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Standard Nobility (65-80) [SWORD RIGHTS]  [Status 70 | Edge Cost 7]
+  Background: Standard Nobility (Courtly Graces, Heraldry & Court Lore) Speed : 25 ft
+  Languages : Common (Arclean), High Court Cant, Northern Elven
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +2 (14)   CON: +1 (12)   INT: +2 (14)   WIS: +0 (10)   CHA: +4 (18)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 18   (10 + DEX +2 + Armor +2 + Prof(T) +4)
+  Armor      : Chain Shirt / Concealed Salon Weave (List 1, Q3) -- +2 AC, Dex +2, worn under noble coat
+  Perception : +6   (E)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +5 (T)  |  Ref +6 (T)  |  Will +6 (E)
+  Active AP  : 3 AP / round  (INT +2 + Influence +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 28   |  Step: 7   |  Trauma Ceiling: 3   |  Bio Death: -14 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  28 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 14  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  7  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  7  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * Fair Steel Dueling Rapier (FREE via Sword Rights)
+      Attack:  +6 (T)    | Damage: 1d6 P        | Deadly d8, Disarm, Finesse (open-carry legal in Spire)
+  * Commercial Battle Consumable Toss (DC 10, 20 ft)
+      Attack:  +6 (T)    | Damage: Calib. DC 14 | 1 action; Noble/Merchant throw up to 2/turn!
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - Noble Prerequisite Met: Standard Nobility (Status 70, Sword Rights, 2
+    Retainers [Lv 1], 4 Servants [Lv 1]).
+  - Authoritative Directives [1 action] (Composition-model): Rally allies (+1
+    status to attacks/damage/saves vs. fear) or Demoralize foes within 60 ft.
+  - Commercial Consumables Mastery: Throw up to 2 consumables/turn (1 damage
+    effect per target); auto-restocked at House.
+  - Class Feats: Commanding Presence (Lv 1: extend Directive 3-4 rds), Court
+    Immunity (Lv 2: blocks routine constable search).
+  - Ancestry/Skill Feats: Natural Skill (Lv 1), Courtly Graces (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [7 pt] Social Status 70 (Standard Nobility — Sword Rights, 2 Retainers, 4 Servants)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Iron-Gut & Natural Poison Immunity (court poison defense)
+  [1 pt] Extra Trained Skill (Deception)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Diplomacy +8 (T)         |   Society +6 (T)           |   Deception +8 (T)
+  Intimidation +8 (T)      |   Performance +8 (T)       |   Heraldry Lore +6 (T)
+  Understanding: Focused + Open Split: 5 Focused Noble/Court Slots (Lv 2; 7 at
+  Lv 6) + 4 Open Slots (CHA mod). Personal Signet Ring included (Status > 60).
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 145 gp/mo (Social 120 [+4 gp/pt] + Class +25 gp)
+  Slots: Defence 1/Q3  |  Offence 1/Q3  |  Other 2/Q4  |  Consumables: 5
+  House Staff      : 2 Retainer(s)  |  4 Servant(s)  (Quality 2 cap)
+  - Base Defence   : Chain Shirt / Concealed Salon Weave (List 1, Q3)
+  - Offence        : Fair Steel Dueling Rapier (FREE via Sword Rights)
+  - Other          : Calibrated Respirator & Salon Dispatch Kit (List 1, Q4)
+  - Consumables    : Pocket Smoke-Fan Cartridge (1 gp), Commercial Vitriol
+    Ampoule (2 gp), Phosphor-Pitch Vial (2 gp), Cellular Coagulant Serum
+    (Minor), Emergency Impact-Foam Pod (3 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+                     + Legal Fair Steel Dueling Rapier (Sword Rights)
+==============================================================================

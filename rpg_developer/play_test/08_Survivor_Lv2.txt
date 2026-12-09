@@ -1,0 +1,74 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  SURVIVOR (LEVEL 2)
+==============================================================================
+  Character : Vex "Rivet" Mercer                     Level : 2
+  Class     : Survivor                               Key   : DEX
+  Heritage  : Human (Strata 3 — Upper Neither; Orc-passing default)
+  Social    : Trusted Laborer / Warrens Runner (11-25)  [Status 20 | Edge Cost 2]
+  Background: Trusted Laborer (Quick Repair, Dock/Rigging Lore) Speed : 25 ft
+  Languages : Common (Arclean), Warrens Cant, Under-tongue
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +1 (12)   DEX: +4 (18)   CON: +2 (14)   INT: +1 (12)   WIS: +1 (12)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 19   (10 + DEX +3 + Armor +2 + Prof(T) +4)
+  Armor      : Studded Leather (List 1, Q2) -- +2 AC, Dex +3, 1 Bulk
+  Perception : +7   (E)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +6 (T)  |  Ref +10 (E)  |  Will +7 (E)
+  Active AP  : 1 AP / round  (INT +1 + Tier 1 +0)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 30   |  Step: 7   |  Trauma Ceiling: 4   |  Bio Death: -14 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  30 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 16  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  7  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  7  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * Shortsword (List 1, Q1)
+      Attack:  +8 (T)    | Damage: 1d6+4 P      | Agile, Finesse (Thief Racket: DEX to melee dmg!)
+  * Shortbow (Backup, List 1 Q1)
+      Attack:  +8 (T)    | Damage: 1d6 P        | Range 60 ft, Reload 0, Deadly d10
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - Rogue's Racket — Thief: Add DEX modifier (+4) to damage rolls with Finesse
+    melee weapons!
+  - Sneak Attack: Deal +1d6 precision damage (+2d6 at Lv 5) against Off-Guard
+    foes.
+  - Surprise Attack: On Round 1, foes who haven't acted yet are Off-Guard to
+    you if you rolled Stealth/Deception for Initiative.
+  - Class Feats: Nimble Dodge (Lv 1: Reaction +2 AC vs. 1 attack), Mobility
+    (Lv 2: half-Speed Stride triggers no reactions).
+  - Ancestry/Skill Feats: Natural Skill (Lv 1), Experienced Smuggler (Lv 1),
+    Quick Squeeze (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [2 pt] Social Status 20 (Trusted Laborer / Warrens Runner)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 rerolls vs. Neither)
+  [2 pt] Jury-Rigger / Scrap Savant (10-min field repair, half scrap)
+  [2 pt] Iron-Gut & Natural Poison Immunity
+  [1 pt] Street Anonymity (+2 Stealth/Deception in Wards 1-12)
+  [1 pt] Extra Trained Skill (Crafting)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Stealth +10 (E)          |   Thievery +8 (T)          |   Acrobatics +8 (T)
+  Deception +4 (T)         |   Athletics +5 (T)         |   Crafting +5 (T)
+  Survival +5 (T)
+  Understanding: 2 Slots: Underworld (Sub-Group: Warrens Runners +1), Laborers
+  (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 15 gp/mo (Social 10 [+1 gp/pt] + Class +5 gp)
+  Slots: Defence 1/Q2  |  Offence 1/Q2  |  Other 2/Q2  |  Consumables: 1
+  - Base Defence   : Studded Leather (List 1, Q2)
+  - Offence        : Shortsword (List 1, Q1)
+  - Other          : Early +1 Infiltrator Tools (List 2, Q2)
+  - Consumables    : Pocket Smoke-Fan Cartridge (1 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

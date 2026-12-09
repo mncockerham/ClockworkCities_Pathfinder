@@ -1,0 +1,72 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  MERCHANT (LEVEL 2)
+==============================================================================
+  Character : Factor Lydia Thorne                    Level : 2
+  Class     : Merchant                               Key   : CHA
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Merchant House & Factor (55-70)  [Status 60 | Edge Cost 6]
+  Background: Merchant House & Factor (Hobnobber, Inter-Spire Trade Lore) Speed : 25 ft
+  Languages : Common (Arclean), Trade Argot, Northern Elven
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +2 (14)   CON: +1 (12)   INT: +2 (14)   WIS: +0 (10)   CHA: +4 (18)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 18   (10 + DEX +2 + Armor +2 + Prof(T) +4)
+  Armor      : Chain Shirt (List 1, Q3) -- +2 AC, Dex +2, 1 Bulk
+  Perception : +6   (E)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +5 (T)  |  Ref +6 (T)  |  Will +6 (E)
+  Active AP  : 3 AP / round  (INT +2 + Influence +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 28   |  Step: 7   |  Trauma Ceiling: 3   |  Bio Death: -14 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  28 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 14  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  7  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  7  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * Hand Crossbow (List 1, Q3)
+      Attack:  +6 (T)    | Damage: 1d6 P        | Range 60 ft, Reload 1, 1 hand
+  * Dagger (List 1, Q1)
+      Attack:  +6 (T)    | Damage: 1d4 P        | Agile, Concealable, Finesse (Civil Spire legal)
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - Merchant Prerequisite Met: Merchant House & Factor (Status 60, 1 Retainer
+    [Lv 1], 2 Servants [Lv 1]).
+  - Commercial Directives [1 action]: Inspire allies (+1 status
+    attacks/dmg/saves) or leverage contracts/credit in negotiations.
+  - Commercial Consumables Mastery: Throw up to 2 consumables/turn (Calib. DC
+    14 at Lv 2; DC 20 at Lv 6).
+  - Class Feats: Extended Retainer (Lv 1: extend Directive 3-4 rds), Material
+    Requisition (Lv 2: +20% gear/supply leverage).
+  - Ancestry/Skill Feats: Natural Skill (Lv 1), Bargain Hunter (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [6 pt] Social Status 60 (Merchant House & Factor — 1 Retainer, 2 Servants)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 rerolls vs. Neither)
+  [2 pt] Iron-Gut & Natural Poison Immunity (Success->Crit vs. poison)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Diplomacy +8 (T)         |   Society +6 (T)           |   Deception +8 (T)
+  Crafting +6 (T)          |   Intimidation +8 (T)      |   Mercantile Lore +6 (T)
+  Understanding: Focused + Open Split: 5 Focused Commercial/Guild Slots (Lv 2;
+  7 at Lv 6) + 4 Open Slots (CHA mod).
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 120 gp/mo (Social 90 [+3 gp/pt] + Class +30 gp)
+  Slots: Defence 1/Q3  |  Offence 1/Q3  |  Other 2/Q4  |  Consumables: 4
+  House Staff      : 1 Retainer(s)  |  2 Servant(s)  (Quality 2 cap)
+  - Base Defence   : Chain Shirt (List 1, Q3)
+  - Offence        : Hand Crossbow (List 1, Q3)
+  - Other          : Standard +1 Guild Assay & Ledger Kit (List 2, Q4)
+  - Consumables    : Pocket Smoke-Fan Cartridge (1 gp), Vulcanized Sap Tangle-
+    Vial (2 gp), Commercial Vitriol Ampoule (2 gp), Cellular Coagulant Serum
+    (Minor)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

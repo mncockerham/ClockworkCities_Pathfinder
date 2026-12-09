@@ -1,0 +1,74 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  SCOUT (LEVEL 6)
+==============================================================================
+  Character : Kaelen Moor                            Level : 6
+  Class     : Scout                                  Key   : DEX
+  Heritage  : Dwarf (Strata 5 — Lightless Neither; 8 base HP)
+  Social    : Active Duty Military (25-35)  [Status 30 | Edge Cost 3]
+  Background: Active Duty Military (Combat Climber, Warfare Lore) Speed : 30 ft
+  Languages : Common (Arclean), Deep Sign
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +3 (16)   DEX: +4 (18)   CON: +3 (16)   INT: +0 (10)   WIS: +2 (14)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 24   (10 + DEX +3 + Armor +3 + Prof(T) +8)
+  Armor      : +1 Studded Leather (List 5 enh. on List 1 Q2) -- +3 AC (+1 item), Dex +3, 1 Bulk
+  Perception : +12  (E)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +13 (E)  |  Ref +14 (E)  |  Will +12 (E)
+  Active AP  : 1 AP / round  (INT +0 + Tier 1 +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 92   |  Step: 23  |  Trauma Ceiling: 9   |  Bio Death: -46 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  92 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 46  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 23  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 23  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Niracrest Longbow (List 4 enh. on List 1 Q2)
+      Attack: +15 (E)    | Damage: 2d8 P        | Range 100 ft, Reload 0, Deadly d10
+  * +1 Striking Niracrest Mining Pick (Class Other, List 4 on Q2)
+      Attack: +14 (E)    | Damage: 2d6+3 P      | Fatal d10, 1 hand
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - Hunt Prey [1 action] | Precision Edge (+1d8 precision dmg) | Iron Will (Lv
+    3: Will Expert) | Weapon Expertise (Lv 5).
+  - Trackless Step (Lv 5): Leave no tracks in natural/tunnel terrain | Tier 1
+    AP (+1 Base AP at Lv 6).
+  - Class Feats: Hunted Shot (Lv 1), Quick Draw (Lv 2), Disrupt Prey (Lv 4:
+    Reaction Strike vs. prey), Skirmish Strike (Lv 6: Step + Strike for 1
+    action).
+  - Ancestry/General/Skill Feats: Stonemason's Ear (Lv 1), Fleet (Lv 3: Speed
+    30 ft), Defy the Darkness (Lv 5: ignore Concealed in dim light/mist),
+    Terrain Stalker (Lv 2), Quiet Allies (Lv 4), Foil Senses (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [3 pt] Social Status 30 (Active Duty Military — Tunnel Scout)
+  [3 pt] Tremor Resonance (Imprecise Tremorsense 15 ft on stone)
+  [2 pt] Subterranean Sapper (Ignore 5 Hardness vs. stone/Neithercrete)
+  [2 pt] Dense Stature & Stone Anchor (Success->Crit vs. Shove/Trip)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Nature +12 (E)           |   Survival +12 (E)         |   Stealth +12 (T)
+  Athletics +11 (T)        |   Acrobatics +12 (T)       |   Mining Lore +8 (T)
+  Understanding: 2 Slots: Outlands / Deep Mines (Sub-Group: Frontier Guides
+  +1), Military (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 25 gp/mo (Social 20 [+2 gp/pt] + Class +5 gp)
+  Slots: Defence 5/Q3  |  Offence 6/Q4  |  Other 5/Q4  |  Consumables: 3
+  Class Other Slot : Backup Arm: Item 4 / Q2
+  - Base Defence   : +1 Studded Leather (List 5 enh. on List 1 Q2)
+  - Offence        : +1 Striking Niracrest Longbow (List 4 enh. on List 1 Q2)
+  - Other          : Subterranean Acoustic Scanner (List 5, Q4; +2 Perception
+    underground)
+  - Consumables    : Cellular Coagulant Serum (Lesser+), Neutralizing Tincture
+    (Moderate), Pocket Smoke-Fan Cartridge (1 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

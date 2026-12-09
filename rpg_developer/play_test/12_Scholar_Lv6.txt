@@ -1,0 +1,73 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  SCHOLAR (LEVEL 6)
+==============================================================================
+  Character : Professor Alistair Finch               Level : 6
+  Class     : Scholar                                Key   : INT
+  Heritage  : Half-Elf (Strata 2 — The Zone; Collegium fellow)
+  Social    : Academia & Instructor (50-60)  [Status 50 | Edge Cost 5]
+  Background: Academia & Instructor (Quick Identification, Academia Lore) Speed : 30 ft
+  Languages : Common (Arclean), Northern Elven, Legal Latin, Deep Sign
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +3 (16)   CON: +2 (14)   INT: +4 (18)   WIS: +3 (16)   CHA: +1 (12)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 22   (10 + DEX +2 + Armor +2 + Prof(T) +8)
+  Armor      : Chain Shirt (List 1, Q3; Base Q2+1=3, Item 4) -- +2 AC, Dex +2, 1 Bulk
+  Perception : +13  (E)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +10 (T)  |  Ref +13 (E)  |  Will +13 (E)
+  Active AP  : 11 AP / round  (INT +4 + Tier 3 +3 + Edge +2 + Feat +2)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 74   |  Step: 18  |  Trauma Ceiling: 8   |  Bio Death: -36 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  74 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 38  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 18  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 18  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Niracrest Rapier / Sword-Cane (List 4, Q3)
+      Attack: +15 (E)    | Damage: 2d6 P        | Deadly d8, Finesse (INT + 2d6 Strategic Strike!)
+  * +1 Striking Niracrest Hand Crossbow (List 4, Q2)
+      Attack: +15 (E)    | Damage: 2d6 P        | Range 60 ft, 1 hand (INT + 2d6 Strategic Strike!)
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - Analytical Assessment (+4 INT attack, +2d6 Strategic Strike) | Pursue a
+    Lead | Weapon Expertise (Lv 5) | Skill Increase & Skill Feat EVERY level!
+  - Class Feats: Known Weakness (Lv 1), Tactical Instruction (Lv 2: +2 atk),
+    NeitherTeck Tuning (Lv 4: +2 permanent AP -> included in AP pool!),
+    Predictive Counter-Measure (Lv 6: Reaction 2 AP self / 3 AP ally for +3
+    circumstance AC!).
+  - Ancestry/General/Skill Feats: Elf Atavism (Lv 1), Fleet (Lv 3: Speed 30
+    ft), Radiant Technician (Lv 5), Legal Retainer/Courtly Graces (Lv 2),
+    Thorough Search (Lv 4), Quick Recognition (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [5 pt] Social Status 50 (Academia & Instructor)
+  [4 pt] AP Battery Surge (+1 AP at Lv 1, +1 at Lv 5 -> +2 AP at Lv 6)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [1 pt] Barometric Weather Sense
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Society +14 (E)          |   Crafting +14 (E)         |   Medicine +13 (E)
+  Neither Lore +12 (T)     |   Diplomacy +9 (T)         |   Stealth +11 (T)
+  Academia Lore +12 (T)
+  Understanding: 3 Slots: Academia (Sub-Group: Collegium Research +1),
+  Municipal Gov (Broad +0), Law & Courts (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 85 gp/mo (Social 60 [+3 gp/pt] + Class +25 gp)
+  Slots: Defence 4/Q3  |  Offence 4/Q3  |  Other 6/Q5  |  Consumables: 5
+  - Base Defence   : Chain Shirt (List 1, Q3; Base Q2+1=3, Item 4)
+  - Offence        : +1 Striking Niracrest Rapier / Sword-Cane (List 4, Q3)
+  - Other          : Galvanic Phosphor-Infrared Lenses (List 5, Q5; Darkvision
+    in Neither)
+  - Consumables    : Adrenal Resuscitation Cocktail (Lesser), Phosphorescent
+    Ocular Drops (Greater), Neutralizing Tincture (Moderate), Pocket Smoke-Fan
+    Cartridge (1 gp), Magnesium Flare Beacon (1 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

@@ -1,0 +1,78 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  CHIRURGEON (LEVEL 6)
+==============================================================================
+  Character : Dr. Beatrice Holloway                  Level : 6
+  Class     : Chirurgeon                             Key   : INT
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Academia & Student / Clinic Paramedic (40-50)  [Status 40 | Edge Cost 4]
+  Background: Academia & Student (Assurance, Academia Lore) Speed : 25 ft
+  Languages : Common (Arclean), Medical Latin, Deep Sign
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +3 (16)   CON: +3 (16)   INT: +4 (18)   WIS: +2 (14)   CHA: +1 (12)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 22   (10 + DEX +2 + Armor +2 + Prof(T) +8)
+  Armor      : Chain Shirt (List 1, Q3) -- +2 AC, Dex +2, 1 Bulk (Base Q2+1=3, Item 4)
+  Perception : +10  (T)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +13 (E)  |  Ref +13 (E)  |  Will +10 (T)
+  Active AP  : 6 AP / round  (INT +4 + Tier 2 +2)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 86   |  Step: 21  |  Trauma Ceiling: 9   |  Bio Death: -42 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  86 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 44  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 21  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 21  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Niracrest Surgical Scalpel (List 4, Q2)
+      Attack: +12 (T)    | Damage: 2d4 P/S      | Agile, Concealable, Finesse
+  * Offensive Micro-Drone Swarm [2 actions] (0 AP)
+      Attack: DC 22      | Damage: Class DC Save | Range 30 ft; Mycological Solvents / Neuro-Spore clouds
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - 0-AP Biomedical Autonomy | Active Convalescence (4d6 Crit/Mortal) | Field
+    Specialty (Lv 3: use Crafting for Medicine).
+  - Clockwork Micro-Drone Swarm (Lv 4): Autonomous 30-ft Allied Triage,
+    Offensive Swarming (vs. Class DC), and Reaction Interception (12 uses/day,
+    absorb 8 dmg).
+  - Adrenal Injector Calibration (Lv 5): 4 doses/day | Powerful Concoctions
+    (Lv 5: use Class DC for all vials).
+  - Class Feats: Quick Injector (Lv 1), Surgical Precision (Lv 2), Field
+    Surgery (Lv 4: rapid trauma stabilization), Drone Armor Deflection Upgrade
+    (Lv 6).
+  - Ancestry/General/Skill Feats: Natural Skill (Lv 1), Toughness (Lv 3: +6
+    HP), Clever Improviser (Lv 5), Battle Medicine (Lv 2), Continual Recovery
+    (Lv 4), Ward Medic (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [4 pt] Social Status 40 (Academia / Clinic Chirurgeon)
+  [2 pt] Neither-Conditioned Lungs (3 rerolls vs. Neither/spores)
+  [2 pt] Iron-Gut & Natural Poison Immunity
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Jury-Rigger / Scrap Savant (10-min field repair)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Crafting +14 (E)         |   Medicine +12 (E)         |   Nature +10 (T)
+  Society +12 (T)          |   Stealth +11 (T)          |   Medical Lore +12 (T)
+  Understanding: 2 Slots: Academia (Sub-Group: Medical Faculty +1), Trade
+  Guilds (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 50 gp/mo (Social 40 [+2 gp/pt] + Class +10 gp)
+  Slots: Defence 4/Q3  |  Offence 4/Q3  |  Other 6/Q5  |  Consumables: 5
+  - Base Defence   : Chain Shirt (List 1, Q3)
+  - Offence        : +1 Striking Niracrest Surgical Scalpel (List 4, Q2)
+  - Other          : Surgical Hemostatic Needle Gauntlets (List 4, Q4; +1 Med,
+    1/day instant coagulant)
+  - Consumables    : Adrenal Resuscitation Cocktail (Lesser), Cellular
+    Restorative Serum (Moderate), Neutralizing Tincture (Moderate),
+    Phosphorescent Ocular Drops (Greater), Cardio-Vascular Nitrous Draught
+    (Moderate)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

@@ -1,0 +1,75 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  CHIRURGEON (LEVEL 2)
+==============================================================================
+  Character : Dr. Beatrice Holloway                  Level : 2
+  Class     : Chirurgeon                             Key   : INT
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Academia & Student / Clinic Paramedic (40-50)  [Status 40 | Edge Cost 4]
+  Background: Academia & Student (Assurance, Academia Lore) Speed : 25 ft
+  Languages : Common (Arclean), Medical Latin, Deep Sign
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +2 (14)   CON: +2 (14)   INT: +4 (18)   WIS: +1 (12)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 18   (10 + DEX +2 + Armor +2 + Prof(T) +4)
+  Armor      : Studded Leather (List 1, Q2) -- +2 AC, Dex +3, 1 Bulk
+  Perception : +5   (T)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +8 (E)  |  Ref +8 (E)  |  Will +5 (T)
+  Active AP  : 5 AP / round  (INT +4 + Tier 2 +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 30   |  Step: 7   |  Trauma Ceiling: 4   |  Bio Death: -14 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  30 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 16  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  7  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  7  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * Acid / Neuro-Spore Versatile Vial (0 AP)
+      Attack:  +6 (T)    | Damage: 1d6 Acid     | Range 20 ft, 1 splash (or Class DC save via Drone)
+  * Surgical Scalpel / Dagger (List 1, Q1)
+      Attack:  +6 (T)    | Damage: 1d4 P/S      | Agile, Concealable, Finesse
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - 0-AP Biomedical Autonomy: Personal vials, healing sera, Galvanic Ward, and
+    micro-drones cost 0 AP.
+  - Active Convalescence: Under camp rest (Shift <= 2.0), heal 1d6 per INT mod
+    (4d6) of Critical Wounds (1/day) or Mortal Wounds (1/week).
+  - Field Triage [2 actions] & Clockwork Triage Drone (30 ft): Deliver
+    restorative coagulants or Galvanic Ward (Level x INT Temp HP; min 8 at Lv
+    2).
+  - Drone Interception [Reaction] (2xLv uses/day = 4): Absorb 2 x INT mod (8)
+    physical damage for self or ally within 30 ft.
+  - Class Feats: Quick Bomber/Injector (Lv 1), Surgical Precision (Lv 2: +1
+    Med/Crafting clinical accuracy).
+  - Ancestry/Skill Feats: Natural Skill (Lv 1), Battle Medicine (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [4 pt] Social Status 40 (Academia / Clinic Chirurgeon)
+  [2 pt] Neither-Conditioned Lungs (3 rerolls vs. Neither/spores)
+  [2 pt] Iron-Gut & Natural Poison Immunity
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Jury-Rigger / Scrap Savant (10-min field repair)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Crafting +8 (T)          |   Medicine +5 (T)          |   Nature +5 (T)
+  Society +8 (T)           |   Stealth +6 (T)           |   Medical Lore +8 (T)
+  Understanding: 2 Slots: Academia (Sub-Group: Medical Faculty +1), Trade
+  Guilds (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 40 gp/mo (Social 40 [+2 gp/pt] + Class +0 gp)
+  Slots: Defence 1/Q2  |  Offence 1/Q2  |  Other 2/Q3  |  Consumables: 3
+  - Base Defence   : Studded Leather (List 1, Q2)
+  - Offence        : Acid / Neuro-Spore Versatile Vial (0 AP)
+  - Other          : Early +1 Medical/Crafting Tools (List 2, Q2; +1
+    Medicine/Crafting)
+  - Consumables    : Cellular Coagulant Serum (Minor), Broad-Spectrum
+    Neutralizing Tincture (Lesser), Vigor Serum (Minor)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

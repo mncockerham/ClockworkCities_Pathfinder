@@ -1,0 +1,283 @@
+==============================================================================
+  CLOCKWORK CITIES — 12 PLAYTEST ENCOUNTERS (PARTY OF 4: LV 2 & LV 6)
+==============================================================================
+  Calibrated for 4 PCs from rpg_developer/play_test/ using PF2e Remaster XP:
+    * EASY   (Low Threat)      =  60 XP  (warm-up / attrition / tactics test)
+    * MEDIUM (Moderate Threat) =  80 XP  (standard tactical fight)
+    * HARD   (Severe Threat)   = 120 XP  (boss/crucible; tests Critical Wounds)
+
+  Party Benchmarks Used for Calibration:
+    * Level 2 PCs : AC 17-19 | HP 28-40 (Step 7-10)  | Atk +8 to +11  | DC 18
+    * Level 6 PCs : AC 22-25 | HP 74-106 (Step 18-26)| Atk +12 to +17 | DC 22
+
+  Quick GM Reminders:
+    - Before combat: Lock each PC's Available HP box.
+    - During combat: Track only Total Damage + Nonlethal Pool.
+    - After combat : Drop Nonlethal, step remaining lethal down Regular ->
+                     Critical -> Mortal, and check Trauma Ceiling (Lv + CON).
+==============================================================================
+
+
+##############################################################################
+  PART I: LEVEL 2 ENCOUNTERS (PARTY OF 4 LEVEL 2 PCs)
+##############################################################################
+
+-- [L2-C1] CREATURE FIGHT — EASY (60 XP): SUMP-DRAIN SCAVENGERS --------------
+  Scene : Flooded Ward 4 sump-culvert (dim light, ankle-deep water = difficult
+          terrain along the outer walls; dry 10-ft central catwalk).
+  Foes  : 3x Sump Crawlers (Creature 0 — 20 XP each = 60 XP)
+  Tests : Basic 3-action combat, flanking, non-magical poison saves, 0-AP feel.
+
+  SUMP CRAWLER (Creature 0 — Medium Neither Beast)                 [Qty: 3]
+    Perception +6 (scent 30 ft, low-light) | Speed 25 ft, Climb 15 ft
+    AC 15 | HP 16 | Fort +7, Ref +6, Will +3
+    Melee  : Mandibles +7, Damage 1d6+2 P + Sump Rot (Fort DC 15 or Sickened 1)
+    Tactic : Skitter up culvert walls to flank the nearest target; flee if 2
+             crawlers die.
+
+-- [L2-C2] CREATURE FIGHT — MEDIUM (80 XP): FUNGAL SCORPION NEST -------------
+  Scene : Collapsed boiler-room near the Lower Neither gate (steam vents give
+          Concealment in 10-ft patches; cluttered pipework for cover).
+  Foes  : 2x Fungal Scorpions (Creature 1 — 30 XP each)
+        + 1x Sump Crawler (Creature 0 — 20 XP)                      [Total: 80 XP]
+  Tests : Grab/stinger pressure, positioning around cover, Chirurgeon triage.
+
+  FUNGAL SCORPION (Creature 1 — Medium Neither Beast)              [Qty: 2]
+    Perception +7 (tremorsense 20 ft) | Speed 30 ft
+    AC 17 | HP 22 | Fort +8, Ref +7, Will +4
+    Melee  : Pincer +9, Damage 1d6+3 B + Grab
+    Melee  : Spore-Stinger +9 (agile, reach 10 ft), Damage 1d4+3 P + 1d4 poison
+             (Fort DC 16 or Enfeebled 1 for 1 min)
+    Tactic : Grab frontliners with pincers, sting grabbed targets; Sump Crawler
+             flanks whoever steps out to help.
+
+-- [L2-C3] CREATURE FIGHT — HARD (120 XP): LOWER NEITHER PACK-HUNT -----------
+  Scene : Fog-choked Outland road 2 miles outside the Spire (light Neither fog;
+          fallen wagon provides Standard Cover; 60-ft engagement range).
+  Foes  : 1x Neither-Whorl Wolf (Creature 3 — 60 XP)
+        + 2x Sump-Hounds (Creature 1 — 30 XP each)                 [Total: 120 XP]
+  Tests : Boss lethality, Knockdown, Critical Wound overflow, Trauma Ceiling.
+
+  NEITHER-WHORL WOLF (Creature 3 — Large Neither Predator)         [Qty: 1]
+    Perception +10 (scent 60 ft) | Speed 40 ft
+    AC 19 | HP 46 | Fort +10, Ref +11, Will +7
+    Melee  : Jaws +12, Damage 1d10+5 P + Knockdown (free Trip attempt)
+    Ability: Pack Howl [1 action, 1/fight] — All Sump-Hounds within 30 ft gain
+             +1 status to attacks and +5 ft Speed for 2 rounds.
+    Ability: Pack Attack — Deals +1d4 precision dmg to flanked/Prone targets.
+
+  SUMP-HOUND (Creature 1 — Medium Neither Beast)                   [Qty: 2]
+    Perception +7 (scent 30 ft) | Speed 35 ft
+    AC 16 | HP 20 | Fort +7, Ref +8, Will +4
+    Melee  : Jaws +8, Damage 1d6+3 P + Pack Attack (+1d4 vs. flanked)
+    Tactic : Hounds flank to trigger Pack Attack; Whorl Wolf focuses on a
+             knocked-prone target. Retreat if Whorl Wolf drops below 10 HP.
+
+------------------------------------------------------------------------------
+
+-- [L2-B1] BANDIT FIGHT — EASY (60 XP): ALLEYWAY TOLL-TAKERS -----------------
+  Scene : Narrow Ward 5 back-alley (15 ft wide; stacked crates give cover;
+          Civil Spire carry laws apply — thugs use shivs and clubs).
+  Foes  : 3x Slum Cutpurses (Creature 0 — 20 XP each = 60 XP)
+  Tests : Civil Spire non-martial weapon fight, dirty tricks, nonlethal vs.
+          lethal damage tracking.
+
+  SLUM CUTPURSE (Creature 0 — Humanoid, [Civilized] Street Thug)   [Qty: 3]
+    Perception +5 | Speed 25 ft | Gear: Padded coat, dagger, club (Q1)
+    AC 15 | HP 15 | Fort +5, Ref +7, Will +4
+    Melee  : Shiv/Dagger +7 (agile, finesse), Damage 1d4+2 P
+    Melee  : Club +6 (nonlethal option), Damage 1d6+2 B
+    Special: Pocket Sand [1 action, 1/fight] — Adjacent foe Ref DC 15 or
+             Dazzled 1 round (Blinded 1 round on Crit Fail).
+    Tactic : Demand a 5-Sliver "toll"; scatter and flee if 2 drop.
+
+-- [L2-B2] BANDIT FIGHT — MEDIUM (80 XP): PEASANT-PATH HIGHWAYMEN ------------
+  Scene : Timber bridge over a sunken drainage canal (20 ft wide, 15 ft drop;
+          overturned cart blocks half the bridge; ranged sniper on far bank).
+  Foes  : 2x Outland Footpads (Creature 1 — 30 XP each)
+        + 1x Outland Scrap-Spotter (Creature 0 — 20 XP)            [Total: 80 XP]
+  Tests : Mixed melee + ranged cover, Peasant Levy gear (spears/shortbows),
+          Commercial Smoke-Fan tactics.
+
+  OUTLAND FOOTPAD (Creature 1 — Humanoid Bandit)                   [Qty: 2]
+    Perception +6 | Speed 25 ft | Gear: Studded leather, spear, shortsword (Q1-2)
+    AC 17 | HP 21 | Fort +7, Ref +7, Will +5
+    Melee  : Spear +8 (reach 10 ft), Damage 1d6+3 P
+    Melee  : Shortsword +8 (agile, finesse), Damage 1d6+3 P
+    Ranged : Shortbow +8 (60 ft, deadly d10), Damage 1d6 P
+
+  OUTLAND SCRAP-SPOTTER (Creature 0 — Humanoid Skirmisher)         [Qty: 1]
+    Perception +7 | Speed 25 ft | Gear: Leather, sling, 2x Smoke-Fan Cartridges
+    AC 15 | HP 14 | Fort +5, Ref +7, Will +6
+    Ranged : Sling +7 (50 ft), Damage 1d6+1 B
+    Special: Pocket Smoke-Fan [1 action, 20 ft] — 10-ft Concealment cloud 1 rd.
+    Tactic : Spotter drops smoke to screen Footpads advancing with spears.
+
+-- [L2-B3] BANDIT FIGHT — HARD (120 XP): SYNDICATE SMUGGLING CREW ------------
+  Scene : Ward 6 warehouse loading bay (crates, 10-ft gantry catwalk, locked
+          cargo cage; dim lantern light).
+  Foes  : 1x Warrens Enforcer Captain (Creature 3 — 60 XP)
+        + 2x Syndicate Cutthroats (Creature 1 — 30 XP each)        [Total: 120 XP]
+  Tests : Severe NPC threat, Reactive Strike, Sneak Attack, Shield Block,
+          tactical focus-fire and retreat/surrender.
+
+  WARRENS ENFORCER CAPTAIN (Creature 3 — Humanoid Soldier-Bandit)  [Qty: 1]
+    Perception +9 | Speed 25 ft | Gear: Chain mail, broadsword, steel shield
+    AC 20 (22 w/ Shield Raised) | HP 48 | Fort +11, Ref +8, Will +8
+    Reaction: Reactive Strike OR Shield Block (Hardness 5, HP 20)
+    Melee  : Broadsword +12, Damage 1d8+5 S (Versatile P)
+    Special: Intimidating Bark [1 action] — Demoralize (+10 Intimidation) vs.
+             target within 30 ft; if Frightened, Captain gets +1 to hit them.
+
+  SYNDICATE CUTTHROAT (Creature 1 — Humanoid Survivor-Bandit)      [Qty: 2]
+    Perception +7 | Speed 25 ft | Gear: Studded leather, shortsword, shortbow
+    AC 17 | HP 19 | Fort +5, Ref +9, Will +5
+    Melee  : Shortsword +9 (agile, finesse), Damage 1d6+3 P (+1d6 Sneak Attack)
+    Ranged : Shortbow +9 (60 ft, deadly d10), Damage 1d6 P
+    Tactic : Captain holds choke point with Shield Raised while Cutthroats
+             flank or shoot from the 10-ft gantry.
+
+
+##############################################################################
+  PART II: LEVEL 6 ENCOUNTERS (PARTY OF 4 LEVEL 6 PCs)
+##############################################################################
+
+-- [L6-C1] CREATURE FIGHT — EASY (60 XP): MALFUNCTIONING VAULT PATROL --------
+  Scene : Guild bank basement corridor (20 ft wide, marble pillars for cover,
+          active Spire Radiant Grid = 100% NeitherTeck power).
+  Foes  : 2x Enforcer Clockwork Sentinels (Creature 4 — 20 XP each)
+        + 2x Spire Maintenance Drones (Creature 2 — 10 XP each)    [Total: 60 XP]
+  Tests : Construct Hardness vs. +1 Striking weapons, nonlethal suppression,
+          Engineering/AP counterplay.
+
+  ENFORCER CLOCKWORK SENTINEL (Creature 4 — Medium Construct)      [Qty: 2]
+    Perception +10 (low-light) | Speed 25 ft | Hardness 5 (physical)
+    AC 21 | HP 55 | Fort +12, Ref +9, Will +8 | Immune: bleed, poison, mental
+    Melee  : Riot Baton +14 (nonlethal), Damage 2d6+5 B + Shove 5 ft
+    Ranged : Arc Taser-Net +12 (30 ft, 1/fight), Ref DC 20 or Immobilized
+             (Escape DC 20) and 2d6 Electricity (nonlethal).
+
+  SPIRE MAINTENANCE DRONE (Creature 2 — Small Construct Spider)    [Qty: 2]
+    Perception +8 | Speed 25 ft, Climb 25 ft | Hardness 3
+    AC 18 | HP 28 | Fort +8, Ref +10, Will +5 | Immune: bleed, poison, mental
+    Melee  : Arc-Welder Pincer +10, Damage 1d6+3 P + 1d4 Electricity
+    Special: Field Patch [2 actions] — Restores 8 HP to an adjacent Sentinel.
+
+-- [L6-C2] CREATURE FIGHT — MEDIUM (80 XP): NEITHER-FOG HUNTING PACK ---------
+  Scene : Sunken Lower Neither ravine (dense mist = Concealment past 30 ft;
+          muddy slopes are difficult terrain; zero Spire Radiant Grid).
+  Foes  : 2x Dire Sump-Wolves (Creature 5 — 30 XP each)
+        + 1x Neither-Whorl Stalker (Creature 4 — 20 XP)            [Total: 80 XP]
+  Tests : 0-Grid Outland fight, Knockdown + Drag, backline AC 22 vulnerability,
+          Chirurgeon Micro-Drone triage.
+
+  DIRE SUMP-WOLF (Creature 5 — Large Neither Predator)             [Qty: 2]
+    Perception +13 (scent 60 ft) | Speed 40 ft
+    AC 22 | HP 78 | Fort +14, Ref +13, Will +10
+    Melee  : Jaws +15, Damage 2d8+7 P + Knockdown
+    Ability: Pack Attack (+1d6 precision vs. flanked/Prone) & Drag (Stride half
+             Speed pulling a grabbed/prone victim into the mist).
+
+  NEITHER-WHORL STALKER (Creature 4 — Medium Neither Ambush Beast) [Qty: 1]
+    Perception +12 (scent 60 ft) | Speed 35 ft | Stealth +14
+    AC 21 | HP 58 | Fort +11, Ref +13, Will +9
+    Melee  : Rending Claws +14 (agile), Damage 2d6+5 S (+1d6 vs. Off-Guard)
+    Tactic : Wolves knock down frontliners; Stalker circles through mist to
+             jump the party's Scholar, Noble, or Chirurgeon.
+
+-- [L6-C3] CREATURE FIGHT — HARD (120 XP): ZONE-RIM STORM DRAKE & PACK -------
+  Scene : High-altitude airship docking trestle in the Zone (50% NeitherTeck
+          power; 40-ft open deck with railings; 100-ft sheer drop on 2 sides).
+  Foes  : 1x Neither Storm Drake (Creature 7 — 60 XP)
+        + 2x Dire Sump-Wolves (Creature 5 — 30 XP each)            [Total: 120 XP]
+  Tests : Severe Level 6 Crucible, flying aerial threat, AoE lightning breath,
+          ranged focus-fire (Marksman/Rifleman), Critical/Mortal wounds.
+
+  NEITHER STORM DRAKE (Creature 7 — Large Zone Aerial Predator)    [Qty: 1]
+    Perception +15 (dark/storm sight) | Speed 25 ft, Fly 50 ft
+    AC 25 | HP 115 | Fort +16, Ref +17, Will +13 | Resist Electricity 10
+    Melee  : Jaws +18 (reach 10 ft), Damage 2d10+7 P + 1d6 Electricity
+    Melee  : Tail Lash +17 (reach 15 ft, agile), Damage 2d6+7 B + Push 10 ft
+    Special: Static Arc Breath [2 actions, recharge 1d4 rds] — 40-ft line,
+             6d6 Electricity (Basic Ref DC 25; Crit Fail = Stunned 1).
+    Tactic : Swoops in with Static Arc Breath on Turn 1 while Dire Sump-Wolves
+             pin the deck; uses Tail Lash to threaten railing drops.
+
+------------------------------------------------------------------------------
+
+-- [L6-B1] BANDIT FIGHT — EASY (60 XP): DOCKSIDE HIJACKERS -------------------
+  Scene : Sky-Dock cargo apron (stacked timber crates, crane hoist, mooring
+          lines; active Spire Grid).
+  Foes  : 3x Outland Raiders (Creature 4 — 20 XP each = 60 XP)
+  Tests : Standard mid-tier martial bandits, crossbow volleys vs. party AC.
+
+  OUTLAND RAIDER (Creature 4 — Humanoid Veteran Bandit)            [Qty: 3]
+    Perception +10 | Speed 25 ft | Gear: Chain mail, +1 broadsword, heavy xbow
+    AC 21 | HP 58 | Fort +12, Ref +10, Will +9
+    Melee  : +1 Broadsword +14, Damage 1d8+6 S (Versatile P)
+    Ranged : Heavy Crossbow +13 (120 ft, reload 2), Damage 1d10+3 P
+    Special: Smoke-Fan Cartridge [1 action, 1/fight] — 10-ft Concealment cloud.
+    Tactic : Open with a crossbow volley from crate cover, then charge with
+             broadswords if PCs close in.
+
+-- [L6-B2] BANDIT FIGHT — MEDIUM (80 XP): RAIL-LINE BRIGAND AMBUSH -----------
+  Scene : Elevated railway viaduct (30 ft wide, stone parapet gives Standard
+          Cover; derailed coal car blocks center track).
+  Foes  : 1x Brigand Sergeant (Creature 6 — 40 XP)
+        + 2x Brigand Crossbowmen (Creature 4 — 20 XP each)         [Total: 80 XP]
+  Tests : Coordinated NPC squad, Commander aura/Demoralize, tactical cover,
+          +1 Striking damage output.
+
+  BRIGAND SERGEANT (Creature 6 — Humanoid Officer-Bandit)          [Qty: 1]
+    Perception +14 | Speed 25 ft | Gear: +1 Splint mail, +1 Striking halberd
+    AC 24 | HP 94 | Fort +15, Ref +12, Will +13
+    Reaction: Reactive Strike (10-ft reach with Halberd!)
+    Melee  : +1 Striking Halberd +17 (reach 10 ft), Damage 2d10+7 P/S
+    Special: Bark Orders [1 action] — Both Crossbowmen within 30 ft gain +1
+             status to their next attack and may Step 5 ft as a free reaction.
+
+  BRIGAND CROSSBOWMAN (Creature 4 — Humanoid Marksman-Bandit)      [Qty: 2]
+    Perception +12 | Speed 25 ft | Gear: Studded leather, +1 combat crossbow
+    AC 21 | HP 52 | Fort +10, Ref +13, Will +9
+    Ranged : +1 Combat Crossbow +14 (100 ft, reload 1, deadly d8),
+             Damage 1d8+4 P (+1d6 precision if target is Off-Guard)
+    Melee  : Shortsword +12 (agile, finesse), Damage 1d6+4 P
+
+-- [L6-B3] BANDIT FIGHT — HARD (120 XP): ROGUE MERCENARY KILL-TEAM -----------
+  Scene : Ward 11 clockwork foundry floor (catwalks 15 ft up, roaring furnace
+          pits, steam pipes; active Spire Grid = 100% NeitherTeck power).
+  Foes  : 1x Disgraced Crown Rifleman-Captain (Creature 7 — 60 XP)
+        + 1x Mercenary Trench-Breaker (Creature 5 — 30 XP)
+        + 1x Syndicate Infiltrator (Creature 5 — 30 XP)            [Total: 120 XP]
+  Tests : Mirror-match vs. PC-style classes (Neither Gun, Heavy Martial, Rogue),
+          AP/Fatal crit danger, Consumables, Severe Level 6 Crucible.
+
+  DISGRACED RIFLEMAN-CAPTAIN (Creature 7 — Humanoid Rifleman)      [Qty: 1]
+    Perception +16 | Speed 25 ft | Active AP: 5 AP/rd | Gear: +1 Breastplate,
+    +1 Striking Service Arc Rifle (Q6, 2 AP/shot w/ SNE)
+    AC 25 | HP 110 | Fort +15, Ref +17, Will +14
+    Ranged : +1 Striking Service Arc Rifle +19 (70 ft, Cart. 3, Fatal d12+2),
+             Damage 2d10+5 Electricity (2 AP)
+    Melee  : +1 Striking Broadsword +16, Damage 2d8+5 S
+    Special: Covered Reload [1 action] (Take Cover + Reload); Sniper's Aim
+             [2 actions] (+2 circumstance to hit, ignore Concealed).
+
+  MERCENARY TRENCH-BREAKER (Creature 5 — Humanoid Soldier)         [Qty: 1]
+    Perception +12 | Speed 25 ft | Gear: +1 Breastplate, +1 Striking halberd
+    AC 23 | HP 82 | Fort +14, Ref +11, Will +11
+    Reaction: Reactive Strike (10-ft reach)
+    Melee  : +1 Striking Halberd +16 (reach 10 ft), Damage 2d10+6 P/S
+    Special: Sudden Charge [2 actions] (Stride twice + Strike).
+
+  SYNDICATE INFILTRATOR (Creature 5 — Humanoid Survivor)           [Qty: 1]
+    Perception +13 | Speed 30 ft | Gear: +1 Studded leather, +1 Striking
+    shortswords, 2x Commercial Vitriol Ampoules (DC 20)
+    AC 23 | HP 68 | Fort +10, Ref +15, Will +12
+    Reaction: Nimble Dodge (+2 AC vs. 1 triggering attack)
+    Melee  : +1 Striking Shortsword +15 (agile, finesse), Damage 2d6+5 P
+             (+2d6 Sneak Attack vs. Off-Guard!)
+    Special: Vitriol Ampoule [1 action, 20 ft, DC 10 toss] — 2d6 Acid + 2
+             splash (Basic Ref DC 20).
+    Tactic : Captain snipes from the 15-ft catwalk; Trench-Breaker locks down
+             the stairs; Infiltrator flanks or bombs clustered backliners.
+==============================================================================

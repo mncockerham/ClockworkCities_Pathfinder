@@ -1,0 +1,74 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  SCHOLAR (LEVEL 2)
+==============================================================================
+  Character : Professor Alistair Finch               Level : 2
+  Class     : Scholar                                Key   : INT
+  Heritage  : Half-Elf (Strata 2 — The Zone; Collegium fellow)
+  Social    : Academia & Instructor (50-60)  [Status 50 | Edge Cost 5]
+  Background: Academia & Instructor (Quick Identification, Academia Lore) Speed : 25 ft
+  Languages : Common (Arclean), Northern Elven, Legal Latin, Deep Sign
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +2 (14)   CON: +1 (12)   INT: +4 (18)   WIS: +2 (14)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 18   (10 + DEX +2 + Armor +2 + Prof(T) +4)
+  Armor      : Studded Leather / Tailored Academic Coat (List 1, Q2) -- +2 AC, Dex +3, 1 Bulk
+  Perception : +8   (E)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +5 (T)  |  Ref +8 (E)  |  Will +8 (E)
+  Active AP  : 7 AP / round  (INT +4 + Tier 3 +2 + Edge +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 28   |  Step: 7   |  Trauma Ceiling: 3   |  Bio Death: -14 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  28 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 14  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  7  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  7  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * Shortbow (List 1, Q1)
+      Attack:  +8 (T)    | Damage: 1d6 P        | Range 60 ft, Reload 0 (uses INT via Analytical Assessment!)
+  * Shortsword / Sword-Cane (List 1, Q1)
+      Attack:  +8 (T)    | Damage: 1d6 P        | Agile, Finesse (INT on Stratagem)
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - Analytical Assessment (Devise a Stratagem) [1 action / Free vs. Lead]:
+    Pre-roll d20, substitute INT (+4) for attack roll, and deal +1d6 Strategic
+    Strike precision dmg (+2d6 at Lv 5).
+  - Pursue a Lead: +1 circumstance to Perception/Investigation checks on up to
+    2 active leads.
+  - Telemetry AP Scaling: Personal (1/2/3 AP) or Party Broadcast (+1 AP) to
+    30-ft allies.
+  - Class Feats: Known Weakness (Lv 1: Free Recall Knowledge on Assessment, +1
+    atk on success), Tactical Instruction (Lv 2: 1-4 AP, grant ally/party
+    +1/+2 circumstance to next attack).
+  - Ancestry/Skill Feats: Elf Atavism (Lv 1: +1 Recall Knowledge
+    tech/history/math), Forensic Acumen / Bargain Hunter (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [5 pt] Social Status 50 (Academia & Instructor)
+  [4 pt] AP Battery Surge (+1 AP at Lv 1, +1 at Lv 5 -> +2 AP at Lv 6)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [1 pt] Barometric Weather Sense
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Society +8 (T)           |   Crafting +8 (T)          |   Medicine +6 (T)
+  Occultism/Neither Lore +8 (T)   |   Diplomacy +4 (T)         |   Stealth +6 (T)
+  Academia Lore +8 (T)
+  Understanding: 3 Slots: Academia (Sub-Group: Collegium Research +1),
+  Municipal Gov (Broad +0), Law & Courts (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 65 gp/mo (Social 60 [+3 gp/pt] + Class +5 gp)
+  Slots: Defence 1/Q2  |  Offence 1/Q2  |  Other 2/Q3  |  Consumables: 3
+  - Base Defence   : Studded Leather / Tailored Academic Coat (List 1, Q2)
+  - Offence        : Shortbow (List 1, Q1)
+  - Other          : Early +1 Forensic/Academic Kit (List 2, Q2)
+  - Consumables    : Cellular Coagulant Serum (Minor), Punched-Tape Schematic
+    (1st-Rank), Pocket Smoke-Fan Cartridge (1 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

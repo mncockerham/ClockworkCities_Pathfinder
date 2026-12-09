@@ -1,0 +1,74 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  CLOCKWORK RIFLEMAN (LEVEL 2)
+==============================================================================
+  Character : Sergeant Gideon Pike                   Level : 2
+  Class     : Clockwork Rifleman                     Key   : DEX
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Military Officer / Armory Sergeant (35-45)  [Status 40 | Edge Cost 4]
+  Background: Military Officer (Intimidating Glare, Warfare Lore) Speed : 25 ft
+  Languages : Common (Arclean), Guild Argot
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +4 (18)   CON: +2 (14)   INT: +2 (14)   WIS: +1 (12)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 18   (10 + DEX +2 + Armor +2 + Prof(T) +4)
+  Armor      : Chain Shirt (List 1, Q3) -- +2 AC, Dex +2, 1 Bulk
+  Perception : +7   (E)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +8 (E)  |  Ref +10 (E)  |  Will +5 (T)
+  Active AP  : 4 AP / round  (INT +2 + Tier 2 +1 + Edge +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 30   |  Step: 7   |  Trauma Ceiling: 4   |  Bio Death: -14 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  30 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 16  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  7  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  7  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Niracrest Service Arc Rifle (Class Other, List 2 on Q6)
+      Attack: +11 (E)    | Damage: 1d10 Elec    | Range 70 ft, Cartridge 3 (Med, Reload 2), Fatal d12+2; 2 AP/shot w/ SNE
+  * Standard Crossbow (Offence backup, List 1 Q3)
+      Attack: +10 (E)    | Damage: 1d8 P        | Range 120 ft, Reload 1 (0 AP backup)
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - Singular Neither Efficiency (SNE): Reduce AP cost of NeitherTeck ranged
+    weapons by -1 AP at Lv 1 (-2 AP at Lv 6; min 1 AP), and waive enhancement
+    AP escalation!
+  - Way of the Sniper: One Shot, One Kill (+1d6 precision on Round 1 Stealth
+    Initiative); Covered Reload [1 action] (Take Cover/Hide + Reload).
+  - Munitions Crafting: Craft Neither chemical cartridges, tracer rounds, and
+    AP slugs.
+  - Class Feats: Munitions Crafter (Lv 1), Risky Reload (Lv 2: 1-action Reload
+    + Strike, misfire on miss).
+  - Ancestry/Skill Feats: Natural Ambition (Lv 1: Hit the Dirt! Reaction),
+    Specialty Crafting — Ordnance (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [4 pt] Social Status 40 (Military Officer / Ordnance)
+  [4 pt] AP Battery Surge (+1 AP at Lv 1, +1 at Lv 5 -> +2 AP at Lv 6)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Jury-Rigger / Scrap Savant (10-min field repair)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Crafting +6 (T)          |   Stealth +8 (T)           |   Acrobatics +8 (T)
+  Athletics +4 (T)         |   Warfare Lore +6 (T)
+  Understanding: 2 Slots: Military (Sub-Group: Ordnance Corps +1), Trade
+  Guilds (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 40 gp/mo (Social 40 [+2 gp/pt] + Class +0 gp)
+  Slots: Defence 1/Q3  |  Offence 1/Q3  |  Other 1/Q2  |  Consumables: 2
+  Class Other Slot : NeitherTeck Longarm: Item 2 / Q7
+  - Base Defence   : Chain Shirt (List 1, Q3)
+  - Offence        : +1 Niracrest Service Arc Rifle (Class Other, List 2 on
+    Q6)
+  - Other          : Basic Work Kits & Breather Mask (List 1, Q2)
+  - Consumables    : Replacement Voltaic Dry-Cell Battery, Pocket Smoke-Fan
+    Cartridge (1 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

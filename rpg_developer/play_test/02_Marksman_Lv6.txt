@@ -1,0 +1,74 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  MARKSMAN (LEVEL 6)
+==============================================================================
+  Character : Corinne Ashwood                        Level : 6
+  Class     : Marksman                               Key   : DEX
+  Heritage  : Half-Elf (Strata 2 — The Zone; slender airship-born)
+  Social    : Active Duty Military (25-35)  [Status 30 | Edge Cost 3]
+  Background: Active Duty Military (Combat Climber, Warfare Lore) Speed : 30 ft
+  Languages : Common (Arclean), Northern Elven
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +3 (16)   DEX: +4 (18)   CON: +3 (16)   INT: +0 (10)   WIS: +2 (14)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 24   (10 + DEX +3 + Armor +3 + Prof(T) +8)
+  Armor      : +1 Studded Leather (List 5 enh. on List 1 Q2) -- +3 AC (+1 item), Dex +3, 1 Bulk
+  Perception : +14  (M)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +13 (E)  |  Ref +14 (E)  |  Will +10 (T)
+  Active AP  : 0 AP / round  (INT +0 + Tier 0 +0)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 98   |  Step: 24  |  Trauma Ceiling: 9   |  Bio Death: -48 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  98 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 50  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 24  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 24  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Compound Greatbow (Class Other, List 4 on Q4)
+      Attack: +17 (M)    | Damage: 2d10+3 P     | Range 120 ft, Reload 0, Master prof (+2 Tension dmg)
+  * +1 Striking Niracrest Shortsword (Offence, List 4 on Q1)
+      Attack: +17 (M)    | Damage: 2d6+3 P      | Agile, Finesse, 1 hand
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - 0-AP Martial Specialist | Tension & Draw Mastery (+2 dmg) | Creed of the
+    Longbowman (Point-Blank Shot, MAP -4/-8).
+  - Eagle Eye (Lv 3): Perception increases to Master (+2 Initiative from
+    Incredible Initiative Edge).
+  - Fletcher's Craft: 7 free Mechanical Trick Arrows/day | Master proficiency
+    in Bows & Crossbows (Lv 5).
+  - Class Feats: Rapid Twin-Shaft (Lv 1), Far Shot (Lv 2), Double Shot (Lv 4:
+    2 targets), Triple Shot (Lv 6: 3 shots for 3 actions at -4).
+  - Ancestry/General/Skill Feats: Nimble Elf (Lv 1), Toughness (Lv 3: +6 HP),
+    Airship Aeronaut (Lv 5), Steady Balance (Lv 2), Cat Fall (Lv 4), Swift
+    Sneak (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [3 pt] Social Status 30 (Active Duty Military)
+  [2 pt] Zone Static Attunement (Elec Res max(2,CON); +10 ft Speed when hit)
+  [2 pt] Rigging Reflexes (Balance Crit; falls 20 ft shorter)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 Fortune rerolls vs. Neither)
+  [1 pt] Barometric Weather Sense (predict storms 1 hr ahead)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Acrobatics +14 (E)       |   Stealth +14 (E)          |   Survival +10 (T)
+  Crafting +8 (T)          |   Athletics +11 (T)
+  Understanding: 2 Slots: Military (Sub-Group: Frontier Scouts +1), Outlands
+  (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 25 gp/mo (Social 20 [+2 gp/pt] + Class +5 gp)
+  Slots: Defence 5/Q3  |  Offence 5/Q3  |  Other 5/Q2  |  Consumables: 1
+  Class Other Slot : Primary Bow/Xbow: Item 6 / Q5
+  - Base Defence   : +1 Studded Leather (List 5 enh. on List 1 Q2)
+  - Offence        : +1 Striking Compound Greatbow (Class Other, List 4 on Q4)
+  - Other          : Early +1 Survival/Fletching Kit (List 2, Q2; +1 Crafting)
+  - Consumables    : Cellular Coagulant Serum (Lesser+)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

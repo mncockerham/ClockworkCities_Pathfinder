@@ -1,0 +1,75 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  OFFICER (LEVEL 6)
+==============================================================================
+  Character : Lieutenant Helena Cross                Level : 6
+  Class     : Officer                                Key   : STR
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Constabulary Officer (50-60)  [Status 50 | Edge Cost 5]
+  Background: Constabulary Officer (Group Coercion, Legal Lore) Speed : 30 ft
+  Languages : Common (Arclean), Legal Latin
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +4 (18)   DEX: +1 (12)   CON: +3 (16)   INT: +1 (12)   WIS: +2 (14)   CHA: +2 (14)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 24   (10 + DEX +1 + Armor +5 + Prof(T) +8)
+  Armor      : +1 Steel Breastplate (List 5 enh. on List 1 Q5) -- +5 AC (+1 item), Dex +1, 2 Bulk
+  Perception : +10  (T)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +13 (E)  |  Ref +9 (T)  |  Will +12 (E)
+  Active AP  : 2 AP / round  (INT +1 + Tier 1 +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 92   |  Step: 23  |  Trauma Ceiling: 9   |  Bio Death: -46 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  92 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 46  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 23  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 23  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Niracrest Broadsword (List 4, Q3)
+      Attack: +15 (E)    | Damage: 2d8+4 S      | Versatile P, 1 hand
+  * +1 Striking Niracrest Constable Truncheon (Class Other, List 4 Q2)
+      Attack: +15 (E)    | Damage: 2d6+4 B      | Agile, Nonlethal, 1 hand
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - Constabulary Command Mandate | Officer's Reaction (reduce ally dmg by 8 +
+    Enfeebled 2 / Step) | Shield Block [Reaction].
+  - Rallying Field Order (18 HP heal + +2 AC 1 rd, 1/10 min) | Armored
+    Steadfastness (Lv 3: Shield Hardness +2).
+  - Class Feats: Weight of Authority (Lv 1), Hold the Line (Lv 2), Aura of
+    Command (Lv 4: allies within 15 ft +1 saves vs. fear), Tactical Focus
+    Strike (Lv 6: +4 dmg vs. marked threat).
+  - Ancestry/General/Skill Feats: Natural Ambition (Lv 1), Fleet (Lv 3: Speed
+    30 ft), Clever Improviser (Lv 5), Intimidating Glare (Lv 2), Group
+    Coercion (Lv 4), Courtly Graces (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [5 pt] Social Status 50 (Constabulary Officer)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 rerolls vs. Neither)
+  [2 pt] Iron-Gut & Natural Poison Immunity
+  [1 pt] Extra Trained Skill (Diplomacy)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Athletics +14 (E)        |   Diplomacy +12 (E)        |   Intimidation +10 (T)
+  Society +9 (T)           |   Legal Lore +9 (T)
+  Understanding: 3 Slots: Law & Constabulary (Sub-Group: Ward 13 Precinct +1),
+  Municipal Gov (Broad +0), Nobility (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 85 gp/mo (Social 60 [+3 gp/pt] + Class +25 gp)
+  Slots: Defence 6/Q5  |  Offence 5/Q5  |  Other 5/Q4  |  Consumables: 4
+  Class Other Slot : Sidearm / Shield: Item 4 / Q3
+  - Base Defence   : +1 Steel Breastplate (List 5 enh. on List 1 Q5)
+  - Offence        : +1 Striking Niracrest Broadsword (List 4, Q3)
+  - Other          : Niracrest-Lined Riot Shield (List 2, Q4; +2/+4 AC,
+    Hardness 6, HP 24)
+  - Consumables    : Cellular Coagulant Serum (Lesser+), Adrenal Resuscitation
+    Cocktail (Lesser), Pocket Smoke-Fan Cartridge (1 gp), Acoustic Chime-
+    Cracker (3 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

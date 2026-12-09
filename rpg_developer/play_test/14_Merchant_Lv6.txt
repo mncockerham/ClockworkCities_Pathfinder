@@ -1,0 +1,76 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  MERCHANT (LEVEL 6)
+==============================================================================
+  Character : Factor Lydia Thorne                    Level : 6
+  Class     : Merchant                               Key   : CHA
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Merchant House & Factor (55-70)  [Status 60 | Edge Cost 6]
+  Background: Merchant House & Factor (Hobnobber, Inter-Spire Trade Lore) Speed : 25 ft
+  Languages : Common (Arclean), Trade Argot, Northern Elven
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +3 (16)   CON: +2 (14)   INT: +3 (16)   WIS: +1 (12)   CHA: +4 (18)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 22   (10 + DEX +2 + Armor +2 + Prof(T) +8)
+  Armor      : Chain Shirt (List 1, Q3; Base Q3+1=4, Item 4) -- +2 AC, Dex +2, 1 Bulk
+  Perception : +11  (E)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +11 (T)  |  Ref +14 (E)  |  Will +12 (E)  [includes +1 item]
+  Active AP  : 5 AP / round  (INT +3 + Influence +2)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 80   |  Step: 20  |  Trauma Ceiling: 8   |  Bio Death: -40 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  80 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 40  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 20  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 20  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Combat Crossbow (List 4 enh. on List 1 Q4)
+      Attack: +12 (T)    | Damage: 2d8 P        | Range 100 ft, Backstabber, Deadly d8
+  * +1 Striking Niracrest Dagger (Backup, List 4 on Q1)
+      Attack: +12 (T)    | Damage: 2d4 P        | Agile, Concealable, Finesse
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - Merchant House & Factor (Status 60, 1 Retainer [Core Lv 2 / NPC Lv 4], 2
+    Servants [Lv 3]) | Reflex Expert (Lv 3).
+  - Commercial Directives | +1 Item Bonus to ALL Saves (Resilient Shock
+    Harness in Other slot!).
+  - Class Feats: Extended Retainer (Lv 1), Connections & Glad-Hand (Lv 2),
+    Armed Escort Retainer (Lv 4: 2 open-carry guards), Calculated Trajectory
+    (Lv 6: +7 Bombardier/consumable toss).
+  - Ancestry/General/Skill Feats: Natural Skill (Lv 1), Toughness (Lv 3: +6
+    HP), Clever Improviser (Lv 5), Bargain Hunter (Lv 2), Streetwise (Lv 4),
+    Prescient Consumable (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [6 pt] Social Status 60 (Merchant House & Factor — 1 Retainer, 2 Servants)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 rerolls vs. Neither)
+  [2 pt] Iron-Gut & Natural Poison Immunity (Success->Crit vs. poison)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Diplomacy +14 (E)        |   Society +13 (E)          |   Deception +12 (T)
+  Crafting +11 (T)         |   Intimidation +12 (T)     |   Mercantile Lore +11 (T)
+  Understanding: Focused + Open Split: 5 Focused Commercial/Guild Slots (Lv 2;
+  7 at Lv 6) + 4 Open Slots (CHA mod).
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 185 gp/mo (Social 90 [+3 gp/pt] + Class +95 gp)
+  Slots: Defence 4/Q4  |  Offence 4/Q4  |  Other 6/Q6  |  Consumables: 8
+  House Staff      : 1 Retainer(s)  |  2 Servant(s)  (Quality 2 cap)
+  - Base Defence   : Chain Shirt (List 1, Q3; Base Q3+1=4, Item 4)
+  - Offence        : +1 Striking Combat Crossbow (List 4 enh. on List 1 Q4)
+  - Other          : Ergonomic Resilient Shock Harness (List 4, Q6; +1 item
+    bonus to ALL Saving Throws!)
+  - Consumables    : Adrenal Resuscitation Cocktail (Lesser), Cellular
+    Restorative Serum (Moderate), Pocket Smoke-Fan Cartridge (1 gp),
+    Commercial Vitriol Ampoule (2 gp), Vulcanized Sap Tangle-Vial (2 gp),
+    Phosphor-Pitch Vial (2 gp), Galvanic Snap-Cell (4 gp), Emergency Impact-
+    Foam Pod (3 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

@@ -1,0 +1,74 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  PUGILIST (LEVEL 6)
+==============================================================================
+  Character : "Iron" Torin Grag                      Level : 6
+  Class     : Pugilist                               Key   : STR
+  Heritage  : Orc (Strata 4 — Lower Neither; 8 base HP +2 Cellular Density)
+  Social    : Freeman / Prize-Fighter (15-30)  [Status 20 | Edge Cost 2]
+  Background: Freeman / Freewoman (Bargain Hunter, Local Ward Lore) Speed : 40 ft
+  Languages : Common (Arclean), Warrens Cant
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +4 (18)   DEX: +4 (18)   CON: +4 (18)   INT: +0 (10)   WIS: +1 (12)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 25   (10 + DEX +4 + Armor +1 + Prof(E) +10)
+  Armor      : +1 Niracrest Weave Padded Vest / Unarmored Bracers (List 5, Q3) -- +1 item bonus to Unarmored AC (List 5, Q3; 0 Bulk)
+  Perception : +11  (E)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +14 (E)  |  Ref +14 (E)  |  Will +11 (E)
+  Active AP  : 0 AP / round  (INT +0 + Tier 0 +0)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 100  |  Step: 25  |  Trauma Ceiling: 10  |  Bio Death: -50 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [ 100 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 50  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 25  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 25  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Niracrest Weighted Gloves (List 4, Q2)
+      Attack: +15 (E)    | Damage: 2d6+4 B      | Agile, Finesse, Unarmed (1d8->2d8 B in Stance)
+  * +1 Striking Niracrest Brass Knuckles (Backup, List 4 Q2)
+      Attack: +15 (E)    | Damage: 2d4+4 B      | Agile, Free-Hand, Nonlethal
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - 0-AP Martial Specialist | Flurry of Blows [1 action] | Powerful Fist |
+    Alertness (Lv 5: Perc Expert).
+  - Incredible Movement (Lv 3): +10 ft status bonus to Speed (35 ft total)
+    while unarmored.
+  - Mystic/Tempered Strikes (Lv 3): Unarmed strikes overcome standard
+    physical/material resistances.
+  - Class Feats: Gorilla Stance (Lv 1), Crushing Grab (Lv 2), Stand Still (Lv
+    4: Reaction Strike disrupts movement), Whirling Throw (Lv 6: hurl grappled
+    foe up to 30 ft).
+  - Ancestry/General/Skill Feats: Orc Ferocity (Lv 1), Fleet (Lv 3: +5 ft ->
+    40 ft Speed), Bloody Blows (Lv 5), Titan Wrestler (Lv 2), Quick Jump (Lv
+    4), Kip Up / Rapid Mantel (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [2 pt] Social Status 20 (Freeman / Prize-Fighter)
+  [4 pt] Physical Attribute Boost (+1 CON — included in stats above)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Iron-Gut & Natural Poison Immunity
+  [2 pt] Neither-Conditioned Lungs (3 Fortune rerolls vs. Neither)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Athletics +14 (E)        |   Acrobatics +14 (E)       |   Intimidation +8 (T)
+  Stealth +12 (T)          |   Underworld Lore +8 (T)
+  Understanding: 2 Slots: Underworld (Sub-Group: Prize-Ring & Dock Toughs +1),
+  Labor Guilds (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 15 gp/mo (Social 10 [+1 gp/pt] + Class +5 gp)
+  Slots: Defence 6/Q4  |  Offence 6/Q4  |  Other 5/Q2  |  Consumables: 1
+  - Base Defence   : +1 Niracrest Weave Padded Vest / Unarmored Bracers (List
+    5, Q3)
+  - Offence        : +1 Striking Niracrest Weighted Gloves (List 4, Q2)
+  - Other          : Early +1 Labor/Athletics Wraps (List 2, Q2)
+  - Consumables    : Cellular Coagulant Serum (Lesser+)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

@@ -1,0 +1,77 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  WARRIDER (LEVEL 2)
+==============================================================================
+  Character : Lancer-Cornet Rowan Sterling           Level : 2
+  Class     : WarRider                               Key   : STR
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Military Officer (35-45)  [Status 40 | Edge Cost 4]
+  Background: Military Officer (Intimidating Glare, Warfare Lore) Speed : 25 ft
+  Languages : Common (Arclean), High Court Cant
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +4 (18)   DEX: +1 (12)   CON: +3 (16)   INT: +0 (10)   WIS: +1 (12)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 19   (10 + DEX +1 + Armor +4 + Prof(T) +4)
+  Armor      : Chain Mail (List 1, Q3) -- +4 AC, Dex +1, 2 Bulk
+  Perception : +7   (E)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +9 (E)  |  Ref +7 (E)  |  Will +5 (T)
+  Active AP  : 0 AP / round  (INT +0 + Tier 0 +0)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 36   |  Step: 9   |  Trauma Ceiling: 5   |  Bio Death: -18 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  36 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 18  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  9  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  9  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Niracrest Lance / Halberd (List 2, Q3)
+      Attack: +11 (E)    | Damage: 1d8+4 P      | Jousting d8, Reach 10 ft, 1-hand mounted (Doctrine)
+  * Broadsword (Backup, List 1 Q3)
+      Attack: +10 (E)    | Damage: 1d8+4 S      | Versatile P, 1 hand
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - 0-AP Mounted Specialist | Bonded War-Mount (Spire Warhorse, Young): Large,
+    Speed 40 ft, AC 17, HP 26, Hoof +7 (1d6+3 B). Instinctive Spur: 1 free
+    Stride/Step even if uncommanded.
+  - Saddleborn Reflexes: Both rider and mount use the HIGHER Reflex modifier
+    vs. area effects while mounted.
+  - Rider's Doctrine — Spire Cavalier: Heavy Armor/Barding, Shield Block,
+    Mounted Shield, 1-hand Jousting d8 polearms.
+  - Cavalcade Charge [2 actions]: Mount Strides up to 2x Speed + Rider Strikes
+    (+2 circumstance dmg on charge).
+  - Class Feats: Quick Mount (Lv 1: 1-action Mount/Dismount), Defend Mount (Lv
+    2: Shield Block for mount).
+  - Ancestry/Skill Feats: Natural Skill (Lv 1), Ride (Lv 2: auto-succeed basic
+    Command an Animal).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [4 pt] Social Status 40 (Military Officer)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 Fortune rerolls vs. Neither)
+  [2 pt] Iron-Gut & Natural Poison Immunity (Success->Crit vs. poison)
+  [1 pt] Extra Trained Skill (Intimidation)
+  [1 pt] Workhorse Bulk & Stamina (+2 Bulk; forced march Crit)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Riding +5 (T)            |   Athletics +8 (T)         |   Intimidation +4 (T)
+  Nature +5 (T)            |   Warfare Lore +4 (T)
+  Understanding: 2 Slots: Military (Sub-Group: Crown Cavalry +1), Nobility
+  (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 40 gp/mo (Social 40 [+2 gp/pt] + Class +0 gp)
+  Slots: Defence 2/Q3  |  Offence 2/Q3  |  Other 1/Q2  |  Consumables: 2
+  - Base Defence   : Chain Mail (List 1, Q3)
+  - Offence        : +1 Niracrest Lance / Halberd (List 2, Q3)
+  - Other          : Wooden Shield (List 1, Q2; +2 AC Raised, Hardness 3, HP
+    12)
+  - Consumables    : Cellular Coagulant Serum (Minor), Pocket Smoke-Fan
+    Cartridge (1 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

@@ -1,0 +1,78 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  NOBLE (LEVEL 6)
+==============================================================================
+  Character : Lord Edmund Ashcroft                   Level : 6
+  Class     : Noble                                  Key   : CHA
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Standard Nobility (65-80) [SWORD RIGHTS]  [Status 70 | Edge Cost 7]
+  Background: Standard Nobility (Courtly Graces, Heraldry & Court Lore) Speed : 30 ft
+  Languages : Common (Arclean), High Court Cant, Northern Elven
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +3 (16)   CON: +2 (14)   INT: +3 (16)   WIS: +1 (12)   CHA: +4 (18)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 22   (10 + DEX +2 + Armor +2 + Prof(T) +8)
+  Armor      : Chain Shirt (List 1, Q3) -- +2 AC, Dex +2, worn under noble coat
+  Perception : +11  (E)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +11 (T)  |  Ref +14 (E)  |  Will +12 (E)  [includes +1 item]
+  Active AP  : 5 AP / round  (INT +3 + Influence +2)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 74   |  Step: 18  |  Trauma Ceiling: 8   |  Bio Death: -36 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  74 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 38  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 18  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 18  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Niracrest Rapier (List 4, Q3)
+      Attack: +12 (T)    | Damage: 2d6 P        | Deadly d8, Disarm, Finesse (open-carry legal)
+  * Bombardier / Commercial Consumable Toss (20 ft)
+      Attack: +11 (T)    | Damage: Calib. DC 20 | 1 action; x2 scaling at Lv 5+, throw up to 2/turn
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - Standard Nobility (Status 70, Sword Rights, 2 Retainers [Core Lv 2 / NPC
+    Lv 4], 4 Servants [Lv 3]) | Personal Signet Ring.
+  - Authoritative Directives | Reflex to Expert (Lv 3) | +1 Item Bonus to ALL
+    Saves (Resilient Shock Harness in Other slot!).
+  - Class Feats: Commanding Presence (Lv 1), Bodyguard Reaction Intercept (Lv
+    2: +2 AC via retainer/ally), Estate Bodyguard Warrant (Lv 4: 2 open-carry
+    armed guards), Calculated Trajectory (Lv 6: +7 Bombardier/consumable
+    toss).
+  - Ancestry/General/Skill Feats: Natural Skill (Lv 1), Fleet (Lv 3: Speed 30
+    ft), Clever Improviser (Lv 5), Courtly Graces (Lv 2), Glad-Hand (Lv 4),
+    Shameless Request (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [7 pt] Social Status 70 (Standard Nobility — Sword Rights, 2 Retainers, 4 Servants)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Iron-Gut & Natural Poison Immunity (court poison defense)
+  [1 pt] Extra Trained Skill (Deception)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Diplomacy +14 (E)        |   Society +13 (E)          |   Deception +12 (T)
+  Intimidation +12 (T)     |   Performance +12 (T)      |   Heraldry Lore +11 (T)
+  Understanding: Focused + Open Split: 5 Focused Noble/Court Slots (Lv 2; 7 at
+  Lv 6) + 4 Open Slots (CHA mod). Personal Signet Ring included (Status > 60).
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 195 gp/mo (Social 120 [+4 gp/pt] + Class +75 gp)
+  Slots: Defence 4/Q4  |  Offence 4/Q4  |  Other 6/Q6  |  Consumables: 9
+  House Staff      : 2 Retainer(s)  |  4 Servant(s)  (Quality 2 cap)
+  - Base Defence   : Chain Shirt (List 1, Q3)
+  - Offence        : +1 Striking Niracrest Rapier (List 4, Q3)
+  - Other          : Ergonomic Resilient Shock Harness (List 4, Q6; +1 item
+    bonus to ALL Saving Throws!)
+  - Consumables    : Adrenal Resuscitation Cocktail (Lesser), Cellular
+    Restorative Serum (Moderate), Pocket Smoke-Fan Cartridge (1 gp),
+    Commercial Vitriol Ampoule (2 gp), Phosphor-Pitch Vial (2 gp), Acoustic
+    Chime-Cracker (3 gp), Galvanic Snap-Cell (4 gp), Disposable Cryomister (4
+    gp), Emergency Impact-Foam Pod (3 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+                     + Legal Fair Steel Dueling Rapier (Sword Rights)
+==============================================================================

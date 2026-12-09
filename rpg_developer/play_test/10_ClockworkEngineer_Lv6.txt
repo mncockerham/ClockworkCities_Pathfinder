@@ -1,0 +1,73 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  CLOCKWORK ENGINEER (LEVEL 6)
+==============================================================================
+  Character : Master-Apprentice Clara Cogsworth      Level : 6
+  Class     : Clockwork Engineer                     Key   : INT
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Master Artisan / Guild Engineer (40-50)  [Status 40 | Edge Cost 4]
+  Background: Master Artisan (Quick Repair, Engineering Lore) Speed : 25 ft
+  Languages : Common (Arclean), Guild Argot, Northern Elven
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +2 (14)   DEX: +3 (16)   CON: +3 (16)   INT: +4 (18)   WIS: +1 (12)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 25   (10 + DEX +3 + Armor +3 + Prof(T) +8 + Rig +1)
+  Armor      : +1 Studded Leather (List 5 enh. on List 1 Q2) -- +3 AC (+1 item), Dex +3 (+1 AC from Combat Backpack!)
+  Perception : +9   (T)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +13 (E)  |  Ref +11 (T)  |  Will +11 (E)
+  Active AP  : 9 AP / round  (INT +4 + Tier 3 +3 + Edge +2)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 86   |  Step: 21  |  Trauma Ceiling: 9   |  Bio Death: -42 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  86 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 44  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 21  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 21  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * Combat Backpack Turret Volley (Lv 5+ Upgrade)
+      Attack: DC 22      | Damage: 2d8+4 P/E    | Range 60 ft, 1/rd free/1-act (cycles to 1d4+4 NL in Civil Spire)
+  * +1 Striking Heavy Crossbow (List 4 enh. on List 1 Q4)
+      Attack: +14 (E)    | Damage: 2d10 P       | Range 120 ft, Reload 2 (Overdrive adds +2/+4 dmg)
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - Combat Backpack Innovation (+1 AC, 24 Temp HP/battle w/ Deflective Mesh,
+    2d8+4 turret volley) | Overdrive | Explode (7d6).
+  - Expert Overdrive (Lv 3) | Weapon Expertise (Lv 5) | Clockwork Mount
+    Synchronization (Lv 6: -2 AP & +2 extra mounts).
+  - Class Feats: Tamper (Lv 1), Field Gear Conditioning (Lv 2), Ten-Minute
+    Field Repair (Lv 4: repair burned-out NeitherTeck in 10 min), Deflective
+    Mesh Upgrade (Lv 6: +2xLv Temp HP -> 4xLv total).
+  - Ancestry/General/Skill Feats: Natural Skill (Lv 1), Toughness (Lv 3: +6
+    HP), Clever Improviser (Lv 5), Quick Repair (Lv 2), Magical/Tech Crafting
+    (Lv 4), Specialty Crafting (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [4 pt] Social Status 40 (Master Artisan — Clockwork Guild)
+  [4 pt] AP Battery Surge (+1 AP at Lv 1, +1 at Lv 5 -> +2 AP at Lv 6)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Jury-Rigger / Scrap Savant (10-min field repair, half scrap)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Crafting +14 (E)         |   Arcana/Clockwork Tech +14 (E)   |   Society +12 (T)
+  Athletics +10 (T)        |   Acrobatics +11 (T)       |   Engineering Lore +12 (T)
+  Understanding: 2 Slots: Trade Guilds (Sub-Group: Clockwork Guild +1),
+  Academia (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 50 gp/mo (Social 40 [+2 gp/pt] + Class +10 gp)
+  Slots: Defence 5/Q4  |  Offence 5/Q4  |  Other 6/Q5  |  Consumables: 5
+  - Base Defence   : +1 Studded Leather (List 5 enh. on List 1 Q2)
+  - Offence        : Combat Backpack Turret Volley (Lv 5+ Upgrade)
+  - Other          : Tuned Sonic Pulse Discharger (List 5, Q5) OR Pneumatic
+    Assist Harness (List 6, Q6; +10 ft Speed)
+  - Consumables    : Adrenal Resuscitation Cocktail (Lesser), Cellular
+    Coagulant Serum (Lesser+), Neutralizing Tincture (Moderate), Replacement
+    Voltaic Dry-Cell Battery, Pocket Smoke-Fan Cartridge (1 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

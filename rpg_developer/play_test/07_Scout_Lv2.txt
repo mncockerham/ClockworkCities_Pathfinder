@@ -1,0 +1,72 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  SCOUT (LEVEL 2)
+==============================================================================
+  Character : Kaelen Moor                            Level : 2
+  Class     : Scout                                  Key   : DEX
+  Heritage  : Dwarf (Strata 5 — Lightless Neither; 8 base HP)
+  Social    : Active Duty Military (25-35)  [Status 30 | Edge Cost 3]
+  Background: Active Duty Military (Combat Climber, Warfare Lore) Speed : 25 ft
+  Languages : Common (Arclean), Deep Sign
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +2 (14)   DEX: +4 (18)   CON: +2 (14)   INT: +0 (10)   WIS: +1 (12)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 19   (10 + DEX +3 + Armor +2 + Prof(T) +4)
+  Armor      : Studded Leather (List 1, Q2) -- +2 AC, Dex +3, 1 Bulk
+  Perception : +7   (E)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +8 (E)  |  Ref +10 (E)  |  Will +5 (T)
+  Active AP  : 0 AP / round  (INT +0 + Tier 1 +0)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 34   |  Step: 8   |  Trauma Ceiling: 4   |  Bio Death: -16 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  34 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 18  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  8  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  8  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Niracrest Longbow (List 2 enh. on List 1 Q2)
+      Attack:  +9 (T)    | Damage: 1d8 P        | Range 100 ft, Reload 0, Deadly d10
+  * Heavy Mining Pick (List 1, Q2)
+      Attack:  +6 (T)    | Damage: 1d6+2 P      | Fatal d10, 1 hand
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - Hunt Prey [1 action]: +2 circumstance to Seek/Track target; ignore 2nd
+    range increment penalty.
+  - Hunter's Edge — Precision: First hit each round vs. Hunted Prey deals +1d8
+    precision damage.
+  - Dwarf Low-Light Vision (reflective pupils; no Darkvision) & Cat-Optic
+    flash recovery.
+  - Class Feats: Hunted Shot (Lv 1: 2 bow shots for 1 action vs. Hunted Prey),
+    Quick Draw (Lv 2: Interact + Strike).
+  - Ancestry/Skill Feats: Stonemason's Ear (Lv 1: auto-check stone
+    hazards/secret doors), Terrain Stalker — Urban/Underground (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [3 pt] Social Status 30 (Active Duty Military — Tunnel Scout)
+  [3 pt] Tremor Resonance (Imprecise Tremorsense 15 ft on stone)
+  [2 pt] Subterranean Sapper (Ignore 5 Hardness vs. stone/Neithercrete)
+  [2 pt] Dense Stature & Stone Anchor (Success->Crit vs. Shove/Trip)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Nature +5 (T)            |   Survival +5 (T)          |   Stealth +8 (T)
+  Athletics +6 (T)         |   Acrobatics +8 (T)        |   Mining Lore +4 (T)
+  Understanding: 2 Slots: Outlands / Deep Mines (Sub-Group: Frontier Guides
+  +1), Military (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 20 gp/mo (Social 20 [+2 gp/pt] + Class +0 gp)
+  Slots: Defence 1/Q2  |  Offence 2/Q2  |  Other 1/Q2  |  Consumables: 2
+  - Base Defence   : Studded Leather (List 1, Q2)
+  - Offence        : +1 Niracrest Longbow (List 2 enh. on List 1 Q2)
+  - Other          : Basic Work Kits & Breather Mask (List 1, Q2; +1 vs. dust)
+  - Consumables    : Cellular Coagulant Serum (Minor), Magnesium Flare Beacon
+    (1 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

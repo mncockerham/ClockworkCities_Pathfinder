@@ -1,0 +1,73 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  OFFICER (LEVEL 2)
+==============================================================================
+  Character : Lieutenant Helena Cross                Level : 2
+  Class     : Officer                                Key   : STR
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Constabulary Officer (50-60)  [Status 50 | Edge Cost 5]
+  Background: Constabulary Officer (Group Coercion, Legal Lore) Speed : 25 ft
+  Languages : Common (Arclean), Legal Latin
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +4 (18)   DEX: +1 (12)   CON: +2 (14)   INT: +0 (10)   WIS: +1 (12)   CHA: +1 (12)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 19   (10 + DEX +1 + Armor +4 + Prof(T) +4)
+  Armor      : Chain Mail (List 1, Q3) -- +4 AC, Dex +1, 2 Bulk
+  Perception : +5   (T)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +8 (E)  |  Ref +5 (T)  |  Will +7 (E)
+  Active AP  : 0 AP / round  (INT +0 + Tier 1 +0)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 34   |  Step: 8   |  Trauma Ceiling: 4   |  Bio Death: -16 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  34 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 18  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  8  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  8  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * Broadsword / Sabre (List 1, Q3)
+      Attack:  +8 (T)    | Damage: 1d8+4 S      | Versatile P, 1 hand
+  * Constable Truncheon (Backup, List 1 Q2)
+      Attack:  +8 (T)    | Damage: 1d6+4 B      | Agile, Nonlethal, 1 hand
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - Command Mandate — Constabulary Command: Secular Champion chassis;
+    authority to arrest, detain, and coordinate precinct squads.
+  - Officer's Reaction (Vanguard Intercept) [Reaction]: When foe within 15 ft
+    hits an ally, reduce damage by 2 + Level (4 at Lv 2; 8 at Lv 6) and ally
+    may Step 5 ft or foe becomes Enfeebled 2.
+  - Shield Block [Reaction] | Rallying Field Order (1 action, 1/10 min: heal
+    adjacent ally 6 HP at Lv 2 / 18 HP at Lv 6 + +2 AC 1 rd).
+  - Class Feats: Weight of Authority (Lv 1: Intercept also inflicts -10 ft
+    Speed), Hold the Line (Lv 2: hit on reaction cuts foe Speed by 10 ft).
+  - Ancestry/Skill Feats: Natural Ambition (Lv 1), Intimidating Glare (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [5 pt] Social Status 50 (Constabulary Officer)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 rerolls vs. Neither)
+  [2 pt] Iron-Gut & Natural Poison Immunity
+  [1 pt] Extra Trained Skill (Diplomacy)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Athletics +8 (T)         |   Diplomacy +5 (T)         |   Intimidation +5 (T)
+  Society +4 (T)           |   Legal Lore +4 (T)
+  Understanding: 3 Slots: Law & Constabulary (Sub-Group: Ward 13 Precinct +1),
+  Municipal Gov (Broad +0), Nobility (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 65 gp/mo (Social 60 [+3 gp/pt] + Class +5 gp)
+  Slots: Defence 2/Q3  |  Offence 1/Q3  |  Other 1/Q3  |  Consumables: 3
+  - Base Defence   : Chain Mail (List 1, Q3)
+  - Offence        : Broadsword / Sabre (List 1, Q3)
+  - Other          : Basic Steel Shield (List 1, Q3; +2 AC Raised, Hardness 5,
+    HP 20)
+  - Consumables    : Cellular Coagulant Serum (Minor), Pocket Smoke-Fan
+    Cartridge (1 gp), Magnesium Flare Beacon (1 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

@@ -1,0 +1,77 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  SOLDIER (LEVEL 6)
+==============================================================================
+  Character : Corporal Marcus Vance                  Level : 6
+  Class     : Soldier                                Key   : STR
+  Heritage  : Human (Strata 3 — Upper Neither; Orc-passing default)
+  Social    : Active Duty Military (25-35)  [Status 30 | Edge Cost 3]
+  Background: Active Duty Military (Combat Climber, Warfare Lore) Speed : 30 ft
+  Languages : Common (Arclean), Guild Argot
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +4 (18)   DEX: +2 (14)   CON: +4 (18)   INT: +0 (10)   WIS: +2 (14)   CHA: +0 (10)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 25   (10 + DEX +1 + Armor +6 + Prof(T) +8)
+  Armor      : +1 Splint Mail (List 5 enh. on List 1 Q4) -- +6 AC (+1 item), Dex +1, 3 Bulk
+  Perception : +12  (E)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +14 (E)  |  Ref +12 (E)  |  Will +12 (E)
+  Active AP  : 0 AP / round  (INT +0 + Tier 0 +0)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 104  |  Step: 26  |  Trauma Ceiling: 10  |  Bio Death: -52 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [ 104 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 52  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 26  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 26  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Niracrest Broadsword (List 4 enh. on List 1 Q2)
+      Attack: +17 (M)    | Damage: 2d8+4 S      | Versatile P, 1 hand (Master prof)
+  * +1 Striking Niracrest Hand Crossbow (2nd Weapon, List 4 on Q3)
+      Attack: +15 (M)    | Damage: 2d6 P        | Range 60 ft, Reload 1, 1 hand
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - Reactive Strike [Reaction], Shield Block [Reaction], Formation Fighting
+    (+1 dmg/saves near allies, no flanking).
+  - Bravery (Lv 3): Will Expert; Success vs. Fear -> Crit Success; reduce
+    Frightened value by 1.
+  - Weapon Mastery (Lv 5): Master proficiency in Swords (Expert in all other
+    Martial/Simple weapons).
+  - Class Feats: Sudden Charge (Lv 1), Intimidating Strike (Lv 2), Knockdown
+    (Lv 4: Strike + free Trip), Shatter Defenses (Lv 6: Frightened foe becomes
+    Off-Guard).
+  - Ancestry/General/Skill Feats: General Training -> Fleet (Lv 1, Speed 30
+    ft), Toughness (Lv 3: +6 HP), Clever Improviser (Lv 5), Titan Wrestler (Lv
+    2), Quick Jump (Lv 4), Intimidating Glare (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [3 pt] Social Status 30 (Active Duty Military)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 Fortune rerolls vs. Neither/dust)
+  [2 pt] Iron-Gut & Natural Poison Immunity (Success->Crit vs. poison)
+  [2 pt] Social Patron (Merchant/Noble sponsorship & checkpoint access)
+  [1 pt] Workhorse Bulk & Stamina (+2 Bulk; Success->Crit forced march)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Athletics +14 (E)        |   Intimidation +10 (E)     |   Survival +10 (T)
+  Medicine +10 (T)         |   Warfare Lore +8 (T)
+  Understanding: 2 Slots: Military (Sub-Group: Crown Infantry +1), Trade
+  Guilds (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 25 gp/mo (Social 20 [+2 gp/pt] + Class +5 gp)
+  Slots: Defence 6/Q4  |  Offence 6/Q4  |  Other 4/Q2  |  Consumables: 1
+  Class Other Slot : 2nd Weapon: Item 4 / Q3
+  - Base Defence   : +1 Splint Mail (List 5 enh. on List 1 Q4)
+  - Offence        : +1 Striking Niracrest Broadsword (List 4 enh. on List 1
+    Q2)
+  - Other          : Wooden Shield (List 1, Q2; +2 AC when Raised, Hardness 3,
+    HP 12)
+  - Consumables    : Cellular Coagulant Serum (Lesser+)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

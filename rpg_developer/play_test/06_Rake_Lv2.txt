@@ -1,0 +1,72 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  RAKE (LEVEL 2)
+==============================================================================
+  Character : Julian "Silver-Tongue" Vane            Level : 2
+  Class     : Rake                                   Key   : DEX
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Standard Merchant (30-50)  [Status 40 | Edge Cost 4]
+  Background: Standard Merchant (Bargain Hunter, Mercantile Lore) Speed : 25 ft
+  Languages : Common (Arclean), High Court Cant, Trade Argot
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +1 (12)   DEX: +4 (18)   CON: +1 (12)   INT: +0 (10)   WIS: +0 (10)   CHA: +3 (16)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 19   (10 + DEX +3 + Armor +2 + Prof(T) +4)
+  Armor      : Studded Leather (List 1, Q2) -- +2 AC, Dex +3, 1 Bulk
+  Perception : +6   (E)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +5 (T)  |  Ref +10 (E)  |  Will +6 (E)
+  Active AP  : 0 AP / round  (INT +0 + Tier 0 +0)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 32   |  Step: 8   |  Trauma Ceiling: 3   |  Bio Death: -16 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  32 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 16  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  8  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  8  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Niracrest Rapier (List 2, Q3)
+      Attack:  +9 (T)    | Damage: 1d6+1 P      | Deadly d8, Disarm, Finesse (+2 dmg with Panache)
+  * Boot Stiletto / Dagger (List 1, Q1)
+      Attack:  +8 (T)    | Damage: 1d4+1 P      | Agile, Concealable, Finesse (Civil Spire legal)
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - 0-AP Parlor Duelist | Style — Fencer: Gain Panache on Tumble Through or
+    Feint (Deception).
+  - Panache: +5 ft Speed (+10 ft at Lv 5), +1 circumstance to Tumble
+    Through/Feint, +2 precise dmg (+3 at Lv 5).
+  - Confident Finisher [1 action, spends Panache]: Strike dealing +2d6
+    precision dmg (+3d6 at Lv 5); half precision dmg even on a Failure!
+  - Class Feats: Dueling Parry (Lv 1: 1 action +2 AC), Charmed Life (Lv 2:
+    Reaction +2 circumstance to a saving throw).
+  - Ancestry/Skill Feats: Natural Skill (Lv 1), Charming Liar (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [4 pt] Social Status 40 (Standard Merchant — Gambling Salon)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Neither-Conditioned Lungs (3 rerolls vs. Neither)
+  [2 pt] Iron-Gut & Natural Poison Immunity
+  [1 pt] Street Anonymity (+2 Stealth/Deception in Wards 1-12)
+  [1 pt] Extra Trained Skill (Deception)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Acrobatics +8 (T)        |   Deception +7 (T)         |   Diplomacy +7 (T)
+  Performance +7 (T)       |   Stealth +8 (T)           |   Society +4 (T)
+  Understanding: 2 Slots: High Society / Salons (Sub-Group: Ward 13 Clubs +1),
+  Underworld (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 55 gp/mo (Social 40 [+2 gp/pt] + Class +15 gp)
+  Slots: Defence 1/Q3  |  Offence 2/Q3  |  Other 1/Q3  |  Consumables: 2
+  - Base Defence   : Studded Leather (List 1, Q2)
+  - Offence        : +1 Niracrest Rapier (List 2, Q3)
+  - Other          : Disguise Kit & Fine Salon Attire (List 1, Q3)
+  - Consumables    : Pocket Smoke-Fan Cartridge (1 gp), Spring-Loaded
+    Footman's Bolas (3 gp)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

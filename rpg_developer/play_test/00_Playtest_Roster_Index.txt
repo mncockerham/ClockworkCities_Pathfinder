@@ -1,0 +1,41 @@
+==============================================================================
+  CLOCKWORK CITIES — PLAYTEST CHARACTER ROSTER (15 CLASSES x LV 2 & LV 6)
+==============================================================================
+  Print any individual .txt sheet in Output/play_test/ and hand it to a player.
+  All 30 sheets are formatted to 78-column monospace for clean US Letter printing.
+
+  File                         Class               Lv  Status   HP  AC  AP     Share
+  --------------------------------------------------------------------------
+  01_Soldier_Lv2.txt           Soldier              2      30   36  17   0     20 gp
+  01_Soldier_Lv6.txt           Soldier              6      30  104  25   0     25 gp
+  02_Marksman_Lv2.txt          Marksman             2      30   34  19   0     20 gp
+  02_Marksman_Lv6.txt          Marksman             6      30   98  24   0     25 gp
+  03_WarRider_Lv2.txt          WarRider             2      40   36  19   0     40 gp
+  03_WarRider_Lv6.txt          WarRider             6      40  104  25   0     50 gp
+  04_Pugilist_Lv2.txt          Pugilist             2      20   38  19   0     10 gp
+  04_Pugilist_Lv6.txt          Pugilist             6      20  100  25   0     15 gp
+  05_Officer_Lv2.txt           Officer              2      50   34  19   0     65 gp
+  05_Officer_Lv6.txt           Officer              6      50   92  24   2     85 gp
+  06_Rake_Lv2.txt              Rake                 2      40   32  19   0     55 gp
+  06_Rake_Lv6.txt              Rake                 6      40   86  24   1     80 gp
+  07_Scout_Lv2.txt             Scout                2      30   34  19   0     20 gp
+  07_Scout_Lv6.txt             Scout                6      30   92  24   1     25 gp
+  08_Survivor_Lv2.txt          Survivor             2      20   30  19   1     15 gp
+  08_Survivor_Lv6.txt          Survivor             6      20   86  24   3     20 gp
+  09_ClockworkRifleman_Lv2.txt Clockwork Rifleman   2      40   30  18   4     40 gp
+  09_ClockworkRifleman_Lv6.txt Clockwork Rifleman   6      40   86  24   7     45 gp
+  10_ClockworkEngineer_Lv2.txt Clockwork Engineer   2      40   30  19   7     40 gp
+  10_ClockworkEngineer_Lv6.txt Clockwork Engineer   6      40   86  25   9     50 gp
+  11_Chirurgeon_Lv2.txt        Chirurgeon           2      40   30  18   5     40 gp
+  11_Chirurgeon_Lv6.txt        Chirurgeon           6      40   86  22   6     50 gp
+  12_Scholar_Lv2.txt           Scholar              2      50   28  18   7     65 gp
+  12_Scholar_Lv6.txt           Scholar              6      50   74  22  11     85 gp
+  13_Noble_Lv2.txt             Noble                2      70   28  18   3    145 gp
+  13_Noble_Lv6.txt             Noble                6      70   74  22   5    195 gp
+  14_Merchant_Lv2.txt          Merchant             2      60   28  18   3    120 gp
+  14_Merchant_Lv6.txt          Merchant             6      60   80  22   5    185 gp
+  15_GreyMarketeer_Lv2.txt     Grey Marketeer       2      30   28  17   4     35 gp
+  15_GreyMarketeer_Lv6.txt     Grey Marketeer       6      30   80  23   7     75 gp
+
+  Total Playtest Character Sheets Generated: 30
+==============================================================================

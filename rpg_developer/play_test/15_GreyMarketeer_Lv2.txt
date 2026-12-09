@@ -1,0 +1,71 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  GREY MARKETEER (LEVEL 2)
+==============================================================================
+  Character : Silas "Ledger" Rook                    Level : 2
+  Class     : Grey Marketeer                         Key   : CHA
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Standard Merchant Front — Pawn & Salvage Shop (30-50)  [Status 30 | Edge Cost 3]
+  Background: Standard Merchant (Bargain Hunter, Mercantile Lore) Speed : 25 ft
+  Languages : Common (Arclean), Warrens Cant, Trade Argot
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +2 (14)   CON: +1 (12)   INT: +2 (14)   WIS: +0 (10)   CHA: +4 (18)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 17   (10 + DEX +2 + Armor +1 + Prof(T) +4)
+  Armor      : Padded Coat / Basic Leather (List 1, Q1) -- +1 AC, Dex +3, disguised street coat
+  Perception : +6   (E)   |  Class DC: 18 (T)   |  Consumable DC: 14
+  Saves      : Fort +5 (T)  |  Ref +6 (T)  |  Will +6 (E)
+  Active AP  : 4 AP / round  (INT +2 + Influence +1 + Edge +1)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 28   |  Step: 7   |  Trauma Ceiling: 3   |  Bio Death: -14 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  28 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 14  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max  7  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max  7  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * Shortbow (List 1, Q1)
+      Attack:  +6 (T)    | Damage: 1d6 P        | Range 60 ft, Reload 0, Deadly d10
+  * Shortsword / Concealed Blade (List 1, Q1)
+      Attack:  +6 (T)    | Damage: 1d6 P        | Agile, Finesse
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 2) --------------------------------
+  - Grey Market Canon: Sells legal goods illegally (capped at 80% one-off /
+    90% bulk retail to avoid guild retaliation).
+  - Underworld Directives [1 action] (Composition-model): Rally allies (+1
+    status attacks/dmg/saves) or intimidate/misdirect marks.
+  - Commercial Consumables Mastery: Throw up to 2 consumables/turn (Calib. DC
+    14 at Lv 2; DC 20 at Lv 6).
+  - Class Feats: Jitter Shunt (Lv 1: Reaction 2 AP for +3 circumstance AC!),
+    Fence Stolen Goods / False Papers (Lv 2).
+  - Ancestry/Skill Feats: Natural Skill (Lv 1), Experienced Smuggler (Lv 2).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [3 pt] Social Status 30 (Standard Merchant Front — Pawn Shop)
+  [4 pt] AP Battery Surge (+1 AP at Lv 1, +1 at Lv 5 -> +2 AP at Lv 6)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Jury-Rigger / Scrap Savant (10-min field repair)
+  [1 pt] Street Anonymity (+2 Stealth/Deception in Wards 1-12)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Deception +10 (E)        |   Thievery +6 (T)          |   Stealth +6 (T)
+  Diplomacy +8 (T)         |   Society +6 (T)           |   Underworld Lore +6 (T)
+  Understanding: Focused + Open Split: 5 Focused Underworld/Grey-Market Slots
+  (Lv 2; 7 at Lv 6) + 4 Open Slots (CHA mod). Clientele: Wards 5-11.
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 35 gp/mo (Social 20 [+2 gp/pt] + Class +15 gp)
+  Slots: Defence 1/Q1  |  Offence 1/Q2  |  Other 2/Q2  |  Consumables: 3
+  - Base Defence   : Padded Coat / Basic Leather (List 1, Q1)
+  - Offence        : Shortbow (List 1, Q1)
+  - Other          : Early +1 Infiltrator / Forgery Tools (List 2, Q2)
+  - Consumables    : Pocket Smoke-Fan Cartridge (1 gp), Commercial Vitriol
+    Ampoule (2 gp), Cellular Coagulant Serum (Minor)
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================

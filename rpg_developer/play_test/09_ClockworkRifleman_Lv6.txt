@@ -1,0 +1,73 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST SHEET  |  CLOCKWORK RIFLEMAN (LEVEL 6)
+==============================================================================
+  Character : Sergeant Gideon Pike                   Level : 6
+  Class     : Clockwork Rifleman                     Key   : DEX
+  Heritage  : Human (Strata 3 — Upper Neither)
+  Social    : Military Officer / Armory Sergeant (35-45)  [Status 40 | Edge Cost 4]
+  Background: Military Officer (Intimidating Glare, Warfare Lore) Speed : 25 ft
+  Languages : Common (Arclean), Guild Argot
+
+-- ATTRIBUTES ---------------------------------------------------------------
+  STR: +0 (10)   DEX: +4 (18)   CON: +3 (16)   INT: +3 (16)   WIS: +2 (14)   CHA: +1 (12)
+
+-- DEFENSES, SAVES, PERCEPTION & AP -----------------------------------------
+  AC         : 24   (10 + DEX +3 + Armor +3 + Prof(T) +8)
+  Armor      : +1 Studded Leather (List 5 enh. on List 1 Q2) -- +3 AC (+1 item), Dex +3, 1 Bulk
+  Perception : +12  (E)   |  Class DC: 22 (T)   |  Consumable DC: 20
+  Saves      : Fort +13 (E)  |  Ref +14 (E)  |  Will +12 (E)
+  Active AP  : 7 AP / round  (INT +3 + Tier 2 +2 + Edge +2)
+
+-- HEALTH & WOUND THRESHOLDS (CLOCKWORK CITIES 3-TIER TRACKER) --------------
+  Max HP: 86   |  Step: 21  |  Trauma Ceiling: 9   |  Bio Death: -42 HP
+  +------------------------------------------------------------------------+
+  | AVAILABLE HP: [  86 ]   Total Damage: [     ]   Nonlethal: [     ]   |
+  +------------------------------------------------------------------------+
+  | Regular Damage  (Hours/Rest)  : Max 44  | Current: [    ]  (No pen)  |
+  | Critical Wounds (Days)        : Max 21  | Current: [    ]  (Minor)   |
+  | Mortal Wounds   (Weeks)       : Max 21  | Current: [    ]  (Major)   |
+  +------------------------------------------------------------------------+
+
+-- ATTACKS & STRIKES --------------------------------------------------------
+  * +1 Striking Niracrest Heavy Arc Arquebus (Class Other, List 4 on Q7)
+      Attack: +17 (M)    | Damage: 2d8 Elec     | Range 150 ft, Cartridge 3 (Large, Reload 3), Fatal d12+4; 2 AP/shot w/ SNE
+  * +1 Striking Heavy Crossbow (Offence backup, List 4 on Q4)
+      Attack: +17 (M)    | Damage: 2d10 P       | Range 120 ft, Reload 2 (0 AP backup)
+
+-- CLASS ABILITIES, FEATS & TRAITS (LEVEL 6) --------------------------------
+  - Singular Neither Efficiency (-2 AP at Lv 6; waives enhancement AP tax) |
+    Way of the Sniper (Covered Reload + One Shot One Kill).
+  - Stubborn (Lv 3): Will Expert; Success vs. mental control -> Crit Success |
+    Master Firearms & Crossbows (Lv 5).
+  - Class Feats: Munitions Crafter (Lv 1), Risky Reload (Lv 2), Running Reload
+    (Lv 4: Stride/Step + Reload), Sniper's Aim (Lv 6: 2 actions, +2
+    circumstance to hit, ignore Concealed).
+  - Ancestry/General/Skill Feats: Natural Ambition (Lv 1), Toughness (Lv 3: +6
+    HP), Clever Improviser (Lv 5), Specialty Crafting (Lv 2), Quick Repair (Lv
+    4), Quiet Allies (Lv 6).
+
+-- 12-POINT EDGE ALLOCATION -------------------------------------------------
+  [4 pt] Social Status 40 (Military Officer / Ordnance)
+  [4 pt] AP Battery Surge (+1 AP at Lv 1, +1 at Lv 5 -> +2 AP at Lv 6)
+  [2 pt] Hardened Combat Frame (+1 HP/level)
+  [2 pt] Jury-Rigger / Scrap Savant (10-min field repair)
+  Total Spent: 12 / 12 Edge Points
+
+-- SKILLS & SOCIAL CONTACTS (UNDERSTANDING) ---------------------------------
+  Crafting +13 (E)         |   Stealth +14 (E)          |   Acrobatics +12 (T)
+  Athletics +8 (T)         |   Warfare Lore +11 (T)
+  Understanding: 2 Slots: Military (Sub-Group: Ordnance Corps +1), Trade
+  Guilds (Broad +0)
+
+-- UNIFIED RESOURCE LINE & EQUIPPED STANDARD GEAR ---------------------------
+  Share: 45 gp/mo (Social 40 [+2 gp/pt] + Class +5 gp)
+  Slots: Defence 5/Q4  |  Offence 5/Q4  |  Other 4/Q3  |  Consumables: 2
+  Class Other Slot : NeitherTeck Longarm: Item 6 / Q8
+  - Base Defence   : +1 Studded Leather (List 5 enh. on List 1 Q2)
+  - Offence        : +1 Striking Niracrest Heavy Arc Arquebus (Class Other,
+    List 4 on Q7)
+  - Other          : Early +1 Gunsmithing Kit (List 2, Q2; +1 Crafting)
+  - Consumables    : Cellular Coagulant Serum (Lesser+), Replacement Voltaic
+    Dry-Cell Battery
+  - Free Automatic : Lifestyle, meals, ward tolls, livery/badge, mundane 1d4 knife
+==============================================================================
