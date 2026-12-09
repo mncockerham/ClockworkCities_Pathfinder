@@ -1,0 +1,371 @@
+==============================================================================
+  CLOCKWORK CITIES PLAYTEST REFERENCE  |  BOMBARDIER RULES & CLASS OPTIONS
+==============================================================================
+  Source Canon : Rules/04_EquipmentAndTech/Bombardier.md, Skills.md, feats.md
+                 Classes/Core/ (Noble, Merchant, GreyMarketeer, Scholar,
+                 ClockworkEngineer)
+  Scope        : Complete Bombardier Reaction Manifold rules, all eligible
+                 classes & class-specific variants, ballistics, templates,
+                 and full Tier 1-4 payload catalog.
+==============================================================================
+
+-- 1. CORE CONCEPT & ACCESS REQUIREMENTS -------------------------------------
+  Bombardier is a specialized combat/engineering skill governing miniaturized
+  clockwork-chemical Reaction Manifolds that synthesize, prime, and dispense
+  tactical grenades (Clockwork Cities' non-magical spell-equivalent system).
+
+  * Standardized Chassis: All trained operators use the same standardized
+    Reaction Manifold hardware (except the Grey Marketeer breaching variant).
+  * Free Issued Apparatus: Reaction Manifolds cannot be bought on the open
+    market. Anyone who gains Trained proficiency AND meets an institutional
+    backing requirement receives their baseline Reaction Manifold FOR FREE:
+      1) University Collegium Standing (Scholars, Clockwork Engineers)
+      2) Merchant House / Wall Merchant Standing (Status 55-90)
+      3) Noble Estate Backing (Status 55-95)
+      4) Social Patron Edge (Status <= 30 PCs must take 2-pt Social Patron
+         or 3-pt Great Patron Edge, or serve as a PC Noble/Merchant retainer)
+  * Strict Training Gate: Untrained Improvisation and Clever Improviser
+    CANNOT operate a Reaction Manifold. Prescient Consumable CANNOT produce
+    Bombardier volatile salts.
+
+  BOMBARDIER SAVE DC:
+    Bombardier DC = 10 + Key Attribute Mod + Proficiency Bonus
+      - Proficiency Bonus: Trained = Lv+2 | Expert = Lv+4 | Master = Lv+6
+                           Legendary = Lv+8
+      - Key Attribute    : INT (Scholar, Clockwork Engineer, default)
+                           or CHA (if designated by Influence class key)
+
+-- 2. ALL CLASSES & TRACKS WITH BOMBARDIER ACCESS ----------------------------
+
+  PROGRESSION SUMMARY TABLE (Levels 1-10 + Capstone Mastery)
+  +-------------------------+------+------+------+-------+-----------------+
+  | Class Track             | Trn  | Exp  | Mst  | Leg   | Max Prof / Rdy  |
+  +-------------------------+------+------+------+-------+-----------------+
+  | TRACK A: Influence      | Lv 1 | Lv 4 | Lv 7 | Lv 10 | 4 Prof / 24 Rdy |
+  |  (Noble, Merchant,      | T1   | T2   | T3   | T4    | (6/effect)      |
+  |   Grey Marketeer)       | 3rdy | 4rdy | 5rdy | 6rdy  | 5x Reservoir*   |
+  +-------------------------+------+------+------+-------+-----------------+
+  | TRACK B: Tech / Scholar | Lv 2 | Lv 5 | Lv 9 | CAP   | 3 Prof / 15 Rdy |
+  |  (Scholar, Clockwork    | T1   | T2   | T3   |       | (5/effect)      |
+  |   Engineer)             | 3rdy | 4rdy | 5rdy |       | 5x Reservoir    |
+  +-------------------------+------+------+------+-------+-----------------+
+  | TRACK C: Influence Ded. | F4/6 | F8 / | CAP  | CAP   | 2 Prof / 8 Rdy  |
+  |  (Any class via Noble,  | T1   | Cap  |      |       | (4/effect)      |
+  |   Merchant, Grey Mkt)   | 3rdy | 4rdy |      |       | 5x Reservoir    |
+  +-------------------------+------+------+------+-------+-----------------+
+  * Reservoir = 5 x Ready Capacity per effect (15/20/25/30 charges per effect
+    at T/E/M/L; total 15 / 40 / 75 / 120). Grey Marketeer stores DOUBLE (10x).
+
+  CAPACITY BY PROFICIENCY RANK (Standard Manifold):
+    - Trained   (Tier 1 max): 1 Profile  | 3 ready/effect (3 total)  | 15 charges
+    - Expert    (Tier 2 max): 2 Profiles | 4 ready/effect (8 total)  | 40 charges
+    - Master    (Tier 3 max): 3 Profiles | 5 ready/effect (15 total) | 75 charges
+    - Legendary (Tier 4 max): 4 Profiles | 6 ready/effect (24 total) | 120 charges
+
+  ----------------------------------------------------------------------------
+  CLASS-BY-CLASS OPTIONS & SPECIAL VARIANTS
+  ----------------------------------------------------------------------------
+
+  [1] NOBLE (Track A -- Primary Influence; Key: CHA or INT)
+      * Progression  : Trained Lv 1 (Tier 1), Expert Lv 4 (Tier 2),
+                       Master Lv 7 (Tier 3), Legendary Lv 10 (Tier 4).
+      * Backing      : Standard Nobility (65-80) or Great House (85-95).
+                       (Note: Losing eligible Noble status suspends Sovereign
+                       features, though trained skills/feats remain intact.)
+      * Manifold     : Standard Reaction Manifold (all Templates 0, 1, 3, 5).
+      * Class Feat   : Calculated Trajectory (Lv 6, Influence Only) --
+                       Increases Bombardier toss bonus from +3 to +7 vs DC 10.
+      * Playtest Ref : Lv 2 = Trained (Tier 1, 2 reactions, 3 ready, 15 res).
+                       Lv 6 = Expert (Tier 1 [3 rxns] + Tier 2 [3 rxns],
+                       8 ready total, 40 res, +7 toss w/ Calc. Trajectory).
+
+  [2] MERCHANT (Track A -- Primary Influence; Key: CHA or INT)
+      * Progression  : Trained Lv 1 (Tier 1), Expert Lv 4 (Tier 2),
+                       Master Lv 7 (Tier 3), Legendary Lv 10 (Tier 4).
+      * Backing      : Merchant House (55-70), Wall Merchant (80-90), or Noble.
+      * Manifold     : Standard Reaction Manifold (all Templates 0, 1, 3, 5).
+      * Class Feat   : Calculated Trajectory (Lv 6, Influence Only) --
+                       Increases Bombardier toss bonus from +3 to +7 vs DC 10.
+      * Playtest Ref : Lv 2 = Trained (Tier 1, 2 reactions, 3 ready, 15 res).
+                       Lv 6 = Expert (Tier 1 [3 rxns] + Tier 2 [3 rxns],
+                       8 ready total, 40 res, +7 toss w/ Calc. Trajectory).
+
+  [3] GREY MARKETEER (Track A -- Primary Influence; Key: CHA or INT)
+      * Progression  : Trained Lv 1 (Tier 1), Expert Lv 4 (Tier 2),
+                       Master Lv 7 (Tier 3), Legendary Lv 10 (Tier 4).
+      * Backing      : Underworld syndicate / Patron backing.
+      * CLASS VARIANT -- CLANDESTINE BREACHING MUNITIONS (Lv 1 Feature):
+          1) DOUBLE RESERVOIR CAPACITY: Stores 2x standard charges per effect
+             (30/effect at Lv 1, 40/effect at Lv 4, 50/effect at Lv 7,
+             60/effect at Lv 10 -- 10 full reloads before lab resupply).
+          2) TIGHT TACTICAL TEMPLATES ONLY: Restricted strictly to Template 0
+             (1 sq), Template 1 (15-ft), and Template 3 (35-ft). Large
+             military carpet-bombing payloads (Template 5) are REMOVED.
+          3) SABOTEUR TRADE-OFF: Deals 25% LESS direct creature damage, BUT
+             deals DOUBLE DAMAGE and BYPASSES ALL HARDNESS up to character
+             level against doors, locks, vaults, constructs, barricades, and
+             clockwork machinery.
+      * Class Feat   : Calculated Trajectory (Lv 6, Influence Only) --
+                       Increases Bombardier toss bonus from +3 to +7 vs DC 10.
+      * Playtest Ref : Lv 2 = Trained (Tier 1, 2 reactions, 3 ready, 30 res).
+                       Lv 6 = Expert (Tier 1 [3 rxns] + Tier 2 [3 rxns],
+                       8 ready total, 80 res, +7 toss w/ Calc. Trajectory).
+
+  [4] SCHOLAR (Track B -- Technical/Scholastic; Key: INT)
+      * Progression  : Delayed & Capped -- Trained Lv 2 (Tier 1),
+                       Expert Lv 5 (Tier 2), Master Lv 9 (Tier 3; CAPPED).
+                       Cannot reach Legendary without an Influence class.
+      * Backing      : University Collegium standing (receives Manifold free).
+      * Manifold     : Standard Reaction Manifold (all unlocked Templates).
+      * Restriction  : Analytical Assessment / Tactical Briefing bonuses apply
+                       ONLY to melee & direct ranged weapon/unarmed Strikes
+                       (Bombardier munitions do NOT gain this bonus).
+      * Toss Bonus   : Standard +3 (no access to Calculated Trajectory).
+      * Playtest Ref : Lv 2 = Trained (Tier 1, 3 ready, 15 res).
+                       Lv 6 = Expert (Tier 1 + Tier 2, 8 ready, 40 res).
+
+  [5] CLOCKWORK ENGINEER (Track B -- Technical/Scholastic; Key: INT)
+      * Progression  : Delayed & Capped -- Trained Lv 2 (Tier 1),
+                       Expert Lv 5 (Tier 2), Master Lv 9 (Tier 3; CAPPED).
+                       Cannot reach Legendary without an Influence class.
+      * Backing      : University Collegium / Craft Guild workshop backing.
+      * Manifold     : Standard Reaction Manifold (all unlocked Templates).
+      * Toss Bonus   : Standard +3 (no access to Calculated Trajectory).
+      * Playtest Ref : Lv 2 = Trained (Tier 1, 3 ready, 15 res).
+                       Lv 6 = Expert (Tier 1 + Tier 2, 8 ready, 40 res).
+
+  [6] OTHER CLASSES VIA INFLUENCE ARCHETYPES (Track C -- Multiclass)
+      * Prerequisite : CHA 14 (+2) or INT 14 (+2) for Noble, Merchant, or
+                       Grey Marketeer Dedication (Feat 2), plus Backing/Patron.
+      * Feat 4 or 6  : Grants Trained in Bombardier + free Reaction Manifold
+                       (1 Profile, Tier 1, 3 ready slots, 15-charge reservoir).
+      * Feat 8 / Cap : Advanced Munitions Feat upgrades to Expert (2 Profiles,
+                       Tier 1-2, 4 ready/effect = 8 ready, 40-charge reservoir).
+      * Strict Cap   : Capped at Expert (cannot reach Master or Legendary).
+
+  ----------------------------------------------------------------------------
+  MANIFOLD REACTION SELECTION (MULTI-EFFECT VERSATILITY BY LEVEL)
+  ----------------------------------------------------------------------------
+  Each unlocked Tier manifold expands to hold up to 3 selectable reactions;
+  when drawing/priming a ready grenade of that tier, choose which reaction:
+    - Lv 1       : Tier 1 holds 1 reaction.
+    - Lv 2       : Tier 1 expands to 2 reactions.
+    - Lv 3       : Tier 1 expands to 3 reactions.
+    - Lv 4       : Tier 2 unlocks with 2 reactions (expands to 3 at Lv 6).
+    - Lv 7       : Tier 3 unlocks with 2 reactions (expands to 3 at Lv 9).
+    - Lv 10      : Tier 4 unlocks with 2 reactions (3 via Capstone Mastery).
+
+  RECONFIGURING REACTIONS (WORKSHOP & LOGISTICS RULE):
+    * Changing configured reactions requires a proper workshop, raw chemical
+      catalysts, and specific empty grenade casings.
+    * Spire / Guild Home Base: Easily done as standard operational support.
+    * Guild Outposts: Possible only if casings/reagents were pre-shipped.
+    * Field Restriction: NO field swapping or reservoir refilling unless
+      military-level logistics (ordnance wagon / airship tender) are present.
+
+-- 3. RELOADING, RAPID RECHARGE STATIONS & SPIRE LAW -------------------------
+  * Field Reload Cycle (8 Hours, 15 Minutes):
+      - Step 1: 15 minutes active manual calibration/priming.
+      - Step 2: 8 hours uninterrupted internal synthesis (during long rest).
+      - CANNOT reload mid-combat or during a short rest. Ready slots are your
+        strict daily combat limit. Reservoir holds 5 full reloads (10 for Grey
+        Marketeer) before requiring lab/station replenishment.
+  * Spire Rapid Recharge Stations (Military Ward & SkyDocks):
+      - Military-run, shared by treaty with Nobles, Merchants, and University.
+      - Takes 5-10 minutes to top off reservoir AND pre-load 100% of ready
+        slots (no 8-hr wait) before leaving the Spire or boarding airships.
+  * Spire Legal Strictures & Warrens Checkpoints:
+      - Carrying active grenades or raw volatile salts inside civilian Spire
+        wards is STRICTLY ILLEGAL (high treason / summary execution or sump
+        penal labor). Only active Military, King's Guard, and Bonded Constables
+        may transport them inside Spire walls.
+      - Warrens Gatehouse Checkpoints: For a regulated fee, Constables hold
+        and reload your Manifold in fireproof vaults for up to 48 hours; you
+        reclaim it fully armed when exiting back to the Warrens or Wilds.
+
+-- 4. COMBAT ACTIVATION, BALLISTICS, SCATTER & SAVING THROWS -----------------
+
+  ACTIVATION (2-ACTION SEQUENCE ON THE SAME TURN):
+    [1 Action] Prime Payload  +  [1 Action] Bombardier Toss
+
+  * Drop at Your Feet (Self-Square): Targeting your own square requires NO
+    roll and has ZERO scatter (you still save unless excluded/beneficial).
+  * Toss Check (Flat DC 10): Roll 1d20 + Toss Bonus - Range Increment Penalty.
+      - Base Trained Toss Bonus : +3
+      - Calculated Trajectory   : +7 total (Lv 6 Influence Class Feat only)
+  * Range Increments (Cumulative -2 per increment; Max 5 increments = -8):
+      Standard (15 ft): 0-15 (0) | 16-30 (-2) | 31-45 (-4) | 46-60 (-6) | 61-75 (-8)
+      Heavy    (10 ft): 0-10 (0) | 11-20 (-2) | 21-30 (-4) | 31-40 (-6) | 41-50 (-8)
+      Aero     (20 ft): 0-20 (0) | 21-40 (-2) | 41-60 (-4) | 61-80 (-6) | 81-100 (-8)
+  * Success (10+): Direct Hit -- detonates cleanly in target square (G).
+  * Failure (<10): SCATTER / BOUNCE!
+      - Distance : 1 square (5 ft) per point below 10, CAPPED at HALF the
+                   thrown distance (e.g., 20-ft throw caps scatter at 10 ft).
+      - Direction: Roll 1d8:
+                     4 (NW)   5 (N)   6 (NE)
+                        \       |       /
+                     3 (W) --- [G] --- 7 (E)
+                        /       |       \
+                     2 (SW)   1 (S)   8 (SE)
+  * FRIENDLY FIRE IS REAL: Detonates immediately on arrival (direct or
+    scattered). Affects ALL creatures in the blast template (allies, retainers,
+    bystanders, and thrower).
+
+  DETONATION & SAVING THROW DEGREES OF SUCCESS (vs. Bombardier DC):
+    - Critical Success : Unaffected.
+    - Success          : Half damage, or reduced condition duration.
+    - Failure          : Full damage and secondary conditions.
+    - Critical Failure : Double damage and full critical penalties.
+
+  SAVING THROW TRIAD:
+    - REFLEX    : Blasts, shrapnel, fire, acid, lightning, adhesive pitch.
+    - FORTITUDE : Toxic gases, spores, blinding flash, cryo/cold, sonic/nerve.
+    - WILL      : Sedative ether, sleep vapors, hallucinogens, mental shock.
+    - NONE (NEITHER FIRE): Unblockable boss-killer payloads; NO saving throw
+      allowed, stepped-down dice (~55%-65% of normal average; beats high-save
+      bosses, weaker than normal ordnance vs. low-save minions).
+
+  SUSTAINED CONTROL / HAZARD DURATION (BY CHARACTER LEVEL):
+    Lv 1-2: 6 rds | Lv 3-4: 7 rds | Lv 5-6: 8 rds | Lv 7-8: 9 rds | Lv 9-10: 10 rds
+
+-- 5. STANDARDIZED TACTICAL BLAST TEMPLATES (0, 1, 3, 5) ---------------------
+  Blast expansion uses 1-2-1-2 alternating diagonal movement from impact [G].
+
+  TEMPLATE 0 (1 Sq / 5x5 ft)      TEMPLATE 1 (9 Sqs / 15x15 ft)
+    Zero friendly fire on hit!      Radius 1 (3x3 burst)
+                                      . . . . .
+            [G]                       . X X X .
+                                      . X G X .
+                                      . X X X .
+                                      . . . . .
+
+  TEMPLATE 3 (37 Sqs / ~35 ft)    TEMPLATE 5 (81 Sqs / ~55 ft; NO Grey Mkt)
+    Radius 3 (7x7 rounded)          Radius 5 (11x11 rounded)
+          . X X X .                       . . . X X X X X . . .
+        . X X X X X .                     . . X X X X X X X . .
+        X X X X X X X                     . X X X X X X X X X .
+        X X X G X X X                     X X X X X X X X X X X
+        X X X X X X X                     X X X X X X X X X X X
+        . X X X X X .                     X X X X X G X X X X X
+          . X X X .                       X X X X X X X X X X X
+                                          X X X X X X X X X X X
+                                          . X X X X X X X X X .
+                                          . . X X X X X X X . .
+                                          . . . X X X X X . . .
+
+-- 6. COMPLETE SPELL-EQUIVALENT PAYLOAD CATALOG (TIERS 1-4) ------------------
+
+  ============================================================================
+  TIER 1 PAYLOADS (TRAINED -- 1st-Rank Equivalents)
+  Available: Influence Lv 1+ | Scholar & Engineer Lv 2+ | Archetype Feat 4/6
+  ============================================================================
+  1. Raw Neither Slag Pellet        | Rng 15 ft       | T0 (1 sq)  | Save: NONE
+     1d6+1 Neither Fire (No Save; avg 4.5). Boss-killer / anti-evasion.
+  2. Concentrated Acid Flask        | Rng 10 ft Heavy | T0 (1 sq)  | Save: Ref
+     2d8 Acid + 1d6 persistent acid.
+  3. Serrated Shrapnel Shell        | Rng 15 ft       | T0 (1 sq)  | Save: Ref
+     3d4 Piercing + 1 bleed.
+  4. Wide-Burst Incendiary Canister | Rng 15 ft       | T1 (9 sq)  | Save: Ref
+     2d4 Fire across Template 1.
+  5. Aerodynamic Shock Dart         | Rng 20 ft Aero  | T0 (1 sq)  | Save: Ref
+     2d6 Electricity; targets in metal armor take -2 to save.
+  6. Phosphorus Blinding Pellet     | Rng 15 ft       | T1 (9 sq)  | Save: Fort
+     Dazzled 1 rd (Success); Blinded 1 rd (Failure).
+  7. Choking Spore Smoke Canister   | Rng 15 ft       | T3 (37 sq) | Save: Fort
+     Sickened 1 (Failure); Sickened 2 (Crit Fail). No HP damage.
+  8. Adhesive Pitch Bomb            | Rng 15 ft       | T1 (9 sq)  | Save: Ref
+     Uneven ground; target takes -10 ft circumstance penalty to Speed.
+  9. Neuro-Sedative Vapour          | Rng 15 ft       | T0 (1 sq)  | Save: Will
+     Single target: Stupefied 1 (Success); Unconscious/Sleep (Failure).
+ 10. Lampblack Smokescreen          | Rng 15 ft       | T3 (37 sq) | Save: None
+     Sustained (6-10 rds): Dense smoke grants Concealed; blocks LoS > 5 ft.
+ 11. Volatile Spatter-Burn Pitch    | Rng 10 ft Heavy | T1 (9 sq)  | Save: Ref
+     Sustained (6-10 rds): 1d6 Fire upfront + 1d6 Fire/rd entering/starting.
+ 12. Dense Caliginous Ink Shroud    | Rng 15 ft       | T1 (9 sq)  | Save: None
+     Sustained (6-10 rds): Total Darkness (Blinded inside w/o Tremorsense).
+ 13. Pneumatic Repulsion Shell      | Rng 15 ft       | T0 or T1   | Save: Ref
+     No lethal dmg. Push 5 ft (Succ); 10 ft + Prone (Fail); 15 ft + Prone +
+     Stunned 1 (Crit Fail).
+ 14. Phosphor Tracer Canister       | Rng 15 ft       | T3 (37 sq) | Save: None
+     Sustained (1 min): Strips Concealed & Hidden/Invisible; ranged attacks
+     ignore concealment flat checks against marked targets.
+ 15. Endothermic Rime Pellet        | Rng 15 ft       | T1 (9 sq)  | Save: Fort
+     Sustained (6-10 rds): Slippery Difficult Terrain (Ref DC 15 to balance);
+     failing Fort save inflicts Clumsy 1 for 2 rounds.
+ 16. Aerosolized Neutralizer        | Rng 15 ft       | 2 Sq(10ft) | Save: None
+     Instantly disperses active gas/smoke/spore clouds; allies in burst get
+     an immediate save with +2 circumstance bonus vs. active inhaled toxins.
+
+  ============================================================================
+  TIER 2 PAYLOADS (EXPERT -- Up to 4th-Rank Equivalents)
+  Available: Influence Lv 4+ | Scholar & Engineer Lv 5+ | Archetype Feat 8/Cap
+  ============================================================================
+  1. Neither Fire Thermal Bomb      | Rng 15 ft       | T1 (9 sq)  | Save: NONE
+     2d8+2 Neither Fire (No Save; avg 11.0). Bypasses high-evasion bosses.
+  2. Compressed Detonation Bomb     | Rng 15 ft       | T3 (37 sq) | Save: Ref
+     5d6 Fire/Bludgeoning across Template 3 (Fireball equivalent).
+  3. Aerodynamic Arc Javelin        | Rng 20 ft Aero  | T1 (Line)  | Save: Ref
+     3d8 Electricity along Template 1 / 9-sq line.
+  4. Caustic Vitriol Deluge         | Rng 15 ft       | T0 (1 sq)  | Save: Ref
+     4d8 Acid + 2d6 persistent acid (focused single-square melting).
+  5. Mass Soporific Cloud           | Rng 15 ft       | T3 (37 sq) | Save: Will
+     Multi-target sedative: Stupefied 1 (Success); Unconscious (Failure).
+  6. Cryo-Endothermic Shell         | Rng 15 ft       | T3 (37 sq) | Save: Fort
+     4d6 Cold; targets failing save become Clumsy 1 (ice encasement).
+  7. Aerosolized Neurotoxin Grenade | Rng 15 ft       | T3 (37 sq) | Save: Fort
+     Persistent 1-min cloud: creatures entering become Sickened 1 & Slowed 1.
+  8. Incendiary Gel Quagmire        | Rng 10 ft Heavy | 3 Sq(15ft) | Save: Ref
+     Sustained (6-10 rds): 3d6 Fire/rd inside/entering/ending turn; Difficult
+     Terrain.
+  9. Caustic Sump Mire Shell        | Rng 15 ft       | T1 (9 sq)  | Save: Ref
+     Sustained (6-10 rds): 2d6 Acid/rd + -10 ft circumstance Speed penalty.
+ 10. Absolute Pitch Shroud          | Rng 15 ft       | T3 (37 sq) | Save: None
+     Sustained (1 min): Suppresses torches/arc lanterns; creatures inside are
+     effectively Blinded (unless Tremorsense or Acoustic Scanners).
+ 11. Acoustic Resonant Concussion   | Rng 15 ft       | T1 (9 sq)  | Save: Fort
+     2d10 Sonic/Concussion; Deafened 1 min (Fail), Deafened + Stunned 1
+     (Crit Fail). Double damage vs. glass, ceramic, crystal, brittle Neither.
+
+  ============================================================================
+  TIER 3 PAYLOADS (MASTER -- Up to 8th-Rank Equivalents)
+  Available: Influence Lv 7+ | Scholar & Engineer Lv 9+
+  ============================================================================
+  1. Neither Conflagration Shell    | Rng 10 ft Heavy | T3 (37 sq) | Save: NONE
+     7d6 Neither Fire (No Save; avg 24.5). Anti-boss elite ordnance.
+  2. Apex Concussion Colossus       | Rng 10 ft Heavy | T5 (81 sq)*| Save: Ref
+     10d8 Fire/Bludgeoning/Piercing; knocked Prone on Failure. (*NO Grey Mkt)
+  3. Voltaic Chain Emitter          | Rng 15 ft       | T3 (4 tgt) | Save: Ref
+     7d10 Electricity; arcs to up to 4 targets (metal armor / sump water).
+  4. Lethal Asphyxiation Cloud      | Rng 15 ft       | T3 (Creep) | Save: Fort
+     7d8 Poison/Chemical; failing targets are Drained 2 & Sickened 2.
+  5. Shattering Permafrost Core     | Rng 20 ft Aero  | T0 (1 sq)  | Save: Fort
+     8d10 Cold; target suffers Drained 2 and Immobilized in brittle rime.
+  6. Radiant Arc Field Barrier      | Rng 15 ft       | T3 (Zone)  | Save: Ref
+     Sustained (6-10 rds): 3d10 Electricity/rd to cross; Stunned 1 on Crit Fail.
+  7. Creeping White-Phosphorus      | Rng 10 ft Heavy | T3 (Creep) | Save: Ref
+     Sustained (6-10 rds): 4d8 Fire + 2d8 Bludgeoning/rd; total obscuration.
+
+  ============================================================================
+  TIER 4 PAYLOADS (LEGENDARY -- 10th-Rank Apex Ordnance)
+  Available: Primary Influence Classes Lv 10+ ONLY (Note: Template 5 is
+             unavailable to Grey Marketeer Clandestine Breaching variant!)
+  ============================================================================
+  1. Sovereign Neither Annihilator  | Rng 15 ft       | T5 (81 sq)*| Save: NONE
+     9d8 Neither Fire (No Save; avg 40.5). Guaranteed cataclysmic burn.
+  2. Sovereign Arc Thermobaric Core | Rng 15 ft       | T5 (81 sq)*| Save: Ref
+     12d10 Bludgeoning/Fire/Electricity; obliteration threshold.
+  3. Apex Neurological Nerve Gas    | Rng 15 ft       | T5 (81 sq)*| Save: Fort
+     Targets <= 70 HP failing save drop to 0 HP (Mortal Trauma); others take
+     10d8 Poison.
+
+-- 7. RELATED FEATS & TABLE SYNERGIES ----------------------------------------
+  * Calculated Trajectory (Lv 6, Noble/Merchant/Grey Marketeer): Toss bonus
+    increases from +3 to +7 vs. flat DC 10.
+  * Identify Payload & Mechanism (Lv 1, Clockwork Tech skill feat, Reaction):
+    Auto-identify an enemy's primed Bombardier payload (+1 circ to save/AC at
+    Master Clockwork Tech).
+  * Bon Mot (Lv 1, Diplomacy skill feat, 1 Action): -2/-3 status penalty to
+    Will saves for 1 min -- sets up Neuro-Sedative Vapour / Mass Soporific.
+  * Formation Fighting Warning: Soldiers bunched within 10 ft for formation
+    bonuses are prime targets for Template 1/3 Bombardier blasts!
+==============================================================================
