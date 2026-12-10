@@ -10,8 +10,9 @@ Checks:
   4. Canonical spelling drift ('Aether', 'Nether') in authored content
   5. Pre-Remaster OGL / competitor / Paizo Reserved Setting leaks in book pillars
   6. Balanced audience tags (<!-- design:start/end --> & <!-- storyteller:start/end -->)
-  7. Core class parity across Classes/Core/ and combat_sim/
-  8. Optional combat_sim JSON template schema validation (--validate-sim)
+  7. Status Options by Edge Cost table parity across SocialClassAndCorruptionRules.md, 03_SocialClasses.md, feats.md & ResourcesAndWealth.md
+  8. Core class parity across Classes/Core/ and combat_sim/
+  9. Optional combat_sim JSON template schema validation (--validate-sim)
 
 Usage:
   python Tools/lint_repo.py                 # Run all checks (parity issues = warnings)
@@ -224,6 +225,90 @@ def check_audience_tags(files: List[Path]) -> List[str]:
     return errors
 
 
+STATUS_PARITY_FILES = [
+    "Rules/03_CoreSystems/SocialClassAndCorruptionRules.md",
+    "World/03_SocialClasses.md",
+    "Rules/02_SkillsAndFeats/feats.md",
+]
+EDGE_COST_HDR_RE = re.compile(r"^####\s+Edge Cost\s+(\d+)\s*$")
+
+
+def _parse_edge_cost_status_tables(md_path: Path) -> Dict[int, List[Tuple[str, str, str]]]:
+    """Extract {edge_cost: [(name, start_status, status_range), ...]} from Edge Cost 0–9 tables."""
+    tables: Dict[int, List[Tuple[str, str, str]]] = {}
+    current_cost: int | None = None
+    for line in md_path.read_text(encoding="utf-8", errors="replace").splitlines():
+        stripped = line.strip()
+        m = EDGE_COST_HDR_RE.match(stripped)
+        if m:
+            current_cost = int(m.group(1))
+            tables[current_cost] = []
+            continue
+        if stripped.startswith("#"):
+            current_cost = None
+            continue
+        if current_cost is not None and stripped.startswith("|"):
+            cells = [c.strip() for c in stripped.strip("|").split("|")]
+            if len(cells) >= 3:
+                if cells[0].lower() == "name" or set(cells[0].replace("-", "").replace(":", "").strip()) == set():
+                    continue
+                name = re.sub(r"\s+", " ", cells[0])
+                start = cells[1].strip("` ")
+                rng = cells[2].strip("` ")
+                tables[current_cost].append((name, start, rng))
+    return tables
+
+
+def check_status_table_parity() -> List[str]:
+    """Verify Status Options by Edge Cost tables stay in sync across canonical docs."""
+    errors: List[str] = []
+    parsed: Dict[str, Dict[int, List[Tuple[str, str, str]]]] = {}
+    for rel in STATUS_PARITY_FILES:
+        path = REPO_ROOT / rel
+        if not path.exists():
+            errors.append(f"{rel} — missing canonical Status table file")
+            continue
+        parsed[rel] = _parse_edge_cost_status_tables(path)
+        missing_costs = [c for c in range(10) if c not in parsed[rel] or not parsed[rel][c]]
+        if missing_costs:
+            errors.append(f"{rel} — missing Edge Cost table(s): {', '.join(map(str, missing_costs))}")
+
+    base_rel = STATUS_PARITY_FILES[0]
+    if base_rel in parsed:
+        base_tables = parsed[base_rel]
+        for rel in STATUS_PARITY_FILES[1:]:
+            if rel not in parsed:
+                continue
+            for cost in range(10):
+                b_rows = base_tables.get(cost, [])
+                o_rows = parsed[rel].get(cost, [])
+                if b_rows != o_rows:
+                    errors.append(
+                        f"{rel} — Edge Cost {cost} table differs from {base_rel} "
+                        f"({len(o_rows)} row(s) vs {len(b_rows)} row(s))"
+                    )
+
+        # Verify ResourcesAndWealth.md covers every Starting Status (0–90) listed in the canonical table
+        res_path = REPO_ROOT / "Rules" / "03_CoreSystems" / "ResourcesAndWealth.md"
+        if res_path.exists():
+            res_text = res_path.read_text(encoding="utf-8", errors="replace")
+            res_statuses = set(
+                re.findall(r"^\|\s*\*\*(\d+)\*\*\s*\|\s*(\d+)\s*\|", res_text, flags=re.M)
+            )
+            res_status_map = {s: int(c) for s, c in res_statuses}
+            for cost, rows in base_tables.items():
+                for name, start, _rng in rows:
+                    if start not in res_status_map:
+                        errors.append(
+                            f"Rules/03_CoreSystems/ResourcesAndWealth.md — Starting Social Resource Table missing Status '{start}' (used by {name})"
+                        )
+                    elif res_status_map[start] != cost:
+                        errors.append(
+                            f"Rules/03_CoreSystems/ResourcesAndWealth.md — Status '{start}' has Edge Cost {res_status_map[start]}, expected {cost} (used by {name})"
+                        )
+    return errors
+
+
 def check_class_tool_parity() -> List[str]:
     warnings: List[str] = []
     core_dir = REPO_ROOT / "Classes" / "Core"
@@ -294,6 +379,7 @@ def main() -> None:
         ("Canonical spelling (Aither / Neither)", check_spelling_drift(all_md)),
         ("Book-pillar OGL & Paizo Reserved Setting hygiene", check_ogl_and_ip(book_md)),
         ("Balanced audience tags (design / storyteller)", check_audience_tags(all_md)),
+        ("Status Options by Edge Cost parity across canonical docs", check_status_table_parity()),
     ]
 
     total_errors = 0

@@ -2134,11 +2134,44 @@ def verify_docx_orc_and_quality(docx_path: Path) -> List[str]:
 
 
 # ---------------------------------------------------------------------------
+# COMPILED MARKDOWN EXPORT (FOR REVIEW, DIFFING & CONFLICT AUDITS)
+# ---------------------------------------------------------------------------
+def export_compiled_markdown(book: Dict[str, Any], date_label: str, out_md_path: Path) -> None:
+    """Compile the exact player/design chapters of a book into a single .md file."""
+    strip_tags = bool(book.get("strip_audience_tags", True))
+    lines: List[str] = [
+        f"# {book['title']}",
+        f"*{book.get('subtitle', '')}* — Compiled {date_label}",
+        "",
+    ]
+    chapter_num = 1
+    for part_num, part_title, part_desc, chapters in book["parts"]:
+        lines.append("---")
+        lines.append(f"# Part {part_num}: {part_title}")
+        if part_desc:
+            lines.append(f"*{part_desc}*")
+        lines.append("")
+        for ch_entry in chapters:
+            md_path, display_title, override_raw = unpack_chapter(ch_entry)
+            raw = override_raw if override_raw is not None else md_path.read_text(encoding="utf-8", errors="replace")
+            body = strip_tagged_blocks(raw) if strip_tags else unwrap_tagged_blocks(raw)
+            try:
+                rel_src = md_path.relative_to(REPO_ROOT).as_posix()
+            except ValueError:
+                rel_src = str(md_path)
+            lines.append(f"<!-- Chapter {chapter_num} | source: {rel_src} -->")
+            lines.append(body.strip())
+            lines.append("")
+            chapter_num += 1
+    out_md_path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
+
+
+# ---------------------------------------------------------------------------
 # CLI ENTRY POINT
 # ---------------------------------------------------------------------------
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Build printable Clockwork Cities DOCX books into Output/dateYYYYMMDD/ with automatic ORC & Copyright verification."
+        description="Build printable Clockwork Cities DOCX books (and compiled review .md files) into Output/dateYYYYMMDD/ with automatic ORC & Copyright verification."
     )
     parser.add_argument(
         "--book",
@@ -2155,6 +2188,11 @@ def main() -> None:
         "--include-drafts",
         action="store_true",
         help="Include draft concept docs (e.g. Rules/_drafts/edges.md) in Clockwork_rules.docx.",
+    )
+    parser.add_argument(
+        "--no-md",
+        action="store_true",
+        help="Skip writing compiled .md review files alongside the .docx books.",
     )
     args = parser.parse_args()
 
@@ -2243,6 +2281,12 @@ def main() -> None:
                 f"  [ORC & LEGAL VERIFY: PASS] Copyright & ORC Notice present | "
                 f"Cover/Header/H1 trademark-clean | Zero OGL/IP/URI/formatting issues."
             )
+
+        if not args.no_md:
+            out_md_path = out_dir / f"{base_stem}_{args.date}.md"
+            export_compiled_markdown(book, date_label, out_md_path)
+            md_kb = out_md_path.stat().st_size / 1024.0
+            print(f"  [SAVED MD] {out_md_path} ({md_kb:,.1f} KB)")
         print()
 
     if any_failures:
