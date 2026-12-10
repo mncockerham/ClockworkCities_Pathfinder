@@ -1,7 +1,7 @@
 # Social Class Equipment: Military, Constabulary & King's Guard (Status 25–70)
 
 - **Social Standing:** Military Recruits (Status 15–30), Active Duty & Military Officers/Commanders (Status 25–65), Constabulary & Constabulary Officers (Status 35–60), and elite King's Guard & Officers (Status 45–70).
-- **Backing / Source of Supply:** Fully armed, armored, and provisioned by the Crown, Ward Magistrates, and Municipal Armories. High-standard military-spec gear, standardized Neither munitions, and legal authority to bear heavy arms in public.
+- **Backing / Source of Supply:** Armed, armored, and provisioned by the Crown, Ward Magistrates, and Municipal Armories. **Strict On-Duty Spire Law Rule:** Military, Constabulary, and King's Guard personnel are granted exceptions to Civil Spire weapon and armor laws **ONLY while on duty and carrying out a task where that gear is required** (off duty, ordinary Civil Spire laws apply).
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 
 ---

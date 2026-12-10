@@ -131,23 +131,23 @@ Neighboring bands overlap across the 0–100 scale, while hard legal prerogative
 | --- | :---: | :---: | --- |
 | **Trusted Laborer** | `20` | `10–25` | **Gameplay Warning (Status 1–20):** Viewed as untrustworthy and closely watched in polite society; hard to play unless another PC employs you as a Servant. |
 | **Apprentice** | `25` | `15–30` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. |
-| **Military Recruit** | `25` | `15–30` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. **When assigned with higher-rank military members, treat Status as `30` for equipment and resources.** |
+| **Military Recruit** | `25` | `15–30` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. **When assigned with higher-rank military members, treat Status as `30` for equipment and resources.** *Spire Law: Exception to Spire weapon/armor laws applies ONLY while on duty and carrying out a task where it is required.* |
 | **Freeman / Freewoman** | `25` | `20–35` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. |
 
 #### Edge Cost 3
 | Name | Starting Status | Status Range | Notes |
 | --- | :---: | :---: | --- |
 | **Established Freeman / Freewoman** | `30` | `20–35` | Independent skilled tradesfolk lacking guild or house backing. |
-| **Military: Active Duty** | `30` | `25–35` | Retired `30`. |
+| **Military: Active Duty** | `30` | `25–35` | Retired `30`. *Spire Law: Exception applies ONLY while on duty and carrying out a task where it is required.* |
 | **Guild Craftsman** | `30` | `25–40` | Permanent craft status once earned. |
 | **Municipal / Ward Worker** | `30` | `25–40` | Active employment only. |
 
 #### Edge Cost 4
 | Name | Starting Status | Status Range | Notes |
 | --- | :---: | :---: | --- |
-| **Military: Officer** | `40` | `35–45` | Retired `40`. |
+| **Military: Officer** | `40` | `35–45` | Retired `40`. *Spire Law: Exception applies ONLY while on duty and carrying out a task where it is required.* |
 | **Master Artisan** | `40` | `35–50` | Permanent craft status once earned. |
-| **Constabulary** | `40` | `35–50` | Retired `40`. |
+| **Constabulary** | `40` | `35–50` | Retired `40`. *Spire Law: Exception applies ONLY while on duty and carrying out a task where it is required.* |
 | **Standard Merchant** | `40` | `30–50` | Runs a single business. |
 | **Municipal / Ward Manager** | `40` | `35–50` | Active employment only. |
 | **Academia: Student** | `40` | `35–50` | Active enrollment. |
@@ -155,18 +155,18 @@ Neighboring bands overlap across the 0–100 scale, while hard legal prerogative
 #### Edge Cost 5
 | Name | Starting Status | Status Range | Notes |
 | --- | :---: | :---: | --- |
-| **Military: Senior Officer** | `50` | `45–55` | Retired `45`. |
+| **Military: Senior Officer** | `50` | `45–55` | Retired `45`. *Spire Law: Exception applies ONLY while on duty and carrying out a task where it is required.* |
 | **Guildmaster** | `50` | `45–55` | Permanent craft status; commands a ward livery company. |
-| **Constabulary Officer** | `50` | `45–60` | Retired `45`. |
-| **King's Guard** | `50` | `45–60` | Retired `50`. |
+| **Constabulary Officer** | `50` | `45–60` | Retired `45`. *Spire Law: Exception applies ONLY while on duty and carrying out a task where it is required.* |
+| **King's Guard** | `50` | `45–60` | Retired `50`. *Spire Law: Exception applies ONLY while on duty and carrying out a task where it is required.* |
 | **Professional Organization** *(Civil Servant / Licensed Professional)* | `50` | `45–60` | Licensed specialist, barrister, surveyor, or civil professional. |
 | **Academia: Instructor** | `50` | `45–60` | Active appointment. |
 
 #### Edge Cost 6
 | Name | Starting Status | Status Range | Notes |
 | --- | :---: | :---: | --- |
-| **Military: Commander** | `60` | `55–65` | Retired `50`. |
-| **King's Guard Officer** | `60` | `55–70` | Retired `55`. |
+| **Military: Commander** | `60` | `55–65` | Retired `50`. *Spire Law: Exception applies ONLY while on duty and carrying out a task where it is required.* |
+| **King's Guard Officer** | `60` | `55–70` | Retired `55`. *Spire Law: Exception applies ONLY while on duty and carrying out a task where it is required.* |
 | **Merchant House Factor** | `60` | `55–70` | Runs multiple businesses, possibly across Spires; eligible for Merchant class. |
 | **Crown Servant** | `60` | `50–65` | Active employment only. |
 | **Academia: Administrator** | `60` | `55–65` | Active appointment. |
