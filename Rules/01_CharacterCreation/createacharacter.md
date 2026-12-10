@@ -23,7 +23,7 @@ Follow these 7 steps in order for the smoothest character creation experience:
 > **Class Social Prerequisites: Noble & Merchant Only**
 > Only the **Noble** and **Merchant** Core classes have Social Class prerequisites (see [Noble.md](../../Classes/Core/Noble.md) and [Merchant.md](../../Classes/Core/Merchant.md) for full details):
 > - **Noble:** Must be **Standard Nobility (`65–80`)** or **Great House Nobles (`85–95`)**.
-> - **Merchant:** Must be **Merchant Houses & Factors (`55–70`)**, **Wall Merchants (`80–90`)**, or **any Noble** (Lesser, Standard, or Great House).
+> - **Merchant:** Must be **Merchant Houses & Factors (`55–70`)**, **Wall Merchants (`75–90`)**, or **any Noble** (Lesser, Standard, or Great House).
 > - **All Other Classes:** May be played across any social stratum without losing class abilities. *(Grey Marketeers define their primary clientele and must stay within 3 class tiers of their buyers; see [GreyMarketeer.md](../../Classes/Core/GreyMarketeer.md)).*
 
 ---
@@ -39,8 +39,8 @@ Before opening menus, determine who your character is and where they fit in the 
 ## Step 2: Allocate Your 12 Edge Points (Social Rank & Personal Edges)
 Every character starts with **12 Edge Points** (see *Feats, Edges & Archetypes* §3). Spend them now:
 
-1. **Choose Your Starting Social Status (`10 × Edge Cost`):**
-   - Spend **0 to 9 Edge Points** to set your starting Status at **`10 × Edge Cost`** (`0` to `90`), then select an eligible Social Class whose band includes that Status (see `World/03_SocialClasses.md` and `AISummary/World/06_SocialStatus.md`). Children operate at `Parent Status - 5` for social interactions only (otherwise treated at their parents' Status).
+1. **Choose Your Starting Social Status (Edge Cost `0–9`):**
+   - Spend **0 to 9 Edge Points** and choose an entry under that Edge Cost from the **Status Options by Edge Cost** table (see *Social Class & Corruption Rules* §1, *Feats, Edges & Archetypes* §3, or `World/03_SocialClasses.md`), setting both your starting group and starting Status (`0` to `90`, with at least 5 points to fall and 5 points to rise inside standard bands; `Status 25` costs **2 Edge Points**). Children operate at `Parent Status - 5` for social interactions only (otherwise treated at their parents' Status).
    - **Dormant Higher Status:** A character may purchase a higher Status than the station they currently inhabit and controls when and how to reclaim it during play.
    - **Rising Status in Play:** You may gain up to **`+9` Status** within your current 10-point band whenever allowed by your current group and the story. Crossing each full **10-point Status threshold** costs **1 Standard Royal Decree** (`10` through `50`) or **1 Greater Royal Decree** (`60+`), separate from the cost/requirements of joining a new group.
 
@@ -97,7 +97,7 @@ Clockwork Cities uses standard Pathfinder 2e Remaster attribute boosts (`[Player
 Unlike standard fantasy games with bags of random gold, true personal ownership is not a thing—possessions are **resources your sponsoring group grants you access to use**, calculated by combining your **Starting Social** row and your **Core Class** row (*Resources, Wealth & Currency Rules* §2):
 
 1. **Calculate Your Unified Resource Line (`Share` & `Item / Quality`):**
-   - **Copy your Starting Social row** (based on starting Status `0–90`, rounded down to the nearest 10; gives your starting **Share** `gp/month`, base **Quality** `0–4`, starting **Consumables**, and for Status `60–90` your **Retainers** [`1–4`] and **Servants** [`2–8`], scaled at `1/3` PC level for Core-class Retainers, `PC Level - 2` [min `1`] for NPC-class Retainers, and `1/2` PC level rounded up for Servants—assigned before a story starts with a `1`-week trade-out if unavailable, or assigned as a mutual-consent upward-only PC boost).
+   - **Copy your Starting Social row** (based on starting Status `0–90` in 5-point increments, rounded down to the nearest 5 if in-play Status sits between 5s; gives your starting **Share** `gp/month`, base **Quality** `0–4`, starting **Consumables**, and for Status `60–90` your **Retainers** [`1–4`] and **Servants** [`2–8`], scaled at `1/3` PC level for Core-class Retainers, `PC Level - 2` [min `1`] for NPC-class Retainers, and `1/2` PC level rounded up for Servants—assigned before a story starts with a `1`-week trade-out if unavailable, or assigned as a mutual-consent upward-only PC boost).
    - **Add your Core Class row** for your Character Level (`1–10`) to determine each slot's **`Item / Quality`** (`1–10` / `1–10`, `min 1`, `max 10`), total **`Share`**, **`Consumables`**, and any class-specific **`Other`** weapon/playability slot.
    - *(Everyday Social Class lifestyle—quarters, meals, wardrobe, ward tolls, a legal `1d4` utility knife, and a Fair Steel `1d6` dueling blade if you hold Sword Rights—is automatic and costs nothing. Livery, affiliation badges, and signet rings never occupy gear slots.)*
 2. **Fill Your Swappable Slots & Consumables:**

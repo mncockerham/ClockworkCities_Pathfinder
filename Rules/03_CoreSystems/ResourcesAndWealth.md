@@ -78,7 +78,7 @@ A character's equipment and spending resources represent **what they can reliabl
 
 Each equipment slot uses **two separate `1–10` numbers: `Item / Quality`**:
 
-1. **Copy your Starting Social row** (based on starting Status `0–90`; for **Base Quality**, **Consumables**, **Retainers**, and **Servants**, if your Status sits between tens, round down to the nearest 10; for **`Share`**, add the listed **`+/pt`** rate for each Status point above the row's base). This gives your starting **Share**, base **Quality** (`0`–`4`), and starting **Consumables**.
+1. **Copy your Starting Social row** (based on starting Status `0–90` in 5-point increments; for **Base Quality**, **Consumables**, **Retainers**, and **Servants**, if your Status sits between 5s, round down to the nearest 5; for **`Share`**, add the listed **`+/pt`** rate for each Status point above the row's base). This gives your starting **Share**, base **Quality** (`0`–`4`), and starting **Consumables**.
 2. **Add your Core Class row** for your current **Character Level (`1–10`)** (from your Core Class page; NPC Civilian Classes add `+0`).
 3. **Calculate Each Number Independently (`min 1`, `max 10`):**
    - **`Item` (`1`–`10`, cap `10`):** Driven by **Character Level / Class**, selecting which **Equipment List (`List 1`–`List 10`)** you draw from (matching PF2e Item Levels `1–10`). **Enhancements scale across all equipment types:** reaching `Item 2` (`+1` weapon), `Item 4` (`+1 Striking` weapon), `Item 5` (`+1` armor), `Item 8` (`+1 Resilient` armor), or `Item 10` (`+2 Striking`) applies to **any** weapon or armor whose base **Quality** you meet, with **no extra Quality cost**.
@@ -97,11 +97,11 @@ Each equipment slot uses **two separate `1–10` numbers: `Item / Quality`**:
 ### B. Swappable Slots & Slot Definitions
 
 - **Swapping Gear:** Given reasonable time inside the Spire or an area of strong family/guild influence (downtime, an armory visit, or overnight requisition), characters at **Status `30+` (Edge Cost `3+`)**—or any character serving as a higher-Status PC's **Servant or Retainer**—may freely swap catalog gear in and out of their slots up to each slot's `Item / Quality` limit, and damaged baseline slot gear is automatically repaired or replaced.
-- **Unsponsored Low-Status Swapping Restrictions (`Status 0–20` / Edge Cost `0–2`):** Characters at Status `0–20` who are **not** sponsored as a Servant or Retainer of a higher-Status patron have restricted gear access (their combat `Item / Quality` math is unchanged, but their logistics are limited):
+- **Unsponsored Low-Status Swapping Restrictions (`Status 0–25` / Edge Cost `0–2`):** Characters at Status `0–25` who are **not** sponsored as a Servant or Retainer of a higher-Status patron (and not Military Recruits assigned with higher-rank military members, who count as Status `30` for equipment and resources) have restricted gear access (their combat `Item / Quality` math is unchanged, but their logistics are limited):
   - **Status `0` (Edge Cost `0`):** No personal armory access—locked to what you carry; replacing or upgrading lost/damaged gear requires scavenging or your bond-holder's sponsorship.
-  - **Status `10` (Edge Cost `1`):** May swap only **`Q1` mundane items** locally; enhanced or higher-Quality gear cannot be freely swapped without a patron or black-market broker.
-  - **Status `20` (Edge Cost `2`):** May swap **`Q1–Q2` items** within your home ward; higher-Quality swaps require downtime effort or a sponsor.
-  - *(Being employed as a higher-Status PC's **Servant or Retainer** immediately waives these restrictions and grants full patron House armory access.)*
+  - **Status `5–10` (Edge Cost `1`):** May swap only **`Q1` mundane items** locally; enhanced or higher-Quality gear cannot be freely swapped without a patron or black-market broker.
+  - **Status `15–25` (Edge Cost `2`):** May swap **`Q1–Q2` items** within your home ward; higher-Quality swaps require downtime effort or a sponsor.
+  - *(Being employed as a higher-Status PC's **Servant or Retainer**—or serving as a **Military Recruit** assigned with higher-rank military members—immediately waives these restrictions and grants full patron/unit armory access.)*
 - **The 3 Base Slots (Plus Class `Other` Where Listed):**
   - **Base Defence (`1` Item Only):** A **single** defensive item—`1` Armor suit, **or** `1` Shield, **or** `1` Reactive Defense Device. If a character wants **both** Armor and a Shield (or Armor and a Reactive Defense Device), the second item must occupy their **`Other`** slot *(still following the Third-Item rule: never equip both a Shield and a Reactive Defense Device at the same time)*.
   - **Offence (`1` Slot):** Primary Weapon *(melee, ranged, or unarmed handwraps/knuckles)*.
@@ -110,22 +110,31 @@ Each equipment slot uses **two separate `1–10` numbers: `Item / Quality`**:
 
 ### C. Starting Social Resource Table
 
-Use the **Cost** column (`12 Edge Points` budget) to determine starting Status. **Share** is the free monthly spending gold provided by your Status—and **scales with every single Status point** using the parenthetical **`+/pt`** rate (e.g., Status `20` = `10 gp`, Status `21` = `11 gp`, Status `25` = `15 gp`, Status `30` = `20 gp`), so players feel an immediate, tangible shift whenever their group's Status rises or falls. **Defence**, **Offence**, and **Other** list your starting **Base Quality** (`floor(Cost / 2)`).
+Choose your starting Social Class entry from **Status Options by Edge Cost** (`12 Edge Points` budget; *Social Class & Corruption Rules* §1) to determine your starting **Status** (`0–90`). Look up that **Status** row below (if your in-play Status sits between 5s, round down to the nearest 5 for Quality, Consumables, Retainers, and Servants). **Share** is the free monthly spending gold provided by your Status—and **scales with every single Status point** using the parenthetical **`+/pt`** rate (e.g., Status `20` = `10 gp`, Status `21` = `11 gp`, Status `25` = `15 gp`, Status `30` = `20 gp`), so players feel an immediate, tangible shift whenever their group's Status rises or falls. **Defence**, **Offence**, and **Other** list your starting **Base Quality**.
 
-> **Servants & Retainers Quality Replacement `()`:** For Social Cost `6` or higher (`Status 60–90`), the number in parentheses—`3(2)` or `4(3)`—is a **replacement Base Quality used by Servants and Retainers** serving that patron or house when calculating their gear quality (one tier below their employer's personal access).
+> **Servants & Retainers Quality Replacement `()`:** For Status `60–90`, the number in parentheses—`3(2)` or `4(3)`—is a **replacement Base Quality used by Servants and Retainers** serving that patron or house when calculating their gear quality (one tier below their employer's personal access).
 
-| Cost | Status | Share (+/pt) | Defence (Quality) | Offence (Quality) | Other (Quality) | Consumables | Retainers | Servants |
+| Status | Edge Cost | Share *(+/pt)* | Defence (Quality) | Offence (Quality) | Other (Quality) | Consumables | Retainers | Servants |
 |---:|---:|---:|:---:|:---:|:---:|---:|---:|---:|
-| 0 | 0 | 2 gp *(flat)* | 0 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 10 | 5 gp (+5 W/pt) | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2 | 20 | 10 gp (+1/pt) | 1 | 1 | 1 | 1 | 0 | 0 |
-| 3 | 30 | 20 gp (+2/pt) | 1 | 1 | 1 | 1 | 0 | 0 |
-| 4 | 40 | 40 gp (+2/pt) | 2 | 2 | 2 | 2 | 0 | 0 |
-| 5 | 50 | 60 gp (+3/pt) | 2 | 2 | 2 | 2 | 0 | 0 |
-| 6 | 60 | 90 gp (+3/pt) | 3(2) | 3(2) | 3(2) | 2 | 1 | 2 |
-| 7 | 70 | 120 gp (+4/pt) | 3(2) | 3(2) | 3(2) | 3 | 2 | 4 |
-| 8 | 80 | 160 gp (+4/pt) | 4(3) | 4(3) | 4(3) | 3 | 3 | 6 |
-| 9 | 90 | 200 gp (+5/pt) | 4(3) | 4(3) | 4(3) | 4 | 4 | 8 |
+| **0** | 0 | 2 gp *(flat)* | 0 | 0 | 0 | 0 | 0 | 0 |
+| **5** | 1 | 3 gp *(+4 W/pt)* | 0 | 0 | 0 | 0 | 0 | 0 |
+| **10** | 1 | 5 gp *(+5 W/pt)* | 0 | 0 | 0 | 0 | 0 | 0 |
+| **15** | 2 | 7 gp 5 W *(+5 W/pt)* | 0 | 0 | 0 | 1 | 0 | 0 |
+| **20** | 2 | 10 gp *(+1 gp/pt)* | 1 | 1 | 1 | 1 | 0 | 0 |
+| **25** | 2 | 15 gp *(+1 gp/pt)* | 1 | 1 | 1 | 1 | 0 | 0 |
+| **30** | 3 | 20 gp *(+2 gp/pt)* | 1 | 1 | 1 | 1 | 0 | 0 |
+| **35** | 4 | 30 gp *(+2 gp/pt)* | 1 | 1 | 1 | 2 | 0 | 0 |
+| **40** | 4 | 40 gp *(+2 gp/pt)* | 2 | 2 | 2 | 2 | 0 | 0 |
+| **45** | 5 | 50 gp *(+2 gp/pt)* | 2 | 2 | 2 | 2 | 0 | 0 |
+| **50** | 5 | 60 gp *(+3 gp/pt)* | 2 | 2 | 2 | 2 | 0 | 0 |
+| **55** | 6 | 75 gp *(+3 gp/pt)* | 2 | 2 | 2 | 2 | 0 | 1 |
+| **60** | 6 | 90 gp *(+3 gp/pt)* | 3(2) | 3(2) | 3(2) | 2 | 1 | 2 |
+| **65** | 7 | 105 gp *(+3 gp/pt)* | 3(2) | 3(2) | 3(2) | 3 | 1 | 3 |
+| **70** | 7 | 120 gp *(+4 gp/pt)* | 3(2) | 3(2) | 3(2) | 3 | 2 | 4 |
+| **75** | 8 | 140 gp *(+4 gp/pt)* | 3(2) | 3(2) | 3(2) | 3 | 2 | 5 |
+| **80** | 8 | 160 gp *(+4 gp/pt)* | 4(3) | 4(3) | 4(3) | 3 | 3 | 6 |
+| **85** | 9 | 180 gp *(+4 gp/pt)* | 4(3) | 4(3) | 4(3) | 4 | 3 | 7 |
+| **90** | 9 | 200 gp *(+5 gp/pt)* | 4(3) | 4(3) | 4(3) | 4 | 4 | 8 |
 
 ### D. Livery, Badges, Signet Rings & Recognition
 
@@ -219,7 +228,7 @@ Because your **Social + Class** line handles normal `Level` to `Level - 2` swapp
 | **Every Full 10-Point Threshold (`10, 20, 30, 40, 50`)** | **1 Standard Royal Decree** per threshold |
 | **Every Full 10-Point Threshold (`60, 70, 80, 90`)** | **1 Greater Royal Decree** per threshold |
 
-   - **Separate From Group Entry & Escrow Rule:** Starting Status equals **`10 × Edge Cost`**. The Decree cost above covers only the Status increase itself and **does not include the story cost or requirements of joining a new group**. If a story event vaults a character across multiple 10-point thresholds at once, their Status rises immediately in play, **absorbing future earned Decrees in escrow** until every crossed threshold is paid off. *(Reclaiming dormant Status already paid for at character creation requires no Decree).*
+   - **Separate From Group Entry & Escrow Rule:** Starting Status is set by the chosen entry on the **Status Options by Edge Cost** table (`0–9` Edge Points). **Overpaid Starting Status Exemption:** Whenever an Edge Cost `C` grants a starting Status `5` points below `10 × C` (e.g., paying `8` Edge Points for Status `75`), the player only needs to expend a Decree/Writ when their new Status reaches the **next** 10-point threshold above `10 × C` (`90` instead of `80`). The Decree cost above covers only the Status increase itself and **does not include the story cost or requirements of joining a new group**. If a story event vaults a character across multiple 10-point thresholds at once, their Status rises immediately in play, **absorbing future earned Decrees in escrow** until every crossed threshold is paid off. *(Reclaiming dormant Status already paid for at character creation requires no Decree).*
 
 ### G. Retainers & Servants (Institutional Support & The Part-Time PC Option)
 - **Governed by Dedicated Rules:** Full mechanics for NPC retainers, servants, bodyguards, and hirelings are codified in *Retainers, Hirelings & Institutional Support*.
@@ -227,7 +236,7 @@ Because your **Social + Class** line handles normal `Level` to `Level - 2` swapp
 - **Two Acquisition Tracks & Three-Tier Level Scaling:**
   - *Level Formulas & HP:* **Core-Class Retainers** = $\lceil \text{PC Level} / 3 \rceil$ (min `1`); **NPC-Class Retainers** (`Classes/NPC/`) = $\max(1,\ \text{PC Level} - 2)$; **Servants** (`Classes/NPC/`) = $\lceil \text{PC Level} / 2 \rceil$. All **Servants and NPC-Class Retainers** use **`[Civilized]` HP generation**.
   - *Pre-Story Assignment & 1-Week Trade-Out:* Retainers and Servants not assigned as a PC boost must be **assigned before a story starts**, and trading one out when unavailable takes **1 week**.
-  - *Social Status Track (Starting Social Table):* Status `60` = **1 Retainer, 2 Servants**; Status `70` = **2 Retainers, 4 Servants**; Status `80` = **3 Retainers, 6 Servants**; Status `90` = **4 Retainers, 8 Servants**. **NPC-Only Class Restriction:** For **NPCs**, Servants use **NPC classes** (`Classes/NPC/`) while Retainers can be **any class** (Core or NPC). When assigning slots to **PCs** of any class, a Status `60` patron can grant improved rights to **3 PCs** (`1` Retainer + `2` Servants), with the major restriction that **only 1 (the Retainer) can be armed** (Servants do not receive armed weapon carry rights). Each Retainer or Servant may either be **assigned to any PC** or **defined by the player as an appropriate person for their role**.
+  - *Social Status Track (Starting Social Table):* Servants scale **`+1` per 5 Status** starting at Status `55` (`1` at `55`, `2` at `60`, `3` at `65`, `4` at `70`, `5` at `75`, `6` at `80`, `7` at `85`, `8` at `90`), while Retainers scale **`+1` per 10 Status** starting at Status `60` (`1` at `60–65`, `2` at `70–75`, `3` at `80–85`, `4` at `90`). **NPC-Only Class Restriction:** For **NPCs**, Servants use **NPC classes** (`Classes/NPC/`) while Retainers can be **any class** (Core or NPC). When assigning slots to **PCs** of any class, a Status `60` patron can grant improved rights to **3 PCs** (`1` Retainer + `2` Servants), with the major restriction that **only 1 (the Retainer) can be armed** (Servants do not receive armed weapon carry rights). Each Retainer or Servant may either be **assigned to any PC** or **defined by the player as an appropriate person for their role**.
   - *Influence Class Track (Noble, Merchant, Grey Marketeer):* Gain **+1 Bonus Retainer at Lv 1, +2 at Lv 5, and +3 at Lv 10** (on top of any Social Status retainers).
 - **GM-Controlled Loyal Subordinates (No Forced Damage Shift):** Retainers and Servants are **loyal people to the owning player**, **played by the Game Master**, with the player able to give **free orders by voice** for the GM to implement. Retainers do **not** passively intercept or soak incoming combat damage.
 - **The Part-Time PC Retainer Option & Assigned PC Roles:** A PC may expend **1 Retainer Slot** to place **one (1) other player character** onto the house payroll as a part-time retainer (or assign a Servant/Retainer role from their Starting Social table to another PC). **Mutual Consent & Upward-Only PC Benefits:** PC-granted Retainer/Servant status and equipment levels **only apply when both players agree, and either player can end or remove the arrangement at any time**. Assigning a Servant or Retainer role to a PC **never decreases** their own Status or equipment access: (1) their effective Status increases to the granting player's Retainer (`Employer - 20`) or Servant (`Employer - 30`, floor `16`) level **if it is higher than their base Status**, and (2) they gain access to better equipment reflecting what that Retainer/Servant would have (using the patron's `()` Quality replacement), with **the granting PC determining what is acceptable** for that character to access. They also receive house livery, **Retainer weapon carry rights** (any normal `1d6` weapon **except a rapier**—only Retainers, not Servants, may be armed), and covered Spire transit tolls (see *Retainers, Hirelings & Institutional Support*).

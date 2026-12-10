@@ -30,8 +30,8 @@
   - **The 3-Step Social Class Rule:** Your personal Social Status can be **no more than 3 class tiers lower** than the target social bracket of your primary clientele. You must possess enough social capital and credibility to interact with the buyers you cater to:
     - *Selling to Standard Merchants (Status 30–50):* Minimum **Status $\le 0$ (Non-Citizen / Warrens)**.
     - *Selling to Lesser Nobles (Status 55–65) or Merchant Houses (55–70):* Minimum **Status 5–15 (Unskilled Physical Day Labor)**.
-    - *Selling to Standard Nobles (Status 65–80):* Minimum **Status 20–30 (Apprentices / Recruits)**.
-    - *Selling to Wall Merchants (Status 80–90) & Great Houses (Status 85–95):* Minimum **Status 30+ (Standard Merchant / Master Broker)**.
+    - *Selling to Standard Nobles (Status 65–80):* Minimum **Status 15–30 (Apprentices / Recruits)**.
+    - *Selling to Wall Merchants (Status 75–90) & Great Houses (Status 85–95):* Minimum **Status 30+ (Standard Merchant / Master Broker)**.
 - **Typical Social Class & Backing:** Warrens Resident (Status $\le 0$) to Master Broker / Shadow Guildmaster (Status 30+). While lacking hereditary noble title or corporate guild legitimacy, they command intense loyalty from street gangs, corrupt ward gatekeepers, desperate smugglers, and illicit artisans.
 ### Custom, Pricing Floors & Market Protection (The 80% & 90% Rules) Custom, Pricing Floors & Market Protection (The 80% & 90% Rules)
 

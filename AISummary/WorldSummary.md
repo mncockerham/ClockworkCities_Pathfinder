@@ -23,6 +23,7 @@
 | **4** | **[04_SpireStructureAndLaws.md](World/04_SpireStructureAndLaws.md)** | New Avalon architecture, 15 Wards, transit & tolls, Inner Warrens vs. Ward 13 Luxury Warrens, Tombs, Constables & King's Guard, **Spire Weapon & Armor Laws**, Arms Bunkers. | [World/04_NewAvalon.md](../World/04_NewAvalon.md), [World/02_WorldAndLaw.md](../World/02_WorldAndLaw.md) |
 | **5** | **[05_WorldOutsideTheSpire.md](World/05_WorldOutsideTheSpire.md)** | Frontier spectrum (shires → middle frontier → Wild West boomtowns → Orc wilds), travel lag, Spire sieges, Zone 2D airship/piracy rules, Elven territories, Neither Exposure summary. | [Rules/03_CoreSystems/TheNeither.md](../Rules/03_CoreSystems/TheNeither.md), [World/02_WorldAndLaw.md](../World/02_WorldAndLaw.md) |
 | **6** | **[06_SocialStatus.md](World/06_SocialStatus.md)** | 0–100 overlapping Social Scale, Edge costs, class mobility/falls, Noble/Merchant restrictions, `Understanding` vs. `Obligation`, coins, "Unit" pricing, 4-category resource model & Writs/Decrees. | [World/03_SocialClasses.md](../World/03_SocialClasses.md), [Rules/03_CoreSystems/ResourcesAndWealth.md](../Rules/03_CoreSystems/ResourcesAndWealth.md) |
+| **40** | **[40_equipment.md](World/40_equipment.md)** | Equipment design direction: level-driven enhancements, 5 status breaks, ORC-based armor tiers & Writs/Decrees equalization, armor modifications, themed weapons, per-class list trade-offs, and adversary attack scaling. | [Rules/04_EquipmentAndTech/EquipmentCatalog.md](../Rules/04_EquipmentAndTech/EquipmentCatalog.md) |
 
 ---
 

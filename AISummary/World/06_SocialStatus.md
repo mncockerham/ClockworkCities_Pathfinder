@@ -6,45 +6,21 @@
 
 ---
 
-## 1. The Canonical 0–100 Overlapping Social Scale `[CANON]`
+## 1. The Canonical 0–100 Overlapping Social Scale (By Edge Cost) `[CANON]`
 
-Status = wealth = backing. You must spend at your station or fall; group/house backing matters far more than personal coin.
+Status = wealth = backing. You must spend at your station or fall; group/house backing matters far more than personal coin. At character creation, spend **0–9 Edge Points** and pick **one** entry under that cost (`Status 25` = **2 pts**; all other costs = $\lceil \text{Status}/10 \rceil$; every standard start has at least `±5` room inside its band; where both a clean `x0` and a higher-cost `x5` start exist in a band, only the clean `x0` entry is listed). **Overpaid Starting Status Exemption:** Whenever an Edge Cost `C` grants a starting Status `5` points below `10 × C` (e.g., Cost `8` for `75`), the player only needs to expend a Decree/Writ when reaching the next 10-point threshold above `10 × C` (`90` instead of `80`).
 
-| Social Class | Start | End | Other |
-| --- | :---: | :---: | --- |
-| **Non-Citizens / Inner Warrens / Bonded** | `≤ 0` | `0` | No vote; see Low-Status Playability below |
-| **Penal & Indentured Restraint** | `1` | `10` | `1` Lifetime, `2` Long-Term, `3` Short-Term ≤1 yr, `4` Court Bondsman, `5` Common Indentured, `6–10` Contractual Indentured Servants in respected workshops/households |
-| **Unskilled Physical Day Labor** | `5` | `15` | |
-| **Trusted Laborers** | `11` | `25` | |
-| **Freemen / Freewomen** | `15` | `30` | |
-| **Apprentices & Military Recruits** | `20` | `30` | |
-| **Active Duty** | `25` | `35` | `Retired 30` |
-| **Officers** | `35` | `45` | `Retired 40` |
-| **Senior Officers** | `45` | `55` | `Retired 45` |
-| **Commanders** | `55` | `65` | `Retired 50` |
-| **Guild Craftsmen** | `25` | `40` | |
-| **Master Artisans** | `40` | `50` | |
-| **Guildmasters** | `45` | `55` | |
-| **Constabulary** | `40` | `50` | `Retired 40` |
-| **Constabulary Officers** | `50` | `60` | `Retired 45` |
-| **King's Guard** | `50` | `60` | `Retired 50` |
-| **King's Guard Officers** | `60` | `70` | `Retired 55` |
-| **Standard Merchants** | `30` | `50` | Runs a single business |
-| **Merchant Houses & Factors** | `55` | `70` | Runs multiple businesses, possibly across multiple Spires |
-| **Professional Organizations** | `45` | `60` | |
-| **Municipal / Ward Workers** | `30` | `40` | |
-| **Municipal / Ward Managers** | `40` | `50` | |
-| **Crown Servants** | `50` | `65` | |
-| **Academia & Students** | `40` | `50` | |
-| **Academia & Instructors** | `50` | `60` | |
-| **Academia & Administrators** | `60` | `65` | |
-| **Academia & Researchers** | `60` | `70` | |
-| **Lesser Nobility** | `55` | `65` | |
-| **Noble House Specialists** | `55` | `85` | |
-| **Standard Nobility** | `65` | `80` | Sword Rights |
-| **Wall Merchants** | `80` | `90` | Sword Rights; runs businesses across multiple Spires and may hold property/holdings outside the Spires |
-| **Great House Nobles** | `85` | `95` | Sword Rights |
-| **Sovereign Apex** | `96` | `100` | NPC; `96` Royal Ministries, `97` Great House Heads, `98` Royalty backup lines, `99` Royal Family (~40 NPCs), `100` The King |
+- **Cost 0:** `Non-Citizen / Bonded Servant` (`0`, `≤0`; Status 0 warning: PC bonded servant only, killable at will).
+- **Cost 1:** `Indentured Servant` (`5`, `1–10`; Status 1–20 warning; overpaid Cost 1 → no Decree at `10`, only at `20`), `Unskilled Day Laborer` (`10`, `5–15`; Status 1–20 warning).
+- **Cost 2:** `Trusted Laborer` (`20`, `10–25`; Status 1–20 warning), `Apprentice` (`25`, `15–30`; Status 21–25 warning), `Military Recruit` (`25`, `15–30`; Status 21–25 warning; **when assigned with higher-rank military members, treat Status as `30` for equipment and resources**), `Freeman / Freewoman` (`25`, `20–35`; Status 21–25 warning).
+- **Cost 3:** `Established Freeman / Freewoman` (`30`, `20–35`), `Military: Active Duty` (`30`, `25–35`, Ret `30`), `Guild Craftsman` (`30`, `25–40`), `Municipal / Ward Worker` (`30`, `25–40`).
+- **Cost 4:** `Military: Officer` (`40`, `35–45`, Ret `40`), `Master Artisan` (`40`, `35–50`), `Constabulary` (`40`, `35–50`, Ret `40`), `Standard Merchant` (`40`, `30–50`), `Municipal / Ward Manager` (`40`, `35–50`), `Academia: Student` (`40`, `35–50`).
+- **Cost 5:** `Military: Senior Officer` (`50`, `45–55`, Ret `45`), `Guildmaster` (`50`, `45–55`), `Constabulary Officer` (`50`, `45–60`, Ret `45`), `King's Guard` (`50`, `45–60`, Ret `50`), `Professional Organization` (`50`, `45–60`), `Academia: Instructor` (`50`, `45–60`).
+- **Cost 6:** `Military: Commander` (`60`, `55–65`, Ret `50`), `King's Guard Officer` (`60`, `55–70`, Ret `55`), `Merchant House Factor` (`60`, `55–70`), `Crown Servant` (`60`, `50–65`), `Academia: Administrator` (`60`, `55–65`), `Academia: Researcher` (`60`, `55–70`), `Lesser Noble` (`60`, `55–65`; no Sword Rights), `Noble House Specialist (Junior)` (`60`, `55–85`).
+- **Cost 7:** `Standard Noble` (`70`, `65–80`; Sword Rights), `Noble House Specialist (Established)` (`70`, `55–85`).
+- **Cost 8:** `Noble House Specialist (Premier)` (`80`, `55–85`), `Wall Merchant` (`80`, `75–90`; Sword Rights).
+- **Cost 9:** `Great House Noble` (`90`, `85–95`; Sword Rights).
+- **NPC Only:** `Sovereign Apex` (`96–100`: `96` Royal Ministries, `97` Great House Heads, `98` Royalty backup lines, `99` Royal Family [~40 NPCs], `100` The King).
 
 ### Notes
 
@@ -61,12 +37,12 @@ Status = wealth = backing. You must spend at your station or fall; group/house b
 
 ## 2. Class Membership, Mobility & Restrictions `[CANON]`
 
-- **How Class Is Held:** Noble/Royal = hereditary (birth, marriage, or explicit Royal Decree—wealth or office alone never grants nobility). Merchant tiers reflect intentional major leaps in scale: **Standard Merchants** (`30–50`) run a single business, **Merchant Houses** (`55–70`) run multiple businesses (possibly across multiple Spires), and **Wall Merchants** (`80–90`) run businesses across multiple Spires and may hold property/holdings outside the Spires. Military, University, and Government depend on active service or employment.
+- **How Class Is Held:** Noble/Royal = hereditary (birth, marriage, or explicit Royal Decree—wealth or office alone never grants nobility). Merchant tiers reflect intentional major leaps in scale: **Standard Merchants** (`30–50`) run a single business, **Merchant Houses** (`55–70`) run multiple businesses (possibly across multiple Spires), and **Wall Merchants** (`75–90`) run businesses across multiple Spires and may hold property/holdings outside the Spires. Military, University, and Government depend on active service or employment.
 - **Parental Status:** Children within each band hold a functional Status **5 points below their parents** until they earn their own Status—used **only for interactions**; for all other purposes (group membership, privileges, and resources), treat them at their parents' Status. Marriage or formal adoption can confer any Edge-purchased Status.
 - **Dual Status & Buying Higher Status:** On active duty, operational rank governs; off duty, the PC chooses which Status to present. Buying higher Status offers two paths: **Disowned/Unknown** (no group obligation, resources from assumed played Status) or **Serving** (resources from purchased Status, bound by both groups' rules). PCs who complete long-term service retire to their chart's Retired Status, unless they bought higher birth Status at creation.
 - **Reflected Status:** Full-time retainers = `Employer Status - 20`; domestic household servants = `Employer Status - 30` (floor `Status 16`).
 - **Residential Mobility:** Citizens may live in Ward 13 or lower if they afford lease and upkeep; changing residence does not itself change legal class.
-- **Starting & Rising Status:** Players buy starting Status at **`10 × Edge Cost`**. During play, a PC may rise up to **`+9` Status** (within their current 10-point band) whenever allowed by their current group and supported by the story. Crossing each full **10-point Status threshold** costs **1 Standard Royal Decree** from **`10` to `50`**, and **1 Greater Royal Decree** at **`60` and above** (multi-step jumps absorb future Decrees in escrow until paid). This Decree cost covers Status only and **does not include the cost or requirements of joining a new group**. Players who bought higher dormant Status at creation control when and how to reclaim it. Rising is admired; falling is scorned.
+- **Starting & Rising Status:** Players spend **0–9 Edge Points** to choose an entry from the **Status Options by Edge Cost** table (`Status 25` = 2 pts; all others = $\lceil \text{Status}/10 \rceil$; `±5` buffer inside standard bands). During play, a PC may rise up to **`+9` Status** (within their current 10-point band) whenever allowed by their current group and supported by the story. Crossing each full **10-point Status threshold** costs **1 Standard Royal Decree** from **`10` to `50`**, and **1 Greater Royal Decree** at **`60` and above** (multi-step jumps absorb future Decrees in escrow until paid). This Decree cost covers Status only and **does not include the cost or requirements of joining a new group**. Players who bought higher dormant Status at creation control when and how to reclaim it. Rising is admired; falling is scorned.
 - **Two Forms of the Fall (Swift & Public):** (1) **Social Censure** (crime or severe taboo → disavowal & stripped titles), or (2) **Unpaid Bills & Complete Abandonment** (circle refuses to float debts → forced liquidation & move to a lower ward). Fallen Nobles may drop into Merchant class (noble title ends) and usually relocate to another Spire.
 - **Focused + Open Influence Networks:** **Noble**, **Merchant**, and **Grey Marketeer** use the **Focused + Open** `Understanding` split (`5→10` class-aligned Focused slots + `CHA + 1/2` Open slots; see `Rules/02_SkillsAndFeats/Skills.md`).
 - **Ward Access & Escort:** Anyone accompanied by a companion meeting a ward's entry status (or holding a formal summons) enters freely if group tolls/fees are covered.
@@ -117,7 +93,7 @@ Status = wealth = backing. You must spend at your station or fall; group/house b
 - **No Personal Ownership (Group Stewardship):** True personal ownership is not a thing—possessions are **resources your sponsoring group has granted you access to use**. Your baseline resource access is set by **Social Class** and **Character Class / Level**. **Writs** represent your group granting additional resources beyond that baseline; your group can **add to, subtract from, or completely revoke any of these resources** (base or Writ-granted) whenever they feel justified to do so.
 - **Automatic Lifestyle & Recognition:** Housing, meals, clothes, ward tolls, legal `1d4` knife, and Fair Steel `1d6` dueling blade (with Sword Rights) are free/automatic; home-ward expenses run on recognition (or house-reimbursed coin outside home wards). **Livery, Badges & Signet Rings** (`Status > 60` personal signets; false status = shame/fines/prison/execution) never take gear slots.
 - **Unified `Item / Quality` + `Share` Model (Starting Social + Core Class):**
-  1. **Starting Social (`Cost 0–9`, `Status 0–90`):** Sets starting **`Share`** (`2–200 gp/mo`, scaling **per Status point** by `+5 W` to `+5 gp / pt` so every Status change is tangible), base **`Quality`** (`floor(Cost / 2)` = `0–4`; Cost `6+` uses `Q(Q-1)` where Servants/Retainers take the `()` value), starting **`Consumables`** (`0–4`), and **`Retainers / Servants`** (`0/0` at Cost `0–5`; `1/2` at `60`, `2/4` at `70`, `3/6` at `80`, `4/8` at `90`). **Unsponsored Low-Status Swapping (`Status 0–20`):** Unsponsored Status `0` has no armory swapping (scavenge/patron only), Status `10` swaps `Q1` mundane only, Status `20` swaps `Q1–Q2` in home ward (`Status 30+` or any PC Servant/Retainer swaps normally).
+  1. **Starting Social (By 5s, `Status 0–90`, `Edge Cost 0–9`):** Sets starting **`Share`** (`2–200 gp/mo`, scaling **per Status point** by `+4 W` to `+5 gp / pt` so every Status change is tangible), base **`Quality`** (`0` at `0–15`, `1` at `20–35`, `2` at `40–55`, `3(2)` at `60–75`, `4(3)` at `80–90`; Servants/Retainers take the `()` value), starting **`Consumables`** (`0` at `0–10`, `1` at `15–30`, `2` at `35–60`, `3` at `65–80`, `4` at `85–90`), **`Retainers`** (`1–4` at `60 / 70 / 80 / 90`), and **`Servants`** (`+1` per 5 Status starting at `55`: `1` at `55`, `2` at `60`, …, `8` at `90`). Round down to the nearest 5 for in-play Status between 5s. **Unsponsored Low-Status Swapping (`Status 0–25`):** Unsponsored Status `0` has no armory swapping (scavenge/patron only), Status `5–10` swaps `Q1` mundane only, Status `15–25` swaps `Q1–Q2` in home ward (`Status 30+`, any PC Servant/Retainer, or Military Recruits assigned with higher-rank military members swap normally).
   2. **Core Class Row (`Lv 1–10`):** Adds **`Share`**, **`Item / +Quality`** (`1–10` / `1–10`, min `1`, cap `10`) across **Base Defence** (`1` item only: Armor *or* Shield *or* Reactive Defense), **Offence**, **Other**, and **Class `Other`** (Soldier 2nd weapon; Rifleman/Marksman ranged slot), plus **`Consumables`** (`X` auto-restocked items of Lv `≤ Y`). **`Item` (`1–10`)** unlocks enhancements (`+1`, `+1 Striking`, `+1 Armor`, `+1 Resilient`, `+2 Striking`) on **any** gear whose base Quality you meet; **`Quality` (`1–10`)** gates **equipment type** (`Q1–2` peasant levy arms/bows/leather → `Q3–5` mail/splint/breastplate & crossbows → `Q6+` half/full plate & Neither guns).
   3. **`Share` Firewall & Expedition Rules:** Pure discretionary prestige/bribe/travel cash—never pays for `Consumables`. Inside the Spire, **any `List` items bought with `Share` are immediately turned in to the house** (not kept personally unless granted via slots/Writ). Weapon/armor **enhancements** cost **`×3`** baseline (basic gear/food stay low). On expeditions, PCs may only spend **over `2 × Share`** on items if **replacing damaged/destroyed items** (if no high-status PC is present, the Storyteller assigns an NPC leader whose limit governs purchases; all expedition gear/coin returns to the group).
 - **Group Writs, Decrees, Honors, Positions & Punishments:**

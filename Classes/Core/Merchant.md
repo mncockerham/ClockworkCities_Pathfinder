@@ -11,7 +11,7 @@
 *The financiers, trade factors, caravan masters, and Wall Merchant scions whose coin and contracts move the world.*
 
 - **In-World Identity:** Accredited factors of the Merchant Guilds, independent overland traders running Peasant Path routes, bank underwriters, or scions of the Wall Merchant dynasties owning airship fleets above the Aither line. They wield social leverage, institutional backing, contractual authority, and economic incentives rather than brute steel or volatile tech.
-- **Required Social Class & Backing:** Must be **Merchant Houses & Factors (`55–70`)**, **Wall Merchants (`80–90`)**, or **any Noble** (Lesser, Standard, or Great House). They command substantial liquid wealth, credit lines, cargo manifests, and institutional backing.
+- **Required Social Class & Backing:** Must be **Merchant Houses & Factors (`55–70`)**, **Wall Merchants (`75–90`)**, or **any Noble** (Lesser, Standard, or Great House). They command substantial liquid wealth, credit lines, cargo manifests, and institutional backing.
 - **Focused + Open Contact Architecture:**
   - **Focused Sphere (Business, Trade Guilds, Banking & Logistics):** Guild masters, freight line captains, warehouse foremen, bank underwriters, and artisan factors.
   - **Open / Cross-Sphere Reach:** Investing in political lobbying and aristocratic cartels (Nobles) or covert back-alley shipping and fence networks (Grey Marketeers).

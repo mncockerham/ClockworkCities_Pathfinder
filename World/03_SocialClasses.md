@@ -43,7 +43,7 @@ Holding high social status provides undeniable physical and social access, but d
 In Spire jurisprudence, the division of **Sword Rights** is absolute:
 - **Firm Law & Custom (Zero Loopholes):** Custom and Spire statutes are rigid and unwavering. There are **no clever legal workarounds, special registry loopholes, or backdoor exceptions**—Sword Rights belong strictly to legal title/class, never merely to raw Status score:
   - **Lesser Nobility (Status 55–65):** Do **NOT** have sword rights under any circumstances. They cannot carry dueling blades (rapiers, smallswords, court sabers) in public wards.
-  - **Standard Nobility (Status 65–80), Wall Merchants (80–90), and Great Houses (85–95):** Hold full legal sword rights and the recognized right to open-carry dueling swords in public wards.
+  - **Standard Nobility (Status 65–80), Wall Merchants (75–90), and Great Houses (85–95):** Hold full legal sword rights and the recognized right to open-carry dueling swords in public wards.
 - **No Compromise on Class Prerogatives:** Lesser nobles who attempt to carry a dueling blade by buying honorary military titles, claiming civil magistrate exemptions, or inventing novel pretexts will have the weapon confiscated on the spot and face public censure from the King's Guard. Class privileges are jealously guarded by the higher nobility, and the Crown permits no blurring of these lines.
 
 ### Social Status Follows the Family & Household
@@ -102,7 +102,7 @@ When a character holds dual statuses, the following rules apply:
   - A player character **can deliberately purchase a higher Social Class at character creation than the station they currently inhabit** (e.g. paying the Edge Points for Wall Merchant or Noble while starting play living in the Warrens or serving as an enlisted private).
   - **Player Controls How & When Proper Status is Reclaimed:** The player retains complete control over how and when their character reclaims their proper status. Whenever the player decides their character's redemption arc reaches its turning point (producing a hidden signet ring, settling an old family debt, or revealing their true heritage), their full purchased status is restored without Storyteller gatekeeping.
 - **Starting & Rising Status (Decree Gate & Escrow Rule):**
-  - Players buy starting Status at **`10 × Edge Cost`** (`0–90`). During play, a PC may rise up to **`+9` Status** within their current 10-point band whenever allowed by their current group and supported by the story.
+  - Players spend **0 to 9 Edge Points** to choose an entry from the **Status Options by Edge Cost** table below (setting both their starting group and starting Status from `0` to `90`). During play, a PC may rise up to **`+9` Status** within their current 10-point band whenever allowed by their current group and supported by the story.
   - Crossing each full **10-point Status threshold** costs **1 Standard Royal Decree** from **`10` to `50`**, and **1 Greater Royal Decree** at **`60` and above** (multi-step jumps absorb future Decrees **in escrow** until paid). This Decree cost covers Status only and **does not include the cost or requirements of joining a new group**. *(Reclaiming dormant Status already paid for at character creation requires no Decree).*
 
 ### Class Social Prerequisites
@@ -129,45 +129,90 @@ Because institutional backing anchors status, leaving a service or guild alters 
 
 ---
 
-## 3. The 0–100 Social Class Hierarchy
+## 3. The 0–100 Social Class Hierarchy (By Edge Cost)
 
-Neighboring bands overlap across the 0–100 scale, while hard legal prerogatives (votes, guild charters, Sword Rights) stay strictly bound to legal title and class.
+Neighboring bands overlap across the 0–100 scale, while hard legal prerogatives (votes, guild charters, Sword Rights) stay strictly bound to legal title and class. At character creation, spend **0 to 9 Edge Points** and choose one entry under that Edge Cost (`Status 25` is priced at **Edge Cost 2**; all other costs follow $\lceil \text{Status} / 10 \rceil$). Where a band has both a clean `x0` starting Status and a higher-cost `x5` start, only the clean `x0` entry is listed. *(If an entry ever costs an Edge tier `5` points above its starting Status—e.g., Cost `8` for Status `75` or Cost `1` for Status `5`—the player only needs to expend a Royal Decree/Writ when reaching the next 10-point threshold above `10 × Edge Cost`, such as `90` instead of `80`.)*
 
-| Social Class | Start | End | Other |
+#### Edge Cost 0
+| Name | Starting Status | Status Range | Notes |
 | --- | :---: | :---: | --- |
-| **Non-Citizens / Inner Warrens / Bonded** | `≤ 0` | `0` | No vote; see Low-Status Playability |
-| **Penal & Indentured Restraint** | `1` | `10` | `1` Lifetime, `2` Long-Term, `3` Short-Term ≤1 yr, `4` Court Bondsman, `5` Common Indentured, `6–10` Contractual Indentured Servants in respected workshops/households |
-| **Unskilled Physical Day Labor** | `5` | `15` | |
-| **Trusted Laborers** | `11` | `25` | |
-| **Freemen / Freewomen** | `15` | `30` | |
-| **Apprentices & Military Recruits** | `20` | `30` | |
-| **Active Duty** | `25` | `35` | `Retired 30` |
-| **Officers** | `35` | `45` | `Retired 40` |
-| **Senior Officers** | `45` | `55` | `Retired 45` |
-| **Commanders** | `55` | `65` | `Retired 50` |
-| **Guild Craftsmen** | `25` | `40` | |
-| **Master Artisans** | `40` | `50` | |
-| **Guildmasters** | `45` | `55` | |
-| **Constabulary** | `40` | `50` | `Retired 40` |
-| **Constabulary Officers** | `50` | `60` | `Retired 45` |
-| **King's Guard** | `50` | `60` | `Retired 50` |
-| **King's Guard Officers** | `60` | `70` | `Retired 55` |
-| **Standard Merchants** | `30` | `50` | Runs a single business |
-| **Merchant Houses & Factors** | `55` | `70` | Runs multiple businesses, possibly across multiple Spires |
-| **Professional Organizations** | `45` | `60` | |
-| **Municipal / Ward Workers** | `30` | `40` | |
-| **Municipal / Ward Managers** | `40` | `50` | |
-| **Crown Servants** | `50` | `65` | |
-| **Academia & Students** | `40` | `50` | |
-| **Academia & Instructors** | `50` | `60` | |
-| **Academia & Administrators** | `60` | `65` | |
-| **Academia & Researchers** | `60` | `70` | |
-| **Lesser Nobility** | `55` | `65` | |
-| **Noble House Specialists** | `55` | `85` | |
-| **Standard Nobility** | `65` | `80` | Sword Rights |
-| **Wall Merchants** | `80` | `90` | Sword Rights; runs businesses across multiple Spires and may hold property/holdings outside the Spires |
-| **Great House Nobles** | `85` | `95` | Sword Rights |
-| **Sovereign Apex** | `96` | `100` | NPC; `96` Royal Ministries, `97` Great House Heads, `98` Royalty backup lines, `99` Royal Family (~40 NPCs), `100` The King |
+| **Non-Citizen / Bonded Servant** | `0` | `≤0` | **Gameplay Warning (Status 0):** Non-citizen, no vote; viable only as a bonded servant to another PC (bond-holder may kill you at will; any Status-loss offense = execution unless bond-holder absorbs penalty). |
+
+#### Edge Cost 1
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Indentured Servant** *(Penal & Indentured)* | `5` | `1–10` | **Gameplay Warning (Status 1–20):** Viewed as untrustworthy and closely watched in polite society; hard to play unless another PC employs you as a Servant. (`1` Lifetime, `2` Long-Term, `3` Short-Term ≤1 yr, `4` Court Bondsman, `5` Common Indentured, `6–10` Contractual Indentured Servants). *Overpaid Cost 1 (`5`): no Decree needed to reach `10`, only at `20`.* |
+| **Unskilled Day Laborer** | `10` | `5–15` | **Gameplay Warning (Status 1–20):** Viewed as untrustworthy and closely watched in polite society; hard to play unless another PC employs you as a Servant. |
+
+#### Edge Cost 2
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Trusted Laborer** | `20` | `10–25` | **Gameplay Warning (Status 1–20):** Viewed as untrustworthy and closely watched in polite society; hard to play unless another PC employs you as a Servant. |
+| **Apprentice** | `25` | `15–30` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. |
+| **Military Recruit** | `25` | `15–30` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. **When assigned with higher-rank military members, treat Status as `30` for equipment and resources.** |
+| **Freeman / Freewoman** | `25` | `20–35` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. |
+
+#### Edge Cost 3
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Established Freeman / Freewoman** | `30` | `20–35` | Independent skilled tradesfolk lacking guild or house backing. |
+| **Military: Active Duty** | `30` | `25–35` | Retired `30`. |
+| **Guild Craftsman** | `30` | `25–40` | Permanent craft status once earned. |
+| **Municipal / Ward Worker** | `30` | `25–40` | Active employment only. |
+
+#### Edge Cost 4
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Military: Officer** | `40` | `35–45` | Retired `40`. |
+| **Master Artisan** | `40` | `35–50` | Permanent craft status once earned. |
+| **Constabulary** | `40` | `35–50` | Retired `40`. |
+| **Standard Merchant** | `40` | `30–50` | Runs a single business. |
+| **Municipal / Ward Manager** | `40` | `35–50` | Active employment only. |
+| **Academia: Student** | `40` | `35–50` | Active enrollment. |
+
+#### Edge Cost 5
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Military: Senior Officer** | `50` | `45–55` | Retired `45`. |
+| **Guildmaster** | `50` | `45–55` | Permanent craft status; commands a ward livery company. |
+| **Constabulary Officer** | `50` | `45–60` | Retired `45`. |
+| **King's Guard** | `50` | `45–60` | Retired `50`. |
+| **Professional Organization** *(Civil Servant / Licensed Professional)* | `50` | `45–60` | Licensed specialist, barrister, surveyor, or civil professional. |
+| **Academia: Instructor** | `50` | `45–60` | Active appointment. |
+
+#### Edge Cost 6
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Military: Commander** | `60` | `55–65` | Retired `50`. |
+| **King's Guard Officer** | `60` | `55–70` | Retired `55`. |
+| **Merchant House Factor** | `60` | `55–70` | Runs multiple businesses, possibly across Spires; eligible for Merchant class. |
+| **Crown Servant** | `60` | `50–65` | Active employment only. |
+| **Academia: Administrator** | `60` | `55–65` | Active appointment. |
+| **Academia: Researcher** | `60` | `55–70` | Active appointment. |
+| **Lesser Noble** | `60` | `55–65` | **No Sword Rights**; eligible for Merchant class (not Noble class). |
+| **Noble House Specialist (Junior)** | `60` | `55–85` | Attached to a Standard Noble or higher household. |
+
+#### Edge Cost 7
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Standard Noble** | `70` | `65–80` | **Sword Rights**; eligible for Noble & Merchant classes. |
+| **Noble House Specialist (Established)** | `70` | `55–85` | Attached to a Standard Noble or higher household. |
+
+#### Edge Cost 8
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Noble House Specialist (Premier)** | `80` | `55–85` | Attached to a Standard Noble or higher household. |
+| **Wall Merchant** | `80` | `75–90` | **Sword Rights**; multi-Spire businesses & outside holdings; eligible for Merchant class. |
+
+#### Edge Cost 9
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Great House Noble** | `90` | `85–95` | **Sword Rights**; eligible for Noble & Merchant classes. |
+
+#### NPC Only
+| Name | Starting Status | Status Range | Notes |
+| --- | :---: | :---: | --- |
+| **Sovereign Apex** | `96–100` | `96–100` | NPC only (`96` Royal Ministries, `97` Great House Heads, `98` Royalty backup lines, `99` Royal Family [~40 NPCs], `100` The King). |
 
 ---
 
@@ -184,14 +229,15 @@ Neighboring bands overlap across the 0–100 scale, while hard legal prerogative
 
 ---
 
-### Working Free Citizens (5 to 30)
+### Working Free Citizens (5 to 35)
 
 | Status | Station & Classification | Legal Standing & Setting Realities |
 | :---: | :--- | :--- |
 | **5–15** | **Unskilled Physical Day Labor** | Brute muscle with no sensitive trust: ditch diggers, rubble movers, scrap carriers, field weeders, hand-carters. Full free citizen status. |
-| **11–25** | **Trusted Laborers** | Labor requiring tool familiarity, machinery care, or personal reliability: dock stevedores, boiler stokers, warehouse inventory movers, Spire cable riggers. |
-| **15–30** | **Freemen / Freewomen (Unaffiliated)** | Independent skilled tradesfolk (carpenters, seamstresses, freelance mechanics, teamsters) who lack guild or house backing. |
-| **20–30** | **Apprentices & Military Recruits** | Registered trade guild apprentices and enlisted recruits in the Crown Army or Ward Watch. Formal institutional backing begins here. |
+| **10–25** | **Trusted Laborers** | Labor requiring tool familiarity, machinery care, or personal reliability: dock stevedores, boiler stokers, warehouse inventory movers, Spire cable riggers. |
+| **15–30** | **Apprentices** | Registered trade guild apprentices beginning formal institutional craft backing. |
+| **15–30** | **Military Recruits** | Enlisted recruits in the Crown Army or Ward Watch. **When assigned with higher-rank military members, treat Status as `30` for equipment and resources.** |
+| **20–35** | **Freemen / Freewomen (Unaffiliated)** | Independent skilled tradesfolk (carpenters, seamstresses, freelance mechanics, teamsters) who lack guild or house backing. |
 
 ---
 
@@ -200,32 +246,32 @@ Neighboring bands overlap across the 0–100 scale, while hard legal prerogative
 #### 1. Guilds (25 to 55)
 *Craft status is permanent once earned; craftsmen always retain their status:*
 - **25–40 — Guild Craftsmen:** Registered guild journeymen and workshop craftspeople.
-- **40–50 — Master Artisans:** Recognized master artisans, shop foremen, and technical patent holders.
+- **35–50 — Master Artisans:** Recognized master artisans, shop foremen, and technical patent holders.
 - **45–55 — Guildmasters:** Leaders commanding an entire trade livery company within a Ward.
 
 #### 2. Military, Constabulary & King's Guard (25 to 70)
 *Long-term service retires to the Retired Status shown on the chart:*
 - **Military:** **Active Duty (`25–35`, Retired `30`)**, **Officers (`35–45`, Retired `40`)**, **Senior Officers (`45–55`, Retired `45`)**, **Commanders (`55–65`, Retired `50`)**.
-- **Constabulary:** **Constabulary (`40–50`, Retired `40`)**, **Constabulary Officers (`50–60`, Retired `45`)**.
-- **King's Guard:** **King's Guard (`50–60`, Retired `50`)**, **King's Guard Officers (`60–70`, Retired `55`)**.
+- **Constabulary:** **Constabulary (`35–50`, Retired `40`)**, **Constabulary Officers (`45–60`, Retired `45`)**.
+- **King's Guard:** **King's Guard (`45–60`, Retired `50`)**, **King's Guard Officers (`55–70`, Retired `55`)**.
 
-#### 3. Professional Organizations, Crown Servants & Academia (40 to 70)
-- **Professional Organizations (`45–60`):** Licensed surveyors, barristers, assayers, and chartered specialists.
-- **Crown & Municipal Officials (`30–65`):** **Municipal / Ward Workers (`30–40`)**, **Municipal / Ward Managers (`40–50`)**, and **Crown Servants (`50–65`)** (active employment only).
+#### 3. Professional Organizations, Crown Servants & Academia (25 to 70)
+- **Professional Organizations (`45–60`):** Licensed surveyors, barristers, assayers, civil servants, investigators, and chartered specialists.
+- **Crown & Municipal Officials (`25–65`):** **Municipal / Ward Workers (`25–40`)**, **Municipal / Ward Managers (`35–50`)**, and **Crown Servants (`50–65`)** (active employment only).
 - **Legal Visitors (Foreigners):** Legal, documented visitors are assigned a Status relative to their Status in their own country.
-- **Academia (`40–70`):** **Students (`40–50`)**, **Instructors (`55–60`)**, **Administrators (`60–65`)**, **Researchers (`60–70`)**.
+- **Academia (`35–70`):** **Students (`35–50`)**, **Instructors (`45–60`)**, **Administrators (`55–65`)**, **Researchers (`55–70`)**.
 
 ---
 
 ### The Merchant Spectrum (Three Intentional Scale Jumps)
 
-The jumps between **Standard Merchants (`30–50`)**, **Merchant Houses (`55–70`)**, and **Wall Merchants (`80–90`)** are intentional—each marks a major structural leap in commercial scale:
+The jumps between **Standard Merchants (`30–50`)**, **Merchant Houses (`55–70`)**, and **Wall Merchants (`75–90`)** are intentional—each marks a major structural leap in commercial scale:
 
 | Status | Merchant Tier | Economic Scope & Scale |
 | :---: | :--- | :--- |
 | **30–50** | **Standard Merchants** | Runs a **single business** (shop, inn, trade counter, or single local route). |
 | **55–70** | **Merchant Houses & Factors** | Runs **multiple businesses**, possibly spanning multiple Spires, holding wholesale contracts and cargo fleets. |
-| **80–90** | **Wall Merchants** | Sovereign-chartered dynasties running **businesses across multiple Spires** and holding **property/holdings outside the Spires** (land concessions, mines, airship armadas). Holds **Sword Rights**. |
+| **75–90** | **Wall Merchants** | Sovereign-chartered dynasties running **businesses across multiple Spires** and holding **property/holdings outside the Spires** (land concessions, mines, airship armadas). Holds **Sword Rights**. |
 
 ---
 
