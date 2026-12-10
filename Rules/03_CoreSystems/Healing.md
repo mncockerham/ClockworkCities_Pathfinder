@@ -110,8 +110,7 @@ Once combat ends (initiative drops, adrenaline fades, and the scene resolves):
 3. **Verify & Record Health Tier Penalties on Character Sheet:**
    - Check the resulting health tiers:
      - **Critical Tier Punctured:** If Current Critical HP took damage, verify and record the appropriate **minor anatomical trauma penalty** (Section 7, e.g., clumsy, enfeebled, or speed penalty).
-     - **Mortal Tier Punctured:** If Current Mortal HP took damage, verify and record the appropriate **major anatomical trauma penalty** (Section 7).
-     - **Dropped to 0 HP:** If completely reduced to 0 HP, record the **direct attribute penalty** (Section 7, e.g., –2 to primary physical/mental attributes).
+     - **Mortal Tier Punctured:** If Current Mortal HP took damage, verify and record the appropriate **major anatomical trauma penalty** and any **direct attribute penalty** (Section 7, e.g., –2 to primary physical/mental attributes).
 4. **Reset Active Combat Box:**
    - Erase the **Total Damage** and **Nonlethal Pool** tallies.
    - Recalculate and write down the new **Available HP** ($=\text{Current Regular} + \text{Current Critical} + \text{Current Mortal}$) for the next encounter.
@@ -125,12 +124,7 @@ Across the Great Spires, military cohorts, airship crews, and outland expedition
 
 In Victorian Spire healthcare, medical roles are divided across three clear social and operational tiers:
 1. **Tier 1 — The Doctor / Medical Researcher (Scholar Class):** High academic fellows and university chairs (Academia, Status 55–70). They design and operate expensive clinical clockwork technology (heart-lung dynamos, vacuum distillation towers, cellular diagnostic meters) and synthesize the most refined elixirs in pristine cleanrooms. They perform long-term inpatient surgeries in established medical facilities (clearing Critical/Mortal trauma during 2-day or 1-week inpatient care), but rarely venture into field trenches.
-2. **Tier 2 — The Paramedic / Clinic Worker & Spore-Cultivator (Chirurgeon Class):** Hands-on medical workhorses, spore-brewers, and triage directors (Guild Craftsmen & Master Artisans, Status 25–55).
-   - **Spellcaster Chassis & Analytical Defense:** Operates on an unarmored/simple weapon chassis, calculating threat corridors mentally so that **Intelligence replaces Dexterity for Armor Class (AC)** ($10 + \text{Prof} + \text{INT}$) with no Dex cap.
-   - **Neither-Bio Resonance:** In the Neither, Warrens, or Wilds, symbiotic fungal acclimation replaces **Dexterity with Intelligence** for all DEX skills (Stealth, Thievery, Acrobatics) and **Strength with Wisdom** for all STR skills (Athletics).
-   - **Clockwork Micro-Drone Horde:** Deploys miniature brass scuttlers and winged syringe-drones to administer 2-action field triage injections at range (30 ft) and absorb single lethal hits via a 1/round Reaction (`[R]`) ($2 \times \text{INT}$ damage absorbed; $2 \times \text{Level}$ daily uses).
-   - **Hemostatic Coagulant Spray (First Aid Check):** Pressurized fibrin spray ends persistent bleed damage on a First Aid (Medicine/Crafting) check against $\text{DC } 15 + \text{Bleed Rate}$.
-   - **Modular Daily Formulations (WIS/INT Multipliers):** Cultivates daily spore strains granting targeted damage resistance ($\text{Resistance} = 1 \times \text{WIS}$ against chosen environmental/physical damage types) and caustic solvents that strip enemy armor/DR ($2 \times \text{INT}$ on a failed save).
+2. **Tier 2 — The Paramedic / Clinic Worker & Spore-Cultivator (Chirurgeon Class):** Hands-on medical workhorses, spore-brewers, and triage directors (Guild Craftsmen & Master Artisans, Status 25–55). They operate on an unarmored technical chassis with micro-drone triage swarms, hemostatic coagulant sprays, and modular spore formulations (see the **Classes Book**, *Chirurgeon* chapter, for full class mechanics).
 3. **Tier 3 — The Emergency Responder / Corpsman (Field Medic Archetype):** Combatants (Soldiers, Scouts, Survivors) who take the Chirurgeon Dedication because Tiers 1 and 2 are dead or miles away. Their kit is brutal and practical: tourniquets, crude cautery irons, smelling salts, and emergency adrenaline auto-injectors strapped to armor. When frontline allies collapse in the mud, they drag them behind cover, slam a stim into their chest, and keep the squad fighting.
 
 ---
@@ -140,9 +134,7 @@ In Victorian Spire healthcare, medical roles are divided across three clear soci
 In a world devoid of divine miracle healing and supernatural magic:
 - **Regular Damage Only:** Field concoctions (biomedical stims, coagulant sprays, cellular tinctures) and Clockwork tech devices (pneumatic bone clamps, mechanical suture staples) **can only restore regular Damage HP**.
 - **No Instant Clinical Recovery:** Field medicine cannot instantly mend crushed viscera, realign fractured spines, or reattach severed blood vessels represented by Critical or Mortal wound steps.
-- **Emergency Exception — Adrenal Injector:** A specialized 1-charge chemical stim injector (*Equipment Catalog §3*) can chemically mask and suppress active wound penalties for 1 hour / the duration of combat, but inflicts **Fatigued / Exhaustion** post-combat until a full night's rest. Subsequent injections between fights cause severe physiological strain, dealing **1d6 direct damage** that flows through standard wound tiers into Mortal Wounds (and can cause fatal cardiac rupture).
-  - **Chirurgeon Calibration (Level 5):** A Level 5+ Chirurgeon crafts **daily doses equal to their INT modifier** without consuming infused reagents.
-  - **Improved Adrenal Injector (Level 10):** At Level 10, a Chirurgeon modifies their injectors with stabilized bio-buffers so subsequent uses deal **only a flat 2 points of damage** (instead of 1d6), preventing accidental cardiac death.
+- **Emergency Exception — Adrenal Injector:** A specialized 1-charge chemical stim injector (*Equipment Catalog §3*) masks active wound penalties for 1 hour / the duration of combat, inflicting **Fatigued** post-combat; subsequent uses between fights deal **1d6 direct damage** (reduced to flat **2 damage** by a Level 10 Chirurgeon; see *Equipment Catalog §3* and *Chirurgeon* for full calibration rules).
 - **The Chirurgeon Exception:** Trained **Chirurgeons** utilizing surgical kits, clinical cleanrooms, and extended downtime procedures can perform active convalescent care to accelerate recovery from deeper wound tiers (see Section 6.D).
 
 ---
@@ -174,8 +166,8 @@ Receiving inpatient medical care in a proper medical facility stabilizes the pat
 
 | Wound Tier | Baseline Bed Rest (Clean Environment) | Skilled Medical Attention (Daily/Weekly Treatment) | Full Inpatient Care Bonus (Hospital / Sanitarium) |
 |---|---|---|---|
-| **Critical Wounds (Step 2)** | **$\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ HP per day** (min 1) | **$\text{CON}$ HP per day** (min 1, uses full CON modifier) | **2 full days** of dedicated clinical care lifts the Trauma Ceiling and restores normal full Regular Damage recovery. |
-| **Mortal Wounds (Step 1)** | **$\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ HP per week** (min 1) | **$\text{CON}$ HP per week** (min 1, uses full CON modifier) | **1 full week** of continuous clinical surgery/monitoring lifts the Trauma Ceiling and restores normal full Regular Damage recovery. |
+| **Critical Wounds (Step 2)** | **$\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ HP per day** (min 1) | **$\lfloor \frac{1}{2} \text{Level} \rfloor + \text{CON}$ HP per day** (min 2) | **2 full days** of dedicated clinical care lifts the Trauma Ceiling and restores normal full Regular Damage recovery. |
+| **Mortal Wounds (Step 1)** | **$\lfloor \frac{1}{5} \text{Level} \rfloor + \text{CON}$ HP per week** (min 1) | **$\lfloor \frac{1}{2} \text{Level} \rfloor + \text{CON}$ HP per week** (min 2) | **1 full week** of continuous clinical surgery/monitoring lifts the Trauma Ceiling and restores normal full Regular Damage recovery. |
 
 - **Medical Attention Requirement:** Requires a character trained in Medicine or a professional Chirurgeon to spend at least 1 hour each day (or week) tending to sutures, changing sterile dressings, and monitoring vitals (DC 15 for Critical, DC 20 for Mortal).
 - **Environmental Hazard Warning:** If resting in high Neither exposure (Total Shift Score $\ge 4$), natural healing is cut by 75% or halted entirely (see *The Neither — Atmospheric Strata & Exposure Rules*). Deep recovery requires clean Aither wards, sealed airlocks, or hyperbaric sanitariums.
@@ -236,9 +228,8 @@ Clockwork Cities uses a clean, two-pool damage hierarchy: **Total Damage** and *
   - Because the nonlethal damage will dissipate rapidly after the fight, the character's underlying real biological body has only suffered superficial, easily healed regular damage—their deeper organs and bones are intact!
 
 ### B. Post-Combat Recovery of Nonlethal Damage
-- **Universal Fast Recovery:** Nonlethal damage represents temporary breathlessness, concussive disorientation, and superficial bruising rather than structural cellular destruction.
-- **1 Point Per Minute:** Once combat ends and a character can catch their breath, **all Nonlethal damage naturally heals at a rate of 1 point per minute**, regardless of character level or tier.
-  - A character carrying 15 points of nonlethal damage completely clears it in just 15 minutes of rest, restoring their effective HP back up to their true lethal HP line without expending any medical supplies.
+- **Instant Post-Combat Recovery:** Nonlethal damage represents temporary breathlessness, concussive disorientation, and superficial bruising rather than structural cellular destruction.
+- **Clears Immediately When Combat Ends:** As soon as combat ends (initiative drops and adrenaline fades), **all Nonlethal damage heals instantaneously** (deduct your Nonlethal Pool from Total Damage per Section 3.4), restoring effective HP back up to your true lethal HP line without expending medical supplies.
 
 ### C. Reaching 0 HP (Unconscious vs. Dying Boundary)
 - When **Total Damage reduces effective HP to 0**, the character is incapacitated and drops out of combat.
@@ -249,7 +240,7 @@ Clockwork Cities uses a clean, two-pool damage hierarchy: **Total Damage** and *
 
 ## 9. Negative Hit Points, Bleeding Out, and Death
 
-Clockwork Cities replaces the standard PF2e flat-check recovery system with a deterministic biological bleed-out clock based on the character's **Step Size** ($\text{Step} = \lfloor \text{Max HP} / 4 \rfloor$):
+Clockwork Cities replaces the standard PF2e flat-check recovery system with a deterministic biological bleed-out clock based on the character's **Step Size** ($\text{Step} = \lfloor \text{Max HP} / 4 \rfloor$; for characters with **$\le 16$ Max HP**, $\text{Step} = 3$, giving a Death Threshold of `6`):
 
 ### A. Entering Negative Hit Points & The Nonlethal Threshold
 - When Total Damage reduces HP to 0, incoming lethal damage drives the character into negative hit points ($-\text{HP}$).
@@ -269,6 +260,8 @@ Once lethal damage exceeds the nonlethal cushion and cuts into true negative fle
    - When Net Negative Lethal damage exceeds the Critical threshold (from $\text{Step} + 1$ up to $2 \times \text{Step}$):
    - Bleed-out dramatically accelerates: the character takes **1 point of lethal damage every minute** (10 combat rounds).
    - *Narrative effect:* Severe arterial rupture, cranial hemorrhage, or organ rupture. Rapid terminal decline requiring immediate stabilization within minutes.
+
+3. **First Aid Stabilization (Halting Bleed-Out):** An ally can spend **2 actions** (`[two-actions]`) to Administer First Aid with a **DC 15 Medicine check** (using a healer's kit, bandages, or coagulant spray) to halt the Bleed-Out Clock and stabilize the dying character at their current negative HP.
 
 ### C. Biological Death Threshold
 - A character suffers **Permanent Biological Death** when their net negative lethal damage equals the combined capacity of their **Critical and Mortal damage tiers**:
@@ -299,11 +292,4 @@ Once lethal damage exceeds the nonlethal cushion and cuts into true negative fle
 
 ## 10. Environmental & Atmospheric Interactions
 
-As established in *The Neither — Atmospheric Strata & Exposure Rules*:
-- **Neither Exposure Modulation:** Natural recuperation is directly suppressed by high Total Shift Scores:
-  - **Score 0–1.5:** 100% normal recovery.
-  - **Score 2–3.5:** 50% recovery rate.
-  - **Score 4–5:** 25% recovery rate.
-  - **Score 5.5–6:** 0 natural healing, plus (1d8 + 5) damage/day from cellular collapse (begins 24 hours after exposure).
-  - **Score 6.5+:** 0 natural healing, plus (3d8 + 10) damage/day from acute systemic collapse (begins 24 hours after exposure).
-- **Convalescence in Clean Air:** True biological recovery from deep wound steps requires access to clean native air (Aither for Types 1–3, Neither for Type 5, etc.) or pressurized hyperbaric sanatoriums.
+Natural healing and convalescence are directly suppressed by high **Total Shift Scores** ($\text{Air Shift} + \text{Food Shift}$): `0.0–1.5` = 100%, `2.0–3.5` = 50%, `4.0–5.0` = 25%, `5.5+` = 0% natural healing plus daily necrotic damage (see *The Neither — Atmospheric Strata & Exposure Rules* §5 for full tiers and recovery rules). True biological recovery from deep wound steps requires resting in your **native atmospheric layer** or a pressurized hyperbaric sanatorium.

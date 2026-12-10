@@ -52,13 +52,13 @@ Secular Victorian technology adapted for vertical spire transit, radiant electri
 
 ### 1A. The Spire Dueling Blade (The "Fair Steel" Spectrum)
 
-The legal status weapon of **Nobles**, **Wall Merchants**, and **Gentleman Officers**. Under Crown statute and high-society dueling etiquette, every dueling blade is strictly subject to the **Fair Steel Mandate**: it **cannot** be forged from performance-enhancing exotic alloys (*Niracrest*, *Mitheral*) and **cannot** possess clockwork, pneumatic, or galvanic enhancements (which legally reclassifies it as a mechanized weapon of war, revoking all dueling immunity).
+The legal status weapon of **Standard Nobles (`65–80`)**, **Wall Merchants (`75–90`)**, and **Great House Nobles (`85–95`)** *(Lesser Nobles do NOT hold Sword Rights)*. Under Crown statute and high-society dueling etiquette, every dueling blade is strictly subject to the **Fair Steel Mandate**: it **cannot** be forged from performance-enhancing exotic alloys (*Niracrest*, *Mitheral*) and **cannot** possess clockwork, pneumatic, or galvanic enhancements (which legally reclassifies it as a mechanized weapon of war, revoking all dueling immunity).
 
 Mechanically, every dueling blade deals standard mundane damage (**1d6 P, Deadly d8, Disarm, Finesse**). The vast price spectrum (**5 to 100+ gp / 5 L to 10+ N**) reflects **social fashion, hilt artistry, pedigree, and contrasting aesthetic philosophies** in polite society:
 
 1. **The Standard Fencing Blade (5 to 10 gp / 5 L to 1 N):**
    - Clean, well-tempered Arclean tool steel with a simple brass bell guard, wire-wrapped grip, and leather scabbard.
-   - Typically carried by junior military officers, aspiring merchants, and frugal duelists who want legal standing without drawing ostentatious attention.
+   - Typically carried by frugal entitled peers and pragmatic duelists who want legal standing without drawing ostentatious attention.
 2. **The "New Money" Ostentatious Fashion Blade (25 to 75 gp / 2 N, 5 L to 7 N, 5 L):**
    - Extremely popular among **Wall Merchant heirs and salon socialites**.
    - The blade is heavily etched with floral guilloché patterns, Latin legal maxims, or corporate heraldry; the crossguard is chased with gold filigree and inset with rubies, sapphires, or river pearls; the grip is carved from exotic materials most commoners have never seen—such as fossilized leviathan mammoth ivory, polished Aither ebony, or mother-of-pearl.
@@ -102,10 +102,10 @@ Sterile biomedical tools, fast-acting cell-stimulants, and biological neutralize
 |---|:---:|:---:|:---:|---|---|
 | **Chirurgeon's Surgical Kit** | 5 gp | 1 | 2 | `[PC1 p.289]` | Scalpels, bone saws, carbolic acid sprayers, arterial clamps, and gut sutures (+1 item bonus to Treat Wounds). |
 | **Cellular Restorative Serum (Lesser)** | 2 gp | L | 1 | `[PC1 p.555]` | Purified fungal enzyme stimulant (Restores 1d8 HP; stabilizes regular Damage threshold). |
-| **Cellular Restorative Serum (Moderate)** | 4 gp | L | 1 | `[PC1 p.555]` | Concentrated metabolic accelerant (Restores 2d8+5 HP; required for Critical Wound field stabilization; Wall Merchant / Great House retail tier). |
+| **Cellular Restorative Serum (Moderate)** | 4 gp | L | 1 | `[PC1 p.555]` | Concentrated metabolic accelerant (Restores 2d8+5 Regular HP; Wall Merchant / Great House retail tier; does not replace 2-day clinical stabilization for Critical Wounds). |
 | **Antitoxin Vial (Lesser)** | 2 gp | L | 1 | `[PC1 p.553]` | Broad-spectrum chemical neutralizer (+2 item bonus vs non-Neither biological venoms for 1 hour). |
 | **Adrenal Injector (Wound-Masking Chem-Stim)** | 3 gp (3 L) | L | 1 | `[New / G&G p.66]` | **Single-Charge Emergency Epinephrine Syringe (Chirurgeon / Field Medic Item):** Slammed into a wounded soldier as 1 action (costs 0 AP for a Chirurgeon). Chemically numbs deep trauma: **instantly masks and suppresses all active Critical and Mortal wound condition penalties for 1 hour (or the duration of the combat)**, allowing a mangled character to fight and move without anatomical debuffs. **Post-Combat Crash:** Once the fight concludes or the 1 hour expires, the user suffers **Exhaustion / Fatigued** until a full night's rest. **Overdose Warning:** Taking a subsequent injection between fights causes severe physiological shock, dealing **1d6 direct damage** that flows through standard wound tiers into Mortal Wounds (and can cause fatal cardiac rupture). |
-| **Adrenaline Auto-Injector (Combat Surge - Lv 7)** | 35 gp (3 N, 5 L) | L | 1 | `[New / Chirurgeon]` | **High-Density Epinephrine & Deep-Spore Catalyst *(Specialty / Writ / Mission-Issue Only — exceeds standard `(Max Item)` caps)*:** Immediate life-saving resuscitation. Grants **+15 ft Speed**, **20 temporary HP**, a **+2 status bonus to Reflex saves**, and allows a target at 0 HP (Unconscious/Dying) to instantly regain consciousness and stand as a free action with Stunned 1. Lasts 1 minute; user is Fatigued after the surge ends. |
+| **Adrenaline Auto-Injector (Combat Surge - Lv 7)** | 35 gp (3 N, 5 L) | L | 1 | `[New / Chirurgeon]` | **High-Density Epinephrine & Deep-Spore Catalyst *(Specialty / Writ / Mission-Issue Only)*:** Immediate life-saving resuscitation. Grants **+15 ft Speed**, **20 temporary HP**, a **+2 status bonus to Reflex saves**, and allows a target at 0 HP (Unconscious/Dying) to instantly regain consciousness and stand as a free action with Stunned 1. Lasts 1 minute; user is Fatigued after the surge ends. |
 | **Neither Sickness Inoculant** | 2 gp | L | 1 | `[New / PC1 p.553]` | Deep-strain Sycelium antibody tincture; grants +2 item bonus on Fortitude saves against Neither Fog Severity for 8 hours. |
 | **Antiplague Vial (Lesser)** | 2 gp | L | 1 | `[PC1 p.553]` | Carbolic antibacterial wash (+2 item bonus to Fortitude saves vs infectious spire diseases for 1 day). |
 | **Smelling Salts (Ammonia Capsule)** | 2 sp | — | 1 | `[PC1 p.290]` | Pungent ammonium salt crystal packet; revives an unconscious (non-dying) creature to awake status immediately. |
@@ -130,9 +130,9 @@ Detailed in *Ranged Weapons & Ballistics*, plus Victorian martial arms.
 | **Neither Service Arc Pistol** | 12 gp | L | 1d8 Electricity | 1 | *Ranged Weapons* | Cartridge 3 (Small, **Reload 1**), Concealable, Fatal d12, Range 40 ft (Standard constable sidearm). |
 | **Neither Revolving Arc Pistol**| 16 gp | L | 1d8 Electricity | 1 | *Ranged Weapons* | Cartridge 9 (Small, **Reload 1**), Fatal d12, Range 60 ft (9-shot rotary capacitor). |
 | **Neither Service Arc Rifle** | 14 gp | 1 | 1d10 Electricity | 2 | *Ranged Weapons* | Cartridge 3 (Medium, **Reload 2**), Fatal d12+2, Range 70 ft (Infantry arc rifle). |
-| **Neither Heavy Arc Arquebus** | 28 gp | 2 | 2d8 Electricity | 2 | *Ranged Weapons* | Cartridge 3 (Large, **Reload 3**), Fatal d12+4, Kickback, Range 150 ft. |
-| **Neither Force Breaker** | 20 gp | 2 | 2d10 Force | 2 | *Ranged Weapons* | Cartridge 3 (Large, **Reload 3**), Kickback, Range 50 ft (Crushing concussive beam). |
-| **Rapier (Salon Fencing Blade)** | 2 gp | 1 | 1d6 P | 1 | `[PC1 p.281]` | Deadly d8, Disarm, Finesse (Preferred weapon of Dandies). |
+| **Neither Heavy Arc Arquebus** | 28 gp | 2 | 2d8 Electricity | 2 | *Ranged Weapons* | Cartridge 3 (Large, **Reload 3**), Cumbersome, Fatal d12+4, Kickback, Range 150 ft. |
+| **Neither Force Breaker** | 20 gp | 2 | 2d10 Force | 2 | *Ranged Weapons* | Cartridge 3 (Large, **Reload 3**), Cumbersome, Kickback, Range 50 ft (Crushing concussive beam). |
+| **Rapier (Salon Fencing Blade)** | 5–10 gp *(Standard)* | 1 | 1d6 P | 1 | `[PC1 p.281]` | Deadly d8, Disarm, Finesse (Preferred weapon of entitled peers & Rakes; see §1A). |
 | **Truncheon / Constable Club** | 1 sp | 1 | 1d6 B | 1 | `[PC1 p.280]` | Nonlethal, Agility (Standard Ward Constable peace weapon). |
 | **Heavy Mining Pick** | 1 gp | 1 | 1d6 P | 1 | `[PC1 p.281]` | Fatal d10 (Standard tool of Dwarven and Orc tunnelers). |
 | **Brass Knuckles / Weighted Gloves** | 1 sp | L | 1d4 B | 1 | `[PC1 p.280]` | Agile, Free-Hand, Nonlethal (Pugilist & Warrens street brawlers). |
@@ -283,10 +283,10 @@ At the out-of-store Relic ceiling (**Item Levels 11–12** under the E10 + Capst
 | **Neither Slide Pulse Pistol** | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1 | 1 | Cartridge 15 (Reload 2), Fatal d12+2, Range 30 ft, 1d10 Force |
 | **Neither Service Arc Rifle** | 14 gp (1 N, 4 L) | 147 gp (1 Roy, 4 N, 7 L) | 342 gp (3 Roy, 4 N, 2 L) | 3,222 gp (3 Pr, 2 Roy, 2 N, 2 L) | 1 | 2 | Cartridge 3 (Reload 2), Fatal d12+2, Range 70 ft, 1d10 Electricity |
 | **Neither Twin-Arc Rifle** | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1 | 2 | Cartridge 6 (Reload 2), Fatal d12+2, Range 60 ft, 1d10 Electricity |
-| **Neither Shock Cannon / Pulse Blunderbuss** | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1–2 | 2 | Cartridge 3 (Reload 2), Scatter 5–10 ft, 1d10 Elec/Force |
+| **Neither Shock Cannon** *(1H)* / **Pulse Blunderbuss** *(2H)* | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1–2 | 1 / 2 | Cartridge 3 (Reload 2), Scatter 5–10 ft, 1d10 Elec/Force |
 | **Neither Precision Arc Lance** | 22 gp (2 N, 2 L) | 171 gp (1 Roy, 7 N, 1 L) | 366 gp (3 Roy, 6 N, 6 L) | 3,246 gp (3 Pr, 2 Roy, 4 N, 6 L) | 2 | 2 | Cartridge 3 (Reload 2), Fatal d12+4, Range 90 ft, 1d12 Electricity |
-| **Neither Heavy Arc Arquebus** | 28 gp (2 N, 8 L) | 189 gp (1 Roy, 8 N, 9 L) | 384 gp (3 Roy, 8 N, 4 L) | 3,264 gp (3 Pr, 2 Roy, 6 N, 4 L) | 2 | 2 | Cartridge 3 (Reload 3), Fatal d12+4, Kickback, Range 150 ft, 2d8 Electricity |
-| **Neither Dragon Projector / Force Breaker** | 20–24 gp | 165–177 gp | 360–372 gp | 3,240–3,252 gp | 2 | 2 | Cartridge 3 (Reload 3), Kickback, `2d8–2d10 Force` |
+| **Neither Heavy Arc Arquebus** | 28 gp (2 N, 8 L) | 189 gp (1 Roy, 8 N, 9 L) | 384 gp (3 Roy, 8 N, 4 L) | 3,264 gp (3 Pr, 2 Roy, 6 N, 4 L) | 2 | 2 | Cartridge 3 (Reload 3), Cumbersome, Fatal d12+4, Kickback, Range 150 ft, 2d8 Electricity |
+| **Neither Dragon Projector / Force Breaker** | 20–24 gp | 165–177 gp | 360–372 gp | 3,240–3,252 gp | 2 | 2 | Cartridge 3 (Reload 3), Cumbersome, Kickback, `2d8–2d10 Force` |
 | **Radiant Grid Arms *(Spire Grid Only)*** | 45–120 gp *(Grid)* | 240–465 gp | 435–660 gp | 3,315–3,540 gp | 1–3 | 1–2 | *Light Pistol* (`1d8`), *Defense Carbine* (`1d10`), *Pulse Projector* (`1d10`), *Precision Lance* (`1d12`), *Heavy Arquebus* (`2d8`), *Force Breaker* (`2d10`), *Great Spire Arc Cannon* (`2d12`, Lv 10) |
 
 #### Bow & Crossbow Ammunition (Bundles of 20)
@@ -327,8 +327,8 @@ Clockwork modifications are precision modules fitted into weapon fullers, pommel
 | **Piezo-Capacitive Contact Studs** | 1,500 gp (1 Pr, 5 Roy) | 8 | Any Melee/Ranged Weapon | Galvanic kinetic flywheel pommel: strikes deal **+1d6 Electricity damage**; critical arc jumps to an adjacent foe. |
 | **Pneumatic Reel & Cable Gyro** | 165 gp (1 Roy, 6 N, 5 L) | 3 | Any Thrown Weapon | Spring-wound micro-winch and tungsten line: weapon automatically reels back to your hand after a Strike. |
 | **Clockwork Articulated Chassis** | 675 gp (6 Roy, 7 N, 5 L) | 6 | Any 1-Handed/2-Handed Weapon | Geared tracks and release switches: change weapon into another weapon of identical hands with 1 Interact action. |
-| **Kinetic Inertia Buffers** | 6,000 gp (6 Pr) | 12 | Medium or Heavy Armor | Counterweighted shock absorbers: **20% chance (DC 17 flat check)** to reduce an incoming Critical Hit to a regular hit. |
-| **Escapement Overclock Governor** | 9,000 gp (9 Pr) | 14 | Any Martial Weapon | High-tension momentum mainspring: weapon grants **Quickened 1** (Strike only) for 1 minute once per day. |
+| **Kinetic Inertia Buffers** *(Relic / Royal Decree Only)* | 6,000 gp *(Out-of-Store)* | 12 | Medium or Heavy Armor | Counterweighted shock absorbers: **20% chance (DC 17 flat check)** to reduce an incoming Critical Hit to a regular hit. *(Not sold in Spire retail; Relic Lv 12 only.)* |
+| **Escapement Overclock Governor** *(Relic / Royal Decree Only)* | 6,500 gp *(Out-of-Store)* | 12 | Any Martial Weapon | High-tension momentum mainspring: weapon grants **Quickened 1** (Strike only) for 1 minute once per day. *(Not sold in Spire retail; Relic Lv 12 cap.)* |
 | **Baffled Silent-Joints** | 480 gp (4 Roy, 8 N) | 5 | Any Armor Suit | Oil-soaked felt seals and friction dampeners: grants **+1 item bonus to Stealth** checks. |
 
 ---
@@ -473,7 +473,7 @@ In place of muscle-assisting servos, armor suits can be engineered with speciali
 | **Kinetic Recoil Dampener** | Lv 6 | **240 gp** | L | Ignores Kickback penalty on heavy rifles without needing a bipod/tripod. |
 | **Pneumatic Assist Harness** | Lv 6 | **360 gp** | 1 | `+10 ft` status bonus to Speed; `+1` Athletics to High/Long Jump. |
 | **Reinforced Ballistic Linothorax** | Lv 4 | **180 gp** | 1 | `+1` circumstance bonus to AC vs. projectile attacks. |
-| **Ergonomic Resilient Shock Harness** | Lv 6 | **420 gp** | 1 | `+1` item bonus to all Saving Throws (Fortitude, Reflex, Will). |
+| **Ergonomic Resilient Shock Harness** | Lv 4 | **420 gp** | 1 | `+1` item bonus to all Saving Throws (Fortitude, Reflex, Will). |
 
 
 ### Environmental Degradation & Decay (Neither vs. Aither Items)
@@ -508,7 +508,7 @@ There is zero supernatural magic in the Clockwork Cities setting. All standard m
 | **Goggles of Night** | 5 | **Galvanic Phosphor-Infrared Lenses** | `[Technical]` | Multi-layered smoked-green lenses that amplify ambient Neither phosphorescence into darkvision. |
 | **Bracers of Missile Deflection** | 3 | **Clockwork Parrying Vane** | `[Mechanical]` | Spring-loaded forearm fan of tempered steel louvers deploying via inertia to parry incoming physical rounds. |
 | **Cloak of Elvenkind** | 7 | **Zone-Mist Chromatic Mantle** | `[Biochemical]` | Fine fiber cloak treated with light-refracting Neither-spores that match ambient background lighting (+1 to +2 Stealth). |
-| **Belt of Giant Strength / Apex Items** | 17 | **Hydraulic Torque Exoskeleton** | `[Mechanical]` | Heavy spinal harness and hydraulic limb actuators magnifying physical muscle torque (+Apex STR attribute). |
+| **Hydraulic Torque Exoskeleton *(Relic Cap)*** | 12 | **Hydraulic Torque Exoskeleton** | `[Mechanical]` | Heavy spinal harness and hydraulic limb actuators magnifying physical muscle torque *(E10 Relic cap Lv 12; PF2e Lv 17 Apex items do not exist)*. |
 | **Hat of Disguise** | 2 | **Thespian’s Quick-Change Rig & Prosthetic Kit** | `[Clandestine]` | Reversible tailored coat with collapsible wire frames, quick-release buttons, and tinted facial pastilles. |
 | **Ring of Sustenance** | 7 | **Biochemical Nutrient Auto-Infuser** | `[Biochemical]` | Subdermal cannula slow-dripping concentrated caloric paste and oxygen stimulants (requires only 2 hours rest). |
 | **Healer’s Gloves** | 4 | **Surgical Hemostatic Needle Gauntlets** | `[Biochemical]` | Brass fingertips with micro-needles dispensing coagulant gel (+1 Medicine; 1/day instant stitch injection). |

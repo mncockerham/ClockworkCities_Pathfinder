@@ -236,7 +236,7 @@ Biological healing from natural rest, medical treatment, and downtime recuperati
 
 Neither degradation does not strike all at once. Instead, **all penalties accumulate at –1 increments at set intervals until the maximum penalty for that shift level is reached**. 
 
-Likewise, when a character returns to a safer atmospheric layer or diet, **penalties drop at –1 point at the exact same time rate** until they reach the new environment's baseline or fully dissipate.
+When a character returns to a safer atmospheric layer or native diet, recovery follows the **Unified Recovery Rule** below (a 7-day stabilization period followed by a flat **–1 point per week**).
 
 ---
 
@@ -321,7 +321,7 @@ Civilized survival in the Clockwork Cities relies on weathering Neither Storms a
 - **Hermetically Sealed Deep Chambers:** Operating inside airtight, filter-scrubbed vaults (such as the King's palace, luxury research labs, or medical cleanrooms) reduces effective Air Shift Distance by **2 Levels**.
 - **Sealed Breather Apparatus (Airship / Gas Mask):** Wearing an oiled leather respirator fitted with catalytic Neither scrubbers reduces effective Air Shift Distance by **1 Level** for up to 8 hours before filters require replacement or cleaning.
 - **Sealed Spires & Generator-Backed Buildings (Non-Stacking Storm Mitigation):** **All Spires decrease Neither Storm intensity by 2 Levels** when they seal their connections to the outside (the Spire itself serves as the sealed, generator-backed structure). Outside Spires, larger settlements may maintain reinforced buildings fitted with Neither-dampening generators that reduce storm intensity by **1 Level** (and **rarely 2 Levels**). *Storm mitigations only reduce the storm's `+1` to `+3` intensity (minimum `0`, returning to the layer's normal baseline).*
-- **Mine Depth Storm Mitigation:** For subterranean miners and Dwarves, every 100 feet of solid rock depth reduces external storm severity by **1 Level**; **after about 200 feet**, mines and tunnels **cancel the effect of Neither Storms entirely**, though **normal Neither rules still apply** to those locations.
+- **Mine Depth Storm Mitigation:** For subterranean miners and Dwarves, every 100 feet of solid rock depth reduces external storm severity by **1 Level** (canceling Minor/Standard storms at `200 ft` and canceling all storms—including `+3` Greater Storms—at **`300+ ft`**), though **normal Neither rules still apply** to those locations.
 
 ### Medical Convalescence & Dietary Recovery
 - **Natural Convalescence:** Resting in your native atmospheric layer and consuming native rations requires **1 week (7 days) to stabilize**, after which you naturally shed **1 point of Air penalties and 1 point of Food penalties per full week** of clean living.

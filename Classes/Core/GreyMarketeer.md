@@ -33,31 +33,9 @@
     - *Selling to Standard Nobles (Status 65–80):* Minimum **Status 15–30 (Apprentices / Recruits)**.
     - *Selling to Wall Merchants (Status 75–90) & Great Houses (Status 85–95):* Minimum **Status 30+ (Standard Merchant / Master Broker)**.
 - **Typical Social Class & Backing:** Warrens Resident (Status $\le 0$) to Master Broker / Shadow Guildmaster (Status 30+). While lacking hereditary noble title or corporate guild legitimacy, they command intense loyalty from street gangs, corrupt ward gatekeepers, desperate smugglers, and illicit artisans.
-### Custom, Pricing Floors & Market Protection (The 80% & 90% Rules) Custom, Pricing Floors & Market Protection (The 80% & 90% Rules)
+### Custom, Pricing Floors & Market Protection (The 80% & 90% Rules)
 
-Like almost everything in the Great Spire, **custom governs how business is done—right down to the exact prices a Grey Marketeer will charge**:
-
-- **No Real Ceiling on Hard-to-Find Goods:** When a client urgently needs an elusive item (such as an unregistered pocket pistol, an authentic aristocratic salon pass, or a sold-out custom coat tailored by an exclusive master draper), there is no real maximum price. The broker charges whatever the buyer's desperation and purse can bear.
-- **Strict Price Floors (Protecting the Guild Market):** While high-end pricing is limitless, **Grey Market sales are governed by strict customary price floors**:
-  1. **One-Off Individual Purchases (The 80% Floor):** For single-item acquisitions (*"I need a new pocket pistol,"* or *"I want a custom coat by a specific tailor that's completely sold out"*), the price will **never drop below 80% of the official Guild retail price**.
-  2. **Bulk / Smuggled Cargoes (The 90% Floor):** When moving larger wholesale volumes of goods (*"I have a freight cart of iron ingots; I hear you're in the market"*), the transaction will **never be less than 90% of the legal market price**.
-- **The Economic and Survival Realities Behind the Floors:**
-  - *The Real Overhead:* Smuggling is expensive. A substantial portion of the sale price covers the original cost of the raw materials, bribes to gate constables, payoffs to dock watchmen, wagon hire, safehouse storage, and the broker's personal margin.
-  - *Preventing Market Destabilization (Survival Against the King's Guard & Merchant Guilds):* The most critical reason for these price floors is self-preservation. Grey Marketeers know with absolute clarity that **if they undercut legitimate prices too severely, they will destabilize the Spire's economy**. If cheap iron or discounted textiles flood the wards, the **Merchant Guilds** will suffer catastrophic profit losses—and when powerful Guildmasters lose money, they petition the Crown. The **King's Guard** will be unleashed to systematically root out and exterminate every fence, warehouse, and syndicate broker involved. By keeping prices closely tethered to legitimate rates (80% for single items, 90% for bulk), the Grey Market functions as a high-margin pressure-relief valve rather than an economic threat, ensuring the Guilds stay quiet and the syndicates survive.
-
-### Fencing, Plausible Deniability & The "Crown Ownership" Reality Fencing, Plausible Deniability & The "Crown Ownership" Reality
-
-When dealing with stolen luxury goods, heirlooms, and precious art, Grey Marketeers operate under another ironclad Spire principle: **plausible deniability and territorial capital preservation**:
-
-- **Plausible Deniability is King:** Fences and shadow brokers never ask where an item came from, and transactions are meticulously structured with fabricated bills of sale, estate liquidation receipts, or foreign consignment papers. A proper broker ensures that anyone holding the item can claim innocent acquisition in court.
-- **The King Owns Everything Anyway:** Neither the King nor the King's Guard truly cares whose mantelpiece holds the gold statue with ruby eyes:
-  - Under royal sovereign law, **the King technically owns every ounce of metal, every stone, and every grain of wealth within the Kingdom**.
-  - Whether a priceless jeweled relic sits in Duke Vance's parlor or in the private dining room of a wealthy Ward 14 Wall Merchant is entirely irrelevant to the Crown's grand ledger.
-  - The local Ward Constables might investigate a break-in if a prominent noble raises a fuss, but the sovereign authorities—and the King's Guard—will not lift a finger over private property shuffles.
-- **The True Crime (Exporting Wealth Out of the Spire):** 
-  - Fences know the real rule about smuggling: **the wealth must remain within the Spire**.
-  - So long as the gold statue, the rare painting, or the uncut gems stay inside the city—circulating among citizens and merchants who spend their coin in the Spire—the Crown remains indifferent.
-  - **The Death Sentence:** The moment someone attempts to **smuggle that wealth out of the Spire** (melting it down to ship gold bars to Feydial, Derdore, or foreign rivals across the sea), they are bleeding capital from the realm. That is economic treason, and the King's Guard will hunt down the smugglers with lethal force.
+Grey Marketeers operate under strict customary price floors (**80%** of official retail on one-off purchases, **90%** on bulk cargoes) and **Crown Ownership** fencing rules (plausible deniability is king, and wealth must remain inside the Spire—exporting stolen capital out of the Spire triggers lethal King's Guard intervention). See *World Guide: Law & Economy* for the full economic breakdown.
 
 - **Focused + Open Contact Architecture:**
   - **Focused Sphere (Underworld, Warrens & Criminal Factions):** Fences, bootleggers, safehouse keepers, cutthroats, gang lieutenants, corrupt gate constables, and slum fixers.
@@ -101,7 +79,7 @@ When dealing with stolen luxury goods, heirlooms, and precious art, Grey Markete
 | 1 | Underworld Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Street commands, cutthroat cues, and criminal dirty-fighting signals:<br>• ***Cutthroat Incentive*** (1 Action; replaces *Courageous Anthem*): You call out an enemy's exposed blindspot or promise a bounty cut. Allies within 60 feet gain a +1 status bonus to attack rolls, damage rolls, and checks to Feint or Create a Diversion for 1 round.<br>• ***Scatter & Cover*** (1 Action; replaces *Rallying Anthem*): You hiss a street-alarm cue; allies within 60 feet gain a +1 status bonus to AC and a +10 ft circumstance bonus to Speeds when moving toward cover. |
 | 1 | Jitter Shunt (Bootleg Arc Deflector) | — | **New** | You carry a jury-rigged capacitor shunt on your belt tapping ungrounded electrical bleed. When an incoming attack hits or critically hits you, you can spend **2 AP** as a **Reaction** to emit an erratic deflection flare, gaining a **+3 circumstance bonus to AC** against the triggering strike. |
 | 1 | Contraband Cache | — | **New** | You maintain hidden dead-drops and stash houses throughout the lower circles. Once per day, you can retrieve a restricted, illegal, or specialized item (e.g., lockpicks, forged papers, smoke bombs, bootleg converters) without triggering constable suspicion or paying full retail coin. |
-| 1 | Underworld Retinues (Disposable Thugs) | `[retainers.md]` | **New** | You command street muscle, footpads, and Warrens roughnecks supported by your syndicate. You gain **+1 Bonus Retainer at Level 1, +2 at Level 5, and +3 at Level 10** (on top of any Social Status retainers). Retainers are loyal to you, **played by the GM** (you may give **free voice orders** for the GM to implement), and never passively soak damage. |
+| 1 | Underworld Retinues | `[retainers.md]` | **New** | You command street muscle, footpads, and Warrens roughnecks supported by your syndicate (high reputation consequence if you get them killed; see *Retainers & Hirelings* §6). You gain **+1 Bonus Retainer at Level 1, +2 at Level 5, and +3 at Level 10** (on top of any Social Status retainers). Retainers are loyal to you, **played by the GM** (you may give **free voice orders** for the GM to implement), and never passively soak damage. |
 | 1 | Clandestine Breaching Munitions (Bombardier Variant) | `[Bombardier.md]` | **New** | You utilize modified, compact Underworld Reaction Manifolds engineered for vault cracking, door breaching, and tight alley firefights:<br>• **Double Reservoir Capacity:** Stores **double standard reservoir charges** (30 charges at Lv 1, 40 at Lv 4, 50 at Lv 7, 60 at Lv 10).<br>• **Tight Tactical Templates:** Limited strictly to **Template 0** (Single target), **Template 1** (15-ft burst), and **Template 3** (35-ft room clearer). Large military carpet-bombing templates (Template 5) are **Removed**.<br>• **Saboteur Trade-Off:** Deals **25% less direct creature damage**, but **deals double damage and bypasses all Hardness up to character level** against doors, locks, vaults, constructs, barricades, and clockwork machinery. |
 | 3 | Warrens Street Lore | `[Player Core p.99]` | **Replaced (Bardic Lore)** | You can use your street-smarts to Recall Knowledge on any criminal organization, black-market price, bounty, underworld gossip, or hidden passage using your Underworld Lore or Deception. |
 | 7 | Scoundrel's Resolve | `[Player Core p.100]` | **Unchanged** | Will saves increase to Master; success becomes critical success. |
@@ -111,7 +89,7 @@ When dealing with stolen luxury goods, heirlooms, and precious art, Grey Markete
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|

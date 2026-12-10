@@ -12,7 +12,7 @@
 *The intellectual architects of civilization: university professors, civic accountants, municipal architects, cartographers, legal barristers, and Neither researchers whose encyclopedic knowledge, calculating logic, and systematic analysis solve problems that raw muscle and steel cannot touch.*
 
 - **In-World Identity:** Ward 14 (Imperial/Noble/Court) legal barristers and financial comptrollers, Ward 11 (Craft) structural architects and blueprint draftsmen, University fellows, royal archivists, and Neither-phenomenon theoreticians.
-- **Typical Social Class & Backing:** Guild Members, Professionals, Upper Middle Class, and Nobility (Status 3–6). Backed by university charters, royal commissions, civic bureaus, banks, and merchant-house legal retainers.
+- **Typical Social Class & Backing:** Guild Craftsmen, Professionals, Academia, and Nobility (`Status 30–80`). Backed by university charters, royal commissions, civic bureaus, banks, and merchant-house legal retainers.
 - **Physical / Scientific Explanation:** Scholars rely on disciplined deductive reasoning, deep academic study, pattern recognition, structural calculus, and behavioral psychology. In combat and exploration, they treat threats as complex equations to be deconstructed—anticipating enemy movements, identifying systemic weaknesses, predicting structural stress failures, and coordinating allies through real-time tactical telemetry.
 - **The Tactical Combat Analyser (Hardware Core & Institutional Supply):**
   - In combat, a Scholar's analytical capabilities are powered by a **Tactical Combat Analyser**—a delicate, masterwork electro-mechanical computing engine worn on the chest or forearm that processes optical rangefinding, ballistic vector feeds, and stress calculus in real time.
@@ -82,7 +82,7 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Other` (`L`), elevated `Share` & `Consumables`, `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* Full `Other` (`L`), elevated `Share` & `Consumables`, `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|

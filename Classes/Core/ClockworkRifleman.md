@@ -11,7 +11,7 @@
 *The sharpshooters, wall snipers, and gun-artisans capable of firing any ballistic or cartridge weapon in the world.*
 
 - **In-World Identity:** Wall snipers stationed on New Avalon's 150-foot inner battlements, royal marksmen from the King's Guard, High Elf rifle escorts visiting from the northern Aither spires, or trench gunners trained on the fragile 40-year-old cartridge weapons that revolutionized spire warfare.
-- **Typical Social Class & Backing:** Military Officer / Sergeant (Status 3–4), King's Guard (Status 4), High Elf / Half-Elf trader escort (Status 2–4), or mercenary gun-for-hire (Status 2).
+- **Typical Social Class & Backing:** Military Officer / Active Duty (Status `25–55`), King's Guard (Status `45–70`), High Elf / Half-Elf trader escort (Status `30–60`), or mercenary gun-for-hire (Status `20–35`).
 - **Universal Ballistic Mastery:** The Clockwork Rifleman is uniquely trained to operate, maintain, and fire **all gun types**:
   - **Neither-Tech & Cartridge Weapons:** Modern 40-year-old cartridge rifles, pneumatic pressure guns, spark-gap needle rifles, and Neither-stabilized kinetic ejectors that operate reliably in the damp, corrupting fog of the Neither.
   - **Traditional Gunpowder Weapons:** Imported Elven steel firearms, flintlocks, wheel-locks, and rifled muskets that function perfectly in the clean Aither (even with their inherent instability/explosion risk in the Neither).
@@ -53,7 +53,7 @@
 | 4, 8 | Clockwork Steed Maintenance Discount | `[mounts.md §8]` | **New** | **Progressive –2 AP Maintenance Discount (Levels `4 and 8` — 15 AP Max Mount Cap):** You are trained in servicing mechanical cavalry mounts. You reduce the Daily Maintenance AP threshold of your personal **Clockwork Horse** (`4 AP` Mark I, `6 AP` Mark II, `8 AP` Mark III, plus `+1/+2 AP` Modular Components, up to the **15 AP maximum total mount value**; see `[mounts.md §8]`) by **–1 AP at 4th level** and **–2 AP at 8th level** (minimum 1 AP). |
 | 1 | Universal Firearm Capability | — | **New** | All class abilities, Slinger's Reloads, deeds, and feats function equally with **Neither-tech cartridge rifles, pneumatic pressure guns, crossbows, and traditional combustion/gunpowder firearms**. |
 | 1 | Way of the Gunslinger | `[Guns & Gears p.107]` | **Modified** | Choose your tactical combat discipline: **Way of the Sniper** (spire wall sniper, Neither-fog concealment), **Way of the Vanguard** (trench breacher, blunderbusses, heavy front-line defense), **Way of the Pistolero** (salon quick-draw duelist, feints, and intimidation), **Way of the Drifter** (pistol-and-blade skirmisher), or **Way of the Triggerbrand** (bayonet and combination weapons). Each grants a unique **Slinger's Reload** and deed progression. |
-| 1 | Munitions Crafting | `[Guns & Gears p.108]` | **Modified** | Gain Alchemical Crafting and daily infused reagents to craft ammunition. You can craft **traditional gunpowder powder/shot** (for clean Aither operation) or **Neither-stable chemical cartridges, spark-primers, and pneumatic slugs** (for operation in the Neither). |
+| 1 | Munitions Crafting | `[Guns & Gears p.108]` | **Modified** | Gain Alchemical Crafting and daily infused reagents to craft **pneumatic slugs, spark-primers, and mechanical ammunition** (for operation in the Neither). **Gunpowder Requirement:** Crafting **traditional black powder / gunpowder** requires being Trained in the **`Elven Tech`** skill (*Skills*; never granted automatically by any class). **Spire Cartridges:** Proprietary military Neither weapon cartridges require Great Spire biochemical synthesis and cannot be field-recharged in the wild (*Ranged Weapons* §1.B). |
 | 3 | Stubborn | `[Guns & Gears p.108]` | **Unchanged** | Will saves increase to Expert; success vs. mental control becomes critical success. |
 | 5 | Gunslinger Weapon Mastery | `[Guns & Gears p.108]` | **Unchanged** | Firearms and crossbows increase to Master proficiency; unlock critical specialization effects. |
 | 7 | Evasion | `[Guns & Gears p.109]` | **Unchanged** | Reflex saves increase to Master; success becomes critical success. |
@@ -64,7 +64,7 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* `Defence`/`Offence` (`L-1`), `Other` (`L-2`), plus a dedicated **Ranged Firearm Slot** in the final `Other` column (`L`, starting at `+4` Quality so Riflemen stay viable with cartridge arms). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* `Defence`/`Offence` (`L-1`), `Other` (`L-2`), plus a dedicated **Ranged Firearm Slot** in the final `Other` column (`L`, starting at `+4` Quality so Riflemen stay viable with cartridge arms). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|

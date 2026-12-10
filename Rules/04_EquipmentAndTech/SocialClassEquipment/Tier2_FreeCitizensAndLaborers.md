@@ -1,6 +1,6 @@
-# Social Class Equipment: Laborers & Freemen (Status 5–30)
+# Social Class Equipment: Laborers & Freemen (Status 5–35)
 
-- **Social Standing:** Unskilled physical day laborers (Status 5–15), trusted laborers (Status 11–25), freemen/freewomen (Status 15–30), farmhands in Ward 1, haulers, junior foremen, and dockers.
+- **Social Standing:** Unskilled physical day laborers (Status 5–15), trusted laborers (Status 10–25), freemen/freewomen (Status 20–35), farmhands in Ward 1, haulers, junior foremen, and dockers.
 - **Backing / Source of Supply:** Self-funded through hard-earned daily wages, mutual-aid funds, or neighborhood workshops. Independent of any master, but legally vulnerable.
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 

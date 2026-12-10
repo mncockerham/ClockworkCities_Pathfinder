@@ -14,179 +14,13 @@
    - All six major populations share the same human species genome adapted across the 6 atmospheric strata (**Strata 1 High Elf** to **Strata 6 Deep One**).
    - Characters may select ancestry feats **only** from the **Universal Human Heritage** list and their **chosen Biological Heritage's** feat list.
    - *Blurred Heritage & 1-Shift Tolerance:* Characters who want mechanical access to adjacent-layer biological traits take the 1st-level *Expanded Adaptability (1-Shift Tolerance)* or *Blurred Heritage* feats on their heritage list.
-4. **Calibration Feat Single-Purchase Cap:** Activation Point (AP) calibration feats (*NeitherTeck Tuning*, *Advanced Calibration*, *Master Calibration*, *Supreme Calibration*) can **only be purchased once** across a character's entire build (cannot be double-stacked via base class and archetype).
+4. **Calibration Feat Single-Purchase Cap:** Activation Point (AP) calibration feats (*NeitherTeck Tuning*, *Advanced Calibration*, *NeitherTeck Master Calibration*) can **only be purchased once** across a character's entire build (cannot be double-stacked via base class and archetype).
 
 ---
 
-## 2. Ancestry Feats Summary
+## 2. Ancestry Feats
 
-### A. Universal Human Heritage Feats (Available to All 6 Heritages)
-| Level | Feat Name | Status | Summary of Mechanical Benefit |
-|:---:|---|:---:|---|
-| **1** | **Cooperative Trade Argot** | `New` | Communicate tactical concepts, directions, and quantities silently using one-handed industrial/airship finger-signs. |
-| **1** | **Spire Tenement Acclimation** | `New` | Gain the *Cat Fall* skill feat and take half normal damage from falling. |
-| **1** | **Guild & Ward Connections** | `New` | Gain *Bargain Hunter* or *Streetwise* skill feat, plus +1 circumstance bonus to Gather Information in your home city. |
-| **5** | **Versatile Ambition** | `Unchanged` | Gain a 1st- or 2nd-level class feat from your primary class `[Player Core p.46]`. |
-| **5** | **Defy the Odds (Perseverance)** | `New` | Once per day while Bruised/penalized, ignore circumstance penalties or Disadvantage on a single check. |
-
----
-
-### B. Human (Strata 3 — Upper Neither / Sunborn) Feats
-*Includes setting-created feats (*Ancestries & Heritages*) and ORC Pathfinder 2e Remaster Human feats (`[Player Core p.46–49]`). Magical tattoo and innate cantrip feats (*Adapted Cantrip*, *Adaptive Adept*, *Ornate Tattoo*, *Witch Warden*) are **Removed**.*
-
-| Level | Feat Name | Status / Citation | Summary of Mechanical Benefit & Setting Fit |
-|:---:|---|:---:|---|
-| **1** | **Expanded Adaptability: Orc** | `New` | **1-Shift Tolerance:** Treat yourself as either **Human** (Strata 3) or **Orc** (Strata 4) for environmental Neither exposure, storm effects, and diet. |
-| **1** | **Expanded Adaptability: Half-Elf** | `New` | **1-Shift Tolerance:** Treat yourself as either **Human** (Strata 3) or **Half-Elf** (Strata 2) for atmospheric Zone effects, altitude, and diet. |
-| **1** | **Zone Acclimation (Blurred Heritage)** | `New` | Gain the Half-Elf *Zone Acclimation* feature (immune to Zone altitude sickness, thin-air fatigue, and vertigo). |
-| **1** | **Static & Squall Tolerance (Blurred Heritage)** | `New` | Gain the Half-Elf feature: **Electricity Resistance = $\lfloor \text{Level}/2 \rfloor$ (min 1)** and +2 circumstance bonus to saves vs. wind forced movement/prone. |
-| **1** | **Neither-Hardened Lungs (Blurred Heritage)** | `New` | Gain the Orc *Neither Hardened* feature: reduce ambient Neither exposure severity by **1 step**, and delay Neither Storm stress checks by **6 hours**. |
-| **1** | **Cellular Density (Blurred Heritage)** | `New` | Gain the Orc *Cellular Density* feature: ancestry base HP increases from 8 to **10**, plus +1 circumstance bonus to saves vs. disease and poison. |
-| **1** | **Adapted Constitution** | `New` | Reduce all Food Shift penalties by **0.5** (min 0); consume raw Sycelium or Aither food for up to 1 week without biological debt. |
-| **1** | **Naturalized Neither Filter** | `New` | +2 circumstance bonus on saving throws against inhaled toxins, smoke, and ambient Neither fog. |
-| **1** | **Urban Generalist / General Training** | `Unchanged` `[PC1 p.46]` | Gain 1 general feat of 1st level for which you meet the prerequisites (*Urban Generalist* also grants 1 trained skill). |
-| **1** | **Cooperative Nature** | `Unchanged` `[PC1 p.46]` | **Factory Shift & Gun-Crew Teamwork:** +4 circumstance bonus on checks to Aid allies. |
-| **1** | **Haughty Obstinacy** | `Unchanged` `[PC1 p.46]` | **Victorian Aristocratic / Constable Grit:** +1 circumstance bonus to Will saves against mental coercion; if a foe fails an Intimidation check to Coerce you, it becomes a Critical Failure. |
-| **1** | **Natural Ambition** | `Unchanged` `[PC1 p.46]` | **Guild Apprenticeship:** Gain an additional 1st-level class feat from your primary class. |
-| **1** | **Natural Skill** | `Unchanged` `[PC1 p.46]` | **Spire Polymath:** Gain trained proficiency in two skills of your choice. |
-| **1** | **Unconventional Weaponry** | `Modified` `[PC1 p.47]` | **Exotic & Frontier Arms:** Gain access to and treat an uncommon or martial weapon from another culture (e.g., Elven rifled jezail, Dwarven heavy mining pick, or frontier repeating lever-gun) as a simple/martial weapon for proficiency. |
-| **5** | **Unflinching Tenacity** | `New` | When you fail a Will save vs. fear, mental fatigue, or despair, spend `[one-action]` on your next turn to reroll with a +2 circumstance bonus. |
-| **5** | **Spire Diplomat** | `New` | +1 circumstance bonus on Diplomacy and Society checks with members of different social tiers and heritages. |
-| **5** | **Caravan Hardened** | `New` | +5 miles/day overland travel speed; +2 circumstance bonus on Fortitude saves vs. forced marches and environmental cold. |
-| **5** | **Clever Improviser** | `Unchanged` `[PC1 p.47]` | **Frontier Fixer:** Gain the *Untrained Improvisation* general feat and can attempt skill actions that normally require being Trained (excluding Bombardier manifolds). |
-| **9** | **Ten-Year Veteran** | `New` | Gain trained proficiency in heavy armor (or expert if already trained) and +1 circumstance bonus to initiative when combat begins with ranged weapons. |
-| **9** | **Expedition Endurance** | `New` | Double your time threshold before accruing biological shift stress when visiting adjacent atmospheric strata. |
-| **9** | **Cooperative Soul** | `Unchanged` `[PC1 p.47]` | *Prerequisite: Cooperative Nature.* When you roll a Failure or Critical Failure on a check to Aid a skill in which you are at least Expert, you get a Success instead. |
-| **9** | **Group Aid** | `Unchanged` `[PC1 p.47]` | **Posse & Squad Coordination:** When you Aid one ally on a non-attack skill check, you can apply that same Aid bonus to up to 4 allies performing the same task. |
-| **9** | **Hardy Traveler** | `Unchanged` `[PC1 p.48]` | **Outland Trail Boss:** +10-ft status bonus to overland travel Speed and +10 to Bulk encumbrance/maximum limits during long marches. |
-| **9** | **Incredible Improvisation** | `Unchanged` `[PC1 p.48]` | *Prerequisite: Clever Improviser.* 1/day gain a +4 circumstance bonus to an untrained skill check. |
-| **9** | **Multitalented** | `Modified` `[PC1 p.48]` | **Cross-Guild Career:** Gain a 2nd-level Multiclass Dedication feat (see Section 6), ignoring its attribute prerequisites if you are a Half-Elf or blurred-heritage Human. |
-| **Capstone *(was 13)*** | **Pinnacle of Human Grit** | `New` | 1/day when reduced to 0 HP, drop to 1 HP instead and gain a +10-ft status bonus to Speed for 1 round. |
-| **Capstone *(was 13)*** | **Polymath Apprentice** | `New` | Gain trained proficiency in 3 skills of your choice, or improve 2 skills from trained to expert. |
-| **Capstone *(was 13)*** | **Bounce Back** | `Modified` `[PC1 p.48]` | **Adrenaline Second Wind:** 1/day when you regain consciousness from 0 HP, you do not suffer the post-knockout initiative penalty and immediately clear 1 step of nonlethal disorientation (*Healing, Hit Points & Mortality* §8). |
-| **Capstone *(was 13)*** | **Stubborn Persistence** | `Unchanged` `[PC1 p.48]` | **Relentless Marshal:** Flat DC 15 check to ignore becoming *Fatigued* after forced marches, night watches, or long shifts. |
-| **Capstone *(was 13)*** | **Unconventional Expertise** | `Unchanged` `[PC1 p.49]` | *Prerequisite: Unconventional Weaponry.* Advance your chosen unconventional weapon to Expert/Master matching your primary class weapon proficiency. |
-
----
-
-### C. Orc (Strata 4 — Lower Neither / Shadow-Born) Feats
-*Includes setting-created feats (*Ancestries & Heritages*) and ORC Pathfinder 2e Remaster Orc feats (`[Player Core p.54–57]`). Supernatural superstition/spell-eating feats (*Orc Superstition*, *Pervasive Superstition*, *Spell Devourer*) are **Removed** or converted to Neither-hazard resilience.*
-
-| Level | Feat Name | Status / Citation | Summary of Mechanical Benefit & Setting Fit |
-|:---:|---|:---:|---|
-| **1** | **Expanded Adaptability: Human** | `New` | **1-Shift Tolerance:** Treat yourself as either **Orc** (Strata 4) or **Human** (Strata 3) for atmospheric and dietary compatibility. |
-| **1** | **Expanded Adaptability: Dwarf** | `New` | **1-Shift Tolerance:** Treat yourself as either **Orc** (Strata 4) or **Dwarf** (Strata 5) for subterranean air, gases, and cavern diets. |
-| **1** | **Fungal Gastronomy** | `New` | Ignore up to **1.0 Food Shift** penalty from raw fungi/cavern diets; safely drink unboiled mineral sump water. |
-| **1** | **Dense Frame** | `New` | Gain the *Diehard* general feat and +2 additional maximum Hit Points. |
-| **1** | **Heavy Hauler's Back** | `New` | Gain the *Hefty Hauler* skill feat and increase your Bulk limit before becoming encumbered by +1. |
-| **1** | **Beast Trainer** | `Modified` `[PC1 p.54]` | **Outland Hound & Draft Wrangler:** Trained in *Aither Nature* or *Survival: Lower Neither*, plus the *Train Animal* skill feat (+1 circumstance bonus to Command an Animal with wasteland mastiffs, mules, or sump-hounds). |
-| **1** | **Iron Fists** | `Unchanged` `[PC1 p.54]` | **Foundry & Pit Knuckles:** Your fist unarmed attacks lose the *Nonlethal* trait and gain the *Shove* weapon trait. |
-| **1** | **Orc Ferocity** `[reaction]` | `Modified` `[PC1 p.55]` | **Outland Grit:** 1/day when reduced to 0 HP by lethal damage, remain standing at **1 HP** instead of collapsing unconscious (*Healing, Hit Points & Mortality* §8.C), though the overflow damage still records onto your post-combat Critical/Mortal wound tracker. |
-| **1** | **Orc Lore** | `Modified` `[PC1 p.55]` | **Foundry & Wasteland Conditioning:** Gain Trained proficiency in Athletics and Survival (Lower Neither), plus *Labor Lore* or *Wasteland Lore*. |
-| **1** | **Orc Weapon Familiarity** | `Modified` `[PC1 p.55]` | **Trench & Raider Arms:** Trained in heavy cleavers, machetes, breaching mauls, and heavy lever-action scatterguns; gain critical specialization effects at Lv 5. |
-| **1** | **Tusks** | `Modified` `[PC1 p.55]` | **Atavistic Jaw / Headbutt:** Gain a 1d6 unarmed Jaws/Headbutt Strike (Brawling group). |
-| **5** | **Sump-Lung** | `New` | Hold breath twice as long; immune to *Sickened* caused by mundane industrial smog, sewage vents, or sump fumes. |
-| **5** | **Deep Neither Stride** | `New` | Ignore non-magical difficult terrain caused by heavy Neither mud, fungal overgrowth, or quarry rubble. |
-| **5** | **Iron Clench** | `New` | +2 circumstance bonus to Athletics to Grapple, Disarm, or Shove; unarmed strikes gain the *Grapple* trait. |
-| **5** | **Athletic Might** | `Unchanged` `[PC1 p.55]` | **Boiler-Stoker's Leverage:** Whenever you roll a Success on an Athletics check to Climb or Swim, you get a Critical Success instead. |
-| **5** | **Bloody Blows** | `Unchanged` `[PC1 p.55]` | **Brutal Infighting:** Critical hits with lethal unarmed Strikes deal **1d4 persistent bleed damage**. |
-| **5** | **Hold Mark / Scar-Thickened Skin** | `Modified` `[PC1 p.55]` | **Foundry Burn & Shrapnel Scars:** Flat check to recover from persistent bleed, fire, or acid damage is reduced from DC 15 to **DC 13** (DC 8 with assisted aid). |
-| **5** | **Victorious Vigour** `[reaction]` | `Unchanged` `[PC1 p.56]` | **Brawler's Adrenaline:** When you bring an enemy to 0 HP, gain Temporary Hit Points equal to your Constitution modifier until the end of your next turn. |
-| **9** | **Neither Surge Recovery** | `New` | When resting in the Lower Neither, halve the time required to heal Regular Damage and Critical Wounds. |
-| **9** | **Vanguard Charge** `[two-actions]` | `New` | Stride twice and make a melee Strike or Shove; on a hit/success, deal +1d8 bludgeoning damage and push the target 5 feet. |
-| **9** | **Deep-Vein Acclimation** | `New` | Work in subterranean caverns and The Deep for up to 2 weeks without heat exhaustion or pressure sickness. |
-| **9** | **Death's Drums** | `Modified` `[PC1 p.56]` | **Pain-Driven Fury:** When you are carrying an active **Critical or Mortal Wound** (*Healing, Hit Points & Mortality*) or taking persistent bleed/fire damage, you gain a **+2 status bonus to Fortitude saves**. |
-| **9** | **Undying Ferocity** | `Unchanged` `[PC1 p.56]` | *Prerequisite: Orc Ferocity.* When you trigger *Orc Ferocity*, you also gain Temporary Hit Points equal to your Character Level. |
-| **Capstone *(was 13)*** | **Neither-Storm Navigator** | `New` | *(Shared with Half-Elf)* When guiding a group or vehicle through a Neither Storm, reduce effective storm intensity by 1 level. |
-| **Capstone *(was 13)*** | **Unstoppable Bulk** | `New` | Gain physical Resistance 3 against bludgeoning and slashing damage. |
-| **Capstone *(was 13)*** | **Incredible Ferocity** | `Unchanged` `[PC1 p.56]` | *Prerequisite: Orc Ferocity.* You can use *Orc Ferocity* once per hour instead of once per day. |
-
----
-
-### D. Half-Elf (Strata 2 — The Zone / Moon-Touched) Feats
-*Includes setting-created feats (*Ancestries & Heritages*) and ORC Pathfinder 2e Remaster Aiuvarin / Half-Elf feats (`[Player Core p.59]`). Half-Elves may also select non-biological **Human** or **High Elf** cultural/martial feats.*
-
-| Level | Feat Name | Status / Citation | Summary of Mechanical Benefit & Setting Fit |
-|:---:|---|:---:|---|
-| **1** | **Expanded Adaptability: High Elf** | `New` | **1-Shift Tolerance:** Treat yourself as either **Half-Elf** (Strata 2) or **High Elf** (Strata 1) for Aither hypoxia and Strata 1 diets. |
-| **1** | **Expanded Adaptability: Human** | `New` | **1-Shift Tolerance:** Treat yourself as either **Half-Elf** (Strata 2) or **Human** (Strata 3) for Upper Neither air and Mela diets. |
-| **1** | **Rigging Reflexes** | `New` | Success on Acrobatics checks to Balance on narrow catwalks, cables, or rigging becomes a Critical Success. |
-| **1** | **Barometric Sense** | `New` | Read micro-pressure shifts to predict weather changes or oncoming Zone squalls 1 hour in advance. |
-| **1** | **Elf Atavism** | `Modified` `[PC1 p.59]` | **Aither Lineage Inheritance:** Gain the High Elf *Aither Longevity & Intellectual Drill* feature (+1 circumstance bonus to Recall Knowledge on high tech/history/math and Trained in Academia or Engineering Lore). |
-| **1** | **Nimble Elf** | `Unchanged` `[PC1 p.42]` | **Sky-Deck Stride:** Your base land Speed increases by 5 feet (to 30 feet). |
-| **1** | **Round Ears / Seamless Passing** | `Modified` `[PC1 p.59]` | Gain the *Impressive Performance* or *Lie to Me* skill feat, and a +2 circumstance bonus to Deception checks to impersonate an upper-class Aither noble or middle-ward Spire citizen. |
-| **5** | **Radiant Technician** | `New` | *(Shared with High Elf)* Calibrate, repair, or recharge a radiant battery or Zone-powered device in half the standard time. |
-| **5** | **Airship Aeronaut** | `New` | +2 circumstance bonus to Piloting checks and Reflex saves while aboard an airship in the Zone. |
-| **5** | **Static Discharge Strike** | `New` | When you hit with an unarmed strike or metal weapon, deal +1d4 electricity damage (1-minute recharge). |
-| **5** | **Inspire Imitation** `[reaction]` | `Unchanged` `[PC1 p.59]` | **Deck Officer's Example:** When you critically succeed at a skill check, use a reaction to Aid allies attempting the same skill check without needing to prepare in advance. |
-| **9** | **Zone Lightning Attunement** | `New` | When targeted by or taking electricity damage, your next melee or ranged Strike within 1 round deals +1d6 electricity damage. |
-| **9** | **Feather-Step Descent** | `New` | Treat all falls as 20 feet shorter. |
-| **9** | **Pinch Time / Hyper-Focus** | `Modified` `[PC1 p.59]` | **Adrenaline Time-Dilation:** *(Non-magical reflex surge)* 1/day become *Quickened* for 1 round (extra action can be used to Stride, Step, Balance, or Interact with airship rigging/reloads). |
-| **Capstone *(was 13)*** | **Neither-Storm Navigator** | `New` | *(Shared with Orc)* Reduce effective Neither Storm intensity by 1 level when navigating an airship or leading a party. |
-| **Capstone *(was 13)*** | **High-Altitude Mastery** | `New` | Operate in high Aither or deep Zone indefinitely without suffering hypoxia or cold exposure. |
-
----
-
-### E. Dwarf (Strata 5 — Lightless / Subterranean) Feats
-*Includes setting-created feats (*Ancestries & Heritages*) and ORC Pathfinder 2e Remaster Dwarf feats (`[Player Core p.38–41]`). Supernatural forge-blessing and anti-magic feats (*Vengeful Hatred*, *Avenge in Glory*) are adapted to subterranean sapper and frontier mining themes.*
-
-| Level | Feat Name | Status / Citation | Summary of Mechanical Benefit & Setting Fit |
-|:---:|---|:---:|---|
-| **1** | **Expanded Adaptability: Orc** | `New` | **1-Shift Tolerance:** Treat yourself as either **Dwarf** (Strata 5) or **Orc** (Strata 4) for surface Lower Neither air and diets. |
-| **1** | **Expanded Adaptability: Deep One** | `New` | **1-Shift Tolerance:** Treat yourself as either **Dwarf** (Strata 5) or **Deep One** (Strata 6) for subterranean heat stress and deep fungal diets. |
-| **1** | **Cellular Density (Blurred Heritage)** | `New` | Gain the Orc *Cellular Density* feature: ancestry base HP increases from 8 to **10**, plus +1 circumstance bonus to saves vs. disease and poison. |
-| **1** | **Stonemason's Ear / Stonecunning** | `Modified` `[PC1 p.38]` | Tap stone/masonry to assess integrity; +2 circumstance bonus to Perception to detect unstable ceilings, secret doors, or stone hazards (rolls automatically even when not actively Seeking). |
-| **1** | **Feline Dilation** | `New` | Recover from being Blinded or Dazzled by sudden bright light in half the standard duration. |
-| **1** | **Dense Stature / Rock Runner** | `Modified` `[PC1 p.38]` | +2 circumstance bonus to Fortitude or Reflex DC against attempts to Shove or Trip you, and ignore difficult terrain from loose mine rubble, gravel, and uneven stone stairs. |
-| **1** | **Dwarven Doughtiness** | `Unchanged` `[PC1 p.38]` | **Mine-Shaft Nerve:** At the end of your turn, reduce your *Frightened* condition value by 2 instead of 1. |
-| **1** | **Dwarven Lore** | `Modified` `[PC1 p.38]` | **Citadel & Sapper Training:** Trained in Crafting and Survival (Subterranean), plus *Mining Lore* or *Masonry Lore*. |
-| **1** | **Dwarven Weapon Familiarity** | `Modified` `[PC1 p.38]` | **Quarry & Breaching Arms:** Trained in battle axes, picks, warhammers, heavy crossbows, and pneumatic rock-drills; unlock critical specialization effects at Lv 5. |
-| **1** | **Unburdened Iron** | `Unchanged` `[PC1 p.39]` | **Heavy Harness Conditioning:** Ignore the 5-foot Speed reduction from wearing heavy armor or pressurized deep-shaft diving suits, and ignore 1 additional –5 ft Speed penalty from encumbrance or gear. |
-| **5** | **Tremor Resonance** | `New` | Gain imprecise **Tremorsense 15 feet** while touching unworked stone, rock, or Neithercrete masonry. |
-| **5** | **Subterranean Sapper** | `New` | Ignore 5 points of object Hardness when striking stone, masonry, or Neithercrete barriers. |
-| **5** | **Boulder Roll** `[two-actions]` | `Unchanged` `[PC1 p.39]` | **Shoulder Ram:** Step into a foe's square to knock them back (Fortitude save vs. your Athletics DC; target is pushed 5–10 ft and takes bludgeoning damage on a failure). |
-| **5** | **Defy the Darkness** | `Replaced` `[PC1 p.39]` | **Enhanced Cat-Optic Reflectivity:** *(Since Darkvision does not exist in the setting)* Your reflective tapetum lucidum magnifies even microscopic sparks or fungal glow: you ignore the flat check to target *Concealed* creatures in dim light, smoke, or thin Neither mist. |
-| **5** | **Sheltering Slab** | `Unchanged` `[PC1 p.39]` | **Tunnel Wall Bracing:** While adjacent to a stone or Neithercrete wall, enemies do not gain the *Off-Guard* condition from flanking you. |
-| **9** | **Deep Delver's Instinct** | `New` | You and allies within 15 feet gain a +2 circumstance bonus to saves against explosive mine gases and cave-ins. |
-| **9** | **Pike & Hammer Drill** | `New` | Trained in martial hammers and picks; strikes with hammers and picks gain the *Backswing* trait. |
-| **9** | **Mountain's Stoutness** | `Modified` `[PC1 p.40]` | **Iron Ribcage:** Increases maximum Hit Points by your **Character Level** (stacks with *Toughness* to expand your **3-Step Wound Thresholds** per *Healing, Hit Points & Mortality* §2), and increases your Biological Death Threshold by $+0.5 \times \text{Step}$. |
-| **9** | **Stonewalker** | `Replaced` `[PC1 p.40]` | **Structural Stress Reader:** *(Replaces magical *Meld into Stone*)* By spending 1 minute inspecting a tunnel or Spire foundation, you determine the exact thickness of walls, locate hollow chambers up to 30 ft behind stone, and identify the exact load-bearing point to place a demolition charge. |
-| **Capstone *(was 13)*** | **Unyielding Stone** `[reaction]` | `New` | Plant footing as a reaction to completely negate forced movement or remain standing when knocked prone. |
-| **Capstone *(was 13)*** | **Deep-Vein Master** | `New` | Navigate pitch-black tunnels and labyrinthine mines without mapping; never lose sense of depth or direction underground. |
-| **Capstone *(was 13)*** | **March the Mines** | `Modified` `[PC1 p.41]` | **Subterranean Shortcut Guide:** *(Non-magical pathfinding)* When leading a party through subterranean mines, Warrens tunnels, or mountain passes, double your party's overland travel speed and leave zero tracks. |
-| **Capstone *(was 13)*** | **Telluric Power** | `Unchanged` `[PC1 p.41]` | **Grounded Kinetic Impact:** Deal +1 circumstance bonus to damage per weapon damage die on melee Strikes when both you and the target are standing on the same stone, earth, or Neithercrete surface. |
-
----
-
-### F. High Elf (Strata 1 — Aither-Born) & Deep One (Strata 6 — The Mist) Feats
-*Includes setting-created feats (*Ancestries & Heritages*) and ORC Pathfinder 2e Remaster Elf feats (`[Player Core p.42–45]`). All innate magic feats (*Otherworldly Magic*, *Otherworldly Acumen*, *Tree Climber*, *Woodcraft*) are **Removed** or adapted to High Aither classical science, fencing, and gunpowder ballistics.*
-
-| Heritage | Level | Feat Name | Status / Citation | Summary of Mechanical Benefit & Setting Fit |
-|---|:---:|---|:---:|---|
-| **High Elf** | **1** | **Aither Scholar / Ancestral Longevity** | `Modified` `[PC1 p.42]` | Gain *Courtly Graces*, trained proficiency in Society and Academia Lore, plus 1 temporary Trained skill each day selected during daily study from classical Aither archives. |
-| **High Elf** | **1** | **Precision Vision / Unwavering Mien** | `Modified` `[PC1 p.43]` | Reduce range increment penalties on projectile/gunpowder weapons by 1, and reduce the duration of mental/emotion conditions by 1 round (+2 status vs. sleep/ether gases). |
-| **High Elf** | **1** | **Elven Aloofness** | `Unchanged` `[PC1 p.42]` | **Imperious Polar Composure:** If a non-Elf rolls a Failure on an Intimidation check to Demoralize or Coerce you, they get a Critical Failure instead (and cannot Demoralize you for 24 hours). |
-| **High Elf** | **1** | **Elven Lore** | `Modified` `[PC1 p.42]` | **Classical Aither Academy:** Trained in *Clockwork Technology* (or *Aither Nature*), *Society*, and *Gunpowder/Combustion Lore*. |
-| **High Elf** | **1** | **Elven Weapon Familiarity** | `Modified` `[PC1 p.42]` | **Court Blades & Aither Rifles:** Trained in rapiers, shortswords, longbows, and all **Elven Gunpowder Firearms** (dueling pistols, jezails, arquebuses per *Ranged Weapons* §3); unlock critical specialization at Lv 5. |
-| **High Elf** | **1** | **Forlorn** | `Unchanged` `[PC1 p.42]` | **Stoic Detachment:** +1 circumstance bonus to saving throws against emotion effects; Success on saves vs. emotion effects becomes a **Critical Success**. |
-| **High Elf** | **1** | **Nimble Elf** | `Unchanged` `[PC1 p.42]` | **Salon & Peak Stride:** Your base land Speed increases by 5 feet (to 30 feet). |
-| **High Elf** | **5** | **Radiant Technician** | `New` | Calibrate, repair, or recharge radiant batteries/Zone devices in half standard time. |
-| **High Elf** | **5** | **Ancestral Fencing Drill / Elven Instincts** | `Modified` `[PC1 p.43]` | +1 circumstance bonus to damage with rapiers, shortswords, and dueling knives, plus +2 circumstance bonus to Perception initiative rolls (winning ties against non-Elves). |
-| **High Elf** | **5** | **Ageless Patience** | `Unchanged` `[PC1 p.43]` | **Scientific Methodical Precision:** Spend twice the normal actions/time on a Perception or skill check to gain a **+2 circumstance bonus** (and never treat a natural 1 as worse than a normal failure). |
-| **High Elf** | **9** | **High-Spire Diplomat** | `New` | 1/day roll twice (fortune) on a Diplomacy check to Request assistance from nobility or high magistrates. |
-| **High Elf** | **9** | **Calculated Breather Reserve** | `New` | Sealed breather apparatuses and air tanks last twice as long in contaminated Neither environments. |
-| **High Elf** | **9** | **Elf Step** `[one-action]` | `Unchanged` `[PC1 p.44]` | **Fencing Footwork:** Step 5 feet twice in a single action to slip out of melee reach or flank in a duel. |
-| **High Elf** | **9** | **Expert Longevity** | `Unchanged` `[PC1 p.44]` | *Prerequisite: Ancestral Longevity.* Upgrade your daily archive study skill to **Expert** proficiency. |
-| **High Elf** | **Capstone *(was 13)*** | **Pure Bloodline Memory / Universal Longevity** | `Modified` `[PC1 p.44]` | 1/day attempt any Knowledge, Crafting, or Medicine check at Master proficiency, and swap your *Longevity* trained/expert skills with 10 minutes of reference review. |
-| **High Elf** | **Capstone *(was 13)*** | **Avenge Ally** `[one-action]` | `Unchanged` `[PC1 p.44]` | **Honor Duel Retribution:** When within 30 ft of an unconscious/dying ally, make a Strike with a fortune roll (roll twice and take the higher result) against the foe who downed them. |
-| **Deep One** | **1** | **Thermal Shunt** | `New` | Ignore environmental heat up to 140°F (boiler rooms, smelting crucibles, geothermal vents) without protective gear. |
-| **Deep One** | **1** | **Spore Inhaler** | `New` | Complete immunity to fungal respiratory infections. |
-| **Deep One** | **5** | **Enzyme Resistance** | `New` | +2 circumstance bonus on saves against biological diseases, venoms, and necrotic fungal infections. |
-| **Deep One** | **5** | **Bioluminescent Gland** | `New` | Emit dim bioluminescent light in a 10-foot radius at will. |
-| **Deep One** | **9** | **Caustic Blood** | `New` | Adjacent foes that deal slashing or piercing damage to you take acid damage equal to $\lfloor \text{Level}/2 \rfloor$. |
-| **Deep One** | **9** | **Geothermal Fortitude** | `New` | +2 circumstance bonus on Fortitude saves vs. poisons and exhaustion; require only 4 hours of sleep per day. |
-| **Deep One** | **Capstone *(was 13)*** | **Volcanic Tolerance** | `New` | Fire Resistance increases to equal your full level; can submerge bare hands in molten metal/boiling sulfur for 1 round harmlessly. |
-| **Deep One** | **Capstone *(was 13)*** | **Void Acclimation** | `New` | Survive extreme deep-earth atmospheric pressures and toxic subterranean gases. |
+All Universal Human Heritage feats and heritage-specific feat lists (Levels 1, 5, 9, and Capstone Mastery for High Elf, Half-Elf, Human, Orc, Dwarf, and Deep One) are maintained in a single canonical location: **Ancestries & Heritages §4** ([AncestriesAndHeritages.md](../01_CharacterCreation/AncestriesAndHeritages.md)).
 
 ---
 
@@ -196,85 +30,7 @@ Purchased during Step 2 of character creation using your **12 Edge Point Budget*
 
 ### Starting Status by Edge Cost
 
-Spend **0 to 9 Edge Points** and select **one** entry under that Edge Cost (see *Social Class & Corruption Rules* §1 for full details). Every standard starting option sits with at least **5 points to fall** and **5 points to rise** inside its Status Range (`Status 25` is priced at **Edge Cost 2**; all other costs follow $\lceil \text{Status} / 10 \rceil$). Where a band has both a clean `x0` starting Status and a higher-cost `x5` start, only the clean `x0` entry is listed. *(If an entry ever costs an Edge tier `5` points above its starting Status—e.g., Cost `8` for Status `75` or Cost `1` for Status `5`—the player only needs to expend a Royal Decree/Writ when reaching the next 10-point threshold above `10 × Edge Cost`, such as `90` instead of `80`.)*
-
-#### Edge Cost 0
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Non-Citizen / Bonded Servant** | `0` | `≤0` | **Gameplay Warning (Status 0):** Non-citizen, no vote; viable only as a bonded servant to another PC (bond-holder may kill you at will; any Status-loss offense = execution unless bond-holder absorbs penalty). |
-
-#### Edge Cost 1
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Indentured Servant** *(Penal & Indentured)* | `5` | `1–10` | **Gameplay Warning (Status 1–20):** Viewed as untrustworthy and closely watched in polite society; hard to play unless another PC employs you as a Servant. (`1–4` Prisoners/Bondsmen; `5` Common Indentured; `6–10` Contractual). *Overpaid Cost 1 (`5`): no Decree needed to reach `10`, only at `20`.* |
-| **Unskilled Day Laborer** | `10` | `5–15` | **Gameplay Warning (Status 1–20):** Viewed as untrustworthy and closely watched in polite society; hard to play unless another PC employs you as a Servant. |
-
-#### Edge Cost 2
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Trusted Laborer** | `20` | `10–25` | **Gameplay Warning (Status 1–20):** Viewed as untrustworthy and closely watched in polite society; hard to play unless another PC employs you as a Servant. |
-| **Apprentice** | `25` | `15–30` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. |
-| **Military Recruit** | `25` | `15–30` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. **When assigned with higher-rank military members, treat Status as `30` for equipment and resources.** |
-| **Freeman / Freewoman** | `25` | `20–35` | **Gameplay Warning (Status 21–25):** Eligible as Servant or Retainer; difficult in most Spire stories unless sponsored/employed by another PC. |
-
-#### Edge Cost 3
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Established Freeman / Freewoman** | `30` | `20–35` | Independent skilled tradesfolk lacking guild or house backing. |
-| **Military: Active Duty** | `30` | `25–35` | Retired `30`. |
-| **Guild Craftsman** | `30` | `25–40` | Permanent craft status once earned. |
-| **Municipal / Ward Worker** | `30` | `25–40` | Active employment only. |
-
-#### Edge Cost 4
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Military: Officer** | `40` | `35–45` | Retired `40`. |
-| **Master Artisan** | `40` | `35–50` | Permanent craft status once earned. |
-| **Constabulary** | `40` | `35–50` | Retired `40`. |
-| **Standard Merchant** | `40` | `30–50` | Runs a single business. |
-| **Municipal / Ward Manager** | `40` | `35–50` | Active employment only. |
-| **Academia: Student** | `40` | `35–50` | Active enrollment. |
-
-#### Edge Cost 5
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Military: Senior Officer** | `50` | `45–55` | Retired `45`. |
-| **Guildmaster** | `50` | `45–55` | Permanent craft status; commands a ward livery company. |
-| **Constabulary Officer** | `50` | `45–60` | Retired `45`. |
-| **King's Guard** | `50` | `45–60` | Retired `50`. |
-| **Professional Organization** *(Civil Servant / Licensed Professional)* | `50` | `45–60` | Licensed specialist, barrister, surveyor, or civil professional. |
-| **Academia: Instructor** | `50` | `45–60` | Active appointment. |
-
-#### Edge Cost 6
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Military: Commander** | `60` | `55–65` | Retired `50`. |
-| **King's Guard Officer** | `60` | `55–70` | Retired `55`. |
-| **Merchant House Factor** | `60` | `55–70` | Runs multiple businesses, possibly across Spires; eligible for Merchant class. |
-| **Crown Servant** | `60` | `50–65` | Active employment only. |
-| **Academia: Administrator** | `60` | `55–65` | Active appointment. |
-| **Academia: Researcher** | `60` | `55–70` | Active appointment. |
-| **Lesser Noble** | `60` | `55–65` | **No Sword Rights**; eligible for Merchant class (not Noble class). |
-| **Noble House Specialist (Junior)** | `60` | `55–85` | Attached to a Standard Noble or higher household. |
-
-#### Edge Cost 7
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Standard Noble** | `70` | `65–80` | **Sword Rights**; eligible for Noble & Merchant classes. |
-| **Noble House Specialist (Established)** | `70` | `55–85` | Attached to a Standard Noble or higher household. |
-
-#### Edge Cost 8
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Noble House Specialist (Premier)** | `80` | `55–85` | Attached to a Standard Noble or higher household. |
-| **Wall Merchant** | `80` | `75–90` | **Sword Rights**; multi-Spire businesses & outside holdings; eligible for Merchant class. |
-
-#### Edge Cost 9
-| Name | Starting Status | Status Range | Notes |
-| --- | :---: | :---: | --- |
-| **Great House Noble** | `90` | `85–95` | **Sword Rights**; eligible for Noble & Merchant classes. |
-
-> **Note:** Players may choose a Status value **lower** than what was purchased (and select any eligible Social Class that fits) to represent dormant or disowned standing, giving players full freedom to explain why they hold the Status they purchased.
+Spend **0 to 9 Edge Points** and select **one** entry from the canonical **Status Options by Edge Cost** table in *Social Class & Corruption Rules* §1 ([SocialClassAndCorruptionRules.md](../03_CoreSystems/SocialClassAndCorruptionRules.md)). Players may choose a lower Status than purchased to represent dormant or disowned standing.
 
 ### Personal Edges Menu
 
@@ -299,7 +55,7 @@ Spend **0 to 9 Edge Points** and select **one** entry under that Edge Cost (see 
 | **Skill & Practical** | **Jury-Rigger / Scrap Savant** | **2 pts** | Field-repair broken/burned-out NeitherTeck devices in 10 minutes instead of hours using half normal scrap. |
 | **Skill & Practical** | **Street Anonymity** | **1 pt** | +2 circumstance bonus to Stealth and Deception when blending into crowds in Wards 1–12 or the Warrens. |
 | **Social Patronage** | **Social Patron** *(Merchant / Noble)* | **2 pts** | Backed by a Merchant firm or Lesser/Middle Noble. Grants legal intercession, transit gate access, and satisfies **Reaction Manifold** institutional maintenance/ordnance sponsorship for low-Status PCs (Status ≤ 30). |
-| **Social Patronage** | **Great Patron** *(Wall Merchant / Great House)* | **3 pts** | Backed by a Wall Merchant cartel or Great House (Status 80–95). Grants supreme legal deference, Wards 14–15 carriage access, and cleanroom/patent archive access. |
+| **Social Patronage** | **Great Patron** *(Wall Merchant / Great House)* | **3 pts** | Backed by a Wall Merchant cartel or Great House (Status 75–95). Grants supreme legal deference, Wards 14–15 carriage access, and cleanroom/patent archive access. |
 
 ---
 
@@ -581,15 +337,10 @@ Standard Pathfinder 2e Remaster class feats apply at baseline (`[Unchanged]`) ex
 
 #### 9. Chirurgeon
 - **Base Feats:** Alchemist `[Player Core 2 p.54–61]` restricted strictly to **Healing, Antidote, Acid, Poison, and Stimulant** items. **Removed:** All *Mutagen* feats (*Revivifying Mutagen*, *Collar of the Shifting Ape*) and *Alchemical Familiar* are completely **Removed**.
-- **Core Class Features & Custom Feats:**
+- **Core Class Features & Key Feats (see `Classes/Core/Chirurgeon.md`):**
   - **Active Convalescence — Lv 1 `[New]`:** Under camp rest with No Strenuous Activity and Total Environmental Shift $\le 2.0$, heal **1d6 per INT modifier** of Critical Wounds (1/day) or Mortal Wounds (1/week).
-  - **Clockwork Triage Drone / Micro-Drone Swarm — Lv 1 / Lv 4 `[New]`:** Deploy tethered micro-drones (30-ft range, expanding to 60 ft at Lv 8 with *Surgical Swarm Array*) to administer 2-action allied triage, deliver offensive saves vs. Class DC, or trigger a **Reaction `[reaction]` Interception** absorbing **$2 \times \text{INT mod}$** physical damage ($2 \times \text{Level}$ uses/day).
-  - **Field Triage — Lv 1 `[Modified]`:** Two Actions `[two-actions]` to heal an adjacent or drone-targeted wounded ally.
-  - **Surgical Precision — Feat 2 `[New]`:** Enhanced clinical accuracy with Medicine/Crafting checks and scalpel/syringe delivery.
-  - **Automated Drone Sentry / Continuous Convalescence / Field Surgery — Feat 4 `[New]`:** Expanded autonomous triage monitoring and surgical trauma care.
-  - **Drone Armor Deflection Upgrade / Emergency Resuscitation Injection — Feat 6 `[New]`:** Upgrades micro-drone interception and emergency revival capabilities.
-  - **Greater Field Triage / Permanent Stabilizer Drones / Advanced Convalescence — Feat 8 `[New]`:** High-tier field trauma recovery.
-  - **True Medical Miracle / Master Drone Interception — Feat 10 `[New]`:** Apex clinical intervention and swarm shielding.
+  - **Micro-Drone Swarm — Lv 4 `[New]`:** Deploy tethered micro-drones (30-ft range, expanding to 60 ft at Lv 8 with *Surgical Swarm Array*) for ranged 2-action field triage and a **Reaction `[reaction]` Interception** absorbing **$2 \times \text{INT mod}$** physical damage ($2 \times \text{Level}$ uses/day).
+  - **Adrenal Injector Calibration — Lv 5 / Improved Lv 10 `[New]`:** Craft daily Adrenal Injectors equal to INT modifier without reagents (Lv 5); stabilize subsequent-use strain down to a flat **2 damage** instead of `1d6` (Lv 10).
 
 #### 10. Scholar
 *All active Scholar telemetry feats follow the **Personal (1/2/3 AP) vs. Party Broadcast (+1 AP: 2/3/4 AP)** scaling model at Levels 1, 5, and 10.*
@@ -622,7 +373,7 @@ Standard Pathfinder 2e Remaster class feats apply at baseline (`[Unchanged]`) ex
 
 | Level | Noble Feats | Merchant Feats | Grey Marketeer Feats |
 |:---:|---|---|---|
-| **1** | • **Commanding Presence** *(Extend Directive 3–4 rds)*<br>• **Privileged Audience** *(Instant magistrate entry)*<br>• **Commercial Investment** *(Merchant credit)*<br>• **Aristocratic Retainer** *(50% damage redirect)* | • **Extended Retainer** *(Extend Directive 3–4 rds)*<br>• **Bargain Hunter & Streetwise**<br>• **Underworld Contact** *(Warrens fence)*<br>• **Hired Muscle** *(50% damage redirect)* | • **Street Whistle** *(Extend Directive 3–4 rds)*<br>• **Bribe the Guardhouse** *(Routine toll exchange)*<br>• **Commercial Front** *(Merchant laundry)*<br>• **Jitter Shunt** *(Reaction: 2 AP for +3 AC)* |
+| **1** | • **Commanding Presence** *(Extend Directive 3–4 rds)*<br>• **Privileged Audience** *(Instant magistrate entry)*<br>• **Commercial Investment** *(Merchant credit)* | • **Extended Retainer** *(Extend Directive 3–4 rds)*<br>• **Bargain Hunter & Streetwise**<br>• **Underworld Contact** *(Warrens fence)* | • **Street Whistle** *(Extend Directive 3–4 rds)*<br>• **Bribe the Guardhouse** *(Routine toll exchange)*<br>• **Commercial Front** *(Merchant laundry)*<br>• **Jitter Shunt** *(Reaction: 2 AP for +3 AC)* |
 | **2** | • **Court Immunity** *(Blocks constable search)*<br>• **Deniable Cutout** *(Black Market informants)*<br>• **Bodyguard Reaction Intercept** *(+2 AC)* | • **Connections & Glad-Hand**<br>• **Aristocratic Lobbying** *(Noble audience)*<br>• **Material Requisition** *(+20% gear fund)* | • **Bootleg Converter Hookup** *(Half-price modules)*<br>• **Aristocratic Blackmail** *(Noble salon entry)*<br>• **Fence Stolen Goods / False Papers** |
 | **4** | • **Patron's Commission** *(Expedite formulas/art)*<br>• **Estate Bodyguard Warrant** *(2 open-carry guards)* | • **Predictive Purchase** `[PC1 p.175]`<br>• **Armed Escort Retainer** *(2 open-carry guards)* | • **Warrens Safehouse** *(Unsearchable hideout)*<br>• **Underworld Enforcer Retainer** *(2 Warrens toughs)* |
 | **6** | • **Aristocratic Disdain** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Monopoly Charter** *(Merchant tariffs)* | • **Foreclosure Threat** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Smuggler Partnership** *(Bypass tariffs)* | • **Vicious Intimidation** *(30-ft Demoralize)*<br>• **Calculated Trajectory** *(+7 Bombardier toss)*<br>• **Smuggler's Manifest** *(Airship smuggling)* |

@@ -3,7 +3,7 @@
 - **Role:** Non-Player Character (Civilian / Working Class)
 - **Location:** `Classes/NPC/Laborer.md`
 - **Typical Traits:** Human, Civilized (or unhardened outland laborer)
-- **Status Tier:** Status –1 (Indentured Debtor, Serf) to Status 1 (Free Laborer, Guild Apprentice)
+- **Status Tier:** Status `1–10` (Indentured Servant / Bondsman) to Status `5–25` (Unskilled Day Laborer / Trusted Laborer)
 - **Design Intent:** Represents the physical workforce that keeps spires, foundries, docks, and fungal farms operating. They are not balanced against PC classes and have weak combat abilities, but possess solid physical stamina, heavy hauling capability, and access to bar-fight brawling feats.
 
 ---
@@ -20,7 +20,7 @@ Laborers form the demographic bedrock of civilization. They shovel coal and Neit
 
 ## 2. Baseline Mechanics & Stat Block Profile
 
-- **Hit Points:** 8 + Con modifier per level (or +2 flat HP/level if tagged `[Civilized]`).
+- **Hit Points:** 8 + Con modifier per level (or flat `+2 HP/level` beyond 1st level, no CON, if tagged `[Civilized]`).
 - **Key Attributes:** Strength or Constitution (+2 or +3), Dexterity (+0 or +1), Mental Attributes (–1 to +1).
 - **Perception:** Trained (rarely alert to ambushes; focused on immediate tasks).
 - **Saving Throws:** 

@@ -40,7 +40,7 @@ Whenever you add levels of the **Juggernaut Template** to a base animal, apply t
 ## 3. Modular Juggernaut Feat Menu
 
 ### 1st-Level Feats:
-- **Diehard:** The creature's massive physical resilience makes it nearly impossible to fell with standard wounds; it adds +2 to all dying recovery checks.
+- **Diehard:** The creature's massive physical resilience makes it nearly impossible to fell with standard wounds; its Biological Death Threshold increases from $2 \times \text{Step}$ to **$2.5 \times \text{Step}$** (*Healing, Hit Points & Mortality* §9).
 - **Ponderous Charge ([two-actions]):** The creature Strides up to its Speed and makes a primary Strike. If it moved at least 20 feet in a straight line, it gains a +2 circumstance bonus to damage.
 - **Subcutaneous Insulation:** Grants Resistance 5 against cold and environmental exposure in the Neither.
 

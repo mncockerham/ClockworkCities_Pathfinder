@@ -1,6 +1,6 @@
 # Social Class Equipment: Merchant Houses & Wall Merchants (Status 30–90)
 
-- **Social Standing:** Standard Merchants (Status 30–50, single business), Merchant Houses & Factors (Status 55–70, multiple businesses), and Wall Merchants (Status 80–90, multi-Spire businesses & outside holdings) in Ward 13 (Luxury), the Merchant Ward, and sky-dock quarters.
+- **Social Standing:** Standard Merchants (Status 30–50, single business), Merchant Houses & Factors (Status 55–70, multiple businesses), and Wall Merchants (Status 75–90, multi-Spire businesses & outside holdings) in Ward 13 (Luxury), the Merchant Ward, and sky-dock quarters.
 - **Backing / Source of Supply:** Massive liquid family wealth, international trade cartels, and merchant fleet armories. Access to the finest luxury gear, imported goods, and private security retinues.
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 
@@ -14,7 +14,7 @@
 | **Silk-Lined Tailored Frock Coat & Top Hat** | 5 gp | 1 | `[PC1 p.290]` | Elegant Victorian gentleman's attire; radiates staggering commercial wealth and status. |
 | **Gilded Pocket Watch (Double Hunter Chronometer)**| 10 gp | — | *Catalog* | Fine gold-chased chronometer tracking multiple time zones for long-range airship arrivals. |
 | **Embossed Merchant House Signet & Sealing Wax** | 5 gp | — | `[PC1 p.290]` | Used to bind legally enforceable commercial directives and trade house contracts. |
-| **Gentleman's Concealed Sword Cane (Fine Steel)** | 5 gp | L | *Catalog* | Discreet defense (1d4 P, Agile, Finesse); allows walking safely through high wards without armed guards. |
+| **Gentleman's Concealed Sword Cane (Fine Steel)** | 3 gp | L | *Catalog* | Discreet defense (1d4 P, Agile, Finesse); allows walking safely through high wards without armed guards. |
 | **Morocco-Leather Document Case with Letters of Credit**| 3 gp | L | `[PC1 p.290]` | Holds bearer bonds, warehouse manifests, and drafts on the Spire Exchange Bank. |
 | **Fine Snuff Box (Gold with Aither Herbs)** | 2 gp | — | `[New]` | High-society indulgence containing crushed aromatic mint and Aither-grown sage. |
 | **Discretionary Coin Purse (2–5 Nobels / 20–50 Labors)** | ~30 gp | L | *Setting* | Liquid bribe money and tipping coin; pocket cash for lavish dining in Ward 13. |

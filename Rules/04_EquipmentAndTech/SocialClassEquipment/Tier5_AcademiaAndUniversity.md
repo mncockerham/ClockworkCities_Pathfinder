@@ -1,6 +1,6 @@
-# Social Class Equipment: Academia & University Collegium (Status 40–70)
+# Social Class Equipment: Academia & University Collegium (Status 35–70)
 
-- **Social Standing:** Academia Students (Status 40–50), Instructors (Status 55–60), Administrators (Status 60–65), and Researchers (Status 60–70) residing in the University Ward.
+- **Social Standing:** Academia Students (Status 35–50), Instructors (Status 45–60), Administrators (Status 55–65), and Researchers (Status 55–70) residing in the University Ward.
 - **Backing / Source of Supply:** Endowed university faculty, Collegium archives, hospital dispensaries, and academic research grants. High access to scientific apparatuses, medical sera, books, and legal immunity.
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 
@@ -28,7 +28,7 @@
 |---|:---:|:---:|---|---|
 | **Refined Academic Respirator (Vulcanized)** | 3 gp | L | *Catalog* | Brass and treated leather mask with dual chemical-filtration cartridges. |
 | **Vial of Neither Sickness Inoculant** | 5 gp | L | *Catalog* | Deep-strain Sycelium antibody serum (+2 item bonus vs Neither fog sickness for 8 hours). |
-| **Cellular Restorative Serum (Lesser Dose)** | 3 gp | L | *Catalog* | Fast-acting cellular stimulant tonic (restores 1d8 regular HP); field emergency medicine. |
+| **Cellular Restorative Serum (Lesser Dose)** | 2 gp | L | *Catalog* | Fast-acting cellular stimulant tonic (restores 1d8 regular HP); field emergency medicine. |
 | **Neither Force Dueling Pistol (Cartridge 3, Small)** | 15 gp | L | *Ranged Weapons* | Elegant brass-inlaid personal defense sidearm (1d10 Force, Fatal d12+2, Range 60 ft, Reload 1). |
 | **Small Neither Cartridges (2 Cells / 6 Shots)** | 4 sp | — | *Catalog* | 2 spare cells in velvet-lined pouch. |
 | **Surveyor's Folding Theodolite & Compass** | 10 gp | 1 | *Catalog* | Optical surveying instrument calibrated to the electrical currents of the Zone. |
@@ -43,7 +43,7 @@
 | Item | Cost | Bulk | Reference | Notes & In-World Context |
 |---|:---:|:---:|---|---|
 | **Chirurgeon's Surgical Field Kit** | 5 gp | 1 | *Catalog* | Bone saws, carbolic sprayers, sutures, and tourniquets (+1 item bonus to Treat Wounds). |
-| **Concentrated Cellular Restorative Sera (3 Doses)**| 30 gp | L | *Catalog* | Moderate restorative sera (2d8+5 regular HP) for rapid field triage and Critical Wound stabilization. |
+| **Concentrated Cellular Restorative Sera (3 Doses)**| 12 gp | L | *Catalog* | Moderate restorative sera (2d8+5 regular HP each; 4 gp/dose) for rapid field triage (does not replace 2-day clinical stabilization for Critical Wounds). |
 | **Pneumatic Auto-Injector Syringe** | 4 gp | L | *Catalog* | Allows administering life-saving stimulants as a fast 1-action Interact activity. |
 | **Acid Flasks & Caustic Gas Canisters (2 Each)**| 12 gp | 1 | *Catalog* | Synthesized in university labs to dissolve siege ladders or choke breach tunnels. |
 | **Quilted Silk-Lined Armored Frock Coat** | 2 gp | 1 | *Catalog* | Discrete protection (+1 AC, Dex cap +3) against stray shrapnel while operating triage wards. |

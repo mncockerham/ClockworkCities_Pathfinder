@@ -23,7 +23,7 @@ Social class and residence are related, but they are not the same. A person's we
 
 Social standing is tracked on the canonical **0–100 Social Class Hierarchy** (*World Guide: Social Classes*), with internal faction reputation represented by **Standing (`-99` to `+99`)**. Neighboring bands overlap, while hard legal prerogatives (votes, guild charters, Sword Rights) stay bound to legal class and title rather than raw score alone.
 
-At character creation, spend **0 to 9 Edge Points** and choose **one** entry under that Edge Cost. Every standard starting option sits with at least **5 points to fall** and **5 points to rise** inside its Status Range (`Status 25` is priced at **Edge Cost 2**; all other costs follow $\lceil \text{Status} / 10 \rceil$). Where a band has both a clean `x0` starting Status and a higher-cost `x5` start, only the clean `x0` entry is listed. *(If an entry ever costs an Edge tier `5` points above its starting Status—e.g., Cost `8` for Status `75` or Cost `1` for Status `5`—the player only needs to expend a Royal Decree/Writ when reaching the next 10-point threshold above `10 × Edge Cost`, such as `90` instead of `80`.)*
+At character creation, spend **0 to 9 Edge Points** and choose **one** entry under that Edge Cost. Every standard starting option sits with at least **5 points to fall** and **5 points to rise** inside its Status Range (`Status 25` is priced at **Edge Cost 2**; all other costs follow $\lceil \text{Status} / 10 \rceil$). Where a band has both a clean `x0` starting Status and a higher-cost `x5` start, only the clean `x0` entry is listed. *(If an entry costs an Edge tier `5` points above its starting Status—such as Cost `1` Indentured Servant at Status `5`—the player only needs to expend a Royal Decree/Writ when reaching the next 10-point threshold above `10 × Edge Cost`, i.e., `20` instead of `10`.)*
 
 #### Edge Cost 0
 | Name | Starting Status | Status Range | Notes |
@@ -127,12 +127,12 @@ Where you or your group sit within a social class's Status range shapes how soci
 - **Status 0 Playability Restriction (Bonded Servant to a PC Only):** Playing a **Status 0** character is nearly impossible because you are **not even a citizen**—for some reason you escaped execution, though it was close. Your **only viable option** is to be a **bonded servant to another PC**:
   - **Life in the Bond-Holder's Hands:** Your life belongs to the PC who holds your bond, and they can **kill you or have you killed at will** without legal consequence.
   - **Zero Margin for Crime:** Any crime you commit—even one that would normally carry only a minor loss of Status—is **punished by execution**, **unless the PC who owns your bond is willing to take the penalty upon themselves**.
-- **Low-Status Playability Warnings (Status 1–30):**
+- **Low-Status Playability Warnings (Status 1–25):**
   - **Status 1–20:** Difficult to play unless you have arranged for another PC to take you on as a **Servant**. These social classes are considered **untrustworthy** and will be **closely watched in polite society**, even while serving another PC.
-  - **Status 21–30:** Somewhat more trusted and eligible to serve as **either Servants or Retainers**, though unless another PC is willing to sponsor/employ them in that role, they will still have difficulty participating in most Spire-focused stories.
+  - **Status 21–25:** Somewhat more trusted and eligible to serve as **either Servants or Retainers**, though unless another PC is willing to sponsor/employ them in that role, they will still have difficulty participating in most Spire-focused stories. *(Status `30+` is normal unrestricted Spire play.)*
 - **Servants & Retainers:**
-  - *Servants:* Full-time employees of individuals with Status 50+ who can afford to employ them (reflected Status `Employer - 30`, floor `16`). When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.
-  - *Retainers:* Trusted employees and associates of a house or group (reflected Status `Employer - 20`). When calculating gear Quality from a Cost `6+` employer's row, use the parenthetical `()` replacement value.
+  - *Servants:* Full-time domestic employees (hirable by anyone with the money to employ them; Starting Social grants `1–8` Servants at Status `55–90`; reflected Status `Employer - 30`, floor `16`). When calculating gear Quality from a Status `60+` employer's row, use the parenthetical `()` replacement value.
+  - *Retainers:* Trusted employees and associates of a house or group (Starting Social grants `1–4` Retainers at Status `60–90`; reflected Status `Employer - 20`). When calculating gear Quality from a Status `60+` employer's row, use the parenthetical `()` replacement value.
 - **Crown & Municipal Officials:** **Municipal / Ward Workers (`25–40`)**, **Municipal / Ward Managers (`35–50`)**, and **Crown Servants (`50–65`)**; this Status applies while employed.
 - **Legal Visitors (Foreigners):** Legal, documented visitors are assigned a Status relative to their Status in their own country.
 - **Retirement:** PCs who complete long-term service in Military, Constabulary, or King's Guard retire to the **Retired** value listed on the chart above (a reward for long-term service), unless they bought higher birth Status at creation.
@@ -152,7 +152,7 @@ A fall from social standing is swift, brutal, and completely public—there is n
 ### Starting & Rising Status (Decree Gate & Escrow Rule)
 - **Starting Status (Edge Cost `0–9`):** Players spend **0 to 9 Edge Points** to choose an entry from the **Status Options by Edge Cost** table above (setting both their starting group and starting Status from `0` to `90`, with at least 5 points to rise and 5 points to fall inside standard bands).
 - **Within-Band Growth (`+1` to `+9` Status):** During play, a PC may rise up to **`+9` Status** within their current 10-point band whenever allowed by their current group and supported by the story (no Decree required).
-- **Crossing Full 10-Point Status Thresholds:** Every full **10-point Status threshold** crossed costs **1 Standard Royal Decree** from **`10` to `50`**, and **1 Greater Royal Decree** at **`60` and above** (multi-step jumps hold future Decrees **in escrow** until paid). **Overpaid Starting Status Exemption:** Whenever an Edge Cost `C` grants a starting Status `5` points below `10 × C` (e.g., paying `8` Edge Points for Status `75`), the player only needs to expend a Decree/Writ when their new Status reaches the **next** 10-point threshold above `10 × C` (`90` instead of `80`). This Decree cost covers Status only and **does not include the cost or requirements of joining a new group**. *(Reclaiming dormant Status already paid for at character creation requires no Decree).*
+- **Crossing Full 10-Point Status Thresholds:** Every full **10-point Status threshold** crossed costs **1 Standard Royal Decree** from **`10` to `50`**, and **1 Greater Royal Decree** at **`60` and above** (multi-step jumps hold future Decrees **in escrow** until paid). **Overpaid Starting Status Exemption:** Whenever an Edge Cost `C` grants a starting Status `5` points below `10 × C` (e.g., Cost `1` Indentured Servant at Status `5`), the player only needs to expend a Decree/Writ when their new Status reaches the **next** 10-point threshold above `10 × C` (`20` instead of `10`). This Decree cost covers Status only and **does not include the cost or requirements of joining a new group**. *(Reclaiming dormant Status already paid for at character creation requires no Decree).*
 
 ### Status, Access & Understanding: Talking vs. Information
 - **Access Granted by Status:** If sufficient status exists, **doors open automatically**. A high-status character can enter elite salons, private clubs, and council chambers, and high-ranking peers will grant audience and pleasantries without gatekeeping.
@@ -162,7 +162,7 @@ A fall from social standing is swift, brutal, and completely public—there is n
 - **Zero Loopholes:** Law and custom regarding Sword Rights are completely firm. **No workarounds exist.** Sword rights are bound strictly to legal title/class, never merely to raw Status score.
   - **Lesser Nobility (Status 55–65):** Do **NOT** possess sword rights under any legal theory, post, or pretext.
   - **Standard Nobility (Status 65–80), Wall Merchants (75–90), and Great Houses (85–95):** Possess full legal sword rights and authorization to open-carry dueling blades in public wards. **Characters of these entitled classes should almost exclusively carry rapiers**; carrying any other `1d6` weapon instead of a rapier will be noticed and judged socially.
-  - **Retainers (On Duty / In Livery):** Authorized retainers/bodyguards of entitled classes may carry **any normal `1d6` damage weapon in the Spire, with the single exception of a rapier** (rapiers remain reserved for entitled peers).
+  - **Retainers (Actively Guarding Only, In Livery):** Authorized retainers/bodyguards of entitled classes may carry **any normal `1d6` damage weapon in the Spire, with the single exception of a rapier** (rapiers remain reserved for entitled peers)—**strictly while actively guarding an entitled person**.
   - Any attempt by lesser nobility or unentitled merchants to carry `1d6` weapons via honorary commissions or legal dodges results in immediate weapon confiscation and punitive fines by the King's Guard.
 
 ### Status Mechanics & Upkeep
@@ -177,7 +177,7 @@ In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grind
 - **The Core Premise:** *"Individuals die; the House, the Guild, and the Regiment endure."*
 - **Encouraged (But Not Mandatory) House/Guild Continuity:**
   - When a character dies, the player is **strongly encouraged (though never forced)** to create their next character within the same **Family House, Trade Guild, Military Regiment, or Syndicate**.
-  - *Example:* If an Artisan smith dies in the deep Zone, their replacement might be their ambitious journeyman apprentice, an older brother serving as an engineer in the same guild, or a cousin from a branch workshop sent to settle the estate.
+  - *Example:* If a Clockwork Engineer dies in the deep Zone, their replacement might be their ambitious journeyman apprentice, an older brother serving as an engineer in the same guild, or a cousin from a branch workshop sent to settle the estate.
 - **What Is Preserved (The Inherited Legacy):**
   - **Faction Standing & Favors:** The new character inherits the deceased character's accumulated **Standing (-99 to +99)** and institutional trust within that sponsor, modified by a minor "re-proving" tax (starting at the old Standing –10, minimum 0).
   - **Permanent Institutional Wealth:** Housing rights, laboratory access, workshop benches, carriage allotments, and guild credit lines remain fully intact and immediately transfer to the successor.
@@ -199,20 +199,4 @@ In a setting where 15% of encounters are lethal Boss Crucibles and 70% are grind
 
 > [!IMPORTANT]
 > **Core Neither Mechanics:**
-> For full rules on atmospheric layers, the 6-strata air distance matrix, dietary shift half-points, combined Total Shift Scores, and the temporal combustion surge cycle, see *The Neither — Atmospheric Strata, Dietary Drift & Exposure Rules*.
-
-### Quick Reference: Total Shift Score (Air + Food)
-- **Air Shift Levels:** Integer steps (0 to 5) determined by biological distance from your Heritage's native layer.
-- **Food Shift Levels:** 0.5-point increments based on diet (e.g., 50% Mela + 50% raw Sycelium = 0.5 Shift).
-- **Combined Healing & Cellular Stress Track:**
-  - **Score 0.0–1.5:** Equilibrium (**100% normal healing**; no biological healing penalty).
-  - **Score 2.0–3.5:** Moderate Displacement (**50% normal healing**; natural HP and wound recovery take twice as long).
-  - **Score 4.0–5.0:** Severe Cellular Stress (**25% normal healing**; sluggish recovery).
-  - **Score 5.5–6.0:** Cellular Necrosis (**0% natural healing** + **(1d8 + 5) damage per day**, starting 24 hours after exposure).
-  - **Score 6.5+:** Acute Systemic Collapse (**0% natural healing** + **(3d8 + 10) damage per day**, starting 24 hours after exposure; rapid fatal breakdown without evacuation or hermetic life support).
-- **Physical & Mental Drift:** Sustained Air Shift accumulates *Clumsy*, *Enfeebled*, and *Drained* in –1 increments over time, while incompatible Food Shift accumulates *Stupefied* (see *The Neither* §5 for exact escalation intervals).
-
-### Environmental Mitigations
-- **Architecture:** Standard Neithercrete rooms reduce effective Air Shift by **1 Level**; hermetic deep vaults reduce by **2 Levels**.
-- **Sealed Respirators:** Oiled leather filters reduce effective Air Shift by **1 Level** for up to 8 hours.
-- **Storm Depth:** Mine depth reduces Neither Storm intensity by **1 Level per 100 feet** (at 300+ feet, storm damage is completely negated).
+> Full rules for the 6 atmospheric strata, Air Shift and Food Shift matrices, combined **Total Shift Score** healing suppression and necrosis (`0.0–1.5` = 100%, `2.0–3.5` = 50%, `4.0–5.0` = 25%, `5.5–6.0` = `1d8+5`/day, `6.5+` = `3d8+10`/day), **Neither Storms**, and structural/mine mitigations are maintained in *The Neither — Atmospheric Strata, Dietary Drift & Exposure Rules* (§3–6).

@@ -69,7 +69,7 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* High `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* High `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|

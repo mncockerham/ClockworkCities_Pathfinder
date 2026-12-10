@@ -20,16 +20,17 @@ When you select a background in Step 5 of character creation, you gain:
 
 ---
 
-## 1. Underclass, Penal & Working Citizens (`Status ≤ 0` to `30`)
+## 1. Underclass, Penal & Working Citizens (`Status ≤ 0` to `35`)
 
 | Social Class *(Status Range)* | Attribute Boosts *(Choose 1 + 1 Free)* | Trained Skill | Trained Lore | 1st-Level Skill Feat |
 |---|---|---|---|---|
 | **Non-Citizen / Inner Warrens / Bonded** (`≤ 0`) | CON or DEX | Stealth | Warrens Lore | *Quick Squeeze* |
 | **Penal & Indentured Restraint** (`1–10`) | CON or STR | Athletics | Sump-Mine / Workhouse Lore | *Hefty Hauler* |
 | **Unskilled Physical Day Labor** (`5–15`) | STR or CON | Athletics | Foundry / Quarry Lore | *Hefty Hauler* |
-| **Trusted Laborer** (`11–25`) | STR or DEX | Crafting | Dock / Cable-Rigging Lore | *Quick Repair* |
-| **Freeman / Freewoman** (`15–30`) | DEX or WIS | Crafting | Local Ward Lore | *Bargain Hunter* |
-| **Apprentice & Military Recruit** (`20–30`) | STR or INT | Athletics | Regiment / Guild Lore | *Titan Wrestler* |
+| **Trusted Laborer** (`10–25`) | STR or DEX | Crafting | Dock / Cable-Rigging Lore | *Quick Repair* |
+| **Apprentice** (`15–30`) | INT or DEX | Crafting | Trade Guild Lore | *Quick Repair* |
+| **Military Recruit** (`15–30`) | STR or CON | Athletics | Regiment Lore | *Titan Wrestler* |
+| **Freeman / Freewoman** (`20–35`) | DEX or WIS | Crafting | Local Ward Lore | *Bargain Hunter* |
 
 ---
 
@@ -49,19 +50,19 @@ When you select a background in Step 5 of character creation, you gain:
 | Social Class *(Status Range)* | Attribute Boosts *(Choose 1 + 1 Free)* | Trained Skill | Trained Lore | 1st-Level Skill Feat |
 |---|---|---|---|---|
 | **Guild Craftsman** (`25–40`) | INT or DEX | Crafting | Craft Guild Lore | *Specialty Crafting* |
-| **Master Artisan** (`40–50`) | INT or WIS | Crafting | Engineering / Metallurgy Lore | *Quick Repair* |
+| **Master Artisan** (`35–50`) | INT or WIS | Crafting | Engineering / Metallurgy Lore | *Quick Repair* |
 | **Guildmaster** (`45–55`) | INT or CHA | Society | Guild Politics Lore | *Bargain Hunter* |
 
 ---
 
-## 4. Law Enforcement & Crown Guard (`Status 40` to `70`)
+## 4. Law Enforcement & Crown Guard (`Status 35` to `70`)
 
 | Social Class *(Status Range)* | Attribute Boosts *(Choose 1 + 1 Free)* | Trained Skill | Trained Lore | 1st-Level Skill Feat |
 |---|---|---|---|---|
-| **Constabulary** (`40–50`) | STR or WIS | Intimidation | Ward Law Lore | *Streetwise* |
-| **Constabulary Officer** (`50–60`) | WIS or CHA | Society | Legal Lore | *Group Coercion* |
-| **King's Guard** (`50–60`) | STR or CON | Athletics | Royal Security Lore | *Intimidating Glare* |
-| **King's Guard Officer** (`60–70`) | STR or CHA | Diplomacy | Crown Law Lore | *Courtly Graces* |
+| **Constabulary** (`35–50`) | STR or WIS | Intimidation | Ward Law Lore | *Streetwise* |
+| **Constabulary Officer** (`45–60`) | WIS or CHA | Society | Legal Lore | *Group Coercion* |
+| **King's Guard** (`45–60`) | STR or CON | Athletics | Royal Security Lore | *Intimidating Glare* |
+| **King's Guard Officer** (`55–70`) | STR or CHA | Diplomacy | Crown Law Lore | *Courtly Graces* |
 
 ---
 
@@ -71,22 +72,22 @@ When you select a background in Step 5 of character creation, you gain:
 |---|---|---|---|---|
 | **Standard Merchant** (`30–50`) | CHA or INT | Diplomacy | Mercantile Lore | *Bargain Hunter* |
 | **Merchant House & Factor** (`55–70`) | CHA or INT | Society | Inter-Spire Trade Lore | *Hobnobber* |
-| **Wall Merchant** (`80–90`) | CHA or WIS | Diplomacy | Airship & Cartel Lore | *Courtly Graces* |
+| **Wall Merchant** (`75–90`) | CHA or WIS | Diplomacy | Airship & Cartel Lore | *Courtly Graces* |
 
 ---
 
-## 6. Civic, Professional & Academia (`Status 30` to `70`)
+## 6. Civic, Professional & Academia (`Status 25` to `70`)
 
 | Social Class *(Status Range)* | Attribute Boosts *(Choose 1 + 1 Free)* | Trained Skill | Trained Lore | 1st-Level Skill Feat |
 |---|---|---|---|---|
-| **Municipal / Ward Worker** (`30–40`) | INT or WIS | Society | Municipal Lore | *Streetwise* |
-| **Municipal / Ward Manager** (`40–50`) | INT or CHA | Diplomacy | Civic Administration Lore | *Group Impression* |
+| **Municipal / Ward Worker** (`25–40`) | INT or WIS | Society | Municipal Lore | *Streetwise* |
+| **Municipal / Ward Manager** (`35–50`) | INT or CHA | Diplomacy | Civic Administration Lore | *Group Impression* |
 | **Professional Organization** (`45–60`) | INT or WIS | Medicine *(or Society)* | Legal / Medical Lore | *Battle Medicine* *(or Bargain Hunter)* |
 | **Crown Servant** (`50–65`) | INT or CHA | Society | Crown Bureaucracy Lore | *Courtly Graces* |
-| **Academia & Student** (`40–50`) | INT or WIS | Crafting *(or Medicine)* | Academia Lore | *Assurance (chosen Lore)* |
-| **Academia & Instructor** (`50–60`) | INT or CHA | Society | Academia Lore | *Quick Identification* *(or Specialty Crafting)* |
-| **Academia & Administrator** (`60–65`) | INT or CHA | Diplomacy | Collegium Politics Lore | *Hobnobber* |
-| **Academia & Researcher** (`60–70`) | INT or WIS | Crafting | Neither / Engineering Lore | *Specialty Crafting* |
+| **Academia & Student** (`35–50`) | INT or WIS | Crafting *(or Medicine)* | Academia Lore | *Assurance (chosen Lore)* |
+| **Academia & Instructor** (`45–60`) | INT or CHA | Society | Academia Lore | *Quick Identification* *(or Specialty Crafting)* |
+| **Academia & Administrator** (`55–65`) | INT or CHA | Diplomacy | Collegium Politics Lore | *Hobnobber* |
+| **Academia & Researcher** (`55–70`) | INT or WIS | Crafting | Neither / Engineering Lore | *Specialty Crafting* |
 
 ---
 

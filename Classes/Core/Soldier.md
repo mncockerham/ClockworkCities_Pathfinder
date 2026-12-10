@@ -11,7 +11,7 @@
 *The disciplined backbone of spire garrisons, ward constabularies, merchant escorts, and the King's Guard.*
 
 - **In-World Identity (Mandatory Military / Regimental Drill):** Unlike street brawlers (**[Pugilist](Pugilist.md)**), salon duelists (**[Rake](Rake.md)**), or bowmen (**[Marksman](Marksman.md)**), every **Soldier** has undergone formal **frontline infantry, trench warfare, constabulary riot-wall, or organized warband phalanx training**. They are the disciplined backbone of Spire garrisons, Ward Constabularies, Great House guard regiments, and elite trench-line shock units.
-- **Typical Social Class & Backing:** Military track (Enlisted: Status 2, Sergeant: Status 3, Officer: Status 4) or Citizen/Laborer prior to service. Many serfs and debtors enter military service as their primary avenue to earn free status.
+- **Typical Social Class & Backing:** Military track (Recruit: `Status 15–30`, Active Duty: `Status 25–35`, Officer: `Status 35–45`, Senior Officer: `Status 45–55`) or Freeman/Laborer prior to service. Many indentured workers and debtors enter military service as their primary avenue to earn free standing.
 - **Physical / Scientific Explanation:** Rigorous physical conditioning, weapon mastery, shield drill, and mechanical armor familiarity adapted to urban choke points, spire ramparts, and close-quarters fighting in the Neither.
 
 ---
@@ -62,7 +62,7 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`), plus a **2nd, less powerful weapon slot (melee or ranged)** in the final `Other` column (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* Full `Defence` and `Offence` (`L`, `+1→+6`), `Other` (`L-2`), plus a **2nd, less powerful weapon slot (melee or ranged)** in the final `Other` column (`L-2`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|

@@ -1,7 +1,7 @@
 # Sailor (Air & Sea) / Shipmaster (NPC Class)
 
 - **Role:** Specialized NPC Class (Vessel Commander, Aeronaut, Corsair & Sea Skipper)
-- **Base Chassis:** Swashbuckler / Naval Commander `[Player Core 2 p.176]`
+- **Base Chassis:** Swashbuckler / Naval Commander `[Player Core 2 p.176]` (`8 + Con modifier` HP per level; flat `+2 HP/level` beyond 1st if tagged `[Civilized]`)
 - **Availability:** **NPC Only** (Vessel hirelings, enemy corsairs, naval fleet admirals, and sky-caravan captains)
 - **Discipline / Trait:** Nautical & Aerial Vessel Command
 
@@ -28,7 +28,7 @@ The following abilities function **strictly while the Sailor is aboard a ship, a
 1. **Deck Panache & Aerial Footwork:**
    - Gain Panache by performing daring shipboard maneuvers (swinging from rigging, halyards, catwalks, or issuing bold steering orders).
    - While holding Panache on a vessel, gain a **+10 to +30 ft status bonus to Speed** (applies equally to climbing ropes, masts, and ladders).
-   - **Precise Strike:** Adds **+2d6 to +6d6 precision damage** on Finishers with cutlasses, sabers, rapiers, boarding axes, and pistols.
+   - **Precise Strike:** Adds **+2d6 to +4d6 precision damage** (E10 cap) on Finishers with cutlasses, sabers, rapiers, boarding axes, and pistols.
 2. **Opportune Deck Riposte:**
    - While on deck, if an enemy critically fails a melee Strike against the Sailor, the Sailor can immediately Strike back as a Reaction.
 3. **Cat Fall & Shunt Discharge (Airships Only):**
@@ -64,7 +64,7 @@ Every NPC Sky Captain is designated with one of four primary masteries:
 |---|---|---|
 | **1. Tall Sail Master** | Surface Schooners, Canvas Cutters | **Wind-Reading Mastery:** Trims sails as 1 action instead of 2. Ignores wet/tilting difficult terrain. Crew cannot be swept overboard by wind. |
 | **2. Geared Steam & Clockwork** | Paddleboats, Ironclad Steamers, Tenders | **Pressure Overcharge:** Can force a steam burst granting an extra ship maneuver action, taking 10-minute field repair checks to prevent boiler strain. |
-| **3. Agile Zone Aeronaut** | Corsair Zeppelins, Scout Skyships, Cloud Skimmers | **Thermal Squall Surfing:** Operates at uniform Zone altitude (20–150 ft); grants +2 DC against enemy ramming and can execute slipstream banking turns. |
+| **3. Agile Zone Aeronaut** | Corsair Zeppelins, Scout Skyships, Cloud Skimmers | **Thermal Squall Surfing:** Operates within the narrow Zone band (`20–150 ft` thick at ~12,000 ft altitude); grants +2 DC against enemy ramming and can execute slipstream banking turns. |
 | **4. Spire Capital War Craft** | Dreadnought Air Galleons, Royal Navy Flagships | **Siege Battery Coordination:** Directs multi-deck batteries. Crew gains resistance to shipboard fires and morale collapse. |
 
 ---

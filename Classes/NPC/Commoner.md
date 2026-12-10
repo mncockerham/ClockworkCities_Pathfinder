@@ -3,7 +3,7 @@
 - **Role:** Non-Player Character (Civilian / Urban Commercial Baseline)
 - **Location:** `Classes/NPC/Commoner.md`
 - **Typical Traits:** Human, Civilized
-- **Status Tier:** Status 1 (Domestic Servant, Bartender) to Status 2 (Tavern Owner, Shopkeeper, Landlord)
+- **Status Tier:** Status `16–25` (Domestic Servant, Bartender) to Status `30–50` (Tavern Owner, Shopkeeper, Standard Merchant)
 - **Design Intent:** Represents the beating social heart of spire wards and market squares: innkeepers, shop proprietors, domestic staff, carriage drivers, and tavern masters. They lack military combat training, but possess acute social intuition, street-level gossip networks, and resourceful defensive instincts.
 
 ---
@@ -20,7 +20,7 @@ Commoners and Burghers keep urban society fed, sheltered, and entertained.
 
 ## 2. Baseline Mechanics & Stat Block Profile
 
-- **Hit Points:** 6 + Con modifier per level (+2 flat HP/level if tagged `[Civilized]`).
+- **Hit Points:** 6 + Con modifier per level (or flat `+2 HP/level` beyond 1st level, no CON, if tagged `[Civilized]`).
 - **Key Attributes:** Wisdom or Charisma (+2 or +3), Dexterity (+1), Strength (+0), Intelligence (+0 or +1).
 - **Perception:** Expert (keen sense of customer moods, pickpockets, and social cues).
 - **Saving Throws:** 

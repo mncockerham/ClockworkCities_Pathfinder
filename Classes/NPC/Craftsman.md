@@ -3,8 +3,8 @@
 - **Role:** Non-Player Character (Civilian / Guild Trade Class)
 - **Location:** `Classes/NPC/Craftsman.md`
 - **Typical Traits:** Human, Civilized
-- **Status Tier:** Status 1 (Apprentice, Shop Hand) to Status 2 (Journeyman Smith, Tailor, Carpenter)
-- **Design Intent:** Represents the millions of skilled guild laborers and shop assistants who forge horse shoes, tan leather hides, weave wool garments, and cut timber across Ward 11. Unlike the heroic, legendary **Artisan PC class** (who masters cutting-edge structural precision and high NeitherTeck resonance), the Craftsman is a solid, everyday producer who repairs broken gear, tends forge fires, and sells mundane wares.
+- **Status Tier:** Status `15–30` (Apprentice, Shop Hand) to Status `25–40` (Guild Craftsman: Journeyman Smith, Tailor, Carpenter)
+- **Design Intent:** Represents the millions of skilled guild laborers and shop assistants who forge horseshoes, tan leather hides, weave wool garments, and cut timber across Ward 11. Unlike the heroic **Clockwork Engineer PC class** (who masters cutting-edge structural precision and high NeitherTeck resonance), the Craftsman is a solid, everyday producer who repairs broken gear, tends forge fires, and sells mundane wares.
 
 ---
 
@@ -20,7 +20,7 @@ Craftsmen make up the registered guild rank-and-file in Ward 11 (Craft Ward) and
 
 ## 2. Baseline Mechanics & Stat Block Profile
 
-- **Hit Points:** 8 + Con modifier per level (+2 flat HP/level if tagged `[Civilized]`).
+- **Hit Points:** 8 + Con modifier per level (or flat `+2 HP/level` beyond 1st level, no CON, if tagged `[Civilized]`).
 - **Key Attributes:** Strength or Dexterity (+2), Constitution (+1 or +2), Intelligence (+1 or +2), Wisdom (+0), Charisma (–1 to +0).
 - **Perception:** Trained.
 - **Saving Throws:** 

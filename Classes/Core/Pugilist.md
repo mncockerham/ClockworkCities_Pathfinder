@@ -11,7 +11,7 @@
 *The prize-ring boxers, underground champions, and ruthless street thugs of the spire underworld.*
 
 - **In-World Identity:** Bare-knuckle prize-fighters in the illegal gambling rings of Ward 13's Warrens, dockside street thugs and extortion enforcers, tavern brawlers, or disciplined academy pugilists teaching the noble art of self-defense. They rely on hand-wraps, brass-weighted knuckles, bobbing-and-weaving footwork, and devastating kinetic punching rather than swords or firearms.
-- **Typical Social Class & Backing:** Laborer (Status 1), Warrens resident / Street Thug (Status 0), Citizen (Status 1–3), or prizefighter sponsored by a gambling syndicate or wealthy noble patron.
+- **Typical Social Class & Backing:** Day/Trusted Laborer (`Status 5–25`), Warrens Resident / Bonded (`Status ≤ 0`), Freeman (`Status 20–35`), or prizefighter sponsored by a gambling syndicate or wealthy noble patron.
 - **Physical / Scientific Explanation:** Rigorous cardiovascular conditioning, conditioned bone density (calloused knuckles, hardened forearms), tactical leverage, rapid-combination muscle memory, and slipping blows at close quarters without relying on heavy armor.
 
 ---
@@ -56,7 +56,7 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Defence` and `Offence` (`L`, applying to unarmed handwraps/knuckles & concealed weave), `Other` (`L-1`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* Full `Defence` and `Offence` (`L`, applying to unarmed handwraps/knuckles & concealed weave), `Other` (`L-1`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|

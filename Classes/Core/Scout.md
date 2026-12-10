@@ -14,7 +14,7 @@
 - **In-World Identity:** 
   - **Surface & Caravan Outriders:** Caravan outriders guiding armored transports along the Peasant Paths, perimeter foresters stationed along the great outer walls, sky-dock lookouts, or lone Neither wanderers who know how to read the lethal surges of Neither fog, navigate lightning-swept Zone borders, and track mutated fauna and orc raiding bands.
   - **Subterranean Sappers & Deep Miners:** Deep-shaft excavators carving Neithercrete foundations beneath the Great Spires, Dwarven tunnel pioneers (100–5,000 ft underground), Deep One fungal foragers in the boiling deeps, or municipal sappers shoring up collapsing Warrens tunnels and Tombs.
-- **Typical Social Class & Backing:** Freeman / Outrider (Status 1), Forester / Rural Constable (Status 2), Merchant House Caravan Scout (Status 2–3), or Independent Miner / Tunnel Sapper (Status 1–2).
+- **Typical Social Class & Backing:** Freeman / Outrider (`Status 20–35`), Active Duty / Forester (`Status 25–35`), Merchant House Caravan Scout (`Status 30–50`), or Independent Miner / Tunnel Sapper (`Status 10–30`).
 - **Physical / Scientific Explanation:** Exceptional environmental awareness, mastery of filtration breather gear, reading rock stress lines, acoustic echo-detection, long-range marksmanship (heavy crossbows, spring-guns, bows), and devastating pick-and-hammer excavation melee in cramped darkness.
 
 ---
@@ -70,7 +70,7 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), solid `Consumables`, plus a Level 5+ `Other (2nd Weapon / Field Rig)` slot (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* Full `Offence` (`L`), strong `Defence`/`Other` (`L-1`), solid `Consumables`, plus a Level 5+ `Other (2nd Weapon / Field Rig)` slot (`L-2`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other *(2nd Weapon / Field Rig)* |
 |---:|---:|:---:|:---:|:---:|---:|:---:|

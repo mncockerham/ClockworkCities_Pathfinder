@@ -15,7 +15,7 @@
   - **Outland & Frontier Marksmen:** Longbowmen and heavy crossbow hunters patrolling the 50-mile Spire perimeters, escorting wagon trains across the Tier 3 Neither wastes where recharging dynamos do not exist, or holding frontier palisades against Orc warbands and mutated mega-fauna.
   - **Warrens & Rooftop Arbalists:** Silent syndicate sharpshooters, bounty hunters, and night-watchmen operating in the cramped catwalks of the Warrens or urban rooftops where the thunderclap of a firearm or arc-rifle would summon an entire precinct of Ward Constables within seconds.
   - **Zone & All-Strata Escorts:** Airship boarding marksmen and polar expedition guards whose mechanical bows and steel-prod arbalests never lose half their power in the Zone, never explode in the Neither, and never go dead in the pure Aither.
-- **Typical Social Class & Backing:** Outland Yeoman / Forester (Status 10–20), Military Sharpshooter / Wall Watch (Status 26–50), Merchant Caravan Escort (Status 20–40), or Warrens Bounty Hunter / Syndicate Enforcer (Status 0–25).
+- **Typical Social Class & Backing:** Outland Yeoman / Forester (`Status 10–25`), Military Sharpshooter / Wall Watch (`Status 25–50`), Merchant Caravan Escort (`Status 20–40`), or Warrens Bounty Hunter / Syndicate Enforcer (`Status 0–25`).
 - **Physical / Scientific Explanation & The 0-AP Advantage:**
   - **100% Independent of NeitherTeck (0 AP):** Unlike the **Clockwork Rifleman** (who relies on Active Surge AP and Spire-synthesized biochemical cartridges), the **Marksman** is a **Tier 0 Dedicated Martial** alongside the **Soldier**. Every Marksman class feature, reload, stance, and trick shot costs **0 AP** and relies purely on leaf-spring steel prods, compound pulley cams, ratchet windlasses, and supreme human hand-eye coordination.
   - **Unmatched Endurance in the 70% Grind:** While energy gunners ration scarce cartridges and worry about 20% component burnouts or 2- to 3-action battery swaps, the Marksman fires round after round at peak accuracy (`Expert` $\rightarrow$ `Master` $\rightarrow$ `Legendary`) in every atmospheric layer on the planet.
@@ -66,7 +66,7 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* `Defence`/`Offence`/`Other` (`L-1`), plus a dedicated **Ranged Bow / Crossbow Slot** in the final `Other` column (`L`, starting at `+3` Quality so Marksmen stay viable with full ranged arms). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* `Defence`/`Offence`/`Other` (`L-1`), plus a dedicated **Ranged Bow / Crossbow Slot** in the final `Other` column (`L`, starting at `+3` Quality so Marksmen stay viable with full ranged arms). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|

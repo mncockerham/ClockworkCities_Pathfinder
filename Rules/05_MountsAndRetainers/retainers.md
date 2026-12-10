@@ -9,7 +9,7 @@
 ## 1. Sources of Retainers: Social Status vs. Class Option
 
 Retainers come from two primary tracks: **Social Status (The Baseline Track)** and **The Dedicated Influence Class Track (Noble, Merchant, Grey Marketeer)**.
-- **Superior Choice Governs:** Characters use whichever track provides the superior retainer entitlement. The dedicated class option significantly surpasses the baseline social status track.
+- **Additive Tracks:** Characters with levels in an Influence class (**Noble**, **Merchant**, or **Grey Marketeer**) gain their class bonus retainers (`+1 / +2 / +3` at Lv `1 / 5 / 10`) **on top of** any retainers and servants granted by Social Status.
 - **GM-Controlled Loyal Subordinates (No Forced Damage Shift):** Retainers are **loyal people to the owning player** and are **played by the Game Master**; the player may give **free orders by voice** for the GM to implement. Retainers **never passively intercept or soak incoming combat damage** for the PC.
 
 
@@ -19,16 +19,16 @@ In Spire society, full-time retainers (personal bodyguards, stewards, valets, ca
   - *Standard Merchant Retainer (Master Status 50):* Retainer operates at **Status 30** (treated with the standing of an established shopkeeper or clerk).
   - *Lesser Noble Retainer (Master Status 60):* Retainer operates at **Status 40** (treated with the standing of an innkeeper or senior estate steward).
   - *Standard Noble Retainer (Master Status 70):* Retainer operates at **Status 50** (treated with the deference of a court magistrate or university graduate).
-  - *Wall Merchant Retainer (Master Status 85):* Retainer operates at **Status 65** (treated with the authority of landed barons; authorized to carry livery dueling sidearms under house rite).
-  - *Great House Noble Retainer (Master Status 95):* Retainer operates at **Status 75** (commands immense civic deference across all wards, carrying Great House crests and authorized house weapons).
-- **Reflected Standing, Not Personal Pedigree:** This status belongs to the **livery and crest they wear, not their personal bloodline**. If a Great House guard steps out of uniform or is dismissed, they instantly revert to their personal civilian baseline (often Status 11–20). While in uniform representing their master, ward constables and municipal clerks treat them according to their sponsor's reflected standing.
+  - *Wall Merchant Retainer (Master Status 85):* Retainer operates at **Status 65** (treated with the authority of landed barons; authorized to carry any normal `1d6` weapon except a rapier in livery while actively guarding an entitled person).
+  - *Great House Noble Retainer (Master Status 95):* Retainer operates at **Status 75** (commands immense civic deference across all wards, carrying Great House crests and authorized `1d6` non-rapier retainer weapons while actively guarding an entitled person).
+- **Reflected Standing, Not Personal Pedigree:** This status belongs to the **livery and crest they wear, not their personal bloodline**. If a Great House guard steps out of uniform or is dismissed, they instantly revert to their personal civilian baseline (often Status 10–25). While in uniform representing their master, ward constables and municipal clerks treat them according to their sponsor's reflected standing.
 
 ### Domestic Household Servants (The -30 Reflected Status Rule)
 
 Domestic household servants (chambermaids, cooks, scullery staff, laundry maids, footmen, and household valets) can be hired by **anyone with the money to employ them** (merchants, academics, professionals, and nobles alike). 
 
 Like retainers, their social standing reflects the household they serve:
-- **The -30 Formula (Floor: Status 16):** A domestic household servant operates at **$\text{Employer's Status} - 30$**, but their status **will never drop below Status 16 (Freeman / Freewoman Baseline)** so long as they are employed:
+- **The -30 Formula (Floor: Status 16):** A domestic household servant operates at **$\text{Employer's Status} - 30$**, but their status **will never drop below Status 16 (Employed Domestic Floor)** so long as they are employed:
   - *Employed by a Freeman / Craftsman (Employer Status 25–40):* Operates at the **floor of Status 16** (respected free domestic worker).
   - *Employed by a Standard Merchant (Employer Status 50):* Operates at **Status 20** (recognized commercial household staff).
   - *Employed by a Lesser Noble (Employer Status 60):* Operates at **Status 30** (treated with the standing of a junior clerk or shopkeeper).
@@ -38,12 +38,13 @@ Like retainers, their social standing reflects the household they serve:
 - **Reflected Standing in the Markets:** When a Great House maid walks through the Ward 11 market wearing her family crest or badge, shopkeepers rush to serve her first and offer wholesale courtesy—knowing that insulting the maid insults the Great House that employs her.
 
 ### Track A: The Baseline Social Status Track
-*For characters with **Status 60+** on the Starting Social Table (`ResourcesAndWealth.md §2.C`).*
-- **Counts by Starting Status:**
-  - **Status 60 (Cost 6):** **1 Retainer**, **2 Servants**
-  - **Status 70 (Cost 7):** **2 Retainers**, **4 Servants**
-  - **Status 80 (Cost 8):** **3 Retainers**, **6 Servants**
-  - **Status 90 (Cost 9):** **4 Retainers**, **8 Servants**
+*For characters with **Status 55+** on the Starting Social Table (`ResourcesAndWealth.md §2.C`).*
+- **Counts by Status (Servants `+1` per 5 from `55–90`; Retainers `+1` per 10 from `60–90`):**
+  - **Status 55:** `0` Retainers, **1 Servant**
+  - **Status 60 / 65:** **1 Retainer**, **2 / 3 Servants**
+  - **Status 70 / 75:** **2 Retainers**, **4 / 5 Servants**
+  - **Status 80 / 85:** **3 Retainers**, **6 / 7 Servants**
+  - **Status 90:** **4 Retainers**, **8 Servants**
 - **Classes, PC Slots & Role Assignment:** For **NPCs**, **Servants** use **NPC classes** (`Classes/NPC/`) while **Retainers** can be **any class** (Core or NPC). This class restriction applies **only to NPCs**—a Status `60` patron (`1` Retainer + `2` Servants) can grant improved rights to **3 PCs** of any class, with the major restriction that **only 1 (the Retainer) can be armed**. Each Retainer or Servant can either be **assigned to any PC** or **defined by the player as an appropriate person for their role**.
 - **Level Formulas (Three-Tier Split):**
   - **Core-Class Retainers:** $\lceil \text{PC Level} / 3 \rceil$ (min 1: Lv 1 at PC Lv 1–3, Lv 2 at 4–6, Lv 3 at 7–9, Lv 4 at 10).
@@ -86,7 +87,7 @@ A player character with retainer slots may choose to expend **1 Retainer Slot** 
   2. **Equipment Access (If Better):** They gain access to better equipment reflecting what that Retainer/Servant would have (using the patron's `()` Quality replacement) for free from the house or merchant firm's armory and stores, with **the granting PC determining what is acceptable** for that character to have access to.
 - **Check-In & Check-Out Protocol for Extra Gear:** If specialized mission hardware, extra weapons, armor, or tactical tools are issued for an assignment, the employed PCs must **report in to the armory/quartermaster, formally check the gear out, and leave it behind when the shift or day is done**. The only items they keep and carry continuously are their **house livery** and their **assigned transportation chit**.
 - **House Livery & Clear Social Backing:** They are issued official house or merchant uniforms/liveries that make it instantly and unmistakably clear to everyone in the Spire that they work for a person of the sponsoring PC's high status.
-- **Legal Weapon Carry Rights (Retainer Armament):** If the sponsoring PC's guards have legal authorization to openly carry weapons on duty (e.g. Standard Nobles and Wall Merchants), **assigned PC Retainers (never Servants—only 1 armed slot per Status 60)** may carry **any normal `1d6` damage weapon in the Spire, except a rapier**, while wearing the livery. (Entitled peers themselves carry **rapiers** almost exclusively.)
+- **Legal Weapon Carry Rights (Active Guarding Only):** If the sponsoring PC's guards have legal authorization to openly carry weapons (Standard Nobles, Wall Merchants, and Great Houses), **assigned PC Retainers (never Servants—only 1 armed slot per Status 60)** may carry **any normal `1d6` damage weapon in the Spire, except a rapier**, while wearing livery and **strictly while actively guarding an entitled person**. (Entitled peers themselves carry **rapiers** almost exclusively.)
 - **Hassle-Free Spire Travel:** Whenever wearing the house livery, the employed PCs enjoy **hassle-free transit across Spire checkpoints and inter-ward lifts**, traveling with the full legal authority of being under active orders from that sponsoring noble or merchant.
 
 ### The Double-Edged Con: Dual Accountability
@@ -119,7 +120,7 @@ Nobles surround themselves with people who keep them physically safe or actively
 - **Domestic & Status Servants:** Valets, personal maids, heraldic couriers, private coachmen. (Ensure immaculate presentation, handle Ward 13 protocol, carry calling cards).
 - **Professional & Advisory Experts:** Scholar Doctors/Chirurgeons, Experts on Government & Civil Protocol, House Accountants, Crown Court Lawyers, genealogists. (Handle legal contracts, advise on Privy Council politics, treat sickness).
 - **Noble Bodyguards:** Sworn household guards tasked with keeping the noble safe.
-  - **Weapon Carry Rights:** While on duty, Noble Bodyguards/Retainers are legally permitted to carry **any normal `1d6` damage weapon in the Spire, except a rapier** (which is reserved for entitled peers), to protect the noble they attend.
+  - **Weapon Carry Rights:** Strictly **while actively guarding an entitled person** in livery, Noble Bodyguards/Retainers are legally permitted to carry **any normal `1d6` damage weapon in the Spire, except a rapier** (which is reserved for entitled peers).
 
 #### B. Merchant Retainer Options (Safety & Wealth Generation)
 Merchants focus on practical subordinates who either protect their person or actively help generate more wealth:
@@ -196,9 +197,9 @@ All retainers and servants possess an established **Level** (**Core-Class Retain
 - **Standardized Builds with Menu Options:** Rather than forcing players or the Storyteller to build full characters from scratch, retainers utilize **standard class templates** (e.g. Soldier, Chirurgeon, Professional/Commoner, Scout, Pugilist) with simple plug-and-play choices for weapon loadout, primary skills, and purpose.
 - **The Civilized Tag Distribution (*Creature Codex: NPCs*):**
   - **Spire Intellectuals & Domestics (Civilized):** Certain interior Spire retainers—such as House Accountants, Lawyers, Valets, Secretaries, and high-society Scribes—possess the **`[Civilized]`** tag. They excel at specialized civilian and institutional knowledge, but suffer from combat hesitation and collapse into near-uselessness if they suffer Mortal damage.
-  - **Bodyguards & Non-Spire Hires (NOT Civilized or Protected):**
-    - **All Bodyguards inside the Spire** are professionally hardened combat personnel and are **NOT considered Civilized or Protected**.
-    - **All retainers and hires outside the Spire proper** (Type 2 Civilized Wild, Type 3 Warrens toughs, and Type 4 Outer Neither contractors) are exposed to constant rough living, labor, or physical peril and are **NEVER considered Civilized or Protected**. They fight under standard Pathfinder 2e / Clockwork Cities wound threshold and combat rules without psychological shock collapse.
+  - **Bodyguards & Non-Spire Hires (HP Math vs. Behavioral Tag):**
+    - **All Bodyguards inside the Spire** and **all retainers/hires outside the Spire proper** (Type 2 Civilized Wild, Type 3 Warrens toughs, and Type 4 Outer Neither contractors) are hardened against peril and **NEVER suffer the `[Civilized]` or `[Protected]` behavioral tags** (no combat hesitation or premature trauma collapse).
+    - *(Note: For simplicity, NPC-class retainers still use the flat `+2 HP/level` `[Civilized]` HP math per Track A while fighting under normal combat/morale rules without psychological collapse; Core-class bodyguards use full Core class HP.)*
 
 ---
 
@@ -252,13 +253,13 @@ Each build focuses on **simple, dedicated skill packages** that directly serve t
 - **Base Class / Archetype:** Soldier (NOT Civilized or Protected)
 - **Key Skills:** Athletics, Intimidation, Perception, Spire Patrol Lore.
 - **Purpose Feature (*Bodyguard Interposition*):** Can be commanded with 1 action to grant the noble +2 circumstance AC against a triggering strike or provide flanking.
-- **Standard Gear:** Fluted steel breastplate (scaled to level), noble heraldic tabard, **steel short sword**, buckler, whistle.
+- **Standard Gear:** Tailored reinforced leather livery coat (civil Spire daily wear; fluted steel breastplate only outside the Spire), noble heraldic tabard, **steel short sword** (`1d6` non-rapier, strictly while actively guarding an entitled person), whistle.
 
 #### 6. Wall Merchant Security Guard (Asset Defense)
-- **Base Class / Archetype:** Soldier / Brute (NOT Civilized or Protected)
+- **Base Class / Archetype:** Soldier (NOT Civilized or Protected)
 - **Key Skills:** Athletics, Perception, Intimidation, Warehouse Lore.
 - **Purpose Feature (*Cargo Bastion*):** +2 bonus to Grapple or Shove enemies attempting to rush past them to reach the Merchant or cargo.
-- **Standard Gear:** Riveted studded leather coat, Wall Merchant family crest armband, **steel short sword**, heavy weighted sap.
+- **Standard Gear:** Tailored leather livery coat (civil Spire daily wear; heavier armor outside the Spire), Wall Merchant family crest armband, **steel short sword** (`1d6` non-rapier, strictly while actively guarding an entitled person), heavy weighted sap.
 
 #### 7. Base Merchant Watchman (Storefront Protection)
 - **Base Class / Archetype:** Laborer / Guard (NOT Civilized or Protected)

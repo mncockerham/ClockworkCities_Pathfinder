@@ -77,7 +77,7 @@ The biological math of Neither exposure explains why **Humans and Orcs comprise 
 
 2. **Half-Elves & Dwarves (The Transitional Rim — Max Shift 4 / Total 8.0):**
    - Native to **Strata 2 (The Zone)** and **Strata 5 (Lightless Caverns)**, their maximum environmental distance reaches **4 levels away** (Half-Elves descending into deep mines; Dwarves ascending to high Aither).
-   - In worst-case conditions, their combined Total Shift Score reaches **8.0** ($4.0 \text{ Air} + 4.0 \text{ Food}$), suffering rapid lethal necrosis (3d8 damage/day at dawn) and debilitating penalties within days unless heavily shielded by dynamos or pressurized cabins.
+   - In worst-case conditions, their combined Total Shift Score reaches **8.0** ($4.0 \text{ Air} + 4.0 \text{ Food}$), suffering rapid lethal necrosis (`(3d8 + 10)` damage/day, beginning 24 hours after exposure) and debilitating penalties within days unless heavily shielded by dynamos or pressurized cabins.
 
 3. **High Elves & Deep Ones (The Extreme Poles — $2\times$ Shift Value & $5\times$ Onset Speed):**
    - Unlike the central four heritages, **High Elves (Strata 1 — Pristine Aither)** and **Deep Ones (Strata 6 — The Boiling Deep)** almost never leave their chosen native environment.
@@ -111,7 +111,7 @@ The biological math of Neither exposure explains why **Humans and Orcs comprise 
 - **Vision:** Standard human vision.
 - **Environmental & Dietary Shift:** 
   - Centered at Strata 2 (High Aither = 1 Air Shift level; Upper Neither = 1 Air Shift level; Lower Neither = 2 Air Shift levels).
-  - Eating Mela adds 0.5 Food Shift; eating raw Sycelium adds 1.0 Food Shift.
+  - Eating Mela adds **1.0 Food Shift**; mixed Mela / raw Sycelium adds **1.5 Food Shift**; pure raw Sycelium adds **2.0 Food Shift** (*The Neither* §4).
 - **Heritage Features:**
   - **Static & Squall Tolerance:** Naturally conditioned to violent electrical storms and sudden barometric drops. You gain **Electricity Resistance equal to half your level (minimum 1)** and a +2 circumstance bonus to saving throws against being knocked prone or moved by high winds.
   - **Zone Acclimation:** You can operate within the Zone without suffering the altitude sickness, vertigo, or nausea that afflicts lower-ward humans.
@@ -139,9 +139,9 @@ The biological math of Neither exposure explains why **Humans and Orcs comprise 
 - **Vision:** Standard human vision (with enhanced motion detection in heavy haze).
 - **Environmental & Dietary Shift:** 
   - Centered at Strata 4 (Upper Neither = 1 Air Shift level; Underground Mines = 1 Air Shift level; Aither = 3 Air Shift levels).
-  - Eating raw Sycelium or Mela incurs 0 Food Shift; eating pure uncorrupted Strata 1 Aither food induces enzymatic starvation (adding 1.0 to 2.0 Food Shift).
+  - Eating raw Sycelium or Mela incurs 0 Food Shift; eating pure uncorrupted Strata 1 Aither food induces enzymatic starvation (adding **2.0 Food Shift**, or **1.0** for Zone Strata 2 food; *The Neither* §4).
 - **Heritage Features:**
-  - **Neither Hardened:** The dense Lower Neither that poisons others is your natural atmosphere. You reduce the environmental severity of all Neither exposure by **1 step**, and delay the onset of Neither Storm stress checks by **6 hours**.
+  - **Neither Hardened:** The dense Lower Neither that poisons others is your natural atmosphere. You reduce the effective severity of **Neither Storms** by **1 Level**, and delay the onset of Neither Storm stress checks by **6 hours**.
   - **Cellular Density:** Your muscular tissue is naturally dense and impact-resistant. You gain **10 Hit Points** from your ancestry instead of 8, and gain a +1 circumstance bonus on saving throws against disease and poison.
   - **Aither Sensitivity:** Clean, dry Aither air acts upon your lungs the way Neither fog acts upon humans; spending prolonged periods in the high noble spires causes dry coughing and fatigue without humidifying scarves.
 
@@ -154,7 +154,7 @@ The biological math of Neither exposure explains why **Humans and Orcs comprise 
 - **Vision:** **Low-Light Vision (Cat-Like Optics).** Pupils dilate into wide, reflective slits capturing the faintest glow of bioluminescent fungi or radiant lamps. You see in dim light as though it were bright light.
 - **Environmental & Dietary Shift:** 
   - Centered at Strata 5 (Lower Neither = 1 Air Shift level; The Deep = 1 Air Shift level; Upper Neither = 2 Air Shift levels; Aither = 4 Air Shift levels).
-  - Eating surface Mela adds 0.5 to 1.0 Food Shift; raw Sycelium and deep fungi incur 0 Food Shift; clean Aither food adds 2.0 Food Shift.
+  - Eating surface Mela adds **1.0 Food Shift**; raw Sycelium and deep fungi incur 0 Food Shift; Zone Strata 2 food adds **2.0 Food Shift**; pure Aither food adds **3.0 Food Shift** (*The Neither* §4).
 - **Heritage Features:**
   - **Sunlight Glare:** Direct, unfiltered sunlight or brilliant arc lights cause severe pain to your dilated retinas. When in direct sunlight without tinted goggles or a wide brim, you suffer the *Dazzled* condition.
   - **Grounded Stature & Gas Tolerance:** Stocky, dense-boned, and low to the ground. You gain a +2 circumstance bonus to your Fortitude or Reflex DC against attempts to Shove or Trip you, and a +2 circumstance bonus on saving throws against subterranean mine gases and heavy chemical fumes.
@@ -169,7 +169,7 @@ The biological math of Neither exposure explains why **Humans and Orcs comprise 
 - **Environmental & Dietary Shift (Extreme Polar Specialization — $2\times$ Value, $5\times$ Speed):** 
   - Like High Elves, Deep Ones almost never leave their boiling subterranean home. Whenever exposed to non-native air or non-native food, **double ($2\times$) the calculated value of all Air Shift and Food Shift effects**, and apply all progression timers **5 times as fast** ($1/5$ normal time).
   - *Air Shift:* Lightless Mines (1 step) counts as **2.0 Air Shift**; Lower Neither (2 steps) counts as **4.0 Air Shift**; Upper Neither (3 steps) counts as **6.0 Air Shift**; Aither (5 steps) counts as **10.0 Air Shift**.
-  - *Food Shift:* Deep reactive fungi incur 0 Food Shift; raw Sycelium counts as **1.0 to 2.0 Food Shift** (doubled); surface Mela counts as **3.0 to 4.0 Food Shift** (doubled); pure Aither food counts as **8.0 to 10.0 Food Shift** (doubled).
+  - *Food Shift:* Deep reactive fungi incur 0 Food Shift; raw Sycelium (Strata 4) counts as **2.0 Food Shift** (1 base $\times 2$); surface Mela (Strata 3) counts as **4.0 Food Shift** (2 base $\times 2$); pure Aither food counts as **10.0 Food Shift** (5 base $\times 2$; *The Neither* §4).
 - **Heritage Features:**
   - **Thermal & Spore Adaptation:** Native to the boiling depths. You gain **Fire Resistance equal to half your level (minimum 1)**, complete immunity to environmental heat up to 140°F, and resistance against fungal spore inhalation.
   - **Acute Surface & Aither Toxicity ($2\times$ Magnitude / $5\times$ Speed):** Pure surface oxygen, cooler upper-layer air, and uncorrupted food violently poison your hyper-specialized cellular metabolism. All calculated values of non-native atmosphere and food effects are **doubled ($2\times$)**—including Total Shift Score, condition penalties (`Clumsy`, `Enfeebled`, `Drained`, `Stupefied`), and daily necrotic damage—and accumulate **5 times faster** than normal (e.g., 1-day intervals strike every **4.8 hours**; 1-hour intervals strike every **12 minutes**).
@@ -204,7 +204,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Expanded Adaptability: Half-Elf (1-Shift Tolerance):** Your lineage traces up to the high airship docks or spire rims. Whenever you determine environmental atmospheric effects (such as Zone squalls or altitude sickness) or dietary compatibility, you can choose to be treated as either **Human** (Upper Neither) or **Half-Elf** (The Zone), whichever is more advantageous.
 - **Zone Acclimation (Half-Elf Blurred Heritage):** Your family lineage hails from the upper spire rims or airship docks, carrying the biological adaptations of Half-Elves. You gain the Half-Elf *Zone Acclimation* feature: you are completely immune to the altitude sickness, thin-air fatigue, and vertigo caused by working in the high Zone.
 - **Static & Squall Tolerance (Half-Elf Blurred Heritage):** Trace atmospheric exposure to the storm boundary runs in your blood. You gain the Half-Elf *Static & Squall Tolerance* feature: you gain **Electricity Resistance equal to half your level (minimum 1)** and a +2 circumstance bonus to saving throws against being knocked prone or moved by gale-force winds.
-- **Neither-Hardened Lungs (Orc Blurred Heritage):** Your ancestry includes generations of lowland trench diggers or foundriers whose biology shifted toward Orcs. You gain the Orc *Neither Hardened* feature: you reduce the environmental severity of all ambient Neither exposure by **1 step**, and delay the onset of Neither Storm stress checks by **6 hours**.
+- **Neither-Hardened Lungs (Orc Blurred Heritage):** Your ancestry includes generations of lowland trench diggers or foundriers whose biology shifted toward Orcs. You gain the Orc *Neither Hardened* feature: you reduce the effective severity of **Neither Storms** by **1 Level**, and delay the onset of Neither Storm stress checks by **6 hours**.
 - **Cellular Density (Orc Blurred Heritage):** You inherited the dense muscle tissue and heavy skeletal frame of the Lower Neither populations. You gain the Orc *Cellular Density* feature: your ancestry maximum Hit Points increase from 8 to **10**, and you gain a +1 circumstance bonus on saving throws against disease and poison.
 - **Adapted Constitution:** Your digestive system easily shifts between food strata. You reduce all Food Shift penalties by 0.5 (to a minimum of 0), allowing you to consume raw Sycelium or visit high Aither districts without digestive upset or biological debt for up to 1 week.
 - **Naturalized Neither Filter:** Thickened respiratory cilia grant you a +2 circumstance bonus on saving throws against inhaled toxins, smoke, and ambient Neither fog.
@@ -230,14 +230,12 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Incredible Improvisation `[Player Core p.48]`:** *Prerequisite: Clever Improviser.* Once per day, gain a +4 circumstance bonus to an untrained skill check.
 - **Multitalented `[Player Core p.48]` `[Modified]`:** Gain a 2nd-level Multiclass Dedication feat, ignoring its attribute prerequisites if you are a Half-Elf or blurred-heritage Human.
 
-#### 9th Level
+#### Capstone Mastery Feats (Post-Level 10)
 - **Pinnacle of Human Grit:** Once per day when you would be reduced to 0 HP by an attack or hazard, you can drop to 1 HP instead. If you do, your adrenaline surges, granting you a +10-foot status bonus to Speed for 1 round.
 - **Polymath Apprentice:** Gain trained proficiency in three skills of your choice, or improve two skills from trained to expert.
-- **Bounce Back `[Player Core p.48]` `[Modified]`:** Once per day when you regain consciousness from 0 HP, you do not suffer the post-knockout initiative penalty and immediately clear 1 step of nonlethal disorientation (*Healing, Hit Points & Mortality* §8).
+- **Bounce Back `[Player Core p.48]` `[Modified]`:** Once per day when you regain consciousness from 0 HP, you do not suffer the post-knockout initiative penalty and immediately regain 1 Action on your next turn (*Healing, Hit Points & Mortality* §8).
 - **Stubborn Persistence `[Player Core p.48]`:** Succeed at a DC 15 flat check to ignore becoming *Fatigued* after forced marches, night watches, or long foundry shifts.
 - **Unconventional Expertise `[Player Core p.49]`:** *Prerequisite: Unconventional Weaponry.* Advance your chosen unconventional weapon to Expert/Master matching your primary class weapon proficiency.
-
-#### Capstone Mastery Feats (Post-Level 10)
 - **Heroic Presence `[one-action]` `[Player Core p.49]` `[Modified]`:** *(Non-magical leadership)* Once per day, rally up to 10 allies within 30 feet, granting them Temporary HP equal to your Level + CHA modifier and a +2 status bonus to Will saves against fear for 1 minute.
 
 ---
@@ -274,12 +272,10 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Death's Drums `[Player Core p.56]` `[Modified]`:** While carrying an active **Critical or Mortal Wound** (*Healing, Hit Points & Mortality*) or taking persistent bleed/fire damage, you gain a **+2 status bonus to Fortitude saves**.
 - **Undying Ferocity `[Player Core p.56]`:** *Prerequisite: Orc Ferocity.* When you trigger *Orc Ferocity*, you also gain Temporary Hit Points equal to your Character Level.
 
-#### 9th Level
+#### Capstone Mastery Feats (Post-Level 10)
 - **Neither-Storm Navigator (Also Half-Elf):** You read the howling atmospheric surges. When guiding a team, vehicle, or caravan through a Neither Storm, reduce the effective storm intensity by 1 level for your entire group.
 - **Unstoppable Bulk:** Your dense muscle and bone absorb kinetic shock. You gain physical resistance 3 against bludgeoning and slashing damage.
 - **Incredible Ferocity `[Player Core p.56]`:** *Prerequisite: Orc Ferocity.* You can use *Orc Ferocity* once per hour instead of once per day.
-
-#### Capstone Mastery Feats (Post-Level 10)
 - **Rampaging Ferocity `[free-action]` `[Player Core p.57]`:** *Prerequisite: Orc Ferocity.* When you trigger *Orc Ferocity*, immediately make a single melee Strike or Stride as a free action.
 
 ---
@@ -307,7 +303,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Elf Step `[one-action]` `[Player Core p.44]`:** Step 5 feet twice in a single action to slip out of melee reach or flank in a duel.
 - **Expert Longevity `[Player Core p.44]`:** *Prerequisite: Ancestral Longevity.* Upgrade your daily archive study skill to **Expert** proficiency.
 
-#### 9th Level
+#### Capstone Mastery Feats (Post-Level 10)
 - **Pure Bloodline Memory / Universal Longevity `[Player Core p.44]` `[Modified]`:** You access pre-collapse technical archives. Once per day, you can attempt any Knowledge, Crafting, or Medicine check as if you possessed Master proficiency, and you can swap your *Longevity* skills with 10 minutes of reference review.
 - **Avenge Ally `[one-action]` `[Player Core p.44]`:** When within 30 feet of an unconscious or dying ally, make a Strike with a fortune roll (roll twice and take the higher result) against the foe who downed them.
 
@@ -336,7 +332,7 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Feather-Step Descent:** You know how to catch air drafts. You treat all falls as if they were 20 feet shorter.
 - **Pinch Time / Hyper-Focus `[Player Core p.59]` `[Modified]`:** *(Non-magical reflex surge)* Once per day, become *Quickened* for 1 round (your extra action can be used to Stride, Step, Balance, or Interact with airship rigging/reloads).
 
-#### 9th Level
+#### Capstone Mastery Feats (Post-Level 10)
 - **Neither-Storm Navigator (Also Orc):** Reduce effective storm intensity by 1 level when navigating an airship or leading a party through a Neither Storm.
 - **High-Altitude Mastery:** You can operate in the highest reaches of the Aither or the depths of the Zone indefinitely without suffering hypoxia or cold exposure.
 
@@ -370,13 +366,11 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Mountain's Stoutness `[Player Core p.40]` `[Modified]`:** Increases your maximum Hit Points by your **Character Level** (stacking with *Toughness* to expand your **3-Step Wound Thresholds** per *Healing, Hit Points & Mortality* §2), and increases your Biological Death Threshold by $+0.5 \times \text{Step}$.
 - **Structural Stress Reader `[Player Core p.40]` `[Replaces Stonewalker]`:** *(Replaces magical *Meld into Stone*)* By spending 1 minute inspecting a tunnel or Spire foundation, you determine the exact thickness of walls, locate hollow chambers up to 30 feet behind stone, and identify the exact load-bearing point to place a demolition charge.
 
-#### 9th Level
+#### Capstone Mastery Feats (Post-Level 10)
 - **Unyielding Stone:** When an effect would force you to move or knock you prone, you can use a reaction ([reaction]) to plant your footing, completely negating the forced movement or remaining standing.
 - **Deep-Vein Master:** You can navigate completely dark tunnels and labyrinthine mines without needing to map your route; you never lose your sense of depth or direction underground.
 - **March the Mines `[Player Core p.41]` `[Modified]`:** *(Non-magical pathfinding)* When leading a party through subterranean mines, Warrens tunnels, or mountain passes, double your party's overland travel speed and leave zero tracks.
 - **Telluric Power `[Player Core p.41]`:** Deal a +1 circumstance bonus to damage per weapon damage die on melee Strikes when both you and the target are standing on the same stone, earth, or Neithercrete surface.
-
-#### Capstone Mastery Feats (Post-Level 10)
 - **Stonewall `[reaction]` `[Player Core p.41]` `[Modified]`:** *(Physical bracing, not petrification)* Once per day as a reaction when hit by a physical strike or blast, lock your stance and armor joints to gain **Resistance 15 to all physical damage** and immunity to forced movement until the start of your next turn (becoming *Slowed 1* for 1 round).
 
 ---
@@ -396,6 +390,6 @@ Because **Human (Upper Neither)** and **Orc (Lower Neither)** constitute over **
 - **Caustic Blood:** Your blood is saturated with reactive subterranean minerals and acids. When you take slashing or piercing damage from an adjacent foe, that foe takes acid damage equal to half your level.
 - **Geothermal Fortitude:** You gain a +2 circumstance bonus on Fortitude saves against poisons and exhaustion, and require only 4 hours of sleep per day.
 
-#### 9th Level
+#### Capstone Mastery Feats (Post-Level 10)
 - **Volcanic Tolerance:** Increase your Fire Resistance to equal your character level. You can submerge your bare hands directly into molten bronze, glass, or boiling sulfur for up to 1 round without taking damage.
 - **Void Acclimation:** You can survive exposure to extreme atmospheric pressure and deep-earth toxic gases that would crush or suffocate surface humans.

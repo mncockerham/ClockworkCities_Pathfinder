@@ -12,7 +12,7 @@
 *The high-ranking commanders, constabulary leadership, and elite King's Guardsmen of the Realm.*
 
 - **In-World Identity:** Commissioned field captains and generals of the Spire Garrison, senior commanders and precinct chiefs of the Ward Constabulary, or elite members of the King's Guard (≤1,000 royal officers with supreme jurisdiction across all wards who answer only to King Macelus Wilheart). They lead through tactical discipline, heavy plate defense, and supreme legal authority.
-- **Typical Social Class & Backing:** Military Officer / Captain (Status 4), General (Status 5), Constable Chief (Status 4), or King's Guard (Status 4–5). They hold the legal power to command enlisted ranks, direct constables, and deputize citizens on the spot.
+- **Typical Social Class & Backing:** Military Officer / Senior Officer (`Status 35–55`), Commander (`Status 55–65`), Constabulary Officer (`Status 45–60`), or King's Guard / Officer (`Status 45–70`). They hold the legal power to command enlisted ranks, direct constables, and deputize citizens on the spot.
 - **Physical / Scientific Explanation:** Peerless heavy armor drill, defensive shield formations, battlefield triage, and psychological authority. Their defensive reactions are split-second tactical interventions, shield interceptions, and commanding orders that snap allies out of shock.
 
 ---
@@ -60,7 +60,7 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Defence` (`L`), strong `Offence`/`Other` (`L-1`), solid `Share` & `Consumables`, plus a Level 5+ `Other (Shield / Sidearm)` slot (`L-2`). Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* Full `Defence` (`L`), strong `Offence`/`Other` (`L-1`), solid `Share` & `Consumables`, plus a Level 5+ `Other (Shield / Sidearm)` slot (`L-2`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other *(Shield / Sidearm)* |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
@@ -94,7 +94,7 @@
 ---
 
 ## 4. Spells & Apparatus (If Applicable)
-*Not applicable.* The Officer has no divine spellcasting or magical focus pool. Any focus abilities like *Lay on Hands* are reflavored as **Battlefield Triage / Officer's Rally** (restoring **regular Damage HP only** per `AISummary/20_Healing.md`).
+*Not applicable.* The Officer has no divine spellcasting or magical focus pool. Any focus abilities like *Lay on Hands* are reflavored as **Battlefield Triage / Officer's Rally** (restoring **regular Damage HP only** per *Healing, Hit Points & Mortality* §5).
 
 ---
 

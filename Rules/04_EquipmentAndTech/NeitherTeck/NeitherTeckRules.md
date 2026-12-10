@@ -17,7 +17,7 @@ Where a battle occurs within the Neither and Zone radically alters class balance
 
 ```
 [ Tier 1a: Saturated Tactical Siege/Warrens ] ── Saturated Energy + No Weapon Laws ─► Clockwork Engineers, Scholars & Riflemen dominate
-[ Tier 1b: Civil Spire Core / High Society ] ── Saturated Energy + Strict Disarmament ─► Dandies & Pugilists rule parlor fights
+[ Tier 1b: Civil Spire Core / High Society ] ── Saturated Energy + Strict Disarmament ─► Rakes & Pugilists rule parlor fights
 [ Tier 2: Radiant Outposts/Airships ] ───────── Moderate Local Energy ──────────────► Balanced tactical combined arms
 [ Tier 3: Outlands & Deep Wilds ] ───────────── Zero Radiant Energy ────────────────► Pure Martials dominate with steel & bows
 [ Outside the Neither (Pure Aither) ] ───────── Inoperable (0 Energy) ──────────────► Technology completely dead; steel & elven powder
@@ -28,7 +28,7 @@ Where a battle occurs within the Neither and Zone radically alters class balance
 | Tier | Environment & Grid Access | Ambient Energy Status | Combat Dynamics & Law Status |
 |:---:|---|---|---|
 | **Tier 1a: Saturated Warfare (Sieges, Warrens & Forward Dynamos)** | Spire exterior battlements/walls, the **Warrens** (unpoliced under-spire), defended military encampments, locations directly outside a Spire during a siege, or **within ~50 feet of an active primary military/mining dynamo** | **Virtually Unlimited / Saturated Radiant Power (100% Output)** | **Zero Weapon/Armor Restrictions; Clockwork Engineers, Scholars & Riflemen Dominate.** Full plate, powered exoskeletons, heavy siege cannons (`1d12` to `2d12`, reaching `3d10`), and chemical demolition charges operate openly. Operators must possess a calibrated converter module **attuned/synchronized to the local generator's dynamic frequency pattern** to tap full saturated power. Martials provide the essential frontline shield bastion. |
-| **Tier 1b: Civil Spire Core (High-Society Wards & Promenades)** | Interior enclosed Spire wards (Wards 1–15, excluding the Warrens) | **Saturated Radiant Grid (Utilities, Lifts, Lighting)** | **Strict Civil Disarmament & Direct-Exit Surveillance; Dandies & Pugilists Dominate.** Wearing armor heavier than normal-looking leather/cloth or displaying clockwork attachments/exoskeletons is strictly prohibited. Weapons of war must be boxed/peace-bonded and under transit surveillance. Only utility daggers (`1d4`) or dueling rapiers (Nobles and Wall Merchants only) are permitted. Military cartridges, converter modules, and volatile solutions are major felonies. |
+| **Tier 1b: Civil Spire Core (High-Society Wards & Promenades)** | Interior enclosed Spire wards (Wards 1–15, excluding the Warrens) | **Saturated Radiant Grid (Utilities, Lifts, Lighting)** | **Strict Civil Disarmament & Direct-Exit Surveillance; Rakes & Pugilists Dominate.** Wearing armor heavier than normal-looking leather/cloth or displaying clockwork attachments/exoskeletons is strictly prohibited. Weapons of war must be boxed/peace-bonded and under transit surveillance. Only utility daggers (`1d4`) or dueling rapiers (Standard Nobles, Wall Merchants & Great Houses only; retainers `1d6` non-rapier while actively guarding) are permitted. Military cartridges, converter modules, and volatile solutions are major felonies. |
 | **Tier 2: Moderate / Low Radiant Field** | Military SkyShips cruising the Zone, perimeter encampments extending **2 to 3 or more times beyond high-radiant cores**, or **within ~4 miles of New Avalon's outer walls** | **Moderate / Constrained Radiant Power** | **Balanced Combined Arms; Captain / Local Rule.** Inductive coupling operates at stepped-down capacity (`1d10` to `2d10`, –10 to –20 ft range). Grid weapons remain operational with unlimited inductive trickle, but heavy rigs require local capacitors. Outside Spire walls, workers carry dual-purpose axes, the wealthy carry pistols, and airships follow captain's decree. Martials are fully competitive. |
 | **Tier 3: The Wild & Deep Outlands** | Lower Neither wastes, unpowered ruins, deep sunken valleys, barbarian territory beyond 5× generator perimeter | **Zero Radiant Energy** | **Martials (Soldiers, Scouts, Pugilists) Dominate.** All NeitherTeck must supply its own power via scarce, sealed Military Cartridges. Once cartridges deplete across the 70% attrition grind, devices go completely dead. Traditional bows, heavy crossbows, armor, and raw physical steel reign supreme. |
 
@@ -92,7 +92,7 @@ NeitherTeck weapons rely entirely on active capacitive induction or sealed chemi
 
 - **Dead Without Power or Fuel:** If a radiant weapon is outside an active power grid (>5× generator distance), or if a cartridge weapon runs out of chemical cartridges, **the weapon is completely dead and inert**. It cannot be fired or swung as a functional weapon (an arc rifle with dead capacitors is dead weight).
 - **Inert in Pure Aither:** In pure Aither (above the Zone or in Elven sanctuaries), Neither catalytic capacitors bleed out instantly and **NeitherTeck ceases to function entirely**.
-- **The Martial Distinction:** This absolute dependency is what gives non-technical martial classes (**Soldier**, **Brute**, **Scout**, **Pugilist**) their crucial role. When expeditions venture into the unpowered outlands, deep caves, or Aither peaks where high-tech weapons fail, the party must rely on **conventional steel (broadswords, halberds, warhammers), traditional bows and crossbows, or bare fists**.
+- **The Martial Distinction:** This absolute dependency is what gives non-technical martial classes (**Soldier**, **Marksman**, **WarRider**, **Scout**, **Pugilist**) their crucial role. When expeditions venture into the unpowered outlands, deep caves, or Aither peaks where high-tech weapons fail, the party must rely on **conventional steel (broadswords, halberds, warhammers), traditional bows and crossbows, or bare fists**.
 - **Active AP Cost on Strike & Tag Firing Rate:** When functional, firing or striking with a NeitherTeck weapon requires paying its listed **Active Surge AP cost** on that Action. Trained discipline tags provide a **–1 or –2 AP discount** and **waive Enhancement Tier AP escalation** on matching weapons, ensuring trained operators can maintain their full firing rate (2+ attacks per round) at all levels.
 - **Cumbersome Weapon Bracing (Free-Hand Lockout):** High-powered two-handed NeitherTeck weapons (Large Cartridge weapons dealing `2d8–2d10` damage and heavy Radiant longarms/cannons) carry the **Cumbersome** trait. Due to the extreme weight, grounding cables, and capacitor recoil harness, if a character fires or plans to fire a Cumbersome weapon on their turn, **they cannot use any action or activity that requires a free hand for that entire turn (either before or after firing)**. This prevents stacking free-hand brawling maneuvers (Grapple, Trip, *Snagging Strike*) or drawing items on the same turn as firing siege-caliber weapons.
 
@@ -157,18 +157,18 @@ $$\mathbf{\text{Active Surge AP per Round}} = \mathbf{\text{Intelligence Modifie
 
 *Note: Add the character's Intelligence modifier to all values below. Vertical character level caps at Level 10.*
 
-| Level | Tier 3 (Academics) | Tier 2 (Specialists) | Tier 1 (Tactical) | Tier 0 (Martials) |
-|:---:|:---:|:---:|:---:|:---:|
-| **1** | **2** | **1** | **0** | **0** |
-| **2** | 2 | 1 | 0 | 0 |
-| **3** | 2 | 1 | 0 | 0 |
-| **4** | **3** | 1 | 0 | 0 |
-| **5** | 3 | **2** | 0 | 0 |
-| **6** | 3 | 2 | **1** | 0 |
-| **7** | 3 | 2 | 1 | 0 |
-| **8** | **4** | 2 | 1 | 0 |
-| **9** | 4 | 2 | 1 | 0 |
-| **10 (Cap)** | **5** | **3** | **2** | **1** |
+| Level | Tier 3 (Academics) | Tier 2 (Specialists) | Influence Category | Tier 1 (Tactical) | Tier 0 (Martials) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **1** | **2** | **1** | **1** | **0** | **0** |
+| **2** | 2 | 1 | 1 | 0 | 0 |
+| **3** | 2 | 1 | 1 | 0 | 0 |
+| **4** | **3** | 1 | 1 | 0 | 0 |
+| **5** | 3 | **2** | 1 | 0 | 0 |
+| **6** | 3 | 2 | **2** | **1** | 0 |
+| **7** | 3 | 2 | 2 | 1 | 0 |
+| **8** | **4** | 2 | 2 | 1 | 0 |
+| **9** | 4 | 2 | 2 | 1 | 0 |
+| **10 (Cap)** | **5** | **3** | **3** | **2** | **1** |
 
 ### Equipment Costs & Tier Escalation Rules
 
@@ -189,21 +189,21 @@ To prevent untrained characters from spamming high-level energy weaponry like ca
 
 ## 5. Tactical Asymmetry & Archetype Roles in the Grounded Economy
 
-1. **The Technical Master & Specialist (Scholar, Clockwork Engineer, Clockwork Engineer, Clockwork Rifleman, Scholar):**
+1. **The Technical Master & Specialist (Scholar, Clockwork Engineer, Clockwork Rifleman, Chirurgeon):**
    - **Firing Cadence Benchmarks (Full Firing Rate with Tags):**
      - *Level 1–3:* Can fire a tagged Small Cartridge pistol (`1d8 E` / `1d10 F`, 2 AP) or Medium Cartridge rifle (`1d10 E`, 3 AP) at full firing rate (2 attacks per round while loaded, or 1–2 attacks with reload/support actions).
      - *Level 4–10 (+ Capstone):* Because matching Discipline Tags waive the Enhancement Tier AP tax, trained characters maintain their **full 2-shot/round firing cadence** with `+1 Striking` and Relic `+2 Greater Striking` Cartridge Weapons, restricted only by Cartridge Reload actions (**Reload 1** Small, **Reload 2** Medium, **Reload 3** Large) and finite cartridge logistics.
    - **The Multi-Attack Penalty (MAP) & Grind Limitation:** While Cartridge Weapons deal superior per-shot damage at full standard firearm ranges (`30–150 ft`), they are strictly balanced by **ammunition scarcity across the 70% attrition grind** and multi-action reload windows on Medium/Large cells.
 
-2. **The Dedicated Martial (Soldier, Brute, Pugilist, Scout):**
+2. **The Dedicated Martial (Soldier, Marksman, WarRider, Pugilist, Rake):**
    - **Firing Cadence Benchmarks:**
-     - *Levels 1–9 (+0 INT, 2 AP floor with minimal stat/prep):* Can fire a tagged pistol (2 AP) **once per turn**, spending their other 2 actions moving, raising a shield, or striking with masterwork steel or bows (0 AP).
-     - *Level 10+ (+0 INT, 3–4 AP):* Can fire a tagged pistol **twice** ($2 \times 2 = 4\text{ AP}$) or a Medium/Large Cartridge weapon once (3 AP).
+     - *Levels 1–9 (`0` Base AP + INT mod):* Relies on 0-AP steel, bows, crossbows, and mounts; with positive INT or the *AP Battery Surge* Edge, can fire a tagged pistol (2 AP) once per turn while spending remaining actions moving, raising a shield, or striking.
+     - *Level 10 (`1` Base AP + INT mod):* Gains `+1` Base AP at Level 10 for occasional tactical gadget or sidearm bursts without sacrificing 0-AP martial cadence.
    - **Why Martials Still Dominate Head-to-Head Fights (Even Against Boosted Cartridge Weapons):**
-     - **Superior HP & Trauma Thresholds:** Martials have **10 to 12 HP per level** (plus higher Constitution) vs. **6 to 8 HP per level** for Technical/Influence classes. Under the 3-Step Wound System (*Healing, Hit Points & Mortality*), a Martial's **Regular Damage buffer and Critical/Mortal step size ($\lfloor \text{Max HP}/4 \rfloor$) are 35% to 60% larger**, meaning a Technical gunner drops into debilitating Critical Wounds and hits their Trauma Ceiling far earlier in a shootout.
+     - **Superior HP & Trauma Thresholds:** Martials have **10 HP per level** (plus higher Constitution) vs. **8 HP per level** for Technical/Influence classes. Under the 3-Step Wound System (*Healing, Hit Points & Mortality*), a Martial's **Regular Damage buffer and Critical/Mortal step size ($\lfloor \text{Max HP}/4 \rfloor$) are significantly larger**, meaning a Technical gunner drops into debilitating Critical Wounds and hits their Trauma Ceiling far earlier in a shootout.
      - **Higher AC & Saves:** Martials wear **Medium and Heavy Armor** (`+1` to `+2` higher baseline AC, scaling to **Expert/Master armor proficiency** earlier) and carry **Shields** (*Raise a Shield* for `+2 AC` + *Shield Block* damage reduction). That `+2` to `+4` effective AC swing directly shuts down the `Fatal d12` / `Fatal d12+4` critical hits that Cartridge Weapons rely on for spike damage.
      - **Superior Weapon Proficiency & Action-Compression Combat Feats:** Dedicated Martials scale to **Expert/Master/Legendary weapon proficiency (+2 to hit and crit)** and gain **premier combat feats** (*Point-Blank Stance*, *Double Shot*, *Triple Shot*, *Reactive Strike*, *Sudden Charge*, *Snagging Strike*, *Running Reload*, *Intimidating Strike*). While a Technical class spends raw actions firing and 2–3 actions manually reloading Medium/Large cartridges, a Martial compresses actions, disrupts reloads with *Reactive Strike*, and lands crits on a lower die roll.
      - **Result:** Boosted Cartridge Weapons let a Technical specialist or Rifleman contribute meaningful, exciting firepower while their cartridges hold out—without ever dethroning the Dedicated Martial in a stand-up fight.
 
-3. **High Society & Disarmed Wards (Dandies & Pugilists):**
-   - In elite Spire districts where carrying military energy weapons is illegal and peace-bonding is enforced, high-AP weaponry cannot be brought through checkpoints. Dandies and Pugilists dominate with concealed canes, fisticuffs, and dueling finesse without needing any external power grid.
+3. **High Society & Disarmed Wards (Rakes & Pugilists):**
+   - In elite Spire districts where carrying military energy weapons is illegal and peace-bonding is enforced, high-AP weaponry cannot be brought through checkpoints. Rakes and Pugilists dominate with concealed canes, fisticuffs, and dueling finesse without needing any external power grid.

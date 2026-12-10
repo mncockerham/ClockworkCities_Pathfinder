@@ -47,7 +47,7 @@ Last 20 Years:  Modern Arms Race; Fall of Besieged Spires; Distant Continents Co
   - Standard internal combustion engines, oil burners, and firearms became wildly unreliable and suicidal to operate.
 - **1740 — The Zone Appears at the Equator:**
   - Around 1740, an impenetrable atmospheric boundary of perpetual electrical discharges—**The Zone**—formed along the equator. 
-  - The Zone slowly migrated northward, tearing apart surface structures. Crossing the Zone on foot or horse was lethal: depending on transit speed, **5% to 20% of all crossing attempts ended in complete destruction by lightning arcs**.
+  - The Zone slowly migrated northward, tearing apart surface structures. Crossing the Zone on foot or horse was lethal: depending on transit speed and storm conditions, **5% to 75% of crossing attempts** (and up to 100% during Zone storms) ended in complete destruction by lightning arcs.
   - Deep subterranean caves and stone tunnels were discovered to be the only safe means of crossing beneath the Zone without being incinerated.
 - **1810–1890 — The Tropics Submerge & The Deep Neither:**
   - By 1810, the tropics lay entirely submerged beneath heavy Neither. Living within the early Neither caused chronic illness, respiratory inflammation, and biological strain (comparable to severe toxic smog).

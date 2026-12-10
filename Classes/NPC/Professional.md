@@ -3,7 +3,7 @@
 - **Role:** Non-Player Character (Educated Middle / Upper-Middle Class)
 - **Location:** `Classes/NPC/Professional.md`
 - **Typical Traits:** Human, Civilized, Protected (often sheltered from physical violence)
-- **Status Tier:** Status 3 (Senior Clerk, Apothecary, Professor) to Status 5 (Chief Barrister, University Dean, Diplomat)
+- **Status Tier:** Status `35–50` (Municipal Manager, Student, Senior Clerk) to Status `45–70` (Professional Organization, Barrister, Professor, Researcher)
 - **Design Intent:** Represents the specialized non-combatant thinkers who run the legal, administrative, academic, and diplomatic apparatus of the spires. They crumble quickly in violent shootouts or trench warfare, but possess formidable institutional power, legal defenses, and bureaucratic influence.
 
 ---
@@ -20,7 +20,7 @@ Professionals inhabit the libraries, courtrooms, corporate chambers, bank vaults
 
 ## 2. Baseline Mechanics & Stat Block Profile
 
-- **Hit Points:** 6 + Con modifier per level (or +1 flat HP/level if tagged `[Protected]`, +2 if `[Civilized]`).
+- **Hit Points:** 6 + Con modifier per level (or flat `+1 HP/level` beyond 1st if tagged `[Protected]`, `+2 HP/level` beyond 1st if `[Civilized]`, no CON).
 - **Key Attributes:** Intelligence, Wisdom, or Charisma (+3 or +4), Dexterity (+0 or +1), Strength (–1 to +0), Constitution (–1 to +0).
 - **Perception:** Expert (sharp eye for lies, forged signatures, and social subtext).
 - **Saving Throws:** 

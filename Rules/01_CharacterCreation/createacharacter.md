@@ -45,7 +45,7 @@ Every character starts with **12 Edge Points** (see *Feats, Edges & Archetypes* 
    - **Rising Status in Play:** You may gain up to **`+9` Status** within your current 10-point band whenever allowed by your current group and the story. Crossing each full **10-point Status threshold** costs **1 Standard Royal Decree** (`10` through `50`) or **1 Greater Royal Decree** (`60+`), separate from the cost/requirements of joining a new group.
 
 2. **Spend Remaining Points on Personal Edges (Single-Purchase Only):**
-   - **Tactical Edges:** Armor Step-Up (3 pts, max Expert), AP Battery Surge (4 pts: +1 AP at Lv 1, 5, 10), Hardened Frame (+HP / Diehard, 2 pts).
+   - **Tactical Edges:** Armor / Weapon Step-Up (3 pts, max Expert), Master Mastery Upgrade (5 pts, requires native Expert), AP Battery Surge (4 pts: +1 AP at Lv 1, 5, 10), Hardened Frame (+1 HP/level or *Diehard*/*Toughness*, 2 pts).
    - **Heritage / Biological Edges:** Iron-Gut Poison Immunity (2 pts), Neither-Conditioned Lungs (3 rerolls vs Neither, 2 pts), Attribute Boost (+1 to STR/DEX/CON, 4 pts), Workhorse Bulk (1 pt), Half-Elf Static/Rigging traits (1–2 pts), Dwarf Stone Anchor/Sapper traits (1–3 pts).
    - **Practical Edges:** Extra Trained Skill (1 pt), Jury-Rigger (2 pts), Street Anonymity (1 pt), Social Patron (2 pts), Great Patron (3 pts).
 
@@ -97,7 +97,7 @@ Clockwork Cities uses standard Pathfinder 2e Remaster attribute boosts (`[Player
 Unlike standard fantasy games with bags of random gold, true personal ownership is not a thing—possessions are **resources your sponsoring group grants you access to use**, calculated by combining your **Starting Social** row and your **Core Class** row (*Resources, Wealth & Currency Rules* §2):
 
 1. **Calculate Your Unified Resource Line (`Share` & `Item / Quality`):**
-   - **Copy your Starting Social row** (based on starting Status `0–90` in 5-point increments, rounded down to the nearest 5 if in-play Status sits between 5s; gives your starting **Share** `gp/month`, base **Quality** `0–4`, starting **Consumables**, and for Status `60–90` your **Retainers** [`1–4`] and **Servants** [`2–8`], scaled at `1/3` PC level for Core-class Retainers, `PC Level - 2` [min `1`] for NPC-class Retainers, and `1/2` PC level rounded up for Servants—assigned before a story starts with a `1`-week trade-out if unavailable, or assigned as a mutual-consent upward-only PC boost).
+   - **Copy your Starting Social row** (based on starting Status `0–90` in 5-point increments, rounded down to the nearest 5 if in-play Status sits between 5s; gives your starting **Share** `gp/month`, base **Quality** `0–4`, starting **Consumables**, **Servants** [`1–8` at Status `55–90`], and **Retainers** [`1–4` at Status `60–90`], scaled at `1/3` PC level for Core-class Retainers, `PC Level - 2` [min `1`] for NPC-class Retainers, and `1/2` PC level rounded up for Servants—assigned before a story starts with a `1`-week trade-out if unavailable, or assigned as a mutual-consent upward-only PC boost).
    - **Add your Core Class row** for your Character Level (`1–10`) to determine each slot's **`Item / Quality`** (`1–10` / `1–10`, `min 1`, `max 10`), total **`Share`**, **`Consumables`**, and any class-specific **`Other`** weapon/playability slot.
    - *(Everyday Social Class lifestyle—quarters, meals, wardrobe, ward tolls, a legal `1d4` utility knife, and a Fair Steel `1d6` dueling blade if you hold Sword Rights—is automatic and costs nothing. Livery, affiliation badges, and signet rings never occupy gear slots.)*
 2. **Fill Your Swappable Slots & Consumables:**
@@ -126,14 +126,7 @@ Wrap up your character sheet:
 ---
 
 ## Step 8: Institutional Lineage Succession (Handling Character Death)
-Because Clockwork Cities features deep institutional backing (*"Worth = who you represent and those who judge you"*), permanent character death does not erase a player's hard-earned social capital:
-- **The Succession Rule:** When a character suffers permanent death, the player creates their replacement character as an **institutional or familial successor**:
-  - A younger sibling, junior cousin, or recognized ward heir (Nobles/Merchants).
-  - A trusted apprentice, journeyman, or laboratory assistant (Clockwork Engineers/Scholars/Chirurgeons).
-  - A squad corporal, sworn shield-bearer, or battlefield protégé (Soldiers/Officers).
-  - A trusted street runner, partner, or syndicate protégé (Survivors/Grey Marketeers).
-- **Inherited Assets & Standing:** The replacement character inherits the deceased character's **institutional standing, guild charters, family titles, leased quarters, and recovered personal gear**. 
-- **Party Continuity:** This ensures that the party's social clout, legal standing, and ongoing story arcs continue seamlessly without resetting the player to a penniless outcast.
+Because Clockwork Cities features deep institutional backing (*"Individuals die; the House, the Guild, and the Regiment endure"*), permanent character death does not erase a player's hard-earned social capital. Players are encouraged (never forced) to create their replacement character within the same **House, Guild, Regiment, or Syndicate**—inheriting Standing (`old Standing – 10`, min `0`), institutional housing/workshops, sponsor-reclaimed Writ/Decree gear, and half (rounded down) of the deceased character's contacts and Focus Understandings (see *Social Class & Corruption Rules* §1 for full succession rules).
 
 ---
 

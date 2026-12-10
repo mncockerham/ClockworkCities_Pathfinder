@@ -1,6 +1,6 @@
 # Social Class Equipment: Military, Constabulary & King's Guard (Status 25–70)
 
-- **Social Standing:** Enlisted recruits (Status 20–30), Active Duty & Military Officers/Commanders (Status 25–65), Constabulary & Constabulary Officers (Status 40–60), and elite King's Guard & Officers (Status 50–70).
+- **Social Standing:** Military Recruits (Status 15–30), Active Duty & Military Officers/Commanders (Status 25–65), Constabulary & Constabulary Officers (Status 35–60), and elite King's Guard & Officers (Status 45–70).
 - **Backing / Source of Supply:** Fully armed, armored, and provisioned by the Crown, Ward Magistrates, and Municipal Armories. High-standard military-spec gear, standardized Neither munitions, and legal authority to bear heavy arms in public.
 - **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
 
@@ -13,8 +13,8 @@
 |---|:---:|:---:|---|---|
 | **Wool Military Tunic & Polished Brass Buttons** | 3 gp | 1 | `[PC1 p.290]` | Formal regimental or constabulary uniform; commands immediate civic obedience. |
 | **Constable Truncheon / Weighted Nightstick** | 1 sp | 1 | *Catalog* | Hardwood and lead peace weapon (1d6 B, Nonlethal); standard for street arrests. |
-| **Neither Service Arc Pistol (Cartridge 3, Small)**| 12 gp | L | *Ranged Weapons* | Holstered sidearm (1d8 Electricity, Fatal d12, Range 40 ft, Reload 1); issued to authorized peacekeepers. |
-| **Small Neither Cartridges (3 Cells / 9 Shots)** | 6 sp | L | *Catalog* | Government-stamped sealed Neither cartridges. |
+| **Neither Service Arc Pistol *(Emergency Armory Issue Only)*** | 12 gp | L | *Ranged Weapons* | **Not carried on routine beats.** Checked out from the precinct Arms Bunker (with 1–3 Small Cartridges) only when explicitly issued under a high-threat emergency authorization (`1d8 Electricity, Fatal d12, Range 40 ft, Reload 1`). |
+| **Small Neither Cartridges *(Emergency Issue Only)*** | 6 sp | L | *Catalog* | Government-stamped sealed Neither cartridges; locked in the precinct Arms Bunker unless formally issued. |
 | **Whistle of Authority (Piercing Brass Whistle)** | 1 sp | — | `[PC1 p.290]` | Audibly alerts all officers within 3 blocks to summon immediate reinforcements. |
 | **Iron Handcuffs / Manacles (2 Pairs) with Key** | 3 gp | L | `[PC1 p.289]` | Heavy ratcheting cuffs for securing disorderly citizens or dangerous felons. |
 | **Precinct Logbook & Graphite Pencil** | 5 sp | L | `[PC1 p.290]` | For recording incident reports, suspect descriptions, and curfew violations. |
@@ -49,4 +49,4 @@
 | **Heavy Reinforced Riot Tower Shield** | 10 gp | 4 | *Catalog* | Large steel pavise shield with vision slot (+2 AC, Raise for +4 Cover). |
 | **Concussive Thunderstones & Shrapnel Grenades (3)**| 9 gp | L | *Catalog* | Hurled over parapets into climbing swarms to break up charges (1d6 P + splash). |
 | **Signal Horn / Flare Launcher** | 2 gp | 1 | *Catalog* | Communicates with Great Arc Cannon crews and artillery batteries across the ward walls. |
-| **Adrenal Injector (Wound-Masking Chem-Stim)** | 5 gp | L | *Catalog* | Emergency 1-action epinephrine syringe masking wound penalties for 1 hour (Fatigued post-combat). |
+| **Adrenal Injector (Wound-Masking Chem-Stim)** | 3 gp | L | *Catalog* | Emergency 1-action epinephrine syringe masking wound penalties for 1 hour (Fatigued post-combat). |

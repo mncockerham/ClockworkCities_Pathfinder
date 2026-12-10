@@ -228,7 +228,6 @@ def check_audience_tags(files: List[Path]) -> List[str]:
 STATUS_PARITY_FILES = [
     "Rules/03_CoreSystems/SocialClassAndCorruptionRules.md",
     "World/03_SocialClasses.md",
-    "Rules/02_SkillsAndFeats/feats.md",
 ]
 EDGE_COST_HDR_RE = re.compile(r"^####\s+Edge Cost\s+(\d+)\s*$")
 

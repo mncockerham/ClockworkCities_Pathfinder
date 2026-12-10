@@ -58,29 +58,11 @@ A character's baseline social standing is derived directly from their parents' s
 - **Strongly Hereditary Advancement:** Status in the Spire is strongly hereditary, even when it takes time to reach. For instance, if a character's parent is a Military Officer, they still start as a Recruit, but will rapidly rise in rank to match their parent so long as they do not fail badly. On the other hand, if their parent was Active Duty, they must be truly exceptional to rise to Officer.
 
 
-### Retainer Social Status (The -20 Reflected Status Rule)
-In Spire society, full-time retainers (personal bodyguards, stewards, valets, carriage drivers, armed armsmen) do not command high status of their own right; rather, **their status is a direct reflection of who they represent**:
-- **The -20 Formula:** A full-time retainer's operational Social Status is equal to their **Sponsoring Master's Status - 20**:
-  - *Standard Merchant Retainer (Master Status 50):* Retainer operates at **Status 30** (treated with the standing of an established shopkeeper or clerk).
-  - *Lesser Noble Retainer (Master Status 60):* Retainer operates at **Status 40** (treated with the standing of an innkeeper or senior estate steward).
-  - *Standard Noble Retainer (Master Status 70):* Retainer operates at **Status 50** (treated with the deference of a court magistrate or university graduate).
-  - *Wall Merchant Retainer (Master Status 85):* Retainer operates at **Status 65** (treated with the authority of landed barons; authorized to carry livery dueling sidearms under house rite).
-  - *Great House Noble Retainer (Master Status 95):* Retainer operates at **Status 75** (commands immense civic deference across all wards, carrying Great House crests and authorized house weapons).
-- **Reflected Standing, Not Personal Pedigree:** This status belongs to the **livery and crest they wear, not their personal bloodline**. If a Great House guard steps out of uniform or is dismissed, they instantly revert to their personal civilian baseline (often Status 11–20). While in uniform representing their master, ward constables and municipal clerks treat them according to their sponsor's reflected standing.
-
-### Domestic Household Servants (The -30 Reflected Status Rule)
-
-Domestic household servants (chambermaids, cooks, scullery staff, laundry maids, footmen, and household valets) can be hired by **anyone with the money to employ them** (merchants, academics, professionals, and nobles alike). 
-
-Like retainers, their social standing reflects the household they serve:
-- **The -30 Formula (Floor: Status 16):** A domestic household servant operates at **$\text{Employer's Status} - 30$**, but their status **will never drop below Status 16 (Freeman / Freewoman Baseline)** so long as they are employed:
-  - *Employed by a Freeman / Craftsman (Employer Status 25–40):* Operates at the **floor of Status 16** (respected free domestic worker).
-  - *Employed by a Standard Merchant (Employer Status 50):* Operates at **Status 20** (recognized commercial household staff).
-  - *Employed by a Lesser Noble (Employer Status 60):* Operates at **Status 30** (treated with the standing of a junior clerk or shopkeeper).
-  - *Employed by a Standard Noble (Employer Status 70):* Operates at **Status 40** (treated with the standing of a respected estate manager or innkeeper).
-  - *Employed by a Wall Merchant (Employer Status 85):* Operates at **Status 55** (treated with the standing and deference of an educated professional or magistrate's secretary).
-  - *Employed by a Great House Noble (Employer Status 95):* Operates at **Status 65** (senior Great House chamberlains and head housekeepers command status rivaling landed barons in public wards).
-- **Reflected Standing in the Markets:** When a Great House maid walks through the Ward 11 market wearing her family crest or badge, shopkeepers rush to serve her first and offer wholesale courtesy—knowing that insulting the maid insults the Great House that employs her.
+### Reflected Status for Retainers (`-20`) & Domestic Servants (`-30`, Floor `16`)
+In Spire society, full-time retainers and domestic household servants do not command high status in their own right—their daily standing reflects the livery and crest of the household they serve:
+- **Retainers (`Employer Status - 20`):** Personal bodyguards, stewards, and house armsmen operate 20 points below their sponsoring master while in livery; stepping out of uniform or dismissal reverts them to their personal civilian baseline (`Status 10–25`).
+- **Domestic Household Servants (`Employer Status - 30`, Floor `16`):** Hirable by anyone with the money to employ them; their standing never drops below **Status `16` (Employed Domestic Floor)** while employed.
+- *Full examples, scaling counts (`Servants` at `55–90`, `Retainers` at `60–90`), and PC assignment rules are maintained in the **Rules Book** (`Retainers & Hirelings Rules` §1–2).*
 
 ### The Dual Status Rule
 Often a character naturally holds **two very different social statuses at once**—for example, a Duke's third son (Noble Status 88) whose father forced him to enlist as a regular private in the Crown Army (Military Status 28).
@@ -131,7 +113,7 @@ Because institutional backing anchors status, leaving a service or guild alters 
 
 ## 3. The 0–100 Social Class Hierarchy (By Edge Cost)
 
-Neighboring bands overlap across the 0–100 scale, while hard legal prerogatives (votes, guild charters, Sword Rights) stay strictly bound to legal title and class. At character creation, spend **0 to 9 Edge Points** and choose one entry under that Edge Cost (`Status 25` is priced at **Edge Cost 2**; all other costs follow $\lceil \text{Status} / 10 \rceil$). Where a band has both a clean `x0` starting Status and a higher-cost `x5` start, only the clean `x0` entry is listed. *(If an entry ever costs an Edge tier `5` points above its starting Status—e.g., Cost `8` for Status `75` or Cost `1` for Status `5`—the player only needs to expend a Royal Decree/Writ when reaching the next 10-point threshold above `10 × Edge Cost`, such as `90` instead of `80`.)*
+Neighboring bands overlap across the 0–100 scale, while hard legal prerogatives (votes, guild charters, Sword Rights) stay strictly bound to legal title and class. At character creation, spend **0 to 9 Edge Points** and choose one entry under that Edge Cost (`Status 25` is priced at **Edge Cost 2**; all other costs follow $\lceil \text{Status} / 10 \rceil$). Where a band has both a clean `x0` starting Status and a higher-cost `x5` start, only the clean `x0` entry is listed. *(If an entry costs an Edge tier `5` points above its starting Status—such as Cost `1` Indentured Servant at Status `5`—the player only needs to expend a Royal Decree/Writ when reaching the next 10-point threshold above `10 × Edge Cost`, i.e., `20` instead of `10`.)*
 
 #### Edge Cost 0
 | Name | Starting Status | Status Range | Notes |

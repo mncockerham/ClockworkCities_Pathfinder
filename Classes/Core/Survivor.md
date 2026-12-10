@@ -11,7 +11,7 @@
 *The hardened, adaptable survivors of the spire slums, Warrens, and low-circle alleyways.*
 
 - **In-World Identity:** Born into the grinding poverty of the Lower and Upper Slums (Wards 4 & 5), the fungal trenches of the Labor Ward, or the lawless darkness of the Warrens (levels 1–13). They are the undisputed masters of urban stealth, second-story lockpicking, and social deception within the Great Spires and crowded city wards. They survive through razor-sharp situational awareness, slip through security checkpoints unnoticed, and know how to crack any municipal vault or mechanical tumbler.
-- **Typical Social Class & Backing:** Laborer (Status 1), Serf / Debtor (Status –1), or Warrens "Nameless" (Status 0). While often hired by merchants, constables, university researchers, or nobles as guides, fixers, bodyguards, infiltration specialists, or thieves, they are strictly hired hands—never true members of the Merchant Houses, Noble families, or Academic Collegium.
+- **Typical Social Class & Backing:** Day/Trusted Laborer (`Status 5–25`), Penal / Indentured (`Status 1–10`), or Warrens "Nameless" (`Status ≤ 0`). While often hired by merchants, constables, university researchers, or nobles as guides, fixers, bodyguards, infiltration specialists, or thieves, they are strictly hired hands—never true members of the Merchant Houses, Noble families, or Academic Collegium.
 - **Physical / Scientific Explanation:** Honed reflexes, environmental paranoia, street-fighting dirty tricks, opportunistic strikes, and extreme mastery of **Stealth, Thievery, and Deception**. They manipulate the vertical labyrinths of the Spires, blend into any crowd, crack precision locks, and strike with lethal precision from shadows using `[Clandestine]` and `[Professional]` tools.
 
 ---
@@ -66,7 +66,7 @@
 
 
 ### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Other` (`L`), strong `Defence`/`Offence` (`L-1`), solid `Share` & `Consumables`. Add your **Starting Social Base Quality** (`floor(Edge Cost / 2)`) to each slot's `+Quality` (`min 1`, `max 10`).
+*Role Focus:* Full `Other` (`L`), strong `Defence`/`Offence` (`L-1`), solid `Share` & `Consumables`. Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
 
 | Level | Share | Defence | Offence | Other | Consumables | Other |
 |---:|---:|:---:|:---:|:---:|---:|:---:|
