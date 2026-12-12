@@ -93,23 +93,23 @@ The creature violently shakes and crushes the grabbed victim.
 
 To see how the Brute creature class modifies baseline animals:
 
-### Step 1: Base Black Bear (Level 2 Animal — Uncorrupted Natural Baseline)
-- **HP:** 30 | **AC:** 17 | **Attack:** +9 (Jaws `1d10+4`, Claws `1d6+4`) | **Fort:** +8
+### Step 1: Base Black Bear (Level 2 Animal — Uncorrupted Natural Baseline, PWL)
+- **HP:** 30 | **AC:** 15 | **Attack:** +7 (Jaws `1d10+4`, Claws `1d6+4`) | **Fort:** +6
 - Represents an unmutated black bear dwelling in pristine high Aither mountain forests.
 
-### Step 2: Adding +3 Levels of Brute (Level 5 Sump Bear / Fringe Mutant)
-- *Add Brute Level 3:* +45 HP, +3 Attack, +4 Damage, +4 Fort, Resistance 2.
-- **HP:** 75 | **AC:** 16 (-1 reckless) | **Attack:** +12 (Jaws `1d10+8`, Claws `1d6+8`) | **Fort:** +12
+### Step 2: Adding +3 Levels of Brute (Level 5 Sump Bear / Fringe Mutant, PWL)
+- *Add Brute Level 3:* +45 HP, +1 Attack, +4 Damage, +2 Fort, -1 AC, Resistance 2.
+- **HP:** 75 | **AC:** 14 (-1 reckless) | **Attack:** +8 (Jaws `1d10+8`, Claws `1d6+8`) | **Fort:** +8
 - Gains *Feral Adrenaline Surge* (+16 Temp HP), *Sudden Charge*, and *Deny Advantage*.
 - A dangerous woodland predator contaminated by surface Neither seepage.
 
-### Step 3: Scaling to Grizzly Bear (+5 Levels of Brute — Level 7 Apex Threat)
-- *Add Brute Level 5:* +80 HP, +5 Attack, +8 Damage, +6 Fort, Resistance 4.
-- **HP:** 155 | **AC:** 25 (scaled base) | **Attack:** +18 (Jaws `2d12+9`, Claws `2d10+9`) | **Fort:** +19 | **Resistance 5**
+### Step 3: Scaling to Grizzly Bear (+5 Levels of Brute — Level 7 Apex Threat, PWL)
+- *Add Brute Level 5:* +80 HP, +2 Attack, +6 Damage, +3 Fort, Resistance 4.
+- **HP:** 110+ | **AC:** 15–16 | **Attack:** +9 to +11 (Jaws `2d12+9`, Claws `2d10+9`) | **Fort:** +9 to +11 | **Resistance 4–5**
 - Fully matches the rescaled **Level 7 Grizzly Bear** requiring a full party of 5 5th-level heroes.
 
-### Step 4: Neither-Grizzly (+7 Levels of Brute — Level 9 Storm Horror)
-- *Add Brute Level 7:* +125 HP, +7 Attack, +12 Damage, +8 Fort, Resistance 6.
-- **HP:** 180+ | **Attack:** +20 | **Fort:** +21 | **Resistance 8**
+### Step 4: Neither-Grizzly (+7 Levels of Brute — Level 9 Storm Horror, PWL)
+- *Add Brute Level 7:* +125 HP, +3 Attack, +8 Damage, +4 Fort, Resistance 6.
+- **HP:** 155+ | **AC:** 16–17 | **Attack:** +10 to +12 | **Fort:** +10 to +12 | **Resistance 6–8**
 - Mutated by Lower Neither storm squalls; features electric-arc claws, Juggernaut saves, and devastating mauls that crush heavy knight plate.
 

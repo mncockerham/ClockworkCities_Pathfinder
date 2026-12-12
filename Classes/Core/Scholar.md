@@ -68,7 +68,7 @@
   - Reflex: Trained (improves to Expert at 7th level).
   - Will: Expert (improves to Master at 5th level).
 - **Skills:** Trained in Society, Academia Lore, your Academic Specialty Lore, plus 5 + Intelligence modifier additional skills.
-- **Bombardier Progression (Delayed Track):** Scholars can unlock and advance the Bombardier combat skill for Reaction Manifolds on a delayed progression: Trained at 2nd level, Expert at 5th level, and Master at 9th level (DC = 10 + Level + Prof + Int mod). Receiving training grants a Reaction Manifold for free.
+- **Bombardier Progression (Delayed Track):** Scholars can unlock and advance the Bombardier combat skill for Reaction Manifolds on a delayed progression: Trained at 2nd level, Expert at 5th level, and Master at 9th level (**DC = `10 + Prof (+2/+4/+6) + Int mod`**, no Level added). Receiving training grants a Reaction Manifold for free.
   - **Academic Mastery:** You gain a Skill Increase and a Skill Feat at **every level** (2nd through 10th). At 3rd and 7th levels, you gain an additional Lore skill increase.
 - **Attacks:** Trained in simple weapons, rapiers, shortswords, canes/clubs, crossbows, and light Neither cartridge pistols. Improves to Expert at 5th level, Master via Capstone Mastery.
 - **Defenses:** Trained in light armor and unarmored defense. Can improve to Expert via Capstone Veteran Defensive Polish.

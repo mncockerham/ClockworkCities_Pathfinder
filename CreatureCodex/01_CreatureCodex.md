@@ -256,8 +256,8 @@ Most conflicts in the Spires take place against other people—rival guilds, con
 | **Syndicate Enforcer** | Level 2 | Heavy Brawler | Heavy Spanner / Cestus, Spire Knives | **Brutal Hold:** Successful Strike grants a free Grapple check; inflicts off-guard. |
 | **Syndicate Pistoleer** | Level 3 | Ranged Striker | Dual Cartridge Pistols (`1d8`), Light Leather | **Double Tap (2 Actions):** Fires both pistols at a single target with no multi-attack penalty. |
 | **Guild Duelist (Noble Bravo)** | Level 4 | Precision Skirmisher | Masterwork Dueling Rapier (Hardness 9), Silk Jerkin | **Fair Steel Riposte (Reaction):** Strikes an attacker who critically misses in melee. |
-| **Wall Merchant Armored Guard** | Level 5 | Defensive Anchor | Tower Shield, Halberd, Heavy Plate (AC 23) | **Bulwark Defense:** Can Shield Block for adjacent designated merchant charges. |
-| **King's Guard Footman** | Level 6 | Elite Shock Trooper | Distinctive Royal Plate (AC 25), King's Pattern Halberd, Radiant Converter Module | **Crown Authority:** Immune to Fear; devastating coordinated strikes; summon strike teams upon alarm. |
+| **Wall Merchant Armored Guard** | Level 5 | Defensive Anchor | Tower Shield, Halberd, Heavy Plate (AC 18) | **Bulwark Defense:** Can Shield Block for adjacent designated merchant charges. |
+| **King's Guard Footman** | Level 6 | Elite Shock Trooper | Distinctive Royal Plate (AC 19), King's Pattern Halberd, Radiant Converter Module | **Crown Authority:** Immune to Fear; devastating coordinated strikes; summon strike teams upon alarm. |
 | **King's Guard Inquisitor** | Level 9 | High Crown Enforcer | Niracrest Blade, Concealed High-Radiance Wand, Masterwork Carapace | **Total Eradication Mandate:** Deploys alchemical suppression canisters; targets family lines and factions. |
 
 ---

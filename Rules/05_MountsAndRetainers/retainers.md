@@ -10,7 +10,7 @@
 
 Retainers come from two primary tracks: **Social Status (The Baseline Track)** and **The Dedicated Influence Class Track (Noble, Merchant, Grey Marketeer)**.
 
-- **Additive Tracks:** Characters with levels in an Influence class (**Noble**, **Merchant**, or **Grey Marketeer**) gain their class bonus retainers (`+1 / +2 / +3` at Lv `1 / 5 / 10`) **on top of** any retainers and servants granted by Social Status.
+- **Additive Tracks:** Characters with levels in an Influence class (**Noble**, **Merchant**, or **Grey Marketeer**) gain their class bonus retainers (**`+1` at Lv 1–6, `+2` at Lv 7–10**) **on top of** any retainers and servants granted by Social Status.
 - **GM-Controlled Loyal Subordinates & Storyteller-Built Stats (No Forced Damage Shift):** Retainers and Servants are **loyal people to the owning player** and are **played by the Game Master**; the player may give **free orders by voice** for the GM to implement. Players may **state the role, specialty, or focus** they are looking for in an NPC Retainer or Servant and will receive a person suited to that focus—**however, the actual stats, skills, and feats of all NPC Retainers and Servants are always created and maintained by the Storyteller, never player-generated**. Retainers **never passively intercept or soak incoming combat damage** for the PC. The one exception is they may use class abilities.
 
 ### Retainer Social Status (The -20 Reflected Status Rule)
@@ -44,15 +44,17 @@ Like retainers, their social standing reflects the household they serve:
 
 *For characters with **Status 55+** on the Starting Social Table (`ResourcesAndWealth.md §2.C`).*
 
-- **Counts by Status (Servants `+1` per 5 from `55–90`; Retainers `+1` per 10 from `60–90`):**
+- **Counts by Status (Named Mechanical Servants `1–4`; Retainers `1–3`):**
   - **Status 55:** `0` Retainers, **1 Servant**
-  - **Status 60 / 65:** **1 Retainer**, **2 / 3 Servants**
-  - **Status 70 / 75:** **2 Retainers**, **4 / 5 Servants**
-  - **Status 80 / 85:** **3 Retainers**, **6 / 7 Servants**
-  - **Status 90:** **4 Retainers**, **8 Servants**
+  - **Status 60–65:** **1 Retainer**, **1 Servant**
+  - **Status 70–75:** **2 Retainers**, **2 Servants**
+  - **Status 80:** **2 Retainers**, **3 Servants**
+  - **Status 85:** **3 Retainers**, **3 Servants**
+  - **Status 90:** **3 Retainers**, **4 Servants**
+  *(Note: These counts track **mechanically active, named Servants**; wealthy estates and Great Houses still narratively employ larger unnamed background household staffs at home.)*
 - **Classes, PC Slots & Open Retainer Choice:** For **NPCs**, **Servant slots** use unarmed **`[Civilized]` NPC classes** (`Classes/NPC/`), while **Retainer slots are completely unrestricted**—a player may assign any Retainer slot to a **`[Tough]`** combat/field build (any Core or NPC class) **or** to a **`[Civilized]`** specialist/servant build. *(Taking a `[Civilized]` specialist in a Retainer slot is a real trade-off: they are fragile in combat, but retain full PWL skill proficiency—reaching Master `+6` by Retainer Level 7 [PC Lv 9] for significantly better non-combat target numbers than a `[Tough]`'s halved proficiency!)* This class restriction applies **only to NPCs**—a Status `60` patron (`1` Retainer + `2` Servants) can grant improved rights to **3 PCs** of any class, with the major restriction that **only 1 (the Retainer) can be armed**. Each Retainer or Servant can either be **assigned to any PC** or **defined by the player as an appropriate person for their role**.
 - **Unified Level Formula (`max(1, PC Level - 2)`):** All **Retainers** (`[Tough]` or `[Civilized]`) and **Servants** (`[Civilized]`) use the single unified level **`max(1, PC Level - 2)`** (Level 1 at PC Levels 1–3, scaling up to Level 8 at PC Level 10).
-- **Pre-Story Assignment & 1-Week Trade-Out:** Retainers and Servants not assigned as a PC boost must be **assigned before a story starts**; when a retainer or servant is unavailable, trading them out takes **1 week**. *(Most retainers run estates, shops, or camp logistics off-screen; typically at most 1–2 retainers accompany a PC into active combat.)*
+- **Pre-Story Assignment, 1-Week Trade-Out & Active Field Cap:** Retainers and Servants not assigned as a PC boost must be **assigned before a story starts**; when a retainer or servant is unavailable, trading them out takes **1 week**. **Active Field Cap:** Most retainers manage estates, shops, or syndicate logistics off-screen—at most **`1` active NPC Retainer** (Status `≤ 65`) or **`2` active NPC Retainers** (Status `70+`) accompany a PC into active combat or field expeditions *(fellow PCs filling Part-Time Retainer slots do not count against this NPC cap)*.
 
 | PC Level | Retainer / Servant Level (`max(1, Lv - 2)`) | `[Tough]` Retainer HP *(CON +1/+2)* | `[Tough]` Max Feats (`1 + floor(RLv/2)`) | `[Civilized]` Specialist / Servant HP (`+2/lv`) | `[Civilized]` Primary Trade Skill *(PWL Full Prof)* |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -71,10 +73,9 @@ Like retainers, their social standing reflects the household they serve:
 
 *Characters with levels in the **Noble**, **Merchant**, or **Grey Marketeer** classes receive bonus retainers on top of any Social Status retainers, so they always maintain broader networks than other classes.*
 
-- **Bonus Retainer Progression (`+1` / `+2` / `+3`):**
-  - **Levels 1–4:** **+1** Bonus Retainer
-  - **Levels 5–9:** **+2** Bonus Retainers
-  - **Level 10:** **+3** Bonus Retainers *(expandable via Capstone Mastery)*
+- **Bonus Retainer Progression (`+1` / `+2`):**
+  - **Levels 1–6:** **+1** Bonus Retainer
+  - **Levels 7–10:** **+2** Bonus Retainers *(expandable via Capstone Mastery)*
 - **Level & Assignment Rules:** Bonus Influence retainers follow the same unified **`max(1, PC Level - 2)`** level formula (open choice of **`[Tough]`** or **`[Civilized]`** build), pre-story assignment, and **1-week trade-out** rules above.
 
 ---

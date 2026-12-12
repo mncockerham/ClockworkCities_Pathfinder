@@ -73,22 +73,22 @@ Every NPC Sky Captain is designated with one of four primary masteries:
 
 ### Tier 1: Merchant Cargo Skipper (Level 3 NPC)
 * **Role:** Standard merchant freighter pilot; hired for routine Spire-to-Spire cargo runs.
-* **HP:** 38 (Deck) / 26 (On Foot) | **AC:** 19 (Deck) / 16 (On Foot)
-* **Skills:** Airship Lore +10, Sailing Lore +10, Acrobatics +9, Diplomacy +7.
-* **Weapons:** Cutlass (+9, 1d6+3 S, Agile), Flintlock/Cartridge Pistol (+9, 1d6+1 P, Concussive).
+* **HP:** 38 (Deck) / 26 (On Foot) | **AC:** 16 (Deck) / 13 (On Foot) *(PWL)*
+* **Skills:** Airship Lore +7, Sailing Lore +7, Acrobatics +6, Diplomacy +4.
+* **Weapons:** Cutlass (+6, 1d6+3 S, Agile), Flintlock/Cartridge Pistol (+6, 1d6+1 P, Concussive).
 * **Hire Cost:** 10 to 25 shillings per flight leg + standard cargo insurance.
 
 ### Tier 2: Zone Corsair Captain (Level 7 NPC)
 * **Role:** Ruthless aerial raider, pirate commander, or mercenary privateer holding a Crown *Letter of Marque*.
-* **HP:** 92 (Deck) / 60 (On Foot) | **AC:** 25 (Deck) / 21 (On Foot)
-* **Skills:** Airship Lore +16, Intimidation +15, Acrobatics +15, Athletics +13.
-* **Weapons:** Master Dueling Saber (+17, 2d6+5 S, Deadly d8), Twin Heavy Pistols (+16, 2d6+3 P).
+* **HP:** 92 (Deck) / 60 (On Foot) | **AC:** 18 (Deck) / 14 (On Foot) *(PWL)*
+* **Skills:** Airship Lore +9, Intimidation +8, Acrobatics +8, Athletics +6.
+* **Weapons:** Master Dueling Saber (+10, 2d6+5 S, Deadly d8), Twin Heavy Pistols (+9, 2d6+3 P).
 * **Tactics:** Aggressively grapples and boards, using *Broadside Battery Cadence* followed by leading the boarding charge with *Deck Panache*.
 
 ### Tier 3: Royal Sky Navy Commodore (Level 10 Capstone NPC)
 * **Role:** Flag officer commanding Spire battle fleets, aerial blockades, or massive war dreadnoughts.
-* **HP:** 180 (Deck) / 120 (On Foot) | **AC:** 32 (Deck) / 27 (On Foot)
-* **Skills:** Military Warfare Lore +24, Airship Lore +24, Society +22, Diplomacy +22.
+* **HP:** 180 (Deck) / 120 (On Foot) | **AC:** 22 (Deck) / 17 (On Foot) *(PWL)*
+* **Skills:** Military Warfare Lore +14, Airship Lore +14, Society +12, Diplomacy +12.
 * **Command Power:** Directs massive battery barrages (3d10 siege artillery) and coordinates entire flotillas during naval blockade actions.
 
 ---
