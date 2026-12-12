@@ -22,18 +22,18 @@ In the harsh Neither wilderness, grazing mega-fauna, thick-hided pachyderms, and
 
 Whenever you add levels of the **Juggernaut Template** to a base animal, apply the stat boosts, tissue resistance, and choose from the modular feat menu:
 
-### Numeric Progression Table (Per Added Level)
+### Numeric Progression Table (Per Added Level — Proficiency Without Level)
 
-| Total Juggernaut Level | Creature Level Adj. | HP Boost | AC Mod | Fortitude Save | Speed Boost | Physical Resistance | Fast Healing | Modular Juggernaut Feat Unlocked |
+| Total Juggernaut Level | Creature Level Adj. | HP Boost | AC Mod | Fortitude Save *(PWL)* | Speed Boost | Physical Resistance | Fast Healing | Modular Juggernaut Feat Unlocked |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Level +1** | +1 | **+20 HP** | +0 | +2 | **+0 ft** | Resistance 1 | — | *Diehard* (Massive wound threshold) |
-| **Level +2** | +2 | **+40 HP** | +0 | +3 | **+5 ft** | Resistance 2 | Fast Healing 2 | *Thick Hide* (+1 status AC vs slashing/piercing) |
-| **Level +3** | +3 | **+65 HP** | +1 | +4 | **+5 ft** | Resistance 3 | Fast Healing 3 | *Shake It Off* (Reduce conditions by 1) |
-| **Level +4** | +4 | **+90 HP** | +1 | +5 | **+10 ft** | Resistance 4 | Fast Healing 5 | *Dense Bone Plates* (Immune to persistent bleed) |
-| **Level +5** | +5 | **+120 HP**| +1 | +6 | **+10 ft** | Resistance 6 | Fast Healing 6 | *Juggernaut Resiliency* (Fort success $\rightarrow$ crit success) |
-| **Level +6** | +6 | **+150 HP**| +2 | +7 | **+15 ft** | Resistance 8 | Fast Healing 8 | *Unstoppable Mass* (Trample & ignore terrain) |
-| **Level +7** | +7 | **+185 HP**| +2 | +8 | **+15 ft** | Resistance 10| Fast Healing 10| *Ferocity* (Fights 1 full round past 0 HP) |
-| **Level +8** | +8 | **+225 HP**| +2 | +9 | **+20 ft** | Resistance 12| Fast Healing 12| *Living Fortress* (Immune to Prone/Stunned) |
+| **Level +1** | +1 | **+20 HP** | +0 | +1 | **+0 ft** | Resistance 1 | — | *Diehard* (Massive wound threshold) |
+| **Level +2** | +2 | **+40 HP** | +0 | +1 | **+5 ft** | Resistance 2 | Fast Healing 2 | *Thick Hide* (+1 status AC vs slashing/piercing) |
+| **Level +3** | +3 | **+65 HP** | +1 | +2 | **+5 ft** | Resistance 3 | Fast Healing 3 | *Shake It Off* (Reduce conditions by 1) |
+| **Level +4** | +4 | **+90 HP** | +1 | +2 | **+10 ft** | Resistance 4 | Fast Healing 5 | *Dense Bone Plates* (Immune to persistent bleed) |
+| **Level +5** | +5 | **+120 HP**| +1 | +3 | **+10 ft** | Resistance 6 | Fast Healing 6 | *Juggernaut Resiliency* (Fort success $\rightarrow$ crit success) |
+| **Level +6** | +6 | **+150 HP**| +2 | +3 | **+15 ft** | Resistance 8 | Fast Healing 8 | *Unstoppable Mass* (Trample & ignore terrain) |
+| **Level +7** | +7 | **+185 HP**| +2 | +4 | **+15 ft** | Resistance 10| Fast Healing 10| *Ferocity* (Fights 1 full round past 0 HP) |
+| **Level +8** | +8 | **+225 HP**| +2 | +4 | **+20 ft** | Resistance 12| Fast Healing 12| *Living Fortress* (Immune to Prone/Stunned) |
 
 ---
 

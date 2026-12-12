@@ -22,18 +22,18 @@ Animals feeding in Warren drainage basins, sulfuric subterranean hot springs, or
 
 Whenever you add levels of the **Biochemical Template** to a base animal, apply the stat boosts, acid save DC, and choose from the modular chemical features:
 
-### Numeric Progression Table (Per Added Level)
+### Numeric Progression Table (Per Added Level — Proficiency Without Level)
 
-| Total Level | Creature Level Adj. | HP Boost | Acid / Chemical DC | Speed Boost | Primary Strike Extra Damage | Pressurized Caustic Spit (Ranged) | Special Biochemical Reaction Unlocked |
+| Total Level | Creature Level Adj. | HP Boost | Acid / Chemical DC *(PWL)* | Speed Boost | Primary Strike Extra Damage | Pressurized Caustic Spit (Ranged) | Special Biochemical Reaction Unlocked |
 |:---:|:---:|:---:|:---:|:---:|---|---|---|
-| **Level +1** | +1 | **+10 HP** | **DC 16** | **+5 ft** | +`1d4` acid or thermal | Range 30 ft (`1d6` acid) | Corrosive Saliva (Dissolves leather/wood) |
-| **Level +2** | +2 | **+20 HP** | **DC 18** | **+5 ft** | +`1d6` acid or thermal | Range 30 ft (`2d6` acid) | **Acid Sizzle:** Target takes -1 circumstance to AC on hit |
-| **Level +3** | +3 | **+35 HP** | **DC 20** | **+10 ft** | +`1d8` acid + `1d4` persistent | Range 40 ft (`3d6` acid) | **Caustic Gland Insulation:** Immune to acid & chemical splash |
-| **Level +4** | +4 | **+50 HP** | **DC 23** | **+15 ft** | +`2d6` acid + `1d6` persistent | Range 40 ft (`4d6` acid) | **Pressurized Vomit Cone ([two-actions]):** 20 ft cone |
-| **Level +5** | +5 | **+70 HP** | **DC 26** | **+20 ft** | +`2d8` acid + `2d6` persistent | Range 50 ft (`5d6` acid) | **Combustion Rupture:** Bladder violently bursts on death |
-| **Level +6** | +6 | **+90 HP** | **DC 28** | **+25 ft** | +`3d8` acid + `2d8` persistent | Range 60 ft (`6d6` acid) | **Metal-Melting Bile:** Bypasses 5 points of shield/armor Hardness |
-| **Level +7** | +7 | **+115 HP**| **DC 30** | **+30 ft** | +`4d8` acid + `3d8` persistent | Range 60 ft (`7d6` acid) | **Caustic Surge Cone:** 40 ft cone of boiling bile |
-| **Level +8** | +8 | **+140 HP**| **DC 32** | **+35 ft** | +`5d8` acid + `4d8` persistent | Range 70 ft (`8d6` acid) | **Catastrophic Detonation:** 30 ft death explosion |
+| **Level +1** | +1 | **+10 HP** | **DC 14** | **+5 ft** | +`1d4` acid or thermal | Range 30 ft (`1d6` acid) | Corrosive Saliva (Dissolves leather/wood) |
+| **Level +2** | +2 | **+20 HP** | **DC 15** | **+5 ft** | +`1d6` acid or thermal | Range 30 ft (`2d6` acid) | **Acid Sizzle:** Target takes -1 circumstance to AC on hit |
+| **Level +3** | +3 | **+35 HP** | **DC 16** | **+10 ft** | +`1d8` acid + `1d4` persistent | Range 40 ft (`3d6` acid) | **Caustic Gland Insulation:** Immune to acid & chemical splash |
+| **Level +4** | +4 | **+50 HP** | **DC 17** | **+15 ft** | +`2d6` acid + `1d6` persistent | Range 40 ft (`4d6` acid) | **Pressurized Vomit Cone ([two-actions]):** 20 ft cone |
+| **Level +5** | +5 | **+70 HP** | **DC 18** | **+20 ft** | +`2d8` acid + `2d6` persistent | Range 50 ft (`5d6` acid) | **Combustion Rupture:** Bladder violently bursts on death |
+| **Level +6** | +6 | **+90 HP** | **DC 19** | **+25 ft** | +`3d8` acid + `2d8` persistent | Range 60 ft (`6d6` acid) | **Metal-Melting Bile:** Bypasses 5 points of shield/armor Hardness |
+| **Level +7** | +7 | **+115 HP**| **DC 20** | **+30 ft** | +`4d8` acid + `3d8` persistent | Range 60 ft (`7d6` acid) | **Caustic Surge Cone:** 40 ft cone of boiling bile |
+| **Level +8** | +8 | **+140 HP**| **DC 21** | **+35 ft** | +`5d8` acid + `4d8` persistent | Range 70 ft (`8d6` acid) | **Catastrophic Detonation:** 30 ft death explosion |
 
 ---
 

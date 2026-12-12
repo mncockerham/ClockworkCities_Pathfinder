@@ -20,11 +20,11 @@ All combatants, allies, and adversaries in Clockwork Cities are structured under
 3. **Creature Classes Subcategory (CreatureCodex/Templates/):**
    When more powerful adversaries, Neither-mutated monstrosities, wild beasts, or specialized apex predators are needed outside the humanoid class framework, they are built using dedicated **Creature Classes** (such as *Brute*, *Juggernaut*, *Stalker*, *Pack*, *Venomous*, *Biochemical*, *Burrower*, and *Galvanic*).
 
-However, high level or class competence does not inherently mean someone has been hardened by real, life-or-death violence or harsh wilderness survival—nor does it capture the web of local political obligations that define civic power brokers. NPCs can possess three unique traits/tags: **Civilized**, **Protected**, and **Politician**.
+However, high level or class competence does not inherently mean someone has been hardened to hero-tier lethality—nor does it capture the difference between sheltered civilians, rank-and-file street enforcers/soldiers, and elite protagonists. NPCs can possess four unique traits/tags: **Tough**, **Civilized**, **Protected**, and **Politician**.
 
-### NPC Tags: Civilized, Protected & Politician
+### NPC Tags: Tough, Civilized, Protected & Politician
 
-These tags represent individuals who have led relatively sheltered lives, isolated from extreme physical hardship, mortal peril, or lethal violence. 
+These tags represent an NPC's conditioning, combat seasoning, and institutional role—allowing Storytellers to populate the world with credible rank-and-file squads (`[Tough]`) and skilled non-combatants (`[Civilized]` / `[Protected]`) without turning every guard or scholar into a full PC-chassis juggernaut.
 
 <!-- storyteller:start -->
 > [!NOTE]
@@ -40,6 +40,20 @@ These tags represent individuals who have led relatively sheltered lives, isolat
   - **Outside Spires & Cities:** These tags are exceptionally rare outside of cities or among professions whose work regularly exposes them to the Neither fog, rail outriding, subterranean excavation, or wilderness borders.
 
 #### Tag Definitions & Mechanics
+
+- **[Tough]** *(Rank-and-File Combatants, Enforcers, Militia & Squad Grunts)*
+  - *Context:* Represents seasoned but non-elite fighters—street gang enforcers, rank-and-file garrison soldiers, ward militia, border raiders, pirate crews, and syndicate muscle. They know how to fight, hold a line, and use their class training, allowing Storytellers to place larger, class-varied squads on the map without overwhelming the party or slowing down combat.
+  - *Stat Block & Character Sheet Limits:*
+    - **Half Attribute Advancements:** Receive **half the normal attribute boosts** at character creation and level advancement (typically 2 boosts instead of 4 at milestone levels).
+    - **Half Proficiency Bonus (PWL):** Keep **Untrained at `-2`**, while trained proficiency ranks grant **half the normal bonus**: **Trained `+1`**, **Expert `+2`**, **Master `+3`**, **Legendary `+4`**.
+    - **Hit Point Progression:** Gain **`3 + CON modifier` Hit Points per level** (instead of their class's full HP per level).
+    - **Normal Class Features, Capped Feats (`1 + floor(Level / 2)`):** Retain their class's core features (e.g., *Formation Fighting*, *Shield Block*, *Sneak Attack*, *Hunt Prey*), but are limited to a total of **`1 + floor(Level / 2)` feats** (1 at Lv 1, 2 at Lv 2–3, 3 at Lv 4–5, 4 at Lv 6–7, 5 at Lv 8–9, 6 at Lv 10) across all feat categories.
+    - **No Feat Over-Optimization (Standardized Squad Loadouts):** Toughs represent standardized rank-and-file training—never hyper-optimized mini-PCs. **Do not** give every Tough in a group a different bespoke set of optimal combat-combo feats; instead, give squads **uniform, simple, thematic feat selections** (mixing basic drill, mobility, or setting-flavor feats rather than stacking peak combat optimizers) so groups play quickly and cleanly.
+    - **Base Equipment Only (No Enhancements):** Can only use **base-level mundane equipment**—never clockwork enhancements, exotic material tiers (`+1/+2`), or `Striking` upgrades.
+  - *Encounter Budgeting & Boss Squad Template (4-PC Party, PWL):* Under Proficiency Without Level, a same-level `[Tough]` budgets at roughly **`~15 XP` at Levels 1–4** and **`~10–12 XP` at Levels 5–10**. For a signature **Crucible / Boss Fight** built around **1 Standard-chassis Boss + a Tough Squad**, target:
+    - **Levels 2–3:** `1 Boss + 4–6 Toughs` (or `8–10 Toughs` staggered across **2 waves** so Round-1 action economy does not overwhelm low-HP PCs).
+    - **Levels 4–5:** `1 Boss + 6–8 Toughs` (or `8–10` with a Round 2–3 reinforcement wave).
+    - **Levels 6–10:** `1 Boss + 8–10 Toughs` (e.g., mixed Soldier shield-wall, Riflemen, and Rakes/Pugilists for tactical variety).
 
 - **[Civilized]**
   - *Context:* The individual has lived within the social order, civic stability, and daily routine of civilization. They are unaccustomed to physical violence, genuine life-or-death shock, or raw survival hardship.
@@ -88,10 +102,10 @@ The restrictions outlined for both **Civilized** and **Protected** NPCs provide 
 <!-- storyteller:end -->
 
 ### Shedding Tags & Seasoning Through Adversity
-The **[Civilized]** and **[Protected]** tags are **not permanent biological conditions**. When sheltered people are thrust into genuine danger, forced to endure prolonged hardship, or actively choose to face trial without their safety nets, they can gradually outgrow these limitations:
+The **[Protected]**, **[Civilized]**, and **[Tough]** tags are **not permanent biological conditions**. When sheltered people or rank-and-file grunts are thrust into genuine danger, survive brutal campaigns, or actively push beyond their limits, they can gradually step up the ladder:
 
-- **Stepping Down:** A character with the **[Protected]** tag who survives real combat, outriding, or harsh field conditions often sheds the Protected tag first, transitioning into **[Civilized]** as their initial shock and fragility wear off.
-- **Full Hardening (Standard Progression):** Continued exposure to survival challenges, rigorous combat experience, and life-or-death stakes eventually removes the **[Civilized]** tag entirely. From that point forward, the character levels using normal class rules:
+- **Stepping Up:** A **[Protected]** NPC who survives real combat sheds Protected to become **[Civilized]**; a **[Civilized]** NPC who takes up arms and hardens in the field steps up to **[Tough]**; and a **[Tough]** veteran who survives elite crucibles and earns full institutional backing/gear can graduate to **Full Hardening (Standard Progression)**.
+- **Full Hardening (Standard Progression):** Once an NPC graduates beyond **[Tough]**, they use full class rules:
   - They gain standard attribute boost progressions on future milestones.
   - They gain standard class Hit Points plus Constitution bonuses on subsequent level-ups (and at GM discretion, may retroactively or incrementally recover lost Hit Point maximums through intense physical conditioning downtime).
   - They gain access to standard physical and combat grit feats.
@@ -115,5 +129,23 @@ To quickly populate spires, courts, markets, and factories with believable every
 - **[Sailor (Air & Sea)](../Classes/NPC/Sailor.md):** Ship and airship crew, riggers, deckhands, and vessel skippers. Mobile acrobats and kinetics aboard rolling decks and aerial riggings, with dedicated piloting actions and deck conditionings.
 - **[Craftsman / Artisan Apprentice](../Classes/NPC/Craftsman.md):** Guild rank-and-file (blacksmith strikers, tanners, carpenters, bricklayers). Everyday repairs, forge/vat resistances, and trade tool strikes without the heroic NeitherTeck masterworks of PC Clockwork Engineers.
 - **Tool AP Discount:** Each civilian NPC class possesses a 1-point AP discount on tools matching their registered daily trade.
+
+---
+
+## Ready-to-Run `[Tough]` Squad Roster (Proficiency Without Level)
+
+These standardized rank-and-file profiles follow all **`[Tough]`** rules (`1/2` attribute boosts, `1/2` PWL proficiency [`-2` / `+1` / `+2` / `+3` / `+4`], `3 + CON` HP/level, `1 + floor(Level / 2)` uniform non-optimized feats, and **base mundane gear only**). To slide any profile up or down in level on the fly, simply add or subtract **`3 + CON` HP per level**—under Proficiency Without Level, AC, attacks, and saves barely move!
+
+| Squad Role *(Base Class)* | Level | HP *(Wound Step)* | AC *(w/ Shield)* | Saves *(Fort / Ref / Will)* | Primary Attack & Base Gear | Core Class Features & Uniform Feats *(Non-Optimized)* |
+|---|:---:|:---:|:---:|:---:|---|---|
+| **Ward Constable**<br>*(`[Tough]` Soldier)* | **Lv 2** | **18 HP**<br>*(4 / 4 / 10)* | **16**<br>*(18 w/ Steel Shield)* | `+4 / +3 / +2` | **Truncheon** `+5` (`1d6+3 B`, nonlethal) or **Service Sabre** `+5` (`1d6+3 S`) | *Formation Fighting (`+1`)*, *Sharing Shield Defense*, *Reactive Strike*, *Shield Block*. **Feats (2):** *Sudden Charge*, *Intimidating Glare*. *(Steady Spire patrol baseline—never needs level inflation!)* |
+| **Syndicate Alley Bruiser**<br>*(`[Tough]` Pugilist)* | **Lv 3** | **23 HP**<br>*(5 / 5 / 13)* | **15**<br>*(Unarmored)* | `+4 / +5 / +4` | **Brass-Wrapped Fist** `+4` (`1d6+3 B`, Agile) | *Flurry of Blows*, *Powerful Fist*, *Incredible Movement (`+10 ft`)*. **Feats (2):** *Toughness* *(+3 HP already optional)*, *Titan Wrestler*. |
+| **Salon Bravo / House Retainer**<br>*(`[Tough]` Rake)* | **Lv 5** | **28 HP**<br>*(7 / 7 / 14)* | **15**<br>*(Leather)* | `+3 / +5 / +4` | **Base Rapier / Livery Sabre** `+5` (`1d6+1 P/S`, Deadly `d8`) | *Panache*, *Confident Finisher (`3d6`)*, *Opportune Riposte*, *Vivacious Speed (`+10 ft`)*. **Feats (3):** *Nimble Dodge*, *Fascinating Performance*, *Group Impression*. |
+| **Outland Trench Rifleman**<br>*(`[Tough]` Clockwork Rifleman)* | **Lv 5** | **28 HP**<br>*(7 / 7 / 14)* | **15**<br>*(Leather)* | `+4 / +5 / +3` | **Base Cartridge / Pneumatic Rifle** `+6` (`1d8+2 P`, Fatal `d12`, Reload 1) | *Singular Expertise (`+1`)*, *Slinger's Reload*, *Stubborn*. **Feats (3):** *Munitions Crafter*, *Quick Draw*, *Terrain Expertise*. *(Out-of-Spire or wall garrison.)* |
+| **Caravan Factor's Guard-Clerk**<br>*(`[Tough]` Merchant)* | **Lv 5** | **28 HP**<br>*(7 / 7 / 14)* | **14**<br>*(15 w/ Directive)* | `+3 / +3 / +5` | **Base Flintlock / Cartridge Pistol** `+4` (`1d6 P`; `+5` & `+1` dmg w/ *Incentive*) | *Lucrative Incentive (`+1` atk/dmg to squad!)*, *Contractual Defense (`+1` AC)*, *Market Appraisal*. **Feats (3):** *Bargain Hunter*, *Group Coercion*, *Quick Identification*. |
+| **Garrison Line Trooper**<br>*(`[Tough]` Soldier)* | **Lv 7** | **43 HP**<br>*(10 / 10 / 23)* | **16**<br>*(18 w/ Steel Shield)* | `+6 / +4 / +4` | **Base Longsword** `+6` (`1d8+5 S`, or `+7` w/ *Formation `+2`*) or **Halberd** `+6` (`1d10+5 P/S`, Reach) | *Formation Fighting (`+2`)*, *Sharing Shield Defense*, *Reactive Strike*, *Shield Block*, *Bravery*. **Feats (4):** *Sudden Charge*, *Fleet*, *Diehard*, *Intimidating Glare*. |
+
+> [!TIP]
+> **Quick Boss-Fight Assembly (Levels 6–10):** Pair **1 Standard-chassis Boss** (e.g., a Syndicate Captain, King's Guard Inquisitor, or Rogue Engineer) with **4 Garrison Line Troopers** (holding the frontline), **3 Outland Trench Riflemen** (covering lanes), and **2–3 Salon Bravos or Bruisers** (flanking) for a fast-running, tactically varied 9–11 enemy set-piece that drops zero loot-inflation enhancements from the rank-and-file.
 
 ---

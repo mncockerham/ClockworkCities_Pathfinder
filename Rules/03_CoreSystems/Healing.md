@@ -150,7 +150,7 @@ When recovering naturally or under extended medical care, the human body repairs
 ### B. Regular Damage Healing & The Trauma Ceiling ($\text{Level} + \text{CON}$)
 - **Standard Pathfinder Recovery:** Regular Damage heals **exactly like standard Pathfinder 2e Remaster**:
   - Rest & Recovery: A full night’s rest (8 hours) restores $\text{CON modifier} \times \text{Character Level}$ HP (minimum 1 HP) per [Player Core p.427].
-  - Medicine Skill: The **Treat Wounds** exploration activity [Player Core p.240] functions normally to restore regular Damage using standard Medicine DCs and healing dice (2d8, 4d8, etc.).
+  - Medicine Skill: The **Treat Wounds** exploration activity [Player Core p.240] functions normally to restore regular Damage using **Proficiency Without Level Medicine DCs** (**Trained DC 15** [`2d8`], **Expert DC 20** [`2d8+10`], **Master DC 25** [`2d8+30`], **Legendary DC 30** [`2d8+50`]).
   - Concoctions & Tech: Biomedical serums, healing tonics, and clockwork suture devices restore regular Damage as written.
 - **The Trauma Ceiling (Field / Unstabilized):**
   - If a character has **any unhealed Critical Wounds or Mortal Wounds** without facility stabilization, their operational capacity is biologically constrained by their internal injuries.

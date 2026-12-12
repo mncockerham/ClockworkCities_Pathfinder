@@ -72,7 +72,7 @@ Rather than locking a dispenser slot into a single rigid payload, the internal p
 ### Bombardier DC Calculation
 When a grenade detonates, targets in the area of effect roll saving throws against the user's **Bombardier DC**:
 $$\mathbf{\text{Bombardier DC}} = 10 + \text{Key Attribute Modifier} + \text{Bombardier Proficiency Bonus}$$
-*(Proficiency Bonus: Trained = Level + 2, Expert = Level + 4, Master = Level + 6, Legendary = Level + 8)*.  
+*(Proficiency Bonus [No Level]: Trained = +2, Expert = +4, Master = +6, Legendary = +8)*.  
 - Key Attribute: **Intelligence** (calculation, chemical precision) or **Charisma** (as designated by class feature).
 
 ---

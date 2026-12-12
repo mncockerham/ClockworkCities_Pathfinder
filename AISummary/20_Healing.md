@@ -144,7 +144,7 @@ In Victorian Spire healthcare, medical roles are divided across three clear soci
   3. Once Critical Wounds are resolved, remaining **Damage** heals per standard Pathfinder rules (Treat Wounds, overnight rest).
 
 ### Regular Damage & The Trauma Ceiling ($\text{Level} + \text{CON}$)
-- **Standard PF2e Healing:** Regular Damage heals per standard PF2e rules (Treat Wounds, rest, tonics, tech devices).
+- **Standard PF2e Healing (PWL DCs):** Regular Damage heals per standard PF2e rules (Treat Wounds, rest, tonics, tech devices), using **Proficiency Without Level `Treat Wounds` DCs**: **Trained DC 15** (`2d8`), **Expert DC 20** (`2d8+10`), **Master DC 25** (`2d8+30`), **Legendary DC 30** (`2d8+50`).
 - **The Trauma Ceiling (Field / Unstabilized):** In the field without facility stabilization, if a character has **any unhealed Critical or Mortal wounds**, their maximum Regular Damage pool is capped at:
   $$\text{Max Regular HP} = \text{Level} + \text{CON modifier} \quad (\text{min } 1)$$
   Field healing beyond this ceiling is lost until deeper wounds are resolved or clinical care is received.

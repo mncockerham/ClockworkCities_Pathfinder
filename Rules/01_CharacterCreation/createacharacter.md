@@ -134,9 +134,10 @@ Because Clockwork Cities features deep institutional backing (*"Individuals die;
 
 Clockwork Cities caps vertical character levels at **Level 10** to preserve grounded human physicality, Civil Spire law enforcement tension, and the lethality of firearms and wasteland mega-fauna across an entire campaign.
 
-### 1. Vertical Progression (Levels 1–10)
-- Characters advance normally from **Level 1 through Level 10** using standard Pathfinder 2e Remaster class chassis, Hit Points, attribute boosts (Lv 5 & Lv 10), skill increases, and Clockwork Social Advancements (`7 / 5 / 4 / 3` across Levels 1–10 by Class Social Tier).
-- At **Level 10**, vertical numeric scaling stops: Character Level remains **10**, level-based proficiency bonus locks at **`+10`**, and maximum Hit Points no longer inflate.
+### 1. Vertical Progression (Levels 1–10) & Proficiency Without Level
+- **Proficiency Without Level (`Untrained = -2`) `[GM Core]`:** Clockwork Cities **never adds Character Level to d20 rolls or DCs** (Attacks, AC, Saving Throws, Perception, Skills, Class DCs, or Bombardier DCs). Proficiency ranks grant flat bonuses only: **Untrained `-2`**, **Trained `+2`**, **Expert `+4`**, **Master `+6`**, **Legendary `+8`**. Simple DCs use the PWL scale: **Untrained 10 / Trained 15 / Expert 20 / Master 25 / Legendary 30**.
+- Characters advance normally from **Level 1 through Level 10** using standard Pathfinder 2e Remaster class chassis, Hit Points, attribute boosts (Lv 5 & Lv 10), skill increases, equipment tiers, and Clockwork Social Advancements (`7 / 5 / 4 / 3` across Levels 1–10 by Class Social Tier).
+- At **Level 10**, vertical numeric scaling stops: Character Level remains **10**, and maximum Hit Points no longer inflate.
 
 ### 2. Horizontal Post-10 Progression: Capstone Mastery
 Campaigns do not end at Level 10. Every **1,000 XP** (or major Storyteller arc milestone) earned after reaching Level 10 grants **1 Capstone Mastery Milestone** instead of Level 11+. Each time you earn a Capstone Mastery Milestone, choose **one** of the following horizontal advancements:

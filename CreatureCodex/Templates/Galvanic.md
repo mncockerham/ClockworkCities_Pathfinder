@@ -22,18 +22,18 @@ Fauna inhabiting high mountain summits, outer Spire buttresses, or the turbulent
 
 Whenever you add levels of the **Galvanic Template** to a base animal, apply the stat boosts, electrical DC, and choose from the modular galvanic features:
 
-### Numeric Progression Table (Per Added Level)
+### Numeric Progression Table (Per Added Level — Proficiency Without Level)
 
-| Total Level | Creature Level Adj. | HP Boost | Shock / Save DC | Speed Boost | Primary Strike Extra Damage | Retaliatory Shock (vs Metal Weapons) | Special Bio-Electric Capability Unlocked |
+| Total Level | Creature Level Adj. | HP Boost | Shock / Save DC *(PWL)* | Speed Boost | Primary Strike Extra Damage | Retaliatory Shock (vs Metal Weapons) | Special Bio-Electric Capability Unlocked |
 |:---:|:---:|:---:|:---:|:---:|---|---|---|
-| **Level +1** | +1 | **+10 HP** | **DC 16** | **+5 ft** | +`1d4` electricity | 1 electricity damage | Dielectric Insulation (Immune to electricity) |
-| **Level +2** | +2 | **+20 HP** | **DC 18** | **+5 ft** | +`1d6` electricity | 2 electricity damage | Ranged Spark 20 ft (`1d6` elec) |
-| **Level +3** | +3 | **+30 HP** | **DC 20** | **+10 ft** | +`1d8` electricity | `1d4` electricity | **Battery Glands:** Absorbs electricity to heal |
-| **Level +4** | +4 | **+45 HP** | **DC 23** | **+15 ft** | +`2d6` electricity | `1d6` electricity | **Stunning Arc:** Target Fort save or Stunned 1 |
-| **Level +5** | +5 | **+60 HP** | **DC 26** | **+20 ft** | +`2d8` electricity | `1d8` electricity | **Conductive Magnetism:** Disarms metal blades |
-| **Level +6** | +6 | **+80 HP** | **DC 28** | **+25 ft** | +`3d8` electricity | `2d6` electricity | **Zone Resonance:** Disrupts Neither cartridges |
-| **Level +7** | +7 | **+100 HP**| **DC 30** | **+30 ft** | +`4d8` electricity | `2d8` electricity | **Blinding Arc Flash:** Area Blindness 1 round |
-| **Level +8** | +8 | **+125 HP**| **DC 32** | **+35 ft** | +`5d8` electricity | `3d8` electricity | **Catastrophic Discharge:** Massive death surge |
+| **Level +1** | +1 | **+10 HP** | **DC 14** | **+5 ft** | +`1d4` electricity | 1 electricity damage | Dielectric Insulation (Immune to electricity) |
+| **Level +2** | +2 | **+20 HP** | **DC 15** | **+5 ft** | +`1d6` electricity | 2 electricity damage | Ranged Spark 20 ft (`1d6` elec) |
+| **Level +3** | +3 | **+30 HP** | **DC 16** | **+10 ft** | +`1d8` electricity | `1d4` electricity | **Battery Glands:** Absorbs electricity to heal |
+| **Level +4** | +4 | **+45 HP** | **DC 17** | **+15 ft** | +`2d6` electricity | `1d6` electricity | **Stunning Arc:** Target Fort save or Stunned 1 |
+| **Level +5** | +5 | **+60 HP** | **DC 18** | **+20 ft** | +`2d8` electricity | `1d8` electricity | **Conductive Magnetism:** Disarms metal blades |
+| **Level +6** | +6 | **+80 HP** | **DC 19** | **+25 ft** | +`3d8` electricity | `2d6` electricity | **Zone Resonance:** Disrupts Neither cartridges |
+| **Level +7** | +7 | **+100 HP**| **DC 20** | **+30 ft** | +`4d8` electricity | `2d8` electricity | **Blinding Arc Flash:** Area Blindness 1 round |
+| **Level +8** | +8 | **+125 HP**| **DC 21** | **+35 ft** | +`5d8` electricity | `3d8` electricity | **Catastrophic Discharge:** Massive death surge |
 
 ---
 

@@ -85,7 +85,7 @@ When humanity lingers in incompatible atmospheric densities without proper diet 
 - **Behavior & Tactics:** Reclusive hunter-gatherer clans living on high mountain plateaus or sterile quarantine zones. Defensive and wary of outsiders.
 - **Rules Profile (Level 1 to Level 3 Soldier):**
   - **Traits:** Humanoid, Orc.
-  - **Unyielding Frame:** High physical Fortitude saves (+8 to +12); gains Temporary HP when entering combat.
+  - **Unyielding Frame:** High physical Fortitude saves (`+6` to `+10` without level); gains Temporary HP when entering combat.
   - **Crushing Blows:** Wields massive stone mauls and clubs (`1d10` bludgeoning + Shove).
 
 ### E. Troglodytes (The Tomb Dwellers)
@@ -95,7 +95,7 @@ When humanity lingers in incompatible atmospheric densities without proper diet 
 - **Rules Profile (Level 2 to Level 4 Lurker):**
   - **Traits:** Humanoid, Troglodyte, Aberrant.
   - **Echolocation & Tremorsense:** Precise tremorsense 60 ft; completely immune to visual effects, but vulnerable to sonic attacks.
-  - **Stench Glands (Aura 10 ft):** Living non-troglodytes entering the aura must make a DC 18 Fortitude save or become Sickened 1 (Sickened 2 on critical failure).
+  - **Stench Glands (Aura 10 ft):** Living non-troglodytes entering the aura must make a DC 15 Fortitude save or become Sickened 1 (Sickened 2 on critical failure).
   - **Wall-Crawler:** Climb speed equal to its base land speed (25 ft) without needing athletics checks on Neithercrete or stone.
 
 ---
@@ -125,7 +125,7 @@ Outside the protective grounding shields of Great Spires and walled hamlets, the
 - **Combat Role:** High-tier aerial predators (Level 6 to Level 9 Striker).
 - **Key Abilities:**
   - **Lightning Absorption:** Immune to electrical damage; taking electrical damage grants the drake +10 ft fly speed and charges its breath weapon.
-  - **Arc Discharge Breath (2 Actions):** 40-foot cone of lightning and concussive thunder (`6d12` electrical damage, DC 26 Reflex save for half). Recharges in `1d4` rounds.
+  - **Arc Discharge Breath (2 Actions):** 40-foot cone of lightning and concussive thunder (`6d12` electrical damage, DC 18 Reflex save for half). Recharges in `1d4` rounds.
   - **Wing Buffet & Disorient:** Forces aerial crew members to make Acrobatics checks or be blown off airship decks.
 
 ### D. Apex Mutant: The Neither Colossus (Grave Behemoth)
@@ -267,8 +267,8 @@ Most conflicts in the Spires take place against other people—rival guilds, con
 The environment itself is frequently as dangerous as any predatory creature:
 
 - **Neither Gas Pockets (Sump Fumes):** Flammable and toxic. Any spark ignites a `4d6` explosion in a 20-foot radius. Inhaling fumes inflicts Sickened 2 and Drained 1.
-- **Neither Static Arc (Zone Fringe):** Random ground arcing along high exposed catwalks. Deals `4d12` electrical damage (DC 22 Reflex save for half); metal armor inflicts a -2 penalty to the save.
-- **Sycelium Spore Bloom:** Stepping on a mature spore pod releases a 15-foot cloud of choking, psychoactive spores. Living humanoids must make a DC 19 Fortitude save or suffer hallucinatory confusion (Confused condition for `1d4` rounds).
+- **Neither Static Arc (Zone Fringe):** Random ground arcing along high exposed catwalks. Deals `4d12` electrical damage (DC 18 Reflex save for half); metal armor inflicts a -2 penalty to the save.
+- **Sycelium Spore Bloom:** Stepping on a mature spore pod releases a 15-foot cloud of choking, psychoactive spores. Living humanoids must make a DC 15 Fortitude save or suffer hallucinatory confusion (Confused condition for `1d4` rounds).
 - **Neither Fog Surge:** A sudden rolling cloud of super-concentrated dark Neither. Triples environmental air penalty levels and deals `2d8` persistent void/acid damage per minute to unadapted flesh.
 
 ---
@@ -285,6 +285,21 @@ When pulling additional adversaries from *Pathfinder Monster Core* (`[MC]`), enf
 | **Excluded (Never Use)** | **Undead** *(ghosts, liches, skeletons, zombies)*, **Fiends, Celestials, Monitors, Fey, True Dragons, Elementals, Aberrations with telepathy/spells, Incorporeal creatures** | **Do not use.** There are no planes, souls-as-monsters, necromancy, teleportation spells, polymorphs, or supernatural mind control. *(Note: Spire Vampires `§2.B` and Troglodytes `§2.E` are **living biological human mutants**, not undead or magical creatures.)* |
 
 > [!IMPORTANT]
+> **Proficiency Without Level (PWL) Conversion for *Monster Core* & Baseline Stat Blocks (`[GM Core]`):**
+> Because Clockwork Cities **does not add Level to rolls or DCs**, whenever you import a creature from *Monster Core* (or use the unmodified PF2e baseline tables in §8 and §10), **subtract the creature's Level** from its **AC, Attack rolls, Saving Throws, Perception, Skills, and Ability DCs** (minimum `-2` for untrained checks; HP and damage stay unchanged). For Level `-1` creatures, add `+1` instead.
+>
+> **PWL Encounter XP Budget (4-PC Party, `[GM Core]`):**
+> | Creature Level | XP | Creature Level | XP |
+> |:---:|:---:|:---:|:---:|
+> | `Party Level - 7` | 9 | `Party Level + 1` | 48 |
+> | `Party Level - 6` | 12 | `Party Level + 2` | 60 |
+> | `Party Level - 5` | 14 | `Party Level + 3` | 72 |
+> | `Party Level - 4` | 18 | `Party Level + 4` | 90 |
+> | `Party Level - 3` | 21 | `Party Level + 5` | 108 |
+> | `Party Level - 2` | 26 | `Party Level + 6` | 135 |
+> | `Party Level - 1` | 32 | `Party Level + 7` | 160 |
+> | `Party Level` | 40 | *(Budget: Trivial 40 / Low 60 / Mod 80 / Sev 120 / Ext 160)* | — |
+>
 > **Quick Strip-List for Individual Abilities:** If an otherwise usable *Monster Core* beast or construct has a single supernatural ability (such as *telepathy*, *illusory disguise*, *curse*, *dimension door*, or *golem antimagic*), **delete that ability** or swap it for one physical vector from `CreatureCodex/Templates/` (*Brute*, *Stalker*, *Juggernaut*, *Venomous*, *Biochemical*, *Galvanic*, *Pack*, or *Burrower*).
 <!-- design:end -->
 
@@ -339,17 +354,17 @@ By applying one or more **Modular Enhancement Templates** (`CreatureCodex/Templa
 1. **The Brute (Strength / Hypertrophic Power):** Adds heavy HP, flat damage increases, physical resistance, and reckless charge feats. *(See `Brute.md`)*.
 2. **The Stalker (Dexterity / Speed & Ambush):** Adds +1 to +3 AC, exceptional Reflex, +5 to +25 ft Speed, and stacking `+1d4` to `+4d6` precision damage and persistent bleed dice. *(See `Stalker.md`)*.
 3. **The Juggernaut (Stamina / Dense Constitution):** Adds massive HP buffers (+20 to +225 HP), physical resistances, and Fast Healing 2 to 12 per round with Trample mechanics. *(See `Juggernaut.md`)*.
-4. **The Venomous (Poison / Glandular Neurotoxins):** Adds multi-stage poisons (DC 16 to DC 31) delivering Clumsy, Enfeebled, Paralysis, or Blindness via bites, quills, or skunk-style musk sprays. *(See `Venomous.md`)*.
+4. **The Venomous (Poison / Glandular Neurotoxins):** Adds multi-stage poisons (DC 13 to DC 20 under PWL) delivering Clumsy, Enfeebled, Paralysis, or Blindness via bites, quills, or skunk-style musk sprays. *(See `Venomous.md`)*.
 5. **The Biochemical (Acid / Volatile Combustion):** Mirrors Bombardier chemical ordnance—pressurized caustic spit (30–70 ft), acid splash, armor-melting bile, and explosive death ruptures. *(See `Biochemical.md`)*.
 6. **The Galvanic (Electrical & Dielectric Scales):** Bio-electric electrocytes delivering shock recoil against metal weapons, lightning absorption, static bursts, and cartridge-disrupting hums. *(See `Galvanic.md`)*.
 7. **The Pack (Swarm & Tactical Coordination):** Pack flanking precision, coordinated takedowns, harrying circles preventing steps, and mob pins. *(See `Pack.md`)*.
 8. **The Burrower (Subterranean & Fossorial Ambush):** Spade claws, burrowing speeds through soil and Neithercrete, precise tremorsense, collapsing sinkholes, and drag-under suffocation. *(See `Burrower.md`)*.
 
-### Example Transformations:
-- **Realistic Apex Grizzly Bear (Base PF2e Lv 3 + Brute 4 = Level 7 Boss):** 110 HP (+18 Temp HP), AC 18, Jaws +15 (`2d12+9`), Claws +15 (`2d8+9`), Resistance 3, *Sudden Charge* and *Knockback*.
-- **Zone Static Drake (Base Eagle/Raptor Lv 3 + Galvanic 4 = Level 7 Aerial Menace):** 75 HP, AC 25, Fly 60 ft, Immune to electricity, Arc Discharge Cone (20 ft, `3d6` electricity), retaliatory shock against metal blades.
-- **Warren Gutter-Hound (Base Hunting Dog Lv 0 + Pack 2 + Venomous 1 = Level 3 Pack Threat):** 38 HP, AC 17, Pack Flank (+`1d6` precision), tripping jaws coated in Stage 1 neurotoxin (DC 16 Fort save or Enfeebled 1).
-- **Deep Sump Burrower (Base Boar Lv 2 + Burrower 3 = Level 5 Subterranean Horror):** 68 HP, AC 20, Burrow 20 ft, Precise Tremorsense 30 ft, erupts beneath targets with *Burst From Below* and collapses ground into sinkholes.
+### Example Transformations *(Proficiency Without Level)*:
+- **Realistic Apex Grizzly Bear (Base PF2e Lv 3 + Brute 4 = Level 7 Boss):** 110 HP (+18 Temp HP), AC 15, Jaws +11 (`2d12+9`), Claws +11 (`2d8+9`), Resistance 3, *Sudden Charge* and *Knockback*.
+- **Zone Static Drake (Base Eagle/Raptor Lv 3 + Galvanic 4 = Level 7 Aerial Menace):** 75 HP, AC 18, Fly 60 ft, Immune to electricity, Arc Discharge Cone (20 ft, `3d6` electricity, DC 16 Reflex), retaliatory shock against metal blades.
+- **Warren Gutter-Hound (Base Hunting Dog Lv 0 + Pack 2 + Venomous 1 = Level 3 Pack Threat):** 38 HP, AC 14, Pack Flank (+`1d6` precision), tripping jaws coated in Stage 1 neurotoxin (DC 13 Fort save or Enfeebled 1).
+- **Deep Sump Burrower (Base Boar Lv 2 + Burrower 3 = Level 5 Subterranean Horror):** 68 HP, AC 15, Burrow 20 ft, Precise Tremorsense 30 ft, erupts beneath targets with *Burst From Below* and collapses ground into sinkholes.
 
 ---
 

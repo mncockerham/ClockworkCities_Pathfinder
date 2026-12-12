@@ -22,18 +22,18 @@ In the subterranean mines (**Layer 5: Lightless Neither**) and forgotten **Tombs
 
 Whenever you add levels of the **Burrower Template** to a base animal, apply the stat boosts, burrow speeds, and choose from the modular fossorial features:
 
-### Numeric Progression Table (Per Added Level)
+### Numeric Progression Table (Per Added Level — Proficiency Without Level)
 
-| Total Level | Creature Level Adj. | HP Boost | AC Mod | Fortitude Save | Burrow Speed (Earth/Debris) | Tremorsense Radius | Sinkhole / Drag DC | Special Subterranean Trait Unlocked |
+| Total Level | Creature Level Adj. | HP Boost | AC Mod | Fortitude Save *(PWL)* | Burrow Speed (Earth/Debris) | Tremorsense Radius | Sinkhole / Drag DC *(PWL)* | Special Subterranean Trait Unlocked |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Level +1** | +1 | **+12 HP** | +1 | +2 | Burrow 10 ft | Imprecise 30 ft | **DC 16** | Chisel Claws (Deal extra damage to stone/structures) |
-| **Level +2** | +2 | **+24 HP** | +1 | +3 | Burrow 15 ft | Imprecise 40 ft | **DC 18** | **Dirt Spray:** 10 ft cone blinds for 1 round |
-| **Level +3** | +3 | **+38 HP** | +2 | +4 | Burrow 20 ft | Precise 30 ft | **DC 20** | **Subterranean Ambush:** Burst from earth to Strike |
-| **Level +4** | +4 | **+54 HP** | +2 | +5 | Burrow 25 ft | Precise 40 ft | **DC 23** | **Sinkhole Pitfall:** 10 ft collapsed pit |
-| **Level +5** | +5 | **+72 HP** | +2 | +6 | Burrow 30 ft | Precise 50 ft | **DC 26** | **Drag Under:** Drag grabbed foe into crawlway |
-| **Level +6** | +6 | **+92 HP** | +3 | +7 | Burrow 35 ft | Precise 60 ft | **DC 28** | **Tunnel Breacher:** Burrow through solid Neithercrete |
-| **Level +7** | +7 | **+115 HP**| +3 | +8 | Burrow 40 ft | Precise 70 ft | **DC 30** | **Quake Slam:** 20 ft ground tremor knocks Prone |
-| **Level +8** | +8 | **+140 HP**| +3 | +9 | Burrow 45 ft | Precise 80 ft | **DC 32** | **Great Cavitation:** Massive foundation collapse |
+| **Level +1** | +1 | **+12 HP** | +0 | +1 | Burrow 10 ft | Imprecise 30 ft | **DC 14** | Chisel Claws (Deal extra damage to stone/structures) |
+| **Level +2** | +2 | **+24 HP** | +1 | +1 | Burrow 15 ft | Imprecise 40 ft | **DC 15** | **Dirt Spray:** 10 ft cone blinds for 1 round |
+| **Level +3** | +3 | **+38 HP** | +1 | +2 | Burrow 20 ft | Precise 30 ft | **DC 16** | **Subterranean Ambush:** Burst from earth to Strike |
+| **Level +4** | +4 | **+54 HP** | +1 | +2 | Burrow 25 ft | Precise 40 ft | **DC 17** | **Sinkhole Pitfall:** 10 ft collapsed pit |
+| **Level +5** | +5 | **+72 HP** | +2 | +3 | Burrow 30 ft | Precise 50 ft | **DC 18** | **Drag Under:** Drag grabbed foe into crawlway |
+| **Level +6** | +6 | **+92 HP** | +2 | +3 | Burrow 35 ft | Precise 60 ft | **DC 19** | **Tunnel Breacher:** Burrow through solid Neithercrete |
+| **Level +7** | +7 | **+115 HP**| +2 | +4 | Burrow 40 ft | Precise 70 ft | **DC 20** | **Quake Slam:** 20 ft ground tremor knocks Prone |
+| **Level +8** | +8 | **+140 HP**| +3 | +4 | Burrow 45 ft | Precise 80 ft | **DC 21** | **Great Cavitation:** Massive foundation collapse |
 
 ---
 

@@ -23,20 +23,20 @@ By applying **Levels of the Brute Creature Class** to a base animal template (su
 
 Whenever you add levels of the **Brute Template** to a base creature, apply the fixed stat boosts, damage increases, and choose or unlock modular brute feats:
 
-### Quick Enhancement Progression Table (Per Added Brute Level)
+### Quick Enhancement Progression Table (Per Added Brute Level — Proficiency Without Level)
 
-| Added Brute Level | Creature Level Adj. | HP Boost | Damage Dice & Plusses | Attack / DC | Fort Save | AC / Speed Mod | Physical Resistance | Modular Brute Feat / Trait Gained |
+| Added Brute Level | Creature Level Adj. | HP Boost | Damage Dice & Plusses | Attack / DC *(PWL)* | Fort Save *(PWL)* | AC / Speed Mod | Physical Resistance | Modular Brute Feat / Trait Gained |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Level +1** | +1 | **+15 HP** | **+2 flat damage** | +1 attack | +2 | -1 AC / **+5 ft** | — | *Choose one 1st-level Brute Feat* |
-| **Level +2** | +2 | **+30 HP** | **+3 flat damage** | +2 attack | +3 | -1 AC / **+10 ft** | — | *Choose one 2nd-level Brute Feat* |
-| **Level +3** | +3 | **+45 HP** | **+1 die step** (e.g. `d8` $\rightarrow$ `d10`) +4 | +3 attack | +4 | -1 AC / **+15 ft** | Resistance 2 | *Deny Advantage* or *Choose 2nd-level Feat* |
-| **Level +4** | +4 | **+60 HP** | **+1 extra damage die** (e.g. `1d10` $\rightarrow$ `2d10`) +4 | +4 attack | +5 | -1 AC / **+20 ft** | Resistance 3 | *Choose one 4th-level Brute Feat* |
-| **Level +5** | +5 | **+80 HP** | **+1 extra damage die** +6 | +5 attack | +6 | +0 AC / **+25 ft** | Resistance 4 | *Brutal Beating* or *Choose 4th-level Feat* |
-| **Level +6** | +6 | **+100 HP** | **+1 extra die & +1 die step** (e.g. `1d8` $\rightarrow$ `2d10`) +8 | +6 attack | +7 | +0 AC / **+30 ft** | Resistance 5 | *Choose one 6th-level Brute Feat* |
-| **Level +7** | +7 | **+125 HP** | **+2 extra damage dice** +8 | +7 attack | +8 | +0 AC / **+35 ft** | Resistance 6 | *Juggernaut* or *Choose 6th-level Feat* |
-| **Level +8** | +8 | **+150 HP** | **+2 extra damage dice** +10 | +8 attack | +9 | +1 AC / **+40 ft** | Resistance 8 | *Choose one 8th-level Brute Feat* |
-| **Level +9** | +9 | **+175 HP** | **+2 extra dice & +1 die step** +12 | +9 attack | +10 | +1 AC / **+45 ft** | Resistance 10 | *Raging Resistance* (doubles vs non-fire) |
-| **Level +10**| +10 | **+210 HP**| **+3 extra damage dice** +14 | +10 attack | +11 | +1 AC / **+50 ft** | Resistance 12 | *Unstoppable Juggernaut* |
+| **Level +1** | +1 | **+15 HP** | **+2 flat damage** | +0 attack | +1 | -1 AC / **+5 ft** | — | *Choose one 1st-level Brute Feat* |
+| **Level +2** | +2 | **+30 HP** | **+3 flat damage** | +1 attack | +1 | -1 AC / **+10 ft** | — | *Choose one 2nd-level Brute Feat* |
+| **Level +3** | +3 | **+45 HP** | **+1 die step** (e.g. `d8` $\rightarrow$ `d10`) +4 | +1 attack | +2 | -1 AC / **+15 ft** | Resistance 2 | *Deny Advantage* or *Choose 2nd-level Feat* |
+| **Level +4** | +4 | **+60 HP** | **+1 extra damage die** (e.g. `1d10` $\rightarrow$ `2d10`) +4 | +2 attack | +2 | -1 AC / **+20 ft** | Resistance 3 | *Choose one 4th-level Brute Feat* |
+| **Level +5** | +5 | **+80 HP** | **+1 extra damage die** +6 | +2 attack | +3 | +0 AC / **+25 ft** | Resistance 4 | *Brutal Beating* or *Choose 4th-level Feat* |
+| **Level +6** | +6 | **+100 HP** | **+1 extra die & +1 die step** (e.g. `1d8` $\rightarrow$ `2d10`) +8 | +3 attack | +3 | +0 AC / **+30 ft** | Resistance 5 | *Choose one 6th-level Brute Feat* |
+| **Level +7** | +7 | **+125 HP** | **+2 extra damage dice** +8 | +3 attack | +4 | +0 AC / **+35 ft** | Resistance 6 | *Juggernaut* or *Choose 6th-level Feat* |
+| **Level +8** | +8 | **+150 HP** | **+2 extra damage dice** +10 | +4 attack | +4 | +1 AC / **+40 ft** | Resistance 8 | *Choose one 8th-level Brute Feat* |
+| **Level +9** | +9 | **+175 HP** | **+2 extra dice & +1 die step** +12 | +4 attack | +5 | +1 AC / **+45 ft** | Resistance 10 | *Raging Resistance* (doubles vs non-fire) |
+| **Level +10**| +10 | **+210 HP**| **+3 extra damage dice** +14 | +5 attack | +5 | +1 AC / **+50 ft** | Resistance 12 | *Unstoppable Juggernaut* |
 
 ---
 
@@ -85,7 +85,7 @@ The creature taps into explosive adrenaline and neither-fueled frenzy.
 ### Brutal Maul ([two-actions] Requirements: Creature has grabbed a foe)
 The creature violently shakes and crushes the grabbed victim.
 - Deals its primary Strike damage plus `1d10` crushing bludgeoning damage.
-- The target must succeed on a Fortitude save (DC = 10 + Creature Level + Str mod) or suffer broken bones: the victim is **Clumsy 1** and **Enfeebled 1** until medically treated.
+- The target must succeed on a Fortitude save (DC = `14 + Str mod` under PWL) or suffer broken bones: the victim is **Clumsy 1** and **Enfeebled 1** until medically treated.
 
 ---
 

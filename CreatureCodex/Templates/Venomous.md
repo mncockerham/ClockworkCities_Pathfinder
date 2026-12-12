@@ -21,18 +21,18 @@ In Neither-saturated environments, snakes, spiders, sumpfowl, bats, and predator
 
 Whenever you add levels of the **Venomous Template** to a base animal, apply the stat boosts, venom save DC, and choose from the modular venom features:
 
-### Numeric Progression Table (Per Added Level)
+### Numeric Progression Table (Per Added Level — Proficiency Without Level)
 
-| Total Venomous Level | Creature Level Adj. | HP Boost | Venom Save DC | Speed Boost | Primary Strike Extra Damage | Multi-Stage Toxin Severity | Modular Delivery Vector Unlocked |
+| Total Venomous Level | Creature Level Adj. | HP Boost | Venom Save DC *(PWL)* | Speed Boost | Primary Strike Extra Damage | Multi-Stage Toxin Severity | Modular Delivery Vector Unlocked |
 |:---:|:---:|:---:|:---:|:---:|---|---|---|
-| **Level +1** | +1 | **+10 HP** | **DC 16** | **+5 ft** | +`1d4` poison damage | **Stage 1:** `1d6` poison + Enfeebled 1 (1 round) | *Injected* (Bite, Claws, or Stinger) |
-| **Level +2** | +2 | **+20 HP** | **DC 18** | **+5 ft** | +`1d6` poison damage | **Stage 1:** `1d8` poison; **Stage 2:** Clumsy 1 | *Barbed Spines* (Reaction when grappled) |
-| **Level +3** | +3 | **+30 HP** | **DC 20** | **+10 ft** | +`1d8` poison damage | **Stage 1:** `2d6` poison; **Stage 2:** Slowed 1 | *Glandular Spurt* (Ranged 20 ft blinding spit) |
-| **Level +4** | +4 | **+45 HP** | **DC 22** | **+15 ft** | +`2d6` poison damage | **Stage 1:** `2d8` poison; **Stage 2:** Paralyzed 1 rd | *Skunk Musk Cone* (15 ft cone of noxious spray) |
-| **Level +5** | +5 | **+60 HP** | **DC 25** | **+20 ft** | +`2d8` poison damage | **Stage 1:** `3d8` poison; **Stage 2:** Stupefied 2 | *Contact Coating* (Pelt exudes caustic oily venom) |
-| **Level +6** | +6 | **+80 HP** | **DC 27** | **+25 ft** | +`3d8` poison damage | **Stage 1:** `4d8` poison; **Stage 2:** Drained 2 + Slowed 1 | *Pressurized Spray* (30 ft cone of aerosol toxin) |
-| **Level +7** | +7 | **+100 HP**| **DC 29** | **+30 ft** | +`4d8` poison damage | **Stage 1:** `5d8` poison; **Stage 2:** Hemotoxic Necrosis | *Pervasive Musk Cloud* (Aura 15 ft stink) |
-| **Level +8** | +8 | **+125 HP**| **DC 31** | **+35 ft** | +`5d8` poison damage | **Stage 1:** `6d8` poison; **Stage 2:** Total Respiratory Failure | *Apex Neurotoxin* (Save failure = unconscious) |
+| **Level +1** | +1 | **+10 HP** | **DC 14** | **+5 ft** | +`1d4` poison damage | **Stage 1:** `1d6` poison + Enfeebled 1 (1 round) | *Injected* (Bite, Claws, or Stinger) |
+| **Level +2** | +2 | **+20 HP** | **DC 15** | **+5 ft** | +`1d6` poison damage | **Stage 1:** `1d8` poison; **Stage 2:** Clumsy 1 | *Barbed Spines* (Reaction when grappled) |
+| **Level +3** | +3 | **+30 HP** | **DC 16** | **+10 ft** | +`1d8` poison damage | **Stage 1:** `2d6` poison; **Stage 2:** Slowed 1 | *Glandular Spurt* (Ranged 20 ft blinding spit) |
+| **Level +4** | +4 | **+45 HP** | **DC 17** | **+15 ft** | +`2d6` poison damage | **Stage 1:** `2d8` poison; **Stage 2:** Paralyzed 1 rd | *Skunk Musk Cone* (15 ft cone of noxious spray) |
+| **Level +5** | +5 | **+60 HP** | **DC 18** | **+20 ft** | +`2d8` poison damage | **Stage 1:** `3d8` poison; **Stage 2:** Stupefied 2 | *Contact Coating* (Pelt exudes caustic oily venom) |
+| **Level +6** | +6 | **+80 HP** | **DC 19** | **+25 ft** | +`3d8` poison damage | **Stage 1:** `4d8` poison; **Stage 2:** Drained 2 + Slowed 1 | *Pressurized Spray* (30 ft cone of aerosol toxin) |
+| **Level +7** | +7 | **+100 HP**| **DC 20** | **+30 ft** | +`4d8` poison damage | **Stage 1:** `5d8` poison; **Stage 2:** Hemotoxic Necrosis | *Pervasive Musk Cloud* (Aura 15 ft stink) |
+| **Level +8** | +8 | **+125 HP**| **DC 21** | **+35 ft** | +`5d8` poison damage | **Stage 1:** `6d8` poison; **Stage 2:** Total Respiratory Failure | *Apex Neurotoxin* (Save failure = unconscious) |
 
 ---
 

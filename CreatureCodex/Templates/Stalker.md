@@ -21,18 +21,18 @@ In the Neither wastes and dark forest fringes, predatory animals develop excepti
 
 Whenever you add levels of the **Stalker Template** to a base animal, apply the stat boosts, precision/bleed increases, and choose from the modular feat menu:
 
-### Numeric Progression Table (Per Added Level)
+### Numeric Progression Table (Per Added Level — Proficiency Without Level)
 
-| Total Stalker Level | Creature Level Adj. | HP Boost | AC Mod | Reflex Save | Land Speed Boost | Attack / Stealth | Damage Boost (Precision & Bleed) | Modular Stalker Feat Unlocked |
+| Total Stalker Level | Creature Level Adj. | HP Boost | AC Mod | Reflex Save *(PWL)* | Land Speed Boost | Attack / Stealth *(PWL)* | Damage Boost (Precision & Bleed) | Modular Stalker Feat Unlocked |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Level +1** | +1 | **+10 HP** | +1 | +2 | **+10 ft** | +1 attack / +2 Stealth | **+1d4 precision** vs off-guard | *Pounce* (Stride & Strike vs off-guard) |
-| **Level +2** | +2 | **+20 HP** | +1 | +3 | **+15 ft** | +2 attack / +3 Stealth | **+1d6 precision** | *Nimble Dodge* (+2 AC reaction vs Strike) |
-| **Level +3** | +3 | **+30 HP** | +2 | +4 | **+20 ft** | +3 attack / +4 Stealth | **+1d6 precision + 1d4 persistent bleed** | *Mottled Camouflage* (Hide in light Neither/brush) |
-| **Level +4** | +4 | **+45 HP** | +2 | +5 | **+25 ft** | +4 attack / +5 Stealth | **+2d6 precision + 1d6 persistent bleed**| *Spring Attack* (Stride, Strike, Stride) |
-| **Level +5** | +5 | **+60 HP** | +2 | +6 | **+30 ft** | +5 attack / +6 Stealth | **+2d6 precision + 1d8 persistent bleed**| *Instinctive Evasion* (Reflex success $\rightarrow$ crit success)|
-| **Level +6** | +6 | **+75 HP** | +3 | +7 | **+35 ft** | +6 attack / +7 Stealth | **+3d6 precision + 1d8 persistent bleed**| *Hamstring Rake* (Sever movement speed) |
-| **Level +7** | +7 | **+90 HP** | +3 | +8 | **+40 ft** | +7 attack / +8 Stealth | **+3d6 precision + 2d6 persistent bleed**| *Lightning Senses* (Reflex crit failure $\rightarrow$ failure) |
-| **Level +8** | +8 | **+110 HP**| +3 | +9 | **+50 ft** | +8 attack / +9 Stealth | **+4d6 precision + 2d6 persistent bleed**| *Shadow Stalker* (Sneak at full speed without penalty) |
+| **Level +1** | +1 | **+10 HP** | +0 | +1 | **+10 ft** | +0 attack / +1 Stealth | **+1d4 precision** vs off-guard | *Pounce* (Stride & Strike vs off-guard) |
+| **Level +2** | +2 | **+20 HP** | +1 | +1 | **+15 ft** | +1 attack / +2 Stealth | **+1d6 precision** | *Nimble Dodge* (+2 AC reaction vs Strike) |
+| **Level +3** | +3 | **+30 HP** | +1 | +2 | **+20 ft** | +1 attack / +2 Stealth | **+1d6 precision + 1d4 persistent bleed** | *Mottled Camouflage* (Hide in light Neither/brush) |
+| **Level +4** | +4 | **+45 HP** | +1 | +2 | **+25 ft** | +2 attack / +3 Stealth | **+2d6 precision + 1d6 persistent bleed**| *Spring Attack* (Stride, Strike, Stride) |
+| **Level +5** | +5 | **+60 HP** | +2 | +3 | **+30 ft** | +2 attack / +3 Stealth | **+2d6 precision + 1d8 persistent bleed**| *Instinctive Evasion* (Reflex success $\rightarrow$ crit success)|
+| **Level +6** | +6 | **+75 HP** | +2 | +3 | **+35 ft** | +3 attack / +4 Stealth | **+3d6 precision + 1d8 persistent bleed**| *Hamstring Rake* (Sever movement speed) |
+| **Level +7** | +7 | **+90 HP** | +2 | +4 | **+40 ft** | +3 attack / +4 Stealth | **+3d6 precision + 2d6 persistent bleed**| *Lightning Senses* (Reflex crit failure $\rightarrow$ failure) |
+| **Level +8** | +8 | **+110 HP**| +3 | +4 | **+50 ft** | +4 attack / +5 Stealth | **+4d6 precision + 2d6 persistent bleed**| *Shadow Stalker* (Sneak at full speed without penalty) |
 
 ---
 
@@ -54,7 +54,7 @@ Whenever you add levels of the **Stalker Template** to a base animal, apply the 
 - **Flensing Claws:** The creature's claw strikes gain the Agile and Finesse traits (if they did not already possess them) and increase their bleed die size by one step.
 
 ### 6th-Level Feats:
-- **Hamstring Rake ([one-action]):** Requirement: The creature hits with two claw strikes in the same turn. Deals an automatic `2d6` slashing damage; the target must succeed on a Fortitude save (DC = 10 + Level + Dex mod) or fall **Prone** and have its land Speed halved until treated with Medicine.
+- **Hamstring Rake ([one-action]):** Requirement: The creature hits with two claw strikes in the same turn. Deals an automatic `2d6` slashing damage; the target must succeed on a Fortitude save (DC = `14 + Dex mod` under PWL) or fall **Prone** and have its land Speed halved until treated with Medicine.
 - **Sidestep ([reaction]):** Trigger: An attacker misses the creature with a melee Strike. The creature forces the attacker to reroll the Strike against an adjacent creature of the creature's choice.
 
 ### 8th-Level Feats:
