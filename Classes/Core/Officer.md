@@ -74,6 +74,19 @@
 | 8 | +35 gp | 8 / +4 | 7 / +4 | 7 / +3 | +3 | 6 / +2 |
 | 9 | +40 gp | 9 / +5 | 8 / +5 | 8 / +4 | +3 | 7 / +2 |
 | 10 | +50 gp | 10 / +5 | 9 / +5 | 9 / +4 | +4 | 8 / +3 |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Officer's **Class Floor** if Status is lost; **Accelerated Heavy Armor** reflects Crown/regimental officer issue (still banned for daily civil Spire wear).*
+
+| Level | Weapons *(Always Available)* | Armor *(Accelerated)* | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Shortsword, Broadsword / Arming Sword, Warhammer, Constable Truncheon, Dagger, Hand Crossbow | Padded, Leather, Studded Leather, Scale Mail, Chain Shirt | Basic Steel Shield, Steel Buckler | — | — |
+| **2** | — | — | — | — | **Weapon:** Officer Melee & Command Mods *(balanced hilts, parrying guards)* |
+| **3** | Longsword, Cavalry Sabre, Neither Service Arc Pistol | Chain Mail, Steel Breastplate | Constable / Reinforced Riot Shield | Small Weapon Cartridges | **Armor:** Command Plate & Weather Linings \| **Defensive:** Reinforced / Signal Shield |
+| **5** | Officer's Sabre, Trench Breaker Halberd, Neither Force Dueling Pistol | Half Plate, Bespoke Articulated Cuirass | Reinforced Steel Shield, Tier 1 Reactive Deflector | — | — |
+| **6** | — | — | — | — | **Weapon:** Master Officer Blade / Sidearm Mods \| **Defensive:** Tier 2 Reactive / Phalanx Mods |
+| **7** | — | Full Plate Harness | High-Spire Electrostatic Deflector, Heraldic Pavise | — | **Armor:** Articulated Command / Bulwark Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Command / Elemental Blade Mods |
 ---
 
 ## 3. Class Feats

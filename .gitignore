@@ -1,12 +1,8 @@
 # Generated Exports & Binary Documents
-# Track only stable Output/latest/ (4 Books + Primer) & Output/class_templates/ (21 Worksheets)
-# so daily dated builds (Output/dateYYYYMMDD/) do not bloat git history.
-Output/*
-!Output/latest/
-!Output/class_templates/
+# Ignore generated Output/ builds (including Output/latest/) and .docx binaries
+# so binary documents do not bloat git history.
+Output/
 *.docx
-!Output/latest/*.docx
-!Output/class_templates/*.docx
 ~$*.docx
 
 # Python bytecode, cache & virtual environments

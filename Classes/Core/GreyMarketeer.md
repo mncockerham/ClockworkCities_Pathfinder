@@ -103,6 +103,19 @@ Grey Marketeers operate under strict customary price floors (**80%** of official
 | 8 | +75 gp | 6 / +2 | 7 / +3 | 8 / +5 | +8 | — |
 | 9 | +85 gp | 7 / +2 | 8 / +4 | 9 / +5 | +9 | — |
 | 10 | +100 gp | 8 / +3 | 9 / +4 | 10 / +6 | +10 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Grey Marketeer's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Dagger / Boot Stiletto, Brass Knuckles, Club, Hand Crossbow | Padded, Leather | Wooden Buckler | Single-Shot Contact Taser, Discharge Stun Grenade | — |
+| **2** | — | — | — | — | **Weapon:** Concealable & Black-Market Mods *(hidden blades, quick-draw rigs)* |
+| **3** | Shortsword, Walking Sword-Cane, Gauntlet / Wrist Crossbow | Studded Leather | Steel Buckler | Pneumatic Dart Pistol, Small Weapon Cartridges | **Armor:** Concealed Pocket & Alley Linings \| **Defensive:** Concealed Sleeve Buckler |
+| **5** | Neither Arc Pocket Emitter, Repeating Hand Crossbow | Tailored Armored Frock Coat | Steel Parrying Buckler, Tier 1 Reactive Deflector | Reloadable Arc Stun Projector | — |
+| **6** | — | — | — | — | **Weapon:** Bootleg Chemical / Toxin-Channel Mods \| **Defensive:** Concealed Deflector Mods |
+| **7** | Neither Twin-Arc Pistol | — | Masterwork Parrying Buckler | Precision Syringe-Rifle | **Armor:** Shadow-Weave & Quick-Escape Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Underworld / Capacitive Mods |
 ---
 
 ## 3. Class Feats (Focused & Cross-Sphere)

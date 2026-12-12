@@ -96,6 +96,19 @@
 | 8 | +35 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
 | 9 | +40 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
 | 10 | +50 gp | 8 / +3 | 8 / +3 | 10 / +6 | +7 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Scholar's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Dagger, Staff, Walking Sword-Cane, Hand Crossbow | Padded, Leather | Wooden Buckler | Standard Civil Cartridges, Single-Shot Contact Taser, Discharge Stun Grenade | — |
+| **2** | — | — | — | — | **Weapon:** Precision & Calibrated Nonlethal Mods *(sights, dosage triggers)* |
+| **3** | Standard Crossbow | — | — | Biochemical Filter Respirator, Subterranean Acoustic Scanner, Tuned Overcharge Cattle-Prod, Pneumatic Dart Pistol | **Armor:** Lab-Sealed & Hazard Linings \| **Defensive:** Grounded Buckler |
+| **5** | Neither Arc Pocket Emitter | Tailored Armored Frock Coat | Tier 1 Reactive Deflector | Small Weapon Cartridges, Precision Syringe-Rifle, Ergonomic Resilient Shock Harness | — |
+| **6** | — | — | — | — | **Weapon:** Forensic / Frequency-Tuned Mods \| **Defensive:** Calibrated Deflector Mods |
+| **7** | — | — | High-Spire Electrostatic Deflector | Master-Calibrated Arc Stunner | **Armor:** Collegium Insulated Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Calibrated / Harmonic Modules |
 ---
 
 ### 1st Level Features

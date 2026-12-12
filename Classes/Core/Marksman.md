@@ -80,6 +80,19 @@
 | 8 | +10 gp | 7 / +3 | 7 / +3 | 7 / +2 | +0 | 8 / +5 |
 | 9 | +10 gp | 8 / +4 | 8 / +4 | 8 / +2 | +0 | 9 / +6 |
 | 10 | +15 gp | 9 / +4 | 9 / +4 | 9 / +3 | +0 | 10 / +6 |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Marksman's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Shortbow, Longbow, Hand Crossbow, Standard Crossbow, Dagger | Padded, Leather | Wooden Buckler | — | — |
+| **2** | — | — | — | — | **Weapon:** Mechanical Bow/Crossbow Mods *(sights, silent strings, tension cams)* |
+| **3** | Collapsible Takedown Bow, Gauntlet / Wrist Crossbow, Combat / Ratchet Crossbow, Orcish War Bow / Composite Longbow | Studded Leather, Hide | — | — | **Armor:** Camouflage & Weather Linings \| **Defensive:** Quick-Strap Buckler |
+| **5** | Heavy Arbalest Crossbow, Repeating Hand Crossbow | Chain Shirt, Scale Mail | Steel Buckler | — | — |
+| **6** | — | — | — | — | **Weapon:** Advanced Ballistic / Prod Mods *(reinforced prods, stabilizers)* |
+| **7** | Siege / Piercer Arbalest, Compound Greatbow, Repeating Heavy Crossbow | — | — | — | **Armor:** Silent-Joint & Mobility Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Mechanical / Kinetic Tension Mods |
 ---
 
 ### A. The Three Marksman's Creeds (Choose One at 1st Level)

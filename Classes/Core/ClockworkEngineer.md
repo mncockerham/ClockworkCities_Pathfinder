@@ -69,6 +69,21 @@
 | 8 | +15 gp | 7 / +3 | 7 / +3 | 8 / +5 | +5 | — |
 | 9 | +15 gp | 8 / +4 | 8 / +4 | 9 / +5 | +6 | — |
 | 10 | +20 gp | 9 / +4 | 9 / +4 | 10 / +6 | +7 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Clockwork Engineer's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Light Pick, Heavy Mining Pick, Warhammer, Handaxe, Dagger, Standard Crossbow | Padded, Leather | Wooden Shield | Cartridges (Civil & Weapon), Contact Taser, Stun Grenade | — |
+| **2** | — | — | — | — | **Weapon:** Basic Clockwork & Pneumatic Mods |
+| **3** | Maul / Heavy Sledge, Broadsword / Arming Sword, Neither Arc Pocket Emitter, Neither Service Arc Pistol | Studded Leather, Scale Mail | Basic Steel Shield | Biochemical Filter Respirator, Subterranean Acoustic Scanner, Kinetic Recoil Dampener, Protection Suit (Resist 1) | **Armor:** Servo & Neither-Sealed Mods \| **Defensive:** Reinforced / Grounded Shield |
+| **4** | — | — | — | — | **Weapon:** Stepped Elemental / Galvanic Modules *(+1/+2)* |
+| **5** | Trench Breaker Halberd, Neither Service Arc Rifle, Neither Twin-Arc Pistol, Neither Shock Cannon / Pulse Blunderbuss | Chain Mail, Steel Breastplate, Neither Heavy Hazmat Suit | Tier 1 Reactive Deflector | Pneumatic Assist Harness, Limited Powered Rig, Protection Suit (Resist 2) | — |
+| **6** | — | — | — | — | **Weapon:** Advanced Articulated / Pneumatic Mods \| **Defensive:** Tier 2 Reactive / Shock-Burst Mods |
+| **7** | Neither Force Dueling Pistol, Neither Revolving Arc Pistol, Neither Precision Arc Lance | — | High-Spire Electrostatic Deflector, Arc Deflection Screen | Powered Exoskeleton (Tier 2) | **Armor:** Heavy Servo & Thermal-Buffer Linings |
+| **8** | — | — | — | — | **Weapon:** Full Elemental Clockwork Modules *(`+1d6` + crit)* |
+| **9** | Neither Heavy Arc Arquebus, Neither Force Breaker | — | — | Hermetic Hazmat Enclosure (Resist 3+), Spire Barrier Projector | **Defensive:** Apex Deflector / Capacitor Mods |
 ---
 
 

@@ -19,19 +19,30 @@
     3. **Consumables & `Other` Apparatus:** The largest mechanical gap between low and high status lives here—more tactical answers, flexibility, and unique effects rather than inflated raw AC/attack.
     4. **Social Friction, Replacement & Upkeep:** Lower breaks feel genuine hardship in maintenance, visible cobbling, and Spire ward scrutiny.
 
-### B. Base Equipment Access: Round-Down-to-10, Shoddy (`0–20`) & Armor Ladder
-- **Equipment Status Rounding Rule:** For all equipment lists, **round current Status DOWN to the nearest 10** (`0, 10, 20, 30, 40, 50, 60, 70, 80, 90` — e.g., Status `65` → `60`, Status `28` → `20`).
-- **Low Status (`0–20`) Uses ORC `Shoddy` Rules (`[PC1 p.269]`):**
-  - Base items at Status **`0`, `10`, and `20`** are **Shoddy** (`–2` item penalty to checks/AC, half HP/BT) and severely restricted in chassis (no Heavy Armour), making very low status genuinely harsh using 100% standard ORC rules.
-  - Status **`30` through `90`** uses normal (non-shoddy) equipment, separating out armor types, weapon tiers, and modifications cleanly.
-- **Expandable Vertical Table Schema (Per Grouping):** Each of the 5 groupings uses a dedicated row-per-item table sorted by Status (`0..90`) so lists can grow indefinitely without breaking layout (e.g., Weapons: `Status | Weapon | Damage | Hands | Group | Traits`; Armour: `Status | Armour | AC | Dex Cap | Check | Speed | Str | Bulk | Group | Traits`).
+### B. Status & Base Equipment Progression (`Status 0–100`), Condition Tags & Unlocks
+- **Condition Tags (Taper Off by Status `30`):**
+  - **`Shoddy` (`[PC1 p.269]`):** `–2` item penalty to checks/AC, half HP/BT.
+  - **`Used` (`[New]`):** Improvised (e.g., stick with a rock tied to the end) or showing years of heavy wear and repair.
+  - **`Fragile` (`[New]`):** **10% chance (`1` on `1d10`) of breaking** after every fight or full day's use (cheaper to replace than repair).
+- **Status `0–29` (Harsh Ownership & Tag Ladder):**
+  - **Status `0`:** Owns nothing except the rags worn; anything else is **loaned**.
+  - **Status `1–9`:** Simple items only (clubs, daggers, etc.); carries **`Shoddy`, `Used`, and `Fragile`**; **all costs in Pins**.
+  - **Status `10–19`:** Equipment and tools carry **`Shoddy` and `Used`** (no `Fragile`).
+  - **Status `20–29`:** Actual items and trade tools; carries **`Used` only** (no `Shoddy`, no `Fragile`).
+- **Status `30–100` (Normal Mechanics, Gradual Base Unlocks `30→65` & Visual/Material Tiers):**
+  - **Status `30+`:** Normal equipment with **no negative tags**; improvements after `30` are **visual and material** (with specific material exceptions).
+  - **Gradual Base Equipment Unlocks (`30` → `65`):** Base items unlock progressively from Status `30` up to **Status `65`**, where **all base equipment is available** *(e.g., **Rapier at `65`** is one of the last base items unlocked)*.
+  - **Visual & Material Tiers:** `30–39` lower-quality looks, fully functional; `40–49` standard level; `50–59` clearly higher quality; `60–69` show pieces (better fit/finish, nicer materials, craftsmanship); `70–79` vanity upgrades (house/group heraldry, fancy names, silk padding, rare woods, premium leather); `80–90` works of art as much as tools (engravings, inlays, complex patterned fabric); `91–100` artwork plus **jewels and rare metals**.
+  - **Purchase Cost Curve (`Status 40` Base, `×1.5` per `+5` Status):** When purchased outright, **Status `40` is the `1.0×` base cost for all gear** (even items not normally sold in the Spire until higher Status, like Rapiers). Price scales by `1.5^((Status − 40) / 5)` (visibly reflected in materials/craftsmanship): e.g., `15 gp` Longsword = `15 gp` (`40`) → `22.5 gp` (`45`) → `113.91 gp` (`65`) → `1,946.195 gp` (`100`, King's jeweled/precious-metal blade).
+  - **Mandatory Everyday Appearance & Poser Tell:** The `×1.5` appearance cost is **mandatory** for everyday wear in the Spire and surrounding areas—a group that cannot maintain its class's appearance **loses that social class**. Citizens are trained from birth to read dress/gear: people are **judged by their worst items, not their best**, and carrying **more than 1–2 higher-class items** exposes **posers**. Where multiple groups share a Status, **clothing/gear style** announces which group you belong to. Dressing higher or lower is **not illegal**, though large gaps (e.g., a known Status `40` in Status `65` gear) draw heavy attention and **constabulary questioning**; owning a slightly nicer outfit for **formal events or a fine night out** is completely normal.
+- **Expandable Vertical Table Schema (Per Grouping):** Each of the 5 groupings uses a dedicated row-per-item table sorted by Status (`0..100`) so lists can grow indefinitely without breaking layout (e.g., Weapons: `Status | Weapon | Damage | Hands | Group | Traits`; Armour: `Status | Armour | AC | Dex Cap | Check | Speed | Str | Bulk | Group | Traits`).
 - **ORC-Grounded Armor Separation (`[PC1 p.275]` + Setting Fill-Ins Where Missing):**
-  - **Status `0–20` (Shoddy / Very Limited):** Shoddy Padded, Shoddy Leather, Shoddy Hide; **no Heavy Armour**.
-  - **Status `30–40` (Working / Enlisted):** Studded Leather (`+2/+3`), Scale Mail (`+3/+2`), Chain Mail (`+4/+1`, *Noisy/Flexible*); **Splint Mail** (`+5/+1`, *Noisy*, no Bulwark) *(or Heavy Armour gated starting at `50`)*.
-  - **Status `50–70` (Guild / Factor / Standard Noble):** Chain Shirt (`+2/+3`, *Flexible*), **Breastplate** (`+4/+1`, quiet), **Half Plate** (`+5/+1`, articulated), Tailored Armored Frock Coat (`+1/+3`, *Concealable*).
-  - **Status `80–90` (Wall Merchant / Great House):** **Tailored Salon Weave** (`+2/+3`, *Comfort/Concealable*), **Bespoke Cuirass** (`+4/+1`, *Comfort*, `–1` Bulk), **Full Plate** (`+6/+0`, **Bulwark** `+3` Reflex vs. dmg).
+  - **Status `1–29` (Restricted / Tagged):** Simple/light basic chassis only (`1–9` Shoddy/Used/Fragile; `10–19` Shoddy/Used; `20–29` Used); **no Heavy Armour**.
+  - **Status `30–49` (Working / Standard):** Studded Leather (`+2/+3`), Scale Mail (`+3/+2`), Chain Mail (`+4/+1`, *Noisy/Flexible*); **Splint Mail** (`+5/+1`, *Noisy*, no Bulwark) *(or Heavy Armour gated starting at `50`)*.
+  - **Status `50–65` (Guild / High Quality → Full Base Unlock):** Chain Shirt (`+2/+3`, *Flexible*), **Breastplate** (`+4/+1`, quiet), **Half Plate** (`+5/+1`, articulated), Tailored Armored Frock Coat (`+1/+3`, *Concealable*), **Full Plate** (`+6/+0`, **Bulwark** `+3` Reflex vs. dmg).
+  - **Status `70–100` (Vanity / Masterwork Visual & Material Upgrades):** Same base chassis + **Tailored Salon Weave** (`+2/+3`, *Comfort/Concealable*), **Bespoke Cuirass** (`+4/+1`, *Comfort*, `–1` Bulk), silk-padded/heraldic/engraved/jeweled luxury craftsmanship.
 - **Writs & Decrees Equalize Baseline Armor:**
-  - A simple **Armor Writ / Decree** issued to a low-status PC immediately elevates their equipment tier (removing `Shoddy` and matching higher-status baseline armour) and can be granted symmetrically to both characters.
+  - A simple **Armor Writ / Decree** issued to a low-status PC immediately elevates their equipment tier (removing low-status tags and matching higher-status baseline armour) and can be granted symmetrically to both characters.
   - High-status PCs retain their advantage via **broader armor modification choices**, salon legality, Consumables, and `Other` items.
 
 ### C. Weapons: Status-Gated & Themed (Safe Because PF2e Weapon Math Is Tight)
@@ -54,7 +65,7 @@ To avoid overloading individual class sheets and eliminate `15×` maintenance dr
   *(No separate `Class Other` category is needed—class-specific options live directly inside that class's 5 groupings.)*
 
 - **Layer 1 — Class Base Gear Sheets (1 Compact Sheet per Core Class):**
-  - Lists **Base Items only** across the 5 groupings, sorted by Status (`0, 10, 20 ... 90`, with `0–20` `Shoddy`).
+  - Lists **Base Items only** across the 5 groupings, sorted by Status (`1–65` progressive unlocks, with `1–9` `Shoddy/Used/Fragile`, `10–19` `Shoddy/Used`, `20–29` `Used`, and `30+` normal; visual/material upgrades from `30–100`).
   - Stays lean and readable on a single reference sheet per class.
 
 - **Layer 2 — 4 Shared Role Enhancement Sheets (by Level & Social Status):**
@@ -71,9 +82,9 @@ To avoid overloading individual class sheets and eliminate `15×` maintenance dr
 - **Core Balance Invariant (`Status 40 == Status 90` Raw Potential):**
   - At every character level, **Status 40 options MUST match Status 90 in raw combat potential** (same core `+1` / `Striking` / `+1 Armour` / `Resilient` / `+2` and stepped `+1` / `+2` / `+1d6` damage ceiling).
   - **Status 90's Advantage = Breadth, Not Raw Numbers:** Higher Status unlocks **more options** (wider menus of armor/weapon modifications, specialized utility, concealment/comfort, Consumables, and `Other` effects)—never runaway vertical stat inflation over Status 40.
-  - *(Very low Status `0–20` remains intentionally harsh/`Shoddy` at baseline until bridged by a Writ or Decree).*
+  - *(Very low Status `0–29` remains intentionally harsh—`0` loaned only, `1–19` `Shoddy`, `1–9` `Fragile`—until bridged by a Writ or Decree).*
 - **Single-Source-of-Truth / Anti-Drift Rule (No Repeated Rules Prose):**
-  - **General equipment & area-use rules** (Status round-down-to-10, `0–20` Shoddy, Spire carry laws, Fair Steel / dueling sword rules, Shield vs. Reactive Defense, Mod-slot cap, Writs/Decrees) live **once** in the general Status / Equipment Rules and Class Description—**never repeated** inside individual class gear or role enhancement sheets.
+  - **General equipment & area-use rules** (Status `0–100` condition tags & visual tiers, `30→65` base unlocks, Spire carry laws, Fair Steel / dueling sword rules, Shield vs. Reactive Defense, Mod-slot cap, Writs/Decrees) live **once** in the general Status / Equipment Rules and Class Description—**never repeated** inside individual class gear or role enhancement sheets.
 
 ### E. Adversary Design & Defensive Creep Calibration
 - **PC-Class Adversaries (Not Bound by Traditional PF2e Monster Builds):** A large share of foes are built using **Core Classes** and the same Social Status gear rules (symmetric world logic: Warrens vs. Warrens is even; Warrens vs. Great House is intentionally lopsided until out-tacticked).

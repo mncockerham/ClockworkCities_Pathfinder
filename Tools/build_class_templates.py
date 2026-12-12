@@ -960,6 +960,9 @@ def parse_class_doc(md_path: Path, custom_lookup: Dict[str, str]) -> Dict[str, A
                 if mb:
                     feats.append((cur_lvl, clean_md(mb.group(1)), "(Scholar)", clean_md(mb.group(2))))
 
+    _, equip_rows_raw = extract_first_table_after(txt, r"^###\s+Class Equipment Access by Level")
+    equip_access = [[clean_md(c) for c in r[:6]] for r in equip_rows_raw if len(r) >= 6]
+
     return {
         "stem": stem,
         "title": title,
@@ -975,6 +978,7 @@ def parse_class_doc(md_path: Path, custom_lookup: Dict[str, str]) -> Dict[str, A
         "advancement": advancement,
         "subclasses": subclasses,
         "feats": feats,
+        "equip_access": equip_access,
     }
 
 
@@ -1115,7 +1119,7 @@ def build_class_worksheet(md_path: Path, out_dir: Path, pal: Dict[str, Any], cus
     r_m1.font.size = Pt(6.7)
     r_m1.font.color.rgb = pal["primary_rgb"]
     r_m2 = p_math.add_run(
-        "Proficiency = Lv + 2(T) / +4(E) / +6(M) / +8(L)  |  "
+        "PWL Proficiency = -2(U) / +2(T) / +4(E) / +6(M) / +8(L) [No Level]  |  "
         "Max HP = Anc HP + Lv×(Class HP + CON)  |  "
         "Wound Step = floor(Max HP / 4) (3/3 if HP ≤ 16)  |  "
         "AP = INT + Class Base + Lv Scaling"
@@ -1169,10 +1173,29 @@ def build_class_worksheet(md_path: Path, out_dir: Path, pal: Dict[str, Any], cus
             f_pt, pv, m_sum = 6.8, 13, 90
         add_two_col_feat_menu(doc, feats, pal, font_pt=f_pt, pad_v=pv, max_summary=m_sum, total_width=7.74)
 
-    add_section_bar(doc, "6. E10 Capstone Mastery & Companion Handouts", pal, space_before=2.5)
+    if info.get("equip_access"):
+        add_section_bar(
+            doc,
+            f"6. {info['title']} Equipment Access by Level (Status OR Class Floor — See EquipmentList.docx)",
+            pal,
+            space_before=2.5,
+        )
+        add_compact_table(
+            doc,
+            ["Lv", "Weapons (Always Available)", "Armor", "Defensive", "Clockwork", "Attachment Types (By Slot)"],
+            info["equip_access"],
+            [0.34, 1.85, 1.18, 0.96, 1.32, 2.09],
+            pal,
+            font_pt=6.1,
+            pad_v=9,
+            bold_cols=(0,),
+            center_cols=(0,),
+        )
+
+    add_section_bar(doc, "7. E10 Capstone Mastery & Companion Handouts", pal, space_before=2.5)
     cap_rows = [
         ["Capstone Milestones (Post-Lv 10)", "Every 1,000 XP/arc pick 1: (1) Capstone Feat (Lv ≤ 10, or up to 2 approved Lv 12–14); (2) Institutional & Social Mastery (+1 SocAdv & milestone); (3) Relic Calibration (+1 Equip Slot or Passive Cap for Item Lv 11–12); (4) Veteran Defensive Polish (once: +1 armor/save step)."],
-        ["Companion Sheets", "Heritage_<HalfElf|Human|Orc|Dwarf>.docx (Ancestry Feats) | Generic_Feats_and_Edges.docx (Social Base Resources, 12-Pt Edges, General Feats, Archetypes) | Generic_Skills_and_Understanding.docx (Backgrounds, 25 Skills, Skill Feats, Understanding)."],
+        ["Companion Sheets", "EquipmentList.docx (5 Master Store Lists & By-Slot Upgrades) | Heritage_<X>.docx (Ancestry Feats) | Generic_Feats_and_Edges.docx (Social Status, 12-Pt Edges, General Feats, Archetypes) | Generic_Skills_and_Understanding.docx (Backgrounds, Skills, Understanding)."],
     ]
     add_compact_table(doc, ["Reference", "Details"], cap_rows, [1.65, 6.09], pal, font_pt=6.7, pad_v=12, bold_cols=(0,))
 
@@ -1207,9 +1230,9 @@ def build_generic_feats_and_edges(out_dir: Path, pal: Dict[str, Any]) -> Path:
             fmt_res.append([clean_md(c) for c in r[:9]])
     add_compact_table(
         doc,
-        ["Cost", "Status", "Share (+/pt)", "Defence (Q)", "Offence (Q)", "Other (Q)", "Consumables", "Retainers", "Servants"],
+        ["Status", "Edge", "Share (+/pt)", "Defence (Q)", "Offence (Q)", "Other (Q)", "Consumables", "Retainers", "Servants"],
         fmt_res,
-        [0.48, 0.56, 1.15, 0.90, 0.90, 0.85, 0.96, 0.95, 0.95],
+        [0.54, 0.46, 1.15, 0.90, 0.90, 0.85, 0.96, 0.97, 0.97],
         pal,
         font_pt=6.8,
         pad_v=12,
@@ -1217,14 +1240,14 @@ def build_generic_feats_and_edges(out_dir: Path, pal: Dict[str, Any]) -> Path:
         center_cols=(0, 1, 3, 4, 5, 6, 7, 8),
     )
 
-    add_section_bar(doc, "2. Joining at Higher Level (Lv 2–10) & Character Sheet Transfer Formulas", pal, space_before=3.0)
+    add_section_bar(doc, "2. Joining at Higher Level (Lv 2–10), Equipment Access & Sheet Transfer Formulas", pal, space_before=3.0)
     hl_rows = [
-        ["Transfer Math", "Proficiency = Lv + 2(T)/4(E)/6(M)/8(L)  |  AC = 10 + DEX(cap) + Armor + Prof  |  Wound Step = floor(HP/4) (3/3 if HP≤16)."],
-        ["Lv 1 Start", "Starting Social + Core Class Lv 1 row (Share & Item/Quality). Lifestyle, quarters, meals, 1d4 knife (rapier if Sword Rights*) are free."],
-        ["Lv 4–7 Start", "Add Core Class Lv 4–7 row (Item 4–7 / +Quality) to Starting Social Base Quality. Retainers/Servants scale at ceil(PC Lv / 2)."],
-        ["Lv 8–10 Start", "Add Core Class Lv 8–10 row (E10 retail cap: Item ≤ 10, Quality ≤ 10). Writs (+2 Item/+3 Q/+1 slot) & Royal Decrees (Item 11–12 / slot-free Q10) are rare rewards."],
+        ["Transfer Math (PWL)", "Proficiency Without Level = -2(U) / +2(T) / +4(E) / +6(M) / +8(L) [No Level added]  |  AC = 10 + DEX(cap) + Armor + Prof  |  Wound Step = floor(HP/4) (3/3 if HP≤16)."],
+        ["Equipment Access", "See EquipmentList.docx: pick any base item unlocked by Status OR Class Level (provided Character Lv >= Item Lv). Status 0 = loaned only; 1–9 = Shoddy/Used/Fragile (Pins); 10–19 = Shoddy/Used; 20–29 = Used; 30–65 = progressive unlocks (all base gear by 65)."],
+        ["Upgrades & Pricing", "Universal By-Slot Track (EquipmentList.docx): Lv 2 +1 Wpn/1 Mod, Lv 4 +1 Striking, Lv 5 +1 Armor, Lv 6 2 Wpn Mods, Lv 8 +1 Resilient / +1d6 Mod, Lv 10 +2 Mitheral. Outright purchase = Status 40 Base x 1.5^((Status-40)/5); mandatory for everyday Spire wear."],
+        ["Retainers & Servants", "All NPC Retainers & Servants scale at max(1, PC Lv - 2). [Tough] uses 1/2 PWL; [Civilized] Servants keep full PWL for non-combat skills, 1/2 PWL for combat skills (Untrained stays -2)."],
     ]
-    add_compact_table(doc, ["Guide", "Rule"], hl_rows, [1.15, 6.55], pal, font_pt=6.8, pad_v=12, bold_cols=(0,))
+    add_compact_table(doc, ["Guide", "Rule"], hl_rows, [1.25, 6.45], pal, font_pt=6.7, pad_v=11, bold_cols=(0,))
 
     add_section_bar(doc, "3. Character Creation Edges (12-Point Budget — Check ☐ Purchases; 1-Time Purchase Each)", pal, space_before=3.0)
     sec3 = split_section(feats_text, r"^##\s+3\.\s+Character Creation Edges")
@@ -1460,11 +1483,11 @@ def main() -> None:
     parser.add_argument("--bw", action="store_true", help="Minimal-ink black-and-white print styling.")
     parser.add_argument("--only", choices=["all", "classes", "heritages", "generic"], default="all", help="Which set to build.")
     parser.add_argument("--class", dest="single_class", default=None, help="Rebuild a single Core class by filename stem (e.g. Soldier).")
-    parser.add_argument("--out", default=None, help="Custom output directory (default: Output/class_templates or Output/class_templates_bw).")
+    parser.add_argument("--out", default=None, help="Custom output directory (default: Output/latest/class_templates or Output/latest/class_templates_bw).")
     args = parser.parse_args()
 
     pal = PALETTES["bw" if args.bw else "color"]
-    out_dir = Path(args.out) if args.out else (REPO_ROOT / "Output" / ("class_templates_bw" if args.bw else "class_templates"))
+    out_dir = Path(args.out) if args.out else (REPO_ROOT / "Output" / "latest" / ("class_templates_bw" if args.bw else "class_templates"))
     out_dir.mkdir(parents=True, exist_ok=True)
     custom_lookup = load_custom_class_feat_summaries()
 

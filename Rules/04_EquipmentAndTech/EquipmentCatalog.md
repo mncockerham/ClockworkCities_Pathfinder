@@ -18,35 +18,54 @@
 
 ---
 
+## 0. Base Equipment Unlocks by Status (`Status 30 → 65`: Medieval to Victorian Progression)
+
+Low-status ownership and condition tags (`0` loaned only; `1–9` simple items with `Shoddy, Used, Fragile` priced in Pins; `10–19` `Shoddy, Used`; `20–29` work tools with `Used` only), high-status visual/material craftsmanship tiers (`30–100`), and the **Status-based purchase cost curve** (**Status `40` = `1.0×` base price for all gear**, scaling by **`×1.5` every `5` Status levels**—e.g., `15 gp` at `40` → `22.5 gp` at `45` → `1,946.20 gp` at `100`) are defined in *Resources, Wealth & Currency Rules* (`§2.E`).
+
+Starting at **Status `30`** (normal, untagged equipment), base items unlock gradually from medieval yeoman/working-class tools up through guild, burgher, and Victorian professional gear to **Status `65`**, where **all base equipment is available**:
+
+| Status | Historical Benchmark (Medieval → Victorian) | Newly Unlocked Weapons | Newly Unlocked Armor & Shields | Newly Unlocked Victorian & Field Gear |
+|:---:|---|---|---|---|
+| **30** | Yeoman / Freeman / Working-Class Tradesman *(lower-quality looks, fully functional)* | Dagger / Boot Stiletto, Club / Truncheon, Brass Knuckles, Sling, Staff, Spear, Shortbow, Handaxe, Light Pick, Shortsword, Light Mace | Padded Armor / Gambeson, Basic Leather / Trench Hide, Wooden Buckler, Wooden Shield | Hemp Rope (`50 ft`), Radiant Brass Lantern, Standard Neither Respirator, Tinted Goggles, Moorland Oilskin Coat, Basic Trade/Work Kits |
+| **35** | Senior Enlisted / Skilled Journeyman / Bailiff | Longspear, Heavy Club / Maul, Warhammer, Billhook / Flail, Longbow, Heavy Mining Pick | Hide Armor, Studded Leather / Constable Studded Vest, Reinforced Wooden Shield | Voltaic Battery Torch, Dark Lantern (Shuttered), Grappling Hook & Steel Cable (`50 ft`), Climbing Kit, Acoustic Speaking Tube, Airship Signal Flares |
+| **40** | Burgher / Man-at-Arms / Middle-Class Merchant or Constable *(standard finish)* | Broadsword / Arming Sword, Battle Axe, Morningstar, Walking Sword-Cane, Hand Crossbow, Standard Crossbow, Collapsible Takedown Bow | Scale Mail, Chain Shirt / Wire Hauberk, Basic Steel Buckler, Steel Shield | Writing Set (Fountain Pen & Ink), Disguise Kit, Ascender / Descender Rig, Heavy Lead-Acid Expedition Lantern, Chirurgeon's Surgical Kit, Forensic Magnifying Glass, Bombardier's Field Rig |
+| **45** | Heavy Man-at-Arms / Railway Engineer / Senior Inspector | Longsword, Bastard Sword, Glaive, Combat / Ratchet Crossbow, Gauntlet / Wrist Crossbow, Orcish War Bow / Composite Longbow | Chain Mail, Constable / Reinforced Riot Shield (Tower Shield) | Calibrated Neither Respirator, Base Bombardier Reaction Manifold, Tombstone Core-Sampler & Seismic Probe, Plain Brass Pocket Watch, Spyglass / Binoculars |
+| **50** | Knightly Infantry / Guildmaster / Senior Officer / King's Guard *(clearly higher quality)* | Trench Breaker Halberd, Greatsword / Zweihänder, Greataxe, Heavy Arbalest Crossbow, Cavalry Sabre | Splint Mail, Steel Breastplate (King's Guard), Neither Heavy Hazmat Suit, Steel Parrying Buckler | Electromagnetic Spire Compass, Surveyor's Theodolite & Level, Firth Diver's Umbilical Rig, Pneumatic Auto-Injector Syringe, Master Locksmith Tools |
+| **55** | Wealthy Factor / Crown Clerk / Upper-Middle Specialist | Siege / Piercer Arbalest, Compound Greatbow, Officer's Sabre, Repeating Hand Crossbow, Base Neither Arc Pocket Emitter & Service Arc Pistol | Half Plate, Tailored Armored Frock Coat *(Concealable salon wear)* | Gilded Brass Pocket Watch, Courtly Disguise & Salon Kit, Fine Leather Dispatch Case |
+| **60** | Landed Gentry / Commander / Lesser Noble / Factor *(show pieces)* | Dueling Sword *(Slashing)*, Repeating Heavy Crossbow, Neither Service Arc Rifle, Twin-Arc Pistol, Shock Cannon / Pulse Blunderbuss, Pneumatic Dart Pistol | Bespoke Articulated Cuirass, Tier 1 Reactive Deflector, Masterwork Parrying Buckler | Pneumatically Compressed Travel Trunk, High-Society Estate Apparatuses, Precision Syringe-Rifle |
+| **65** | Peerage / Standard Noble *(**All Base Equipment Available**)* | **Rapier (Fair Steel Dueling Blade)** *(Sword Rights for Spire carry)*, Neither Force Dueling Pistol, Revolving Arc Pistol, Slide Pulse Pistol, Precision Arc Lance, Heavy Arc Arquebus, Force Breaker, Elven Gunpowder Coat & Dueling Pistols *(Aither)* | **Full Plate Harness** (`+6 AC`, Bulwark), **Tailored Salon Weave** (`+2 AC`, Concealable/Comfort), High-Spire Electrostatic Deflector | **All remaining base catalog equipment** (High-Spire Optic/Acoustic Suite, Royal-Patent Master Kits, Aither-sealed luxury travel gear) |
+
+---
+
 ## 1. Victorian Steampunk & Industrial Exploration Gear
 
 Secular Victorian technology adapted for vertical spire transit, radiant electric lighting, toxic Neither fog filtration, and cloud-sea airship operations.
 
-| Item | Cost | Bulk | Hands | Reference Book | Clockwork Cities Adaptation & Function |
-|---|:---:|:---:|:---:|---|---|
-| **Neither Respirator (Breather Mask)** | 2 gp | L | 0 | `[New / G&G p.66]` | Brass and vulcanized rubber mouth-and-nose mask fitted with charcoal/fungal filter cartridges; grants +1 item bonus vs airborne Neither toxins and fumes. |
-| **Replacement Filter Cartridges (3)** | 5 sp | L | 0 | `[New]` | Pressed charcoal and Sycelium neutralizer pads; each sustains 8 hours in dense Neither fog. |
-| **Radiant Brass Lantern** | 1 gp | 1 | 1 | `[New / PC1 p.289]` | Zone-harvested wireless electro-filament lamp (~60W); burns indefinitely in Neither without oil or open flame. |
-| **Voltaic Battery Torch (Handheld)** | 15 sp | L | 1 | `[New / G&G p.66]` | Cylindrical vulcanized-rubber and brass handheld flashlight powered by a sealed chemical zinc-carbon battery cell. Emits a focused 30-foot cone of clear electric light (or 15-foot spread). Runs for 12 hours before the cell is depleted. Does not require ambient radiant grid power, making it reliable in deep wild vaults or unpowered tunnels. |
-| **Heavy Lead-Acid Expedition Lantern** | 3 gp | 1 | 1 | `[New / PC1 p.289]` | Ruggedized iron-frame floodlight housing a rechargeable lead-acid wet-cell battery and dual incandescent bulbs. Casts bright light in a 40-foot radius for 24 continuous hours. Includes adjustable mounting clamp for airship railings, pack harnesses, or mining stanchions. |
-| **Replacement Voltaic Dry-Cell Battery** | 3 sp | L | 0 | `[New]` | Standardized sealed brass cylindrical battery cell (Zinc-acid/salts); powers a portable battery torch or clockwork meter for 12 hours. |
-| **Dark Lantern (Shuttered)** | 14 sp | 1 | 1 | `[PC1 p.289]` | Directional brass shuttered lantern, essential for photosensitive Sycelium cultivation and light-sensitive harvesting. |
-| **Pocket Watch (Gilded Brass)** | 5 gp | — | 1 | `[G&G p.66]` | Spring-wound mechanical chronometer; hallmark of Victorian punctuality, status, and precise train/airship schedules. |
-| **Goggles (Tinted / Arc-Welder)** | 5 sp | — | 0 | `[G&G p.66]` | Dark smoked-glass lenses protecting eyes from arc flashes, furnace cinders, and lightning glare in the Zone. |
-| **Magnifying Glass (Forensic)** | 4 gp | — | 1 | `[PC1 p.289]` | Polished lens in brass rim; standard issue for Inspectors, Scholars, and guild assayers. |
-| **Grappling Hook & Steel Cable (50 ft)** | 1 gp | 1 | 2 | `[PC1 p.289]` | Braided steel cable with spring-loaded three-prong grapple for climbing spire scaffolding and airship rigging. |
-| **Ascender / Descender Rig** | 3 gp | 1 | 1 | `[New / G&G p.66]` | Ratcheting brass winch clipped to harnesses for vertical cable ascents along external spire lift shafts. |
-| **Spire Compass (Electromagnetic)** | 10 gp | — | 1 | `[PC1 p.288]` | Gyroscopic gimbaled needle calibrated to the electrical currents of the Zone rather than polar magnetic north. |
-| **Airship Signal Flares (3)** | 6 sp | L | 1 | `[G&G p.72]` | Pyrotechnic magnesium-salts signaling cartridges launched by hand-striker into cloud banks. |
-| **Acoustic Speaking Tube / Ear Trumpet** | 5 sp | L | 1 | `[PC1 p.289]` | Brass cone for eavesdropping through thin ward partitions or communicating through deafening engine boiler rooms. |
-| **Surveyor's Theodolite & Level** | 15 gp | 2 | 2 | `[New / PC1 p.290]` | Brass tripod telescope and protractor assembly for civil architects, mining engineers, and tunnel alignment. |
-| **Tombstone Core-Sampler & Seismic Probe**| 4 gp | 1 | 2 | `[New / G&G p.66]` | Hand-cranked helical rotary drill and sounding needle; tests rock density, Neithercrete strata age, and structural stability of subterranean shafts or ruins within 30 ft. |
-| **Firth Diver's Umbilical Helmet & Boots** | 8 gp | 2 | 0 | `[New / G&G p.66]` | Cast-brass weighted dive helmet with twin circular glass viewports and lead-weighted iron-soled boots. Connects to hand-pumped air line for seabed recovery in the Firth of Forth. |
-| **Moorland Oilskin Heavy Weather Coat** | 2 gp | 1 | 0 | `[New / PC1 p.290]` | Thick linseed-oil-cured heavy canvas coat with high storm-collar and brass clasp seals; grants +1 item bonus to saves against freezing rain, moorland sleet, and ambient Neither mist chill. |
-| **Walking Cane (Reinforced / Sword Cane)** | 3 gp | L | 1 | `[G&G p.152]` | High-society gentleman's ebony cane concealing a narrow stiletto blade (Simple, 1d4 P, Agile, Concealable, Finesse). |
-| **Spire Dueling Blade (Rapier / Dueling Sword)** | 5 to 100 gp | 1 | 1 | `[PC1 p.281 / New]` | **The Gentleman's Legal Sidearm:** Martial, 1d6 P, Disarm, Finesse, Deadly d8. Strictly mundane steel under the Fair Steel Mandate. Cost reflects bespoke aesthetic prestige, hilt artistry, and social pedigree. *(See Section 1A below).* |
-| **Disguise Kit (Cosmetics & Society Wigs)** | 2 gp | L | 2 | `[PC1 p.289]` | Powders, pomades, false whiskers, and tinting pastilles used by actors, Rakes, and underworld spies. |
-| **Writing Set (Fountain Pen, Ink & Blotter)** | 1 gp | L | 2 | `[PC1 p.290]` | Brass reservoir pen, iron-gall ink vial, and vellum stationery for civil contracts and legal briefs. |
+| Item | Status | Cost | Bulk | Hands | Reference Book | Clockwork Cities Adaptation & Function |
+|---|:---:|:---:|:---:|:---:|---|---|
+| **Neither Respirator (Breather Mask)** | 30 | 2 gp | L | 0 | `[New / G&G p.66]` | Brass and vulcanized rubber mouth-and-nose mask fitted with charcoal/fungal filter cartridges; grants +1 item bonus vs airborne Neither toxins and fumes. |
+| **Replacement Filter Cartridges (3)** | 30 | 5 sp | L | 0 | `[New]` | Pressed charcoal and Sycelium neutralizer pads; each sustains 8 hours in dense Neither fog. |
+| **Radiant Brass Lantern** | 30 | 1 gp | 1 | 1 | `[New / PC1 p.289]` | Zone-harvested wireless electro-filament lamp (~60W); burns indefinitely in Neither without oil or open flame. |
+| **Voltaic Battery Torch (Handheld)** | 35 | 15 sp | L | 1 | `[New / G&G p.66]` | Cylindrical vulcanized-rubber and brass handheld flashlight powered by a sealed chemical zinc-carbon battery cell. Emits a focused 30-foot cone of clear electric light (or 15-foot spread). Runs for 12 hours before the cell is depleted. Does not require ambient radiant grid power, making it reliable in deep wild vaults or unpowered tunnels. |
+| **Heavy Lead-Acid Expedition Lantern** | 40 | 3 gp | 1 | 1 | `[New / PC1 p.289]` | Ruggedized iron-frame floodlight housing a rechargeable lead-acid wet-cell battery and dual incandescent bulbs. Casts bright light in a 40-foot radius for 24 continuous hours. Includes adjustable mounting clamp for airship railings, pack harnesses, or mining stanchions. |
+| **Replacement Voltaic Dry-Cell Battery** | 35 | 3 sp | L | 0 | `[New]` | Standardized sealed brass cylindrical battery cell (Zinc-acid/salts); powers a portable battery torch or clockwork meter for 12 hours. |
+| **Dark Lantern (Shuttered)** | 35 | 14 sp | 1 | 1 | `[PC1 p.289]` | Directional brass shuttered lantern, essential for photosensitive Sycelium cultivation and light-sensitive harvesting. |
+| **Pocket Watch (Gilded Brass)** | 55 | 5 gp | — | 1 | `[G&G p.66]` | Spring-wound mechanical chronometer; hallmark of Victorian punctuality, status, and precise train/airship schedules *(plain brass models available at Status `45`)*. |
+| **Goggles (Tinted / Arc-Welder)** | 30 | 5 sp | — | 0 | `[G&G p.66]` | Dark smoked-glass lenses protecting eyes from arc flashes, furnace cinders, and lightning glare in the Zone. |
+| **Magnifying Glass (Forensic)** | 40 | 4 gp | — | 1 | `[PC1 p.289]` | Polished lens in brass rim; standard issue for Inspectors, Scholars, and guild assayers. |
+| **Grappling Hook & Steel Cable (50 ft)** | 35 | 1 gp | 1 | 2 | `[PC1 p.289]` | Braided steel cable with spring-loaded three-prong grapple for climbing spire scaffolding and airship rigging. |
+| **Ascender / Descender Rig** | 40 | 3 gp | 1 | 1 | `[New / G&G p.66]` | Ratcheting brass winch clipped to harnesses for vertical cable ascents along external spire lift shafts. |
+| **Spire Compass (Electromagnetic)** | 50 | 10 gp | — | 1 | `[PC1 p.288]` | Gyroscopic gimbaled needle calibrated to the electrical currents of the Zone rather than polar magnetic north. |
+| **Airship Signal Flares (3)** | 35 | 6 sp | L | 1 | `[G&G p.72]` | Pyrotechnic magnesium-salts signaling cartridges launched by hand-striker into cloud banks. |
+| **Acoustic Speaking Tube / Ear Trumpet** | 35 | 5 sp | L | 1 | `[PC1 p.289]` | Brass cone for eavesdropping through thin ward partitions or communicating through deafening engine boiler rooms. |
+| **Surveyor's Theodolite & Level** | 50 | 15 gp | 2 | 2 | `[New / PC1 p.290]` | Brass tripod telescope and protractor assembly for civil architects, mining engineers, and tunnel alignment. |
+| **Tombstone Core-Sampler & Seismic Probe**| 45 | 4 gp | 1 | 2 | `[New / G&G p.66]` | Hand-cranked helical rotary drill and sounding needle; tests rock density, Neithercrete strata age, and structural stability of subterranean shafts or ruins within 30 ft. |
+| **Firth Diver's Umbilical Helmet & Boots** | 50 | 8 gp | 2 | 0 | `[New / G&G p.66]` | Cast-brass weighted dive helmet with twin circular glass viewports and lead-weighted iron-soled boots. Connects to hand-pumped air line for seabed recovery in the Firth of Forth. |
+| **Moorland Oilskin Heavy Weather Coat** | 30 | 2 gp | 1 | 0 | `[New / PC1 p.290]` | Thick linseed-oil-cured heavy canvas coat with high storm-collar and brass clasp seals; grants +1 item bonus to saves against freezing rain, moorland sleet, and ambient Neither mist chill. |
+| **Walking Cane (Reinforced / Sword Cane)** | 40 | 3 gp | L | 1 | `[G&G p.152]` | High-society gentleman's ebony cane concealing a narrow stiletto blade (Simple, 1d4 P, Agile, Concealable, Finesse). |
+| **Spire Dueling Blade (Rapier / Dueling Sword)** | 65 | 5 to 100 gp | 1 | 1 | `[PC1 p.281 / New]` | **The Gentleman's Legal Sidearm:** Martial, 1d6 P, Disarm, Finesse, Deadly d8. Strictly mundane steel under the Fair Steel Mandate. Cost reflects bespoke aesthetic prestige, hilt artistry, and social pedigree. *(See Section 1A below).* |
+| **Disguise Kit (Cosmetics & Society Wigs)** | 40 | 2 gp | L | 2 | `[PC1 p.289]` | Powders, pomades, false whiskers, and tinting pastilles used by actors, Rakes, and underworld spies. |
+| **Writing Set (Fountain Pen, Ink & Blotter)** | 40 | 1 gp | L | 2 | `[PC1 p.290]` | Brass reservoir pen, iron-gall ink vial, and vellum stationery for civil contracts and legal briefs. |
 
 ---
 
@@ -250,44 +269,44 @@ At the out-of-store Relic ceiling (**Item Levels 11–12** under the E10 + Capst
 
 #### Ready-to-Buy Weapons Shopping List
 
-| Weapon | Mundane Base Price | +1 Niracrest (`×3`) | +1 Striking Niracrest (`×3`) | +2 Greater Striking Mitheral (`×3`) | Bulk | Hands | Key Traits |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Brass Knuckles / Weighted Gloves** | 1 sp (10 Sl) | 105 gp (1 Roy, 5 L) | 300 gp (3 Roy) | 3,180 gp (3 Pr, 1 Roy, 8 N) | L | 1 | Agile, Free-Hand, Nonlethal, 1d4 B |
-| **Constable Club / Truncheon** | 1 sp (10 Sl) | 105 gp (1 Roy, 5 L) | 300 gp (3 Roy) | 3,180 gp (3 Pr, 1 Roy, 8 N) | 1 | 1 | Agile, Nonlethal, 1d6 B |
-| **Dagger / Boot Stiletto** | 2 sp (20 Sl) | 105 gp (1 Roy, 5 L) | 300 gp (3 Roy) | 3,180 gp (3 Pr, 1 Roy, 8 N) | L | 1 | Agile, Concealable, Finesse, Thrown 10 ft, 1d4 P/S *(Note: Only the 2 sp Mundane utility dagger is legal for daily Spire carry; Niracrest/Mitheral or clockwork-modified daggers are classified as weapons of war and must be peace-bonded/boxed in public wards)* |
-| **Walking Sword Cane** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | L | 1 | Agile, Concealable, Finesse, 1d4 P |
-| **Salon Fencing Rapier** | 2 gp (2 L) | 111 gp (1 Roy, 1 N, 1 L) | 306 gp (3 Roy, 6 L) | 3,186 gp (3 Pr, 1 Roy, 8 N, 6 L) | 1 | 1 | Deadly d8, Disarm, Finesse, 1d6 P |
-| **Broadsword / Military Arming Sword** | 1 gp (1 L) | 108 gp (1 Roy, 8 L) | 303 gp (3 Roy, 3 L) | 3,183 gp (3 Pr, 1 Roy, 8 N, 3 L) | 1 | 1 | Versatile P, 1d8 S |
-| **Heavy Mining Pick** | 1 gp (1 L) | 108 gp (1 Roy, 8 L) | 303 gp (3 Roy, 3 L) | 3,183 gp (3 Pr, 1 Roy, 8 N, 3 L) | 1 | 1 | Fatal d10, 1d6 P |
-| **Trench Breaker Halberd** | 2 gp (2 L) | 111 gp (1 Roy, 1 N, 1 L) | 306 gp (3 Roy, 6 L) | 3,186 gp (3 Pr, 1 Roy, 8 N, 6 L) | 2 | 2 | Reach, Versatile S, 1d10 P |
-| **Greatsword / Zweihänder** | 2 gp (2 L) | 111 gp (1 Roy, 1 N, 1 L) | 306 gp (3 Roy, 6 L) | 3,186 gp (3 Pr, 1 Roy, 8 N, 6 L) | 2 | 2 | Versatile P, 1d12 S |
-| **Gauntlet / Wrist Crossbow** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | L | 0 | Concealable, Free-Hand, Reload 1, 30 ft, 1d4 P |
-| **Hand Crossbow** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | L | 1 | Crossbow, Reload 1, Range 60 ft, 1d6 P |
-| **Standard Crossbow** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | 1 | 2 | Crossbow, Reload 1, Range 120 ft, 1d8 P |
-| **Combat / Ratchet Crossbow** | 4 gp (4 L) | 117 gp (1 Roy, 1 N, 7 L) | 312 gp (3 Roy, 1 N, 2 L) | 3,192 gp (3 Pr, 1 Roy, 9 N, 2 L) | 1 | 2 | Backstabber, Deadly d8, Reload 1, 100 ft, 1d8 P |
-| **Heavy Arbalest Crossbow** | 4 gp (4 L) | 117 gp (1 Roy, 1 N, 7 L) | 312 gp (3 Roy, 1 N, 2 L) | 3,192 gp (3 Pr, 1 Roy, 9 N, 2 L) | 2 | 2 | Crossbow, Backstabber, Reload 2, Range 120 ft, 1d10 P |
-| **Siege / Piercer Arbalest** | 6 gp (6 L) | 123 gp (1 Roy, 2 N, 3 L) | 318 gp (3 Roy, 1 N, 8 L) | 3,198 gp (3 Pr, 1 Roy, 9 N, 8 L) | 2 | 2 | Deadly d10, Kickback, Reload 2, 150 ft, 1d10 P |
-| **Repeating Hand Crossbow** | 8 gp (8 L) | 129 gp (1 Roy, 2 N, 9 L) | 324 gp (3 Roy, 2 N, 4 L) | 3,204 gp (3 Pr, 2 Roy, 4 L) | 1 | 1 | Repeating (5-bolt mag), Reload 0, 60 ft, 1d6 P |
-| **Repeating Heavy Crossbow** | 10 gp (1 N) | 135 gp (1 Roy, 3 N, 5 L) | 330 gp (3 Roy, 3 N) | 3,210 gp (3 Pr, 2 Roy, 1 N) | 2 | 2 | Repeating (5-bolt mag), Reload 0, 120 ft, 1d8 P |
-| **Shortbow** | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | 1 | 1+ | Deadly d10, Range 60 ft, Reload 0, 1d6 P |
-| **Collapsible Takedown Bow** | 5 gp (5 L) | 120 gp (1 Roy, 2 N) | 315 gp (3 Roy, 1 N, 5 L) | 3,195 gp (3 Pr, 1 Roy, 9 N, 5 L) | 1 | 1+ | Concealable (folded), Deadly d10, Propulsive, 60 ft, 1d6 P |
-| **Orcish War Bow / Composite Longbow** | 8 gp (8 L) | 129 gp (1 Roy, 2 N, 9 L) | 324 gp (3 Roy, 2 N, 4 L) | 3,204 gp (3 Pr, 2 Roy, 4 L) | 2 | 1+ | Deadly d10, Propulsive, Volley 30 ft, Range 100 ft, 1d8 P |
-| **Compound Greatbow** | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | 2 | 1+ | Advanced, Deadly d10, Propulsive, Volley 30 ft, 120 ft, 1d10 P |
-| **Coat Pistol (Gunpowder - Elven)** | 10 gp (1 N) | 135 gp (1 Roy, 3 N, 5 L) | 330 gp (3 Roy, 3 N) | 3,210 gp (3 Pr, 2 Roy, 1 N) | L | 1 | Concealable, Concussive, Fatal d10, Range 30 ft, 1d6 P |
-| **Dueling Pistol (Gunpowder - Elven)** | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | L | 1 | Concealable, Concussive, Fatal d12, Range 60 ft, 1d8 P |
-| **Neither Arc Pocket Emitter** | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12, Range 30 ft, 1d8 Electricity |
-| **Neither Service Arc Pistol** | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12, Range 40 ft, 1d8 Electricity |
-| **Neither Twin-Arc Pistol** | 14 gp (1 N, 4 L) | 147 gp (1 Roy, 4 N, 7 L) | 342 gp (3 Roy, 4 N, 2 L) | 3,222 gp (3 Pr, 2 Roy, 2 N, 2 L) | L | 1 | Cartridge 6 (Reload 1), Fatal d12, Range 30 ft, 1d8 Electricity |
-| **Neither Force Dueling Pistol** | 15 gp (1 N, 5 L) | 150 gp (1 Roy, 5 N) | 345 gp (3 Roy, 4 N, 5 L) | 3,225 gp (3 Pr, 2 Roy, 2 N, 5 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12+2, Range 60 ft, 1d10 Force |
-| **Neither Revolving Arc Pistol** | 16 gp (1 N, 6 L) | 153 gp (1 Roy, 5 N, 3 L) | 348 gp (3 Roy, 4 N, 8 L) | 3,228 gp (3 Pr, 2 Roy, 2 N, 8 L) | L | 1 | Cartridge 9 (Reload 1), Fatal d12, Range 60 ft, 1d8 Electricity |
-| **Neither Slide Pulse Pistol** | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1 | 1 | Cartridge 15 (Reload 2), Fatal d12+2, Range 30 ft, 1d10 Force |
-| **Neither Service Arc Rifle** | 14 gp (1 N, 4 L) | 147 gp (1 Roy, 4 N, 7 L) | 342 gp (3 Roy, 4 N, 2 L) | 3,222 gp (3 Pr, 2 Roy, 2 N, 2 L) | 1 | 2 | Cartridge 3 (Reload 2), Fatal d12+2, Range 70 ft, 1d10 Electricity |
-| **Neither Twin-Arc Rifle** | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1 | 2 | Cartridge 6 (Reload 2), Fatal d12+2, Range 60 ft, 1d10 Electricity |
-| **Neither Shock Cannon** *(1H)* / **Pulse Blunderbuss** *(2H)* | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1–2 | 1 / 2 | Cartridge 3 (Reload 2), Scatter 5–10 ft, 1d10 Elec/Force |
-| **Neither Precision Arc Lance** | 22 gp (2 N, 2 L) | 171 gp (1 Roy, 7 N, 1 L) | 366 gp (3 Roy, 6 N, 6 L) | 3,246 gp (3 Pr, 2 Roy, 4 N, 6 L) | 2 | 2 | Cartridge 3 (Reload 2), Fatal d12+4, Range 90 ft, 1d12 Electricity |
-| **Neither Heavy Arc Arquebus** | 28 gp (2 N, 8 L) | 189 gp (1 Roy, 8 N, 9 L) | 384 gp (3 Roy, 8 N, 4 L) | 3,264 gp (3 Pr, 2 Roy, 6 N, 4 L) | 2 | 2 | Cartridge 3 (Reload 3), Cumbersome, Fatal d12+4, Kickback, Range 150 ft, 2d8 Electricity |
-| **Neither Dragon Projector / Force Breaker** | 20–24 gp | 165–177 gp | 360–372 gp | 3,240–3,252 gp | 2 | 2 | Cartridge 3 (Reload 3), Cumbersome, Kickback, `2d8–2d10 Force` |
-| **Radiant Grid Arms *(Spire Grid Only)*** | 45–120 gp *(Grid)* | 240–465 gp | 435–660 gp | 3,315–3,540 gp | 1–3 | 1–2 | *Light Pistol* (`1d8`), *Defense Carbine* (`1d10`), *Pulse Projector* (`1d10`), *Precision Lance* (`1d12`), *Heavy Arquebus* (`2d8`), *Force Breaker* (`2d10`), *Great Spire Arc Cannon* (`2d12`, Lv 10) |
+| Weapon | Min Status | Mundane Base Price | +1 Niracrest (`×3`) | +1 Striking Niracrest (`×3`) | +2 Greater Striking Mitheral (`×3`) | Bulk | Hands | Key Traits |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
+| **Brass Knuckles / Weighted Gloves** | 30 | 1 sp (10 Sl) | 105 gp (1 Roy, 5 L) | 300 gp (3 Roy) | 3,180 gp (3 Pr, 1 Roy, 8 N) | L | 1 | Agile, Free-Hand, Nonlethal, 1d4 B |
+| **Constable Club / Truncheon** | 30 | 1 sp (10 Sl) | 105 gp (1 Roy, 5 L) | 300 gp (3 Roy) | 3,180 gp (3 Pr, 1 Roy, 8 N) | 1 | 1 | Agile, Nonlethal, 1d6 B |
+| **Dagger / Boot Stiletto** | 30 | 2 sp (20 Sl) | 105 gp (1 Roy, 5 L) | 300 gp (3 Roy) | 3,180 gp (3 Pr, 1 Roy, 8 N) | L | 1 | Agile, Concealable, Finesse, Thrown 10 ft, 1d4 P/S *(Note: Only the 2 sp Mundane utility dagger is legal for daily Spire carry; Niracrest/Mitheral or clockwork-modified daggers are classified as weapons of war and must be peace-bonded/boxed in public wards)* |
+| **Walking Sword Cane** | 40 | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | L | 1 | Agile, Concealable, Finesse, 1d4 P |
+| **Salon Fencing Rapier** | 65 | 2 gp (2 L) | 111 gp (1 Roy, 1 N, 1 L) | 306 gp (3 Roy, 6 L) | 3,186 gp (3 Pr, 1 Roy, 8 N, 6 L) | 1 | 1 | Deadly d8, Disarm, Finesse, 1d6 P |
+| **Broadsword / Military Arming Sword** | 40 | 1 gp (1 L) | 108 gp (1 Roy, 8 L) | 303 gp (3 Roy, 3 L) | 3,183 gp (3 Pr, 1 Roy, 8 N, 3 L) | 1 | 1 | Versatile P, 1d8 S |
+| **Heavy Mining Pick** | 35 | 1 gp (1 L) | 108 gp (1 Roy, 8 L) | 303 gp (3 Roy, 3 L) | 3,183 gp (3 Pr, 1 Roy, 8 N, 3 L) | 1 | 1 | Fatal d10, 1d6 P |
+| **Trench Breaker Halberd** | 50 | 2 gp (2 L) | 111 gp (1 Roy, 1 N, 1 L) | 306 gp (3 Roy, 6 L) | 3,186 gp (3 Pr, 1 Roy, 8 N, 6 L) | 2 | 2 | Reach, Versatile S, 1d10 P |
+| **Greatsword / Zweihänder** | 50 | 2 gp (2 L) | 111 gp (1 Roy, 1 N, 1 L) | 306 gp (3 Roy, 6 L) | 3,186 gp (3 Pr, 1 Roy, 8 N, 6 L) | 2 | 2 | Versatile P, 1d12 S |
+| **Gauntlet / Wrist Crossbow** | 45 | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | L | 0 | Concealable, Free-Hand, Reload 1, 30 ft, 1d4 P |
+| **Hand Crossbow** | 40 | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | L | 1 | Crossbow, Reload 1, Range 60 ft, 1d6 P |
+| **Standard Crossbow** | 40 | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | 1 | 2 | Crossbow, Reload 1, Range 120 ft, 1d8 P |
+| **Combat / Ratchet Crossbow** | 45 | 4 gp (4 L) | 117 gp (1 Roy, 1 N, 7 L) | 312 gp (3 Roy, 1 N, 2 L) | 3,192 gp (3 Pr, 1 Roy, 9 N, 2 L) | 1 | 2 | Backstabber, Deadly d8, Reload 1, 100 ft, 1d8 P |
+| **Heavy Arbalest Crossbow** | 50 | 4 gp (4 L) | 117 gp (1 Roy, 1 N, 7 L) | 312 gp (3 Roy, 1 N, 2 L) | 3,192 gp (3 Pr, 1 Roy, 9 N, 2 L) | 2 | 2 | Crossbow, Backstabber, Reload 2, Range 120 ft, 1d10 P |
+| **Siege / Piercer Arbalest** | 55 | 6 gp (6 L) | 123 gp (1 Roy, 2 N, 3 L) | 318 gp (3 Roy, 1 N, 8 L) | 3,198 gp (3 Pr, 1 Roy, 9 N, 8 L) | 2 | 2 | Deadly d10, Kickback, Reload 2, 150 ft, 1d10 P |
+| **Repeating Hand Crossbow** | 55 | 8 gp (8 L) | 129 gp (1 Roy, 2 N, 9 L) | 324 gp (3 Roy, 2 N, 4 L) | 3,204 gp (3 Pr, 2 Roy, 4 L) | 1 | 1 | Repeating (5-bolt mag), Reload 0, 60 ft, 1d6 P |
+| **Repeating Heavy Crossbow** | 60 | 10 gp (1 N) | 135 gp (1 Roy, 3 N, 5 L) | 330 gp (3 Roy, 3 N) | 3,210 gp (3 Pr, 2 Roy, 1 N) | 2 | 2 | Repeating (5-bolt mag), Reload 0, 120 ft, 1d8 P |
+| **Shortbow** | 30 | 3 gp (3 L) | 114 gp (1 Roy, 1 N, 4 L) | 309 gp (3 Roy, 9 L) | 3,189 gp (3 Pr, 1 Roy, 8 N, 9 L) | 1 | 1+ | Deadly d10, Range 60 ft, Reload 0, 1d6 P |
+| **Collapsible Takedown Bow** | 40 | 5 gp (5 L) | 120 gp (1 Roy, 2 N) | 315 gp (3 Roy, 1 N, 5 L) | 3,195 gp (3 Pr, 1 Roy, 9 N, 5 L) | 1 | 1+ | Concealable (folded), Deadly d10, Propulsive, 60 ft, 1d6 P |
+| **Orcish War Bow / Composite Longbow** | 45 | 8 gp (8 L) | 129 gp (1 Roy, 2 N, 9 L) | 324 gp (3 Roy, 2 N, 4 L) | 3,204 gp (3 Pr, 2 Roy, 4 L) | 2 | 1+ | Deadly d10, Propulsive, Volley 30 ft, Range 100 ft, 1d8 P |
+| **Compound Greatbow** | 55 | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | 2 | 1+ | Advanced, Deadly d10, Propulsive, Volley 30 ft, 120 ft, 1d10 P |
+| **Coat Pistol (Gunpowder - Elven)** | 65 | 10 gp (1 N) | 135 gp (1 Roy, 3 N, 5 L) | 330 gp (3 Roy, 3 N) | 3,210 gp (3 Pr, 2 Roy, 1 N) | L | 1 | Concealable, Concussive, Fatal d10, Range 30 ft, 1d6 P |
+| **Dueling Pistol (Gunpowder - Elven)** | 65 | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | L | 1 | Concealable, Concussive, Fatal d12, Range 60 ft, 1d8 P |
+| **Neither Arc Pocket Emitter** | 55 | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12, Range 30 ft, 1d8 Electricity |
+| **Neither Service Arc Pistol** | 55 | 12 gp (1 N, 2 L) | 141 gp (1 Roy, 4 N, 1 L) | 336 gp (3 Roy, 3 N, 6 L) | 3,216 gp (3 Pr, 2 Roy, 1 N, 6 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12, Range 40 ft, 1d8 Electricity |
+| **Neither Twin-Arc Pistol** | 60 | 14 gp (1 N, 4 L) | 147 gp (1 Roy, 4 N, 7 L) | 342 gp (3 Roy, 4 N, 2 L) | 3,222 gp (3 Pr, 2 Roy, 2 N, 2 L) | L | 1 | Cartridge 6 (Reload 1), Fatal d12, Range 30 ft, 1d8 Electricity |
+| **Neither Force Dueling Pistol** | 65 | 15 gp (1 N, 5 L) | 150 gp (1 Roy, 5 N) | 345 gp (3 Roy, 4 N, 5 L) | 3,225 gp (3 Pr, 2 Roy, 2 N, 5 L) | L | 1 | Cartridge 3 (Reload 1), Concealable, Fatal d12+2, Range 60 ft, 1d10 Force |
+| **Neither Revolving Arc Pistol** | 65 | 16 gp (1 N, 6 L) | 153 gp (1 Roy, 5 N, 3 L) | 348 gp (3 Roy, 4 N, 8 L) | 3,228 gp (3 Pr, 2 Roy, 2 N, 8 L) | L | 1 | Cartridge 9 (Reload 1), Fatal d12, Range 60 ft, 1d8 Electricity |
+| **Neither Slide Pulse Pistol** | 65 | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1 | 1 | Cartridge 15 (Reload 2), Fatal d12+2, Range 30 ft, 1d10 Force |
+| **Neither Service Arc Rifle** | 60 | 14 gp (1 N, 4 L) | 147 gp (1 Roy, 4 N, 7 L) | 342 gp (3 Roy, 4 N, 2 L) | 3,222 gp (3 Pr, 2 Roy, 2 N, 2 L) | 1 | 2 | Cartridge 3 (Reload 2), Fatal d12+2, Range 70 ft, 1d10 Electricity |
+| **Neither Twin-Arc Rifle** | 65 | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1 | 2 | Cartridge 6 (Reload 2), Fatal d12+2, Range 60 ft, 1d10 Electricity |
+| **Neither Shock Cannon** *(1H)* / **Pulse Blunderbuss** *(2H)* | 60 | 18 gp (1 N, 8 L) | 159 gp (1 Roy, 5 N, 9 L) | 354 gp (3 Roy, 5 N, 4 L) | 3,234 gp (3 Pr, 2 Roy, 3 N, 4 L) | 1–2 | 1 / 2 | Cartridge 3 (Reload 2), Scatter 5–10 ft, 1d10 Elec/Force |
+| **Neither Precision Arc Lance** | 65 | 22 gp (2 N, 2 L) | 171 gp (1 Roy, 7 N, 1 L) | 366 gp (3 Roy, 6 N, 6 L) | 3,246 gp (3 Pr, 2 Roy, 4 N, 6 L) | 2 | 2 | Cartridge 3 (Reload 2), Fatal d12+4, Range 90 ft, 1d12 Electricity |
+| **Neither Heavy Arc Arquebus** | 65 | 28 gp (2 N, 8 L) | 189 gp (1 Roy, 8 N, 9 L) | 384 gp (3 Roy, 8 N, 4 L) | 3,264 gp (3 Pr, 2 Roy, 6 N, 4 L) | 2 | 2 | Cartridge 3 (Reload 3), Cumbersome, Fatal d12+4, Kickback, Range 150 ft, 2d8 Electricity |
+| **Neither Dragon Projector / Force Breaker** | 65 | 20–24 gp | 165–177 gp | 360–372 gp | 3,240–3,252 gp | 2 | 2 | Cartridge 3 (Reload 3), Cumbersome, Kickback, `2d8–2d10 Force` |
+| **Radiant Grid Arms *(Spire Grid Only)*** | 65 | 45–120 gp *(Grid)* | 240–465 gp | 435–660 gp | 3,315–3,540 gp | 1–3 | 1–2 | *Light Pistol* (`1d8`), *Defense Carbine* (`1d10`), *Pulse Projector* (`1d10`), *Precision Lance* (`1d12`), *Heavy Arquebus* (`2d8`), *Force Breaker* (`2d10`), *Great Spire Arc Cannon* (`2d12`, Lv 10) |
 
 #### Bow & Crossbow Ammunition (Bundles of 20)
 
@@ -303,16 +322,16 @@ At the out-of-store Relic ceiling (**Item Levels 11–12** under the E10 + Capst
 > [!IMPORTANT]
 > **Spire Daily-Wear Armor Law:** Padded and Leather are the only armors allowed for everyday wear inside civilized Spire wards, and **they must look as close to normal civilian clothing as possible**. Visibly tactical/combat clothing and **most items with clockwork attachments** (such as external servos, powered exoskeletons, or visible tubing) are **not allowed** in public wards. However, **over-garments can hide material changes**, meaning *Ebon/Gildrod Leather* and *Niracrest/Mitheral Weave* linings remain permissible for daily Spire wear as long as they are concealed beneath normal civilian attire without external clockwork attachments.
 
-| Armor Suit | Mundane Base Price | +1 Ebon / Niracrest (`×3`) | +1 Resilient Armor (`×3`) | +2 Greater Resilient Mitheral (`×3`) | AC / Dex Cap | Check / Speed Penalty | Bulk | Setting Context & Construction |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Armored Frock Coat (Padded)** | 2 gp (2 L) | 486 gp (4 Roy, 8 N, 6 L) | 1,506 gp (1 Pr, 5 Roy, 6 L) | 6,306 gp (6 Pr, 3 Roy, 6 L) | +1 / +3 | 0 / — | L | Niracrest/Mitheral spun weave. Disguised as salon clothing. |
-| **Leather Duster / Trench Hide** | 2 gp (2 L) | 486 gp (4 Roy, 8 N, 6 L) | 1,506 gp (1 Pr, 5 Roy, 6 L) | 6,306 gp (6 Pr, 3 Roy, 6 L) | +1 / +3 | –1 / — | 1 | Cured Ebon/Gildrod leather; rugged, oil-treated Neither hide. |
-| **Constable Studded Vest** | 3 gp (3 L) | 489 gp (4 Roy, 8 N, 9 L) | 1,509 gp (1 Pr, 5 Roy, 9 L) | 6,309 gp (6 Pr, 3 Roy, 9 L) | +2 / +3 | –1 / — | 1 | Boiled leather reinforced with hardened Niracrest studs. |
-| **Chain Shirt / Wire Hauberk** | 5 gp (5 L) | 495 gp (4 Roy, 9 N, 5 L) | 1,515 gp (1 Pr, 5 Roy, 1 N, 5 L) | 6,315 gp (6 Pr, 3 Roy, 1 N, 5 L) | +2 / +2 | –1 / — | 1 | Interlocking Niracrest/Mitheral wire links worn under tunics. |
-| **Steel Breastplate (King's Guard)** | 8 gp (8 L) | 504 gp (5 Roy, 4 L) | 1,524 gp (1 Pr, 5 Roy, 2 N, 4 L) | 6,324 gp (6 Pr, 3 Roy, 2 N, 4 L) | +4 / +1 | –2 / –5 ft | 2 | Fluted Niracrest or feather-light Mitheral breastplate. |
-| **Neither Heavy Hazmat Suit** | 15 gp (1 N, 5 L) | 525 gp (5 Roy, 2 N, 5 L) | 1,545 gp (1 Pr, 5 Roy, 4 N, 5 L) | 6,345 gp (6 Pr, 3 Roy, 4 N, 5 L) | +4 / +0 | –3 / –10 ft | 3 | Leaded canvas with integrated brass rebreather and Niracrest plates. |
-| **Full Plate Harness (Heavy Infantry)** | 30 gp (3 N) | 570 gp (5 Roy, 7 N) | 1,590 gp (1 Pr, 5 Roy, 9 N) | 6,390 gp (6 Pr, 3 Roy, 9 N) | +6 / +0 | –3 / –10 ft | 4 | Complete articulated knight/infantry suit of articulated Niracrest/Mitheral. |
-| **Reinforced Riot Shield (Tower Shield)** | 10 gp (1 N) | 135 gp (1 Roy, 3 N, 5 L) | — | 3,210 gp (3 Pr, 2 Roy, 1 N) | +2 (+4 Raise)| –2 / –5 ft | 4 | Heavy sheet with vision slit and gunport (+1 or +2 Shield hardness). |
+| Armor Suit | Min Status | Mundane Base Price | +1 Ebon / Niracrest (`×3`) | +1 Resilient Armor (`×3`) | +2 Greater Resilient Mitheral (`×3`) | AC / Dex Cap | Check / Speed Penalty | Bulk | Setting Context & Construction |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
+| **Armored Frock Coat (Padded)** | 55 | 2 gp (2 L) | 486 gp (4 Roy, 8 N, 6 L) | 1,506 gp (1 Pr, 5 Roy, 6 L) | 6,306 gp (6 Pr, 3 Roy, 6 L) | +1 / +3 | 0 / — | L | Niracrest/Mitheral spun weave. Disguised as salon clothing *(basic Padded Gambeson unlocks at Status `30`)*. |
+| **Leather Duster / Trench Hide** | 30 | 2 gp (2 L) | 486 gp (4 Roy, 8 N, 6 L) | 1,506 gp (1 Pr, 5 Roy, 6 L) | 6,306 gp (6 Pr, 3 Roy, 6 L) | +1 / +3 | –1 / — | 1 | Cured Ebon/Gildrod leather; rugged, oil-treated Neither hide. |
+| **Constable Studded Vest** | 35 | 3 gp (3 L) | 489 gp (4 Roy, 8 N, 9 L) | 1,509 gp (1 Pr, 5 Roy, 9 L) | 6,309 gp (6 Pr, 3 Roy, 9 L) | +2 / +3 | –1 / — | 1 | Boiled leather reinforced with hardened Niracrest studs. |
+| **Chain Shirt / Wire Hauberk** | 40 | 5 gp (5 L) | 495 gp (4 Roy, 9 N, 5 L) | 1,515 gp (1 Pr, 5 Roy, 1 N, 5 L) | 6,315 gp (6 Pr, 3 Roy, 1 N, 5 L) | +2 / +2 | –1 / — | 1 | Interlocking Niracrest/Mitheral wire links worn under tunics. |
+| **Steel Breastplate (King's Guard)** | 50 | 8 gp (8 L) | 504 gp (5 Roy, 4 L) | 1,524 gp (1 Pr, 5 Roy, 2 N, 4 L) | 6,324 gp (6 Pr, 3 Roy, 2 N, 4 L) | +4 / +1 | –2 / –5 ft | 2 | Fluted Niracrest or feather-light Mitheral breastplate. |
+| **Neither Heavy Hazmat Suit** | 50 | 15 gp (1 N, 5 L) | 525 gp (5 Roy, 2 N, 5 L) | 1,545 gp (1 Pr, 5 Roy, 4 N, 5 L) | 6,345 gp (6 Pr, 3 Roy, 4 N, 5 L) | +4 / +0 | –3 / –10 ft | 3 | Leaded canvas with integrated brass rebreather and Niracrest plates. |
+| **Full Plate Harness (Heavy Infantry)** | 65 | 30 gp (3 N) | 570 gp (5 Roy, 7 N) | 1,590 gp (1 Pr, 5 Roy, 9 N) | 6,390 gp (6 Pr, 3 Roy, 9 N) | +6 / +0 | –3 / –10 ft | 4 | Complete articulated knight/infantry suit of articulated Niracrest/Mitheral. |
+| **Reinforced Riot Shield (Tower Shield)** | 45 | 10 gp (1 N) | 135 gp (1 Roy, 3 N, 5 L) | — | 3,210 gp (3 Pr, 2 Roy, 1 N) | +2 (+4 Raise)| –2 / –5 ft | 4 | Heavy sheet with vision slit and gunport (+1 or +2 Shield hardness). |
 
 ---
 

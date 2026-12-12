@@ -83,6 +83,19 @@
 | 8 | +110 gp | 6 / +2 | 6 / +2 | 8 / +5 | +8 | — |
 | 9 | +130 gp | 7 / +2 | 7 / +2 | 9 / +5 | +9 | — |
 | 10 | +150 gp | 8 / +3 | 8 / +3 | 10 / +6 | +10 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Noble's **Class Floor** if Status is lost; high-Status Nobles unlock Salon Weave, Fair Steel Rapiers, and Ceremonial Plate via **Status**.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Dagger, Walking Sword-Cane, Hand Crossbow | Padded, Leather | Wooden Buckler | — | — |
+| **2** | — | — | — | — | **Weapon:** Salon & Dueling Mods *(balanced hilts, concealed scabbards; Fair Steel limits apply)* |
+| **3** | Dueling Sword, Standard Crossbow | — | Steel Buckler | — | **Armor:** Tailored Comfort & Salon Linings \| **Defensive:** Concealed Sleeve Buckler |
+| **5** | Fair Steel Dueling Rapier *(Spire open carry still requires Sword Rights)* | Tailored Armored Frock Coat | Steel Parrying Buckler, Tier 1 Reactive Deflector | — | — |
+| **6** | — | — | — | — | **Weapon:** Master Dueling / Disarm Mods \| **Defensive:** Concealed Tier 2 Deflector Mods |
+| **7** | Neither Force Dueling Pistol | — | High-Spire Electrostatic Deflector | Small Weapon Cartridges | **Armor:** Concealed Weave & Hazard Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Salon / Precision Mods |
 ---
 
 ## 3. Class Feats (Focused & Cross-Sphere)

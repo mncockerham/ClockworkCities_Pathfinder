@@ -70,6 +70,19 @@
 | 8 | +10 gp | 8 / +4 | 8 / +5 | 7 / +2 | +0 | — |
 | 9 | +10 gp | 9 / +5 | 9 / +5 | 8 / +2 | +0 | — |
 | 10 | +15 gp | 10 / +5 | 10 / +6 | 9 / +3 | +0 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Pugilist's **Class Floor** if Status is lost; rare-material tiers apply directly to unarmed handwraps/knuckles and concealed weave.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Brass Knuckles / Weighted Gloves, Club / Constable Truncheon, Staff, Dagger | Padded, Leather | — | — | — |
+| **2** | — | — | — | — | **Weapon:** Handwrap & Knuckle Mods *(weighted wraps, iron studs, grip tape)* |
+| **3** | Light Mace, Handaxe | Studded Leather | Wooden Buckler | — | **Armor:** Flexible / Concealed Padding \| **Defensive:** Forearm Bracer / Buckler |
+| **5** | — | Tailored Armored Frock Coat | Steel Parrying Buckler | — | — |
+| **6** | — | — | — | — | **Weapon:** Impact / Kinetic Knuckle Mods \| **Defensive:** Reinforced Parrying Bracer |
+| **7** | — | — | — | — | **Armor:** Reinforced Weave & Mobility Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Unarmed / Shock-Knuckle Modules |
 ---
 
 ## 3. Class Feats

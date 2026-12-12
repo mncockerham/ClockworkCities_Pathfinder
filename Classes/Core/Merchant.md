@@ -82,6 +82,19 @@
 | 8 | +135 gp | 6 / +2 | 6 / +2 | 8 / +5 | +8 | — |
 | 9 | +155 gp | 7 / +2 | 7 / +2 | 9 / +5 | +9 | — |
 | 10 | +180 gp | 8 / +3 | 8 / +3 | 10 / +6 | +10 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Merchant's **Class Floor** if Status is lost; Wall Merchants and Factors unlock higher gear via **Status**.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Dagger, Club / Constable Truncheon, Walking Sword-Cane, Hand Crossbow | Padded, Leather | Wooden Buckler | Standard Civil Cartridges | — |
+| **2** | — | — | — | — | **Weapon:** Concealable & Commercial Self-Defense Mods |
+| **3** | Shortsword, Standard Crossbow | — | Steel Buckler | Single-Shot Contact Taser, Discharge Stun Grenade | **Armor:** Tailored Travel & Weather Linings \| **Defensive:** Strapped Buckler |
+| **5** | Neither Arc Pocket Emitter, Repeating Hand Crossbow | Tailored Armored Frock Coat | Tier 1 Reactive Deflector | Small Weapon Cartridges, Ergonomic Resilient Shock Harness | — |
+| **6** | — | — | — | — | **Weapon:** Quick-Draw / Commercial Gadget Mods \| **Defensive:** Concealed Tier 2 Deflector Mods |
+| **7** | Neither Service Arc Pistol | — | High-Spire Electrostatic Deflector | — | **Armor:** Concealed Weave & Transit Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Commercial / Capacitive Mods |
 ---
 
 ## 3. Class Feats (Focused & Cross-Sphere)

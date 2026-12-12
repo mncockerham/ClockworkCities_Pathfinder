@@ -80,6 +80,19 @@
 | 8 | +15 gp | 7 / +3 | 7 / +4 | 8 / +4 | +0 | — |
 | 9 | +20 gp | 8 / +4 | 8 / +5 | 9 / +5 | +0 | — |
 | 10 | +25 gp | 9 / +4 | 9 / +5 | 10 / +5 | +0 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Survivor's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Dagger / Boot Stiletto, Shortsword, Brass Knuckles, Club, Hand Crossbow, Shortbow | Padded, Leather | Wooden Buckler | — | — |
+| **2** | — | — | — | — | **Weapon:** Concealable & Ambush Mods *(blackened blades, spring-sheaths)* |
+| **3** | Walking Sword-Cane, Gauntlet / Wrist Crossbow, Collapsible Takedown Bow | Studded Leather | — | Single-Shot Contact Taser, Discharge Stun Grenade | **Armor:** Silent / Dark-Cloak Linings \| **Defensive:** Concealed Sleeve Buckler |
+| **5** | Repeating Hand Crossbow, Neither Arc Pocket Emitter | Tailored Armored Frock Coat | Steel Parrying Buckler | Small Weapon Cartridges, Pneumatic Dart Pistol | — |
+| **6** | — | — | — | — | **Weapon:** Backstabber / Toxin-Channel Mods |
+| **7** | — | — | Masterwork Parrying Buckler | — | **Armor:** Shadow-Weave & Quick-Release Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Precision / Ambush Mods |
 ---
 
 ## 3. Class Feats

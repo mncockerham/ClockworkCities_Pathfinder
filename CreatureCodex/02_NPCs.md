@@ -60,7 +60,7 @@ These tags represent an NPC's conditioning, combat seasoning, and institutional 
   - *Stat Block & Character Sheet Limits:*
     - **Reduced Attribute Boosts:** They receive only **half the normal attribute boosts** at character creation and level advancement (typically 2 boosts instead of 4 at milestone levels, favoring mental/technical attributes).
     - **Hit Point Progression Cap:** They do **not** gain Constitution modifier bonuses to their maximum Hit Points when leveling up. Regardless of their class base HP, they gain only a flat **+2 Hit Points per level** beyond 1st level.
-    - **Proficiency Ceiling:** Their combat training rarely exceeds civilian self-defense; they cannot advance beyond **Trained** in weapons or armor, regardless of class level.
+    - **Proficiency Split (Full Non-Combat, Half Combat):** Non-combat trade and professional skills use **full standard PWL proficiency** (`Trained +2`, `Expert +4`, `Master +6`, `Legendary +8`). Any **combat skills and proficiencies** align with `[Tough]` Retainers and grant only **1/2 the normal value** (`Trained +1`, `Expert +2`, `Master +3`, `Legendary +4`), **except Untrained/Unskilled which stays at `-2`**; additionally, they cannot advance beyond **Trained (`+1`)** in weapons or armor, regardless of class level.
     - **No Combat Reactions:** They lack seasoned battlefield reflexes and **cannot use combat reactions** (such as *Reactive Strike* or defensive parries) triggered by hostile movements or attacks.
     - **Physical Feat Restrictions:** They should **seldom have feats** that increase physical statistics, raw toughness, athletic endurance, or martial reflexes (such as *Toughness*, *Diehard*, or reactive counters), reflecting an unconditioned body.
   - *Situational Mechanics:*

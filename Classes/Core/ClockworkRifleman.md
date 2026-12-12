@@ -78,6 +78,20 @@
 | 8 | +10 gp | 7 / +3 | 7 / +3 | 6 / +2 | +0 | 8 / +5 |
 | 9 | +10 gp | 8 / +4 | 8 / +4 | 7 / +2 | +0 | 9 / +6 |
 | 10 | +15 gp | 9 / +4 | 9 / +4 | 8 / +3 | +0 | 10 / +6 |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Clockwork Rifleman's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Neither Arc Pocket Emitter, Neither Service Arc Pistol, Neither Service Arc Rifle, Hand Crossbow, Standard Crossbow, Dagger *(Elven Coat/Dueling Pistol in Aither)* | Padded, Leather | Wooden Buckler | Small / Medium / Large Weapon Cartridges | — |
+| **2** | Neither Twin-Arc Pistol, Neither Shock Cannon / Pulse Blunderbuss, Neither Revolving Arc Pistol, Neither Twin-Arc Rifle | — | — | — | **Weapon:** Basic Ballistic & Barrel Mods *(optics, recoil buffers, quick-eject breeches)* |
+| **3** | Neither Force Dueling Pistol, Neither Slide Pulse Pistol, Neither Precision Arc Lance, Neither Force Breaker | Studded Leather, Hide | — | Kinetic Recoil Dampener | **Armor:** Recoil-Braced & Weather Linings \| **Defensive:** Quick-Strap Buckler |
+| **4** | Neither Heavy Arc Arquebus | — | — | — | **Weapon:** Stepped Capacitive / Elemental Coils *(+1/+2)* |
+| **5** | — | Chain Shirt, Scale Mail | Steel Buckler | — | — |
+| **6** | — | — | — | — | **Weapon:** Advanced Multi-Channel & Stabilizer Mods \| **Defensive:** Shock-Grounded Buckler |
+| **7** | — | — | — | — | **Armor:** Ballistic / Grounded Weave Linings |
+| **8** | — | — | — | — | **Weapon:** Full Overcharge / Elemental Barrel Modules *(`+1d6` + crit)* |
 ---
 
 ## 3. Class Feats

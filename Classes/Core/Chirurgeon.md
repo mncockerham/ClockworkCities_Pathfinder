@@ -136,6 +136,19 @@ Under your direct clinical care during camp rest with **No Strenuous Activity** 
 | 8 | +15 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
 | 9 | +15 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
 | 10 | +20 gp | 8 / +3 | 8 / +3 | 10 / +6 | +7 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Chirurgeon's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Dagger *(Surgical Scalpel)*, Staff, Hand Crossbow | Padded, Leather | Wooden Buckler | Standard Civil Cartridges | — |
+| **2** | — | — | — | Pneumatic Auto-Injector Syringe, Biochemical Filter Respirator | **Weapon:** Anatomical & Syringe-Tipped Mods *(bleed/toxin channels)* |
+| **3** | Standard Crossbow, Walking Sword-Cane | — | — | Pneumatic Dart Pistol, Protection Suit (Resist 1) | **Armor:** Sterile & Bio-Sealed Linings \| **Defensive:** Clean-Coat Bracer |
+| **5** | — | Tailored Armored Frock Coat, Neither Heavy Hazmat Suit | Tier 1 Reactive Deflector | Precision Syringe-Rifle, Protection Suit (Resist 2) | — |
+| **6** | — | — | — | — | **Weapon:** Biochemical / Sedative Delivery Mods \| **Defensive:** Bio-Filtered Deflector |
+| **7** | — | — | — | — | **Armor:** Hermetic Clinical Linings |
+| **8** | — | — | — | Hermetic Hazmat Enclosure (Resist 3+) | **Weapon:** Apex Anatomical / Catalytic Modules |
 ---
 
 ## 3. Class Feats

@@ -83,6 +83,19 @@
 | 8 | +60 gp | 7 / +3 | 8 / +4 | 7 / +4 | +0 | — |
 | 9 | +70 gp | 8 / +4 | 9 / +5 | 8 / +5 | +0 | — |
 | 10 | +80 gp | 9 / +4 | 10 / +5 | 9 / +5 | +0 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Rake's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Dagger / Boot Stiletto, Shortsword, Walking Sword-Cane, Hand Crossbow | Padded, Leather | Wooden Buckler | — | — |
+| **2** | — | — | — | — | **Weapon:** Finesse & Dueling Mods *(balanced hilts, disarm hooks, quick-draw sheaths)* |
+| **3** | Dueling Sword, Light Mace | Studded Leather | Steel Buckler | — | **Armor:** Acrobatic & Salon-Tailored Linings \| **Defensive:** Parrying Buckler Mods |
+| **5** | Fair Steel Dueling Rapier *(Spire open carry still requires Sword Rights)*, Officer's Sabre | Tailored Armored Frock Coat | Steel Parrying Buckler | — | — |
+| **6** | — | — | — | — | **Weapon:** Panache / Precision Riposte Mods \| **Defensive:** Concealed Sleeve-Guard Mods |
+| **7** | Neither Force Dueling Pistol | — | Masterwork Parrying Buckler, Tier 1 Reactive Deflector | Small Weapon Cartridges | **Armor:** Feather-Light Salon Weave Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Duelist / Kinetic Foil Mods |
 ---
 
 ## 3. Class Feats

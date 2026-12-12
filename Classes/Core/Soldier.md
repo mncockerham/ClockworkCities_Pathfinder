@@ -76,6 +76,19 @@
 | 8 | +10 gp | 8 / +5 | 8 / +5 | 6 / +2 | +0 | 6 / +3 |
 | 9 | +10 gp | 9 / +5 | 9 / +5 | 7 / +2 | +0 | 7 / +4 |
 | 10 | +15 gp | 10 / +6 | 10 / +6 | 8 / +3 | +0 | 8 / +4 |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Soldier's **Class Floor** if Status is lost; **Accelerated Heavy Armor** reflects regimental campaign issue (still banned for daily civil Spire wear).*
+
+| Level | Weapons *(Always Available)* | Armor *(Accelerated)* | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Shortsword, Spear, Handaxe, Warhammer, Constable Truncheon, Dagger, Shortbow | Padded, Leather, Studded Leather, Scale Mail, Chain Shirt | Wooden Shield, Basic Steel Shield | — | — |
+| **2** | — | — | — | — | **Weapon:** Martial Melee Mods *(weighted pommels, serrated edges, grips)* |
+| **3** | Broadsword / Arming Sword, Battle Axe, Longspear, Longsword, Standard Crossbow | Chain Mail, Splint Mail | Constable / Reinforced Riot Shield | — | **Armor:** Reinforced Plate & Padding \| **Defensive:** Shield Boss / Reinforcement |
+| **5** | Trench Breaker Halberd, Greatsword / Zweihänder, Greataxe, Heavy Arbalest Crossbow | Steel Breastplate, Half Plate | Reinforced Steel Shield, Heavy Tower Shield | — | — |
+| **6** | — | — | — | — | **Weapon:** Heavy Impact / Cleave Mods \| **Defensive:** Heavy Phalanx / Tower Mods |
+| **7** | — | Full Plate Harness | Heraldic Pavise | — | **Armor:** Articulated / Bulwark Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Martial / Kinetic Edge Mods |
 ---
 
 ## 3. Class Feats

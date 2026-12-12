@@ -81,6 +81,19 @@
 | 8 | +15 gp | 8 / +5 | 8 / +5 | 6 / +2 | +0 | — |
 | 9 | +15 gp | 9 / +5 | 9 / +5 | 7 / +2 | +0 | — |
 | 10 | +20 gp | 10 / +6 | 10 / +6 | 8 / +3 | +0 | — |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the WarRider's **Class Floor** if Status is lost; **Accelerated Heavy Armor** supports frontline cavalry & cuirassier roles (still banned for daily civil Spire wear).*
+
+| Level | Weapons *(Always Available)* | Armor *(Accelerated)* | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Spear, Longspear, Broadsword / Arming Sword, Warhammer, Shortbow, Dagger | Padded, Leather, Studded Leather, Scale Mail, Chain Shirt | Wooden Shield, Basic Steel Shield | — | — |
+| **2** | — | — | — | — | **Weapon:** Cavalry & Saddle-Braced Mods *(lance rests, lanyard grips)* |
+| **3** | Cavalry Sabre, Glaive, Flail / Billhook, Orcish War Bow / Composite Longbow, Hand Crossbow | Chain Mail, Splint Mail | Steel Buckler | — | **Armor:** Riding-Split Plate & Weather Linings \| **Defensive:** Strapped Cavalry Shield |
+| **5** | Officer's Sabre, Trench Breaker Halberd, Repeating Hand Crossbow, Neither Service Arc Pistol | Steel Breastplate, Half Plate | Reinforced Steel Shield | Small Weapon Cartridges | — |
+| **6** | — | — | — | — | **Weapon:** Heavy Charge / Impact Mods \| **Defensive:** Barded / Shock-Braced Shield |
+| **7** | — | Full Plate Harness | — | — | **Armor:** Cuirassier Articulated Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Cavalry / Momentum Mods |
 ---
 
 ### A. The Three Rider's Doctrines (Choose One at 1st Level)

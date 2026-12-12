@@ -84,6 +84,19 @@
 | 8 | +10 gp | 7 / +3 | 8 / +4 | 7 / +4 | +3 | 6 / +2 |
 | 9 | +10 gp | 8 / +4 | 9 / +5 | 8 / +5 | +3 | 7 / +2 |
 | 10 | +15 gp | 9 / +4 | 10 / +5 | 9 / +5 | +4 | 8 / +3 |
+
+### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
+*Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Scout's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
+
+| Level | Weapons *(Always Available)* | Armor | Defensive | Clockwork | Attachment Types *(By Slot)* |
+|:---:|---|---|---|---|---|
+| **1** | Handaxe, Light Pick, Spear, Shortsword, Dagger, Shortbow, Longbow | Padded, Leather | Wooden Buckler | — | — |
+| **2** | — | — | — | — | **Weapon:** Outland & Sapper Mods *(serrated blades, weatherproof strings)* |
+| **3** | Heavy Mining Pick, Battle Axe, Collapsible Takedown Bow, Orcish War Bow / Composite Longbow, Standard Crossbow | Studded Leather, Hide | — | Biochemical Filter Respirator, Subterranean Acoustic Scanner, Protection Suit (Resist 1) | **Armor:** Camouflage & Neither-Weather Linings \| **Defensive:** Quick-Strap Buckler |
+| **5** | Combat / Ratchet Crossbow, Heavy Arbalest Crossbow | Chain Shirt, Scale Mail, Neither Heavy Hazmat Suit | Steel Buckler | Protection Suit (Resist 2) | — |
+| **6** | — | — | — | — | **Weapon:** Armor-Piercing / Beast-Slayer Mods |
+| **7** | Compound Greatbow | — | — | — | **Armor:** Silent-Joint & Outland Sealed Linings |
+| **8** | — | — | — | — | **Weapon:** Apex Outland / Elemental Edge Mods |
 ---
 
 ## 3. Class Feats

@@ -483,9 +483,9 @@ def build_primer(date_str: str) -> Path:
     )
     r_lt.font.size = Pt(6.5); r_lt.font.color.rgb = RGB_MUTED
 
-    out_dir = REPO_ROOT / "Output" / f"date{date_str}"
+    out_dir = REPO_ROOT / "Output" / "latest"
     out_dir.mkdir(parents=True, exist_ok=True)
-    out_path = out_dir / f"Clockwork_StartHere_PlayersPrimer_{date_str}.docx"
+    out_path = out_dir / "Clockwork_StartHere_PlayersPrimer.docx"
     doc.save(str(out_path))
     return out_path
 

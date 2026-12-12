@@ -310,8 +310,12 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
         ["Healing.md", "TheNeither.md", "SocialClassAndCorruptionRules.md", "ResourcesAndWealth.md"],
     )
     p4_files = order_with_priority(
-        discover_md_files(rules_root / "04_EquipmentAndTech"),
         [
+            x for x in discover_md_files(rules_root / "04_EquipmentAndTech")
+            if "equipmentlists" not in {part.lower() for part in x[0].parts}
+        ],
+        [
+            "MasterEquipmentList.md",
             "EquipmentCatalog.md",
             "Tier1_WarrensAndOutcasts.md",
             "Tier2_FreeCitizensAndLaborers.md",
@@ -2196,8 +2200,11 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    out_dir = REPO_ROOT / "Output" / f"date{args.date}"
-    out_dir.mkdir(parents=True, exist_ok=True)
+    latest_dir = REPO_ROOT / "Output" / "latest"
+    latest_dir.mkdir(parents=True, exist_ok=True)
+    md_dir = REPO_ROOT / "Output" / f"date{args.date}"
+    if not args.no_md:
+        md_dir.mkdir(parents=True, exist_ok=True)
     try:
         dt = datetime.strptime(args.date, "%Y%m%d")
         date_label = dt.strftime("%B %d, %Y").replace(" 0", " ")
@@ -2215,8 +2222,8 @@ def main() -> None:
     for key in targets:
         book = manifests[key]
         base_stem = Path(book["filename"]).stem
-        dated_filename = f"{base_stem}_{args.date}.docx"
-        print(f"Building {dated_filename}...")
+        docx_filename = f"{base_stem}.docx"
+        print(f"Building {docx_filename}...")
         doc = create_styled_document(book, date_label)
         renderer = MarkdownDocxRenderer(doc, svg_map)
         add_cover_page(doc, book, date_label)
@@ -2238,13 +2245,13 @@ def main() -> None:
                 )
                 chapter_num += 1
 
-        out_path = out_dir / dated_filename
+        out_path = latest_dir / docx_filename
         try:
             doc.save(str(out_path))
         except PermissionError:
             rev = 2
             while True:
-                alt_path = out_dir / f"{base_stem}_{args.date}_v{rev}.docx"
+                alt_path = latest_dir / f"{base_stem}_v{rev}.docx"
                 if not alt_path.exists():
                     out_path = alt_path
                     break
@@ -2255,7 +2262,7 @@ def main() -> None:
                 except PermissionError:
                     rev += 1
             print(
-                f"  [NOTE] '{dated_filename}' is currently open/locked (e.g., in Word); "
+                f"  [NOTE] '{docx_filename}' is currently open/locked (e.g., in Word); "
                 f"saving to '{out_path.name}' instead."
             )
             doc.save(str(out_path))
@@ -2273,7 +2280,7 @@ def main() -> None:
         issues = verify_docx_orc_and_quality(out_path)
         if issues:
             any_failures = True
-            print(f"  [ORC & LEGAL VERIFY: FAIL] {len(issues)} issue(s) found in {dated_filename}:")
+            print(f"  [ORC & LEGAL VERIFY: FAIL] {len(issues)} issue(s) found in {docx_filename}:")
             for iss in issues:
                 print(f"    - {iss}")
         else:
@@ -2283,7 +2290,7 @@ def main() -> None:
             )
 
         if not args.no_md:
-            out_md_path = out_dir / f"{base_stem}_{args.date}.md"
+            out_md_path = md_dir / f"{base_stem}_{args.date}.md"
             export_compiled_markdown(book, date_label, out_md_path)
             md_kb = out_md_path.stat().st_size / 1024.0
             print(f"  [SAVED MD] {out_md_path} ({md_kb:,.1f} KB)")
