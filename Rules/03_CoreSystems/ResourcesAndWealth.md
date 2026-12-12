@@ -102,6 +102,7 @@ Each equipment slot uses **two separate `1–10` numbers: `Item / Quality`**:
   - **Status `5–10` (Edge Cost `1`):** May swap only **`Q1` mundane items** locally; enhanced or higher-Quality gear cannot be freely swapped without a patron or black-market broker.
   - **Status `15–25` (Edge Cost `2`):** May swap **`Q1–Q2` items** within your home ward; higher-Quality swaps require downtime effort or a sponsor.
   - *(Being employed as a higher-Status PC's **Servant or Retainer**—or serving as a **Military Recruit** assigned with higher-rank military members—immediately waives these restrictions and grants full patron/unit armory access.)*
+- **Slot-Free Low-Status Mundane Gear (`Item Status ≤ Your Status − 20`):** Any **unmodified, non-NeitherTeck, non-enhanced** item whose Status requirement is **20 or more points lower than your Status** does **not** require a gear slot, so long as you can reasonably wear or travel with it.
 - **The 3 Base Slots (Plus Class `Other` Where Listed):**
   - **Base Defence (`1` Item Only):** A **single** defensive item—`1` Armor suit, **or** `1` Shield, **or** `1` Reactive Defense Device. If a character wants **both** Armor and a Shield (or Armor and a Reactive Defense Device), the second item must occupy their **`Other`** slot *(still following the Third-Item rule: never equip both a Shield and a Reactive Defense Device at the same time)*.
   - **Offence (`1` Slot):** Primary Weapon *(melee, ranged, or unarmed handwraps/knuckles)*.

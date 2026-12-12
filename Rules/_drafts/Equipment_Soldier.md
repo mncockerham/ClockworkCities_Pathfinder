@@ -1,6 +1,7 @@
 # Soldier — Base Gear Sheet `[PROTOTYPE]`
 
 > *Enhancements & Modifications: **[Enhancements_Martial.md](Enhancements_Martial.md)**. General rules live in the core Status & Equipment Rules.*
+> **Slot-Free Low-Status Mundane Gear:** Any unmodified, non-NeitherTeck, non-enhanced item whose listed Status is **20 or more points below your Status** (`Item Status ≤ Your Status − 20`) **does not require a gear slot**, so long as you can reasonably wear or travel with it.
 
 ---
 
@@ -36,11 +37,13 @@
 | **0** | Shoddy Padded Coat | `+1` | `+3` | `0` | `0` | `+0` | L | Cloth | Shoddy (`–2` AC), Comfort |
 | **10** | Shoddy Leather | `+1` | `+4` | `–1` | `0` | `+0` | 1 | Leather | Shoddy (`–2` AC) |
 | **20** | Shoddy Hide | `+3` | `+2` | `–2` | `–5 ft` | `+2` | 2 | Leather | Shoddy (`–2` AC) |
-| **30** | Studded Leather | `+2` | `+3` | `–1` | `0` | `+1` | 1 | Leather | — |
+| **30** | Civil Leather / Padded Livery Coat | `+1` | `+4` | `–1` | `0` | `+0` | 1 | Leather | Styled as civil wear *(Spire-legal daily wear)* |
+| **30** | Studded Leather | `+2` | `+3` | `–1` | `0` | `+1` | 1 | Leather | — *(banned in Civil Spire daily wear)* |
 | **30** | Scale Mail | `+3` | `+2` | `–2` | `–5 ft` | `+2` | 2 | Composite | — |
 | **40** | Chain Mail | `+4` | `+1` | `–2` | `–5 ft` | `+3` | 2 | Chain | Flexible, Noisy |
 | **40** | Splint Mail | `+5` | `+1` | `–3` | `–10 ft` | `+3` | 3 | Plate | Noisy |
 | **50** | Chain Shirt | `+2` | `+3` | `–1` | `0` | `+1` | 1 | Chain | Flexible, Noisy |
+| **60** | Tailored Armored Frock Coat | `+1` | `+3` | `0` | `0` | `+0` | L | Cloth | **Concealable**, Comfort *(Spire-legal daily wear)* |
 | **60** | Breastplate | `+4` | `+1` | `–2` | `–5 ft` | `+3` | 2 | Plate | — |
 | **70** | Half Plate | `+5` | `+1` | `–3` | `–10 ft` | `+3` | 3 | Plate | Articulated |
 | **80** | Bespoke Articulated Cuirass | `+4` | `+1` | `–1` | `–5 ft` | `+2` | 1 | Plate | Comfort, `–1` Bulk |
@@ -50,7 +53,7 @@
 | Status | Item | AC / Effect | Hardness | HP (BT) | Bulk | Traits / Notes |
 |:---:|---|:---:|:---:|:---:|:---:|---|
 | **0** | Shoddy Scrap Buckler | `+1` AC Raised | 2 | 4 (2) | L | Shoddy (`–2`), half HP |
-| **10–20** | Shoddy Wooden Shield | `+2` AC Raised | 3 | 6 (3) | 1 | Shoddy (`–2`), half HP |
+| **10** | Shoddy Wooden Shield | `+2` AC Raised | 3 | 6 (3) | 1 | Shoddy (`–2`), half HP |
 | **30** | Wooden Shield | `+2` AC Raised | 3 | 12 (6) | 1 | Standard |
 | **40** | Basic Steel Shield | `+2` AC Raised | 5 | 20 (10) | 1 | Standard |
 | **40** | Constable Riot Shield | `+2` (`+4` Cover) | 5 | 20 (10) | 4 | Tower Shield |
@@ -62,7 +65,7 @@
 ## 4. Other
 | Status | Item | Bulk | Effect / Notes |
 |:---:|---|:---:|---|
-| **0–20** | Shoddy Field Pack & Rope | 1 | Crude rope, flint, oilskin scrap |
+| **0** | Shoddy Field Pack & Rope | 1 | Crude rope, flint, oilskin scrap |
 | **30** | Neither Breather Mask | L | `+1` item bonus vs. airborne Neither fumes |
 | **40** | Grappling Hook & Steel Cable (50 ft) | 1 | Vertical spire / wall scaling |
 | **50** | Biochemical Filter Respirator | L | Immune to ambient Neither fog; `+2` vs. inhaled poisons |
@@ -74,7 +77,7 @@
 ## 5. Consumables
 | Status | Item | Lv | Effect / Notes |
 |:---:|---|:---:|---|
-| **0–20** | Crude Bandages & Field Rations | 1 | Minimal scavenged first aid |
+| **0** | Crude Bandages & Field Rations | 1 | Minimal scavenged first aid |
 | **30** | Minor Vigor Serum / Signal Flares | 1–2 | Basic stamina / cloud-sea signaling |
 | **40** | Neutralizing Tincture (Minor) | 2 | Counter-toxin / Neither purge |
 | **50** | Adrenal Resuscitation Cocktail (Lesser) | 5 | Combat stabilization / Regular HP recovery |
