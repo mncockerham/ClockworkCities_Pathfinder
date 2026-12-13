@@ -19,6 +19,7 @@ from typing import List, Tuple
 TOOLS_DIR = Path(__file__).resolve().parent
 REPO_ROOT = TOOLS_DIR.parent
 MASTER_MD = REPO_ROOT / "Rules" / "04_EquipmentAndTech" / "MasterEquipmentList.md"
+ATTACHMENTS_MD = REPO_ROOT / "Rules" / "04_EquipmentAndTech" / "MasterAttachmentsList.md"
 EXPEDITION_MD = REPO_ROOT / "Rules" / "04_EquipmentAndTech" / "EquipmentLists" / "Generic_ExpeditionPriceList.md"
 LATEST_DIR = REPO_ROOT / "Output" / "latest"
 
@@ -89,6 +90,9 @@ def column_widths_for(headers: List[str]) -> Tuple[List[float], Tuple[int, ...],
     if n == 5 and "min status" in h_lower[0]:
         return [0.62, 0.45, 2.00, 0.75, 3.88], (0, 2), (0, 1, 3)
 
+    if n == 5 and h_lower[0] == "level" and "category" in h_lower[1]:
+        return [0.42, 1.55, 1.85, 0.72, 3.16], (0, 2), (0, 3)
+
     if n == 5 and h_lower[0] == "level":
         return [0.50, 1.85, 1.85, 1.75, 1.75], (0,), (0,)
 
@@ -107,11 +111,12 @@ def column_widths_for(headers: List[str]) -> Tuple[List[float], Tuple[int, ...],
 
 def build_equipment_outputs(date_str: str) -> Tuple[Path, Path]:
     """Build Output/latest/EquipmentList.docx and Output/dateYYYYMMDD/EquipmentList.md."""
-    master_text = MASTER_MD.read_text(encoding="utf-8").strip()
-    combined_md = master_text
+    parts = [MASTER_MD.read_text(encoding="utf-8").strip()]
+    if ATTACHMENTS_MD.exists():
+        parts.append(ATTACHMENTS_MD.read_text(encoding="utf-8").strip())
     if EXPEDITION_MD.exists():
-        exp_text = EXPEDITION_MD.read_text(encoding="utf-8").strip()
-        combined_md = f"{master_text}\n\n---\n\n{exp_text}\n"
+        parts.append(EXPEDITION_MD.read_text(encoding="utf-8").strip())
+    combined_md = "\n\n---\n\n".join(parts) + "\n"
 
     # 1. Write dated .md reference snapshot
     md_dir = REPO_ROOT / "Output" / f"date{date_str}"

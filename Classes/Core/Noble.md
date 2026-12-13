@@ -58,7 +58,7 @@
 | 1 | Aristocratic Pedigree | `[Player Core p.97]` | **Replaced (Muse)** | Your lineage, political faction, and cultural focus:<br>• **Privy Councilor:** Master of municipal law, zoning charters, and crown decrees (Society/Legal Lore).<br>• **University Chancellor:** Benefactor of scientific expeditions, libraries, and archeological digs (Academia Lore/Scholarship).<br>• **Patron of the High Arts:** Cultivator of grand opera, painting, architecture, and high salon culture (Performance/Art Lore).<br>• **Landed Scion (High Aither):** Ancient bloodline with private estate holdings, estate ammunition warrants, and sovereign retainers (Diplomacy/Heraldry). |
 | 1 | Sovereign Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Non-magical commands of aristocratic authority and unshakeable poise:<br>• ***Imperial Poise*** (1 Action; replaces *Courageous Anthem*): You project sovereign confidence and high-status defiance. Allies within 60 feet who hear your voice gain a +1 status bonus to attack rolls, damage rolls, and saving throws against fear and mental effects for 1 round.<br>• ***Imperious Rebuke*** (1 Action; replaces *Rallying Anthem*): You command immediate discipline and defensive bearing; allies within 60 feet gain a +1 status bonus to AC and Reflex saves for 1 round. |
 | 1 | Sovereign Writs & Petitions | — | **New** | You carry royal influence. Once per day, you can issue an official petition, safe-conduct warrant, or legal requisition to bypass minor municipal inspections, obtain private library access, or command an audience with city aldermen without bureaucratic delays. |
-| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* High `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
+| **1** | **Class Resource Access (`Status OR Class`)** | `[ResourcesAndWealth.md §2]` | **New** | Add your Core Class `Share` & `Consumables` row below to your Starting Social row, and choose gear from `MasterEquipmentList.md` unlocked by **either** your **Status** or your **Class Equipment Access by Level** table (`Character Level ≥ Item Level`). |
 | 1 | Dueling Sword Exemption | `[WorldAndLaw p.5]` | **Canon Feature** | As an accredited Noble, you possess the exclusive legal privilege under Crown Law to **openly wear and draw dueling swords and rapiers** within all municipal wards. |
 | 1 | Noble Retinues | `[retainers.md]` | **New** | You command household subordinates supported entirely by your family house (zero wealth cost; untracked). You gain **+1 Bonus Retainer at Level 1 and +2 at Level 7** (on top of any Social Status retainers; max 1–2 active NPC retainers in field combat per `[retainers.md]`). Retainers are loyal to you, **built and played by the GM** (you may give **free voice orders** for the GM to implement), and never passively soak damage. You can also expend 1 retainer slot to grant **one (1) other PC** part-time employment in your house (`[retainers.md]`). |
 | 3 | High-Society Lore | `[Player Core p.99]` | **Replaced (Bardic Lore)** | You can use your aristocratic education to Recall Knowledge on any noble house, court scandal, crown treaty, artistic masterpiece, or academic thesis using your Noble Lore or Society. |
@@ -68,21 +68,21 @@
 | Capstone | Imperial Peerage | `[Player Core p.101]` | **New** | You stand at the right hand of the King or Privy Council. Common constables cannot arrest you without a direct King's Warrant, and your Sovereign Directives increase their status bonuses to +2. |
 
 
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* High `Share` and `Consumables`, full `Other` (`L`), `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
+### Share & Consumables Progression
+*Add your Core Class `Share` and `Consumables` bonus below to your Starting Social row (`ResourcesAndWealth.md §2.C`).*
 
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +15 gp | 1 / +0 | 1 / +0 | 1 / +1 | +1 | — |
-| 2 | +25 gp | 1 / +0 | 1 / +0 | 2 / +1 | +2 | — |
-| 3 | +35 gp | 1 / +0 | 1 / +0 | 3 / +2 | +3 | — |
-| 4 | +45 gp | 2 / +1 | 2 / +1 | 4 / +2 | +4 | — |
-| 5 | +60 gp | 3 / +1 | 3 / +1 | 5 / +3 | +5 | — |
-| 6 | +75 gp | 4 / +1 | 4 / +1 | 6 / +3 | +6 | — |
-| 7 | +90 gp | 5 / +2 | 5 / +2 | 7 / +4 | +7 | — |
-| 8 | +110 gp | 6 / +2 | 6 / +2 | 8 / +5 | +8 | — |
-| 9 | +130 gp | 7 / +2 | 7 / +2 | 9 / +5 | +9 | — |
-| 10 | +150 gp | 8 / +3 | 8 / +3 | 10 / +6 | +10 | — |
+| Level | Share | Consumables |
+|---:|---:|---:|
+| 1 | +15 gp | +1 |
+| 2 | +25 gp | +2 |
+| 3 | +35 gp | +3 |
+| 4 | +45 gp | +4 |
+| 5 | +60 gp | +5 |
+| 6 | +75 gp | +6 |
+| 7 | +90 gp | +7 |
+| 8 | +110 gp | +8 |
+| 9 | +130 gp | +9 |
+| 10 | +150 gp | +10 |
 
 ### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
 *Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Noble's **Class Floor** if Status is lost; high-Status Nobles unlock Salon Weave, Fair Steel Rapiers, and Ceremonial Plate via **Status**.*

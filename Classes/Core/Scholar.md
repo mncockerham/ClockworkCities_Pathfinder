@@ -81,21 +81,21 @@
   - **Tier 2 Social Advancement Track (Separate from Skill Increases):** Gain **5 Social Advancements** across Levels 1–10 (**every even level: `2, 4, 6, 8, 10`**, plus more via Capstone Mastery). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 3+, **Master** at Lv 6+, **Legendary** at Lv 10+; max 2 Legendary entries). May swap up to **3** entries per level-up.
 
 
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Other` (`L`), elevated `Share` & `Consumables`, `Defence`/`Offence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
+### Share & Consumables Progression
+*Add your Core Class `Share` and `Consumables` bonus below to your Starting Social row (`ResourcesAndWealth.md §2.C`).*
 
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +5 gp | 1 / +0 | 1 / +0 | 1 / +1 | +1 | — |
-| 2 | +5 gp | 1 / +0 | 1 / +0 | 2 / +1 | +1 | — |
-| 3 | +10 gp | 1 / +0 | 1 / +0 | 3 / +2 | +2 | — |
-| 4 | +15 gp | 2 / +1 | 2 / +1 | 4 / +2 | +2 | — |
-| 5 | +20 gp | 3 / +1 | 3 / +1 | 5 / +3 | +3 | — |
-| 6 | +25 gp | 4 / +1 | 4 / +1 | 6 / +3 | +3 | — |
-| 7 | +30 gp | 5 / +2 | 5 / +2 | 7 / +4 | +4 | — |
-| 8 | +35 gp | 6 / +2 | 6 / +2 | 8 / +5 | +5 | — |
-| 9 | +40 gp | 7 / +2 | 7 / +2 | 9 / +5 | +6 | — |
-| 10 | +50 gp | 8 / +3 | 8 / +3 | 10 / +6 | +7 | — |
+| Level | Share | Consumables |
+|---:|---:|---:|
+| 1 | +5 gp | +1 |
+| 2 | +5 gp | +1 |
+| 3 | +10 gp | +2 |
+| 4 | +15 gp | +2 |
+| 5 | +20 gp | +3 |
+| 6 | +25 gp | +3 |
+| 7 | +30 gp | +4 |
+| 8 | +35 gp | +5 |
+| 9 | +40 gp | +6 |
+| 10 | +50 gp | +7 |
 
 ### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
 *Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Scholar's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*

@@ -316,6 +316,7 @@ def build_book_manifests(include_drafts: bool = False) -> Dict[str, Dict[str, An
         ],
         [
             "MasterEquipmentList.md",
+            "MasterAttachmentsList.md",
             "EquipmentCatalog.md",
             "Tier1_WarrensAndOutcasts.md",
             "Tier2_FreeCitizensAndLaborers.md",

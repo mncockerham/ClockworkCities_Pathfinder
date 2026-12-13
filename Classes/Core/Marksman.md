@@ -49,7 +49,7 @@
 | **1** | **Hit Points** | `[Player Core p.138]` | **Unchanged** | **10 + Constitution modifier** per level (full martial durability and wider 3-Step Wound Thresholds per `[Healing.md]`). |
 | **1** | **Key Attribute** | `[Player Core p.138]` | **Unchanged** | **Dexterity** (or Strength for heavy compound bow / siege arbalest builds). |
 | **1** | **Active Surge AP Tier** | `[NeitherTeckRules.md §4]` | **New** | **Tier 0 (Dedicated Martials — Lowest AP):** **+0 Base AP** at Level 1 (+1 AP at Level 10). All Marksman class features and feats cost **0 AP**. |
-| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* `Defence`/`Offence`/`Other` (`L-1`), plus a dedicated **Ranged Bow / Crossbow Slot** in the final `Other` column (`L`, starting at `+3` Quality so Marksmen stay viable with full ranged arms). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
+| **1** | **Class Resource Access (`Status OR Class`)** | `[ResourcesAndWealth.md §2]` | **New** | Add your Core Class `Share` & `Consumables` row below to your Starting Social row, and choose gear from `MasterEquipmentList.md` unlocked by **either** your **Status** or your **Class Equipment Access by Level** table (`Character Level ≥ Item Level`). |
 | **1** | **Initial Proficiencies** | `[PC1 p.138 / G&G p.106]` | **Modified** | • **Perception:** Expert.<br>• **Saving Throws:** Expert in Fortitude and Reflex; Trained in Will.<br>• **Skills:** Trained in Acrobatics, Athletics, or Stealth, plus **3 + Int modifier** additional skills.<br>• **Attacks:** **Expert** in all simple and martial **Bows and Crossbows**; **Trained** in advanced Bows and Crossbows; **Trained** in all other simple and martial weapons and unarmed attacks.<br>• **Defenses:** Trained in light armor, medium armor, and unarmored defense.<br>• **Class DC:** Trained in Marksman class DC. |
 | **1** | **Starting Social Skills (`Understanding`) & Social Advancement** | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Outland Rangers & Frontier Forts*, *Crown Army Regiments & Wall Watch*), **Trade Guilds & Commercial Houses** (*Fletchers, Bowyers & Artisans*, *Caravan & Shipping Brokers*), or **Law Enforcement** (*Frontier Marshals*, *Ward Constabulary*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military**, **Law Enforcement**, **Labor Organizations** (*Subterranean Miners, Agricultural Combines, Caravan Teamsters*), **Trade Guilds**, or **Criminal Underworld** (*Warrens Rookeries, Smugglers, Bounty Hunters*).<br>• **Tier 4 Social Advancement Track:** Gain **3 Social Advancements** across Levels 1–10 (+ Capstone) (**every 3 levels: `3, 6, 9`**; **Expert** at Lv 4+, **Master** at Lv 8+; capped at **Master**). |
 | **1** | **Tension & Draw Mastery** | `[G&G p.107]` | **Modified** | Through compound cams, leaf-spring prods, and heavy draw conditioning, you gain a **+1 circumstance bonus to damage rolls with all Bows and Crossbows** (increases to **+2 at 7th level** with Weapon Specialization, and **+3 via Capstone Mastery**). In addition, you treat **Advanced Bows and Crossbows** (such as Repeating Crossbows and Compound Greatbows) as **Martial** weapons for proficiency. |
@@ -65,21 +65,21 @@
 | Capstone | **Marksman Mastery & Supreme Fletcher** | — | **New** | Marksman class DC increases to **Master**. Your daily batch of free Mechanical Trick Arrows/Bolts increases to **10 + half your level**, and their save DCs always use your Marksman class DC. |
 
 
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* `Defence`/`Offence`/`Other` (`L-1`), plus a dedicated **Ranged Bow / Crossbow Slot** in the final `Other` column (`L`, starting at `+3` Quality so Marksmen stay viable with full ranged arms). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
+### Share & Consumables Progression
+*Add your Core Class `Share` and `Consumables` bonus below to your Starting Social row (`ResourcesAndWealth.md §2.C`).*
 
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 1 / +3 |
-| 2 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 2 / +3 |
-| 3 | +0 gp | 2 / +1 | 2 / +1 | 2 / +0 | +0 | 3 / +3 |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 3 / +1 | +0 | 4 / +4 |
-| 5 | +5 gp | 4 / +2 | 4 / +2 | 4 / +1 | +0 | 5 / +4 |
-| 6 | +5 gp | 5 / +2 | 5 / +2 | 5 / +1 | +0 | 6 / +4 |
-| 7 | +10 gp | 6 / +3 | 6 / +3 | 6 / +2 | +0 | 7 / +5 |
-| 8 | +10 gp | 7 / +3 | 7 / +3 | 7 / +2 | +0 | 8 / +5 |
-| 9 | +10 gp | 8 / +4 | 8 / +4 | 8 / +2 | +0 | 9 / +6 |
-| 10 | +15 gp | 9 / +4 | 9 / +4 | 9 / +3 | +0 | 10 / +6 |
+| Level | Share | Consumables |
+|---:|---:|---:|
+| 1 | +0 gp | +0 |
+| 2 | +0 gp | +0 |
+| 3 | +0 gp | +0 |
+| 4 | +5 gp | +0 |
+| 5 | +5 gp | +0 |
+| 6 | +5 gp | +0 |
+| 7 | +10 gp | +0 |
+| 8 | +10 gp | +0 |
+| 9 | +10 gp | +0 |
+| 10 | +15 gp | +0 |
 
 ### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
 *Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Marksman's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*

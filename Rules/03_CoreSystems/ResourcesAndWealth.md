@@ -64,7 +64,7 @@ In the Great Spires of Clockwork Cities, personal pocket cash is secondary to in
 
 ---
 
-## 2. Unified Resource Access (`Item / Quality`), Stewardship, Writs & Decrees
+## 2. Unified Resource Access (`Status OR Class`), Stewardship, Writs & Decrees
 
 **No Personal Ownership (Group Stewardship):** True personal ownership is not a thing—possessions are **resources your sponsoring group (Family House, Trade Guild, Regiment, Collegium, or Syndicate) has granted you access to use**. Your baseline resource access is set by **Social Class** and **Character Class / Level**. **Writs** represent your group granting additional resources beyond that baseline, and your group can **add to, subtract from, or completely revoke any of these resources** whenever they feel justified to do so.
 
@@ -74,68 +74,60 @@ A character's equipment and spending resources represent **what they can reliabl
 > **Baseline Lifestyle Is Always Free & Automatic:**
 > Normal housing, daily meals, station-appropriate wardrobe, ward transit tolls, a legal `1d4` mundane utility knife, and a legal Fair Steel `1d6` dueling blade (if your Status grants Sword Rights) remain automatic and never consume slots. Standard Civil Spire carry and disarmament laws always apply.
 
-### A. How to Build Your Resource Line (`Item / Quality`)
+### A. How to Build Your Resource Line (`Status OR Class`)
 
-Each equipment slot uses **two separate `1–10` numbers: `Item / Quality`**:
-
-1. **Copy your Starting Social row** (based on starting Status `0–90` in 5-point increments; for **Base Quality**, **Consumables**, **Retainers**, and **Servants**, if your Status sits between 5s, round down to the nearest 5; for **`Share`**, add the listed **`+/pt`** rate for each Status point above the row's base). This gives your starting **Share**, base **Quality** (`0`–`4`), and starting **Consumables**.
-2. **Add your Core Class row** for your current **Character Level (`1–10`)** (from your Core Class page; NPC Civilian Classes add `+0`).
-3. **Calculate Each Number Independently (`min 1`, `max 10`):**
-   - **`Item` (`1`–`10`, cap `10`):** Driven by **Character Level / Class**, selecting which **Equipment List (`List 1`–`List 10`)** you draw from (matching PF2e Item Levels `1–10`). **Enhancements scale across all equipment types:** reaching `Item 2` (`+1` weapon), `Item 4` (`+1 Striking` weapon), `Item 5` (`+1` armor), `Item 8` (`+1 Resilient` armor), or `Item 10` (`+2 Striking`) applies to **any** weapon or armor whose base **Quality** you meet, with **no extra Quality cost**.
-   - **`Quality` (`1`–`10`, min `1`, cap `10`):** Driven by **Social Status + Class**, controlling **what type of equipment** is available (`Q1–2` peasant levy arms, bows & leather → `Q3–5` chain/splint/breastplate & crossbows → `Q6+` half/full plate & Neither guns; classes that always carry a gun use their Class `Other` 4th slot). Add your Starting Social base Quality + your Class `+Quality` bonus.
-   - **`Share` (`gp`/month):** Pure discretionary monthly cash (`Labors / Nobels`) to spend on lifestyle display, prestige, bribes, travel, hiring local help, and incidentals—never needed to pay for your Consumables slots. **Spire Purchase Rule:** Inside the Spire, **if `Share` money is used to buy items from the Equipment Lists, those items are immediately turned in to the sponsoring house/group** (they cannot be kept personally unless granted via your `Item / Quality` slots or a Writ). **Expedition Purchase Cap:** On Storyteller-funded expeditions outside the Spire, PCs **may only spend over `2 × Share` on items if it is replacing damaged or destroyed items** (see *Generic Expedition Price List*).
+1. **Copy your Starting Social row (§2.C)** based on starting Status (`0–90` in 5-point increments; if your Status sits between 5s, round down to the nearest 5 for **Consumables**, **Retainers**, and **Servants**; for **`Share`**, add the listed **`+/pt`** rate for each Status point above the row's base).
+2. **Add your Core Class `Share` & `Consumables` row** for your current **Character Level (`1–10`)** (NPC Civilian Classes add `+0`).
+3. **Select Your Gear Using `(Status OR Class)` + Level Cap (`MasterEquipmentList.md`):**
+   - **Base Equipment Access:** Choose any item from the **5 Master Store Lists** (*Weapons*, *Armor*, *Defensive Items*, *Clockwork Items*, *Normal Items* in `Rules/04_EquipmentAndTech/MasterEquipmentList.md`) unlocked by **either** your **Status** (`Min Status`) **or** your **Class Equipment Access by Level** table, **provided your Character Level ≥ the item's `Level`** *(unless bypassed by a Writ or Decree)*.
+   - **Status Loss — The "Class Floor" Safety Net:** Losing Status strips luxury, variety, concealable salon wear, free armory swapping, and retainers—it **never** drops a PC below one utilitarian, mechanically functional loadout from their Class Equipment Access by Level table (visually styled as worn/salvaged to match their fallen Status).
+   - **By-Slot Upgrades & Attachments:** Fundamental rare-material upgrades (`+1` Niracrest at Lv 2, `+1 Striking` at Lv 4, `+1` Armor at Lv 5, `+1 Resilient` at Lv 8, `+2` Mitheral/Gildrod at Lv 10) and attachment slot counts (`0 → 1 → 2`) follow the **Universal By-Slot Upgrade Track** (`MasterEquipmentList.md`), while **which** attachments you can install are gated by your class table and **`MasterAttachmentsList.md`**.
+   - **`Share` (`gp`/month):** Pure discretionary monthly cash (`Labors / Nobels`) to spend on lifestyle display, prestige, bribes, travel, hiring local help, and incidentals—never needed to pay for your Consumables slots. **Spire Purchase Rule:** Inside the Spire, **if `Share` money is used to buy items from the Master Equipment List, those items are immediately turned in to the sponsoring house/group** (they cannot be kept personally unless granted via your gear access or a Writ). **Expedition Purchase Cap:** On Storyteller-funded expeditions outside the Spire, PCs **may only spend over `2 × Share` on items if it is replacing damaged or destroyed items** (see *Generic Expedition Price List*).
 <!-- storyteller:start -->
 - **Storyteller Note — Expeditions Without a High-Status PC:** If **no high-status character is in the group**, assign an **NPC to lead the expedition**; **that NPC's `Share` limit determines what can and cannot be purchased** with expedition funds.
 <!-- storyteller:end -->
-- **`Consumables` (`X` items of Level `Y` or less):** Auto-restocked single-use consumables or commercial battle gadgets inside your Spire / influence area (separate from `Share`), tracked simply as **`X` items of Item Level `Y` or less**.
-- **Class `Other` *(Final Column)*:** A flexible class-specific column reserved for extra slots or features needed to ensure class playability. Most classes leave it blank (`—`); **Soldiers** gain a 2nd, less powerful weapon slot (melee or ranged), while **Clockwork Riflemen** and **Marksmen** gain a higher-power, higher-quality ranged weapon slot so they remain viable. Whenever a slot is listed here, add your **Starting Social base Quality** to its `+Quality` (min `1`, cap `10`), just like the three base slots.
+- **`Consumables` (`X` items of Level ≤ Character Level):** Auto-restocked single-use consumables or commercial battle gadgets inside your Spire / influence area (separate from `Share`).
 
-*Example:* A **Status 30 Guild Soldier** (`Share 20 gp | Base Quality 1 | Consumables 1`) at **Level 5** (`Share +5 gp | Defence 5 / +3 | Offence 5 / +3 | Other 3 / +1 | Consumables +1 | Class Other [2nd Weapon] 3 / +2`) totals:
-**`Share 25 gp | Defence 5 / 4 | Offence 5 / 4 | Other 3 / 2 | Consumables 2 | 2nd Weapon 3 / 3`**
-*(For Defence, open **Item List 5** and pick a single Defence item rated **Quality 1–4**; to carry both Armor and a Shield, place the Shield in your **Other** slot.)*
+### B. Swappable Gear & Slot Definitions
 
-### B. Swappable Slots & Slot Definitions
-
-- **Swapping Gear:** Given reasonable time inside the Spire or an area of strong family/guild influence (downtime, an armory visit, or overnight requisition), characters at **Status `30+` (Edge Cost `3+`)**—or any character serving as a higher-Status PC's **Servant or Retainer**—may freely swap catalog gear in and out of their slots up to each slot's `Item / Quality` limit, and damaged baseline slot gear is automatically repaired or replaced.
-- **Unsponsored Low-Status Swapping Restrictions (`Status 0–25` / Edge Cost `0–2`):** Characters at Status `0–25` who are **not** sponsored as a Servant or Retainer of a higher-Status patron (and not Military Recruits assigned with higher-rank military members, who count as Status `30` for equipment and resources) have restricted gear access (their combat `Item / Quality` math is unchanged, but their logistics are limited):
-  - **Status `0` (Edge Cost `0`):** No personal armory access—locked to what you carry; replacing or upgrading lost/damaged gear requires scavenging or your bond-holder's sponsorship.
-  - **Status `5–10` (Edge Cost `1`):** May swap only **`Q1` mundane items** locally; enhanced or higher-Quality gear cannot be freely swapped without a patron or black-market broker.
-  - **Status `15–25` (Edge Cost `2`):** May swap **`Q1–Q2` items** within your home ward; higher-Quality swaps require downtime effort or a sponsor.
-  - *(Being employed as a higher-Status PC's **Servant or Retainer**—or serving as a **Military Recruit** assigned with higher-rank military members—immediately waives these restrictions and grants full patron/unit armory access.)*
+- **Swapping Gear:** Given reasonable time inside the Spire or an area of strong family/guild influence (downtime, an armory visit, or overnight requisition), characters at **Status `30+` (Edge Cost `3+`)**—or any character serving as a higher-Status PC's **Servant or Retainer**—may freely swap eligible catalog gear in and out of their slots, and damaged baseline gear is automatically repaired or replaced.
+- **Unsponsored Low-Status Swapping Restrictions (`Status 0–25` / Edge Cost `0–2`):** Characters at Status `0–25` who are **not** sponsored as a Servant or Retainer of a higher-Status patron (and not Military Recruits assigned with higher-rank military members, who count as Status `30` for equipment and resources) have restricted logistics:
+  - **Status `0` (Edge Cost `0`):** No personal armory access—owns only the rags worn; anything else is loaned by a bond-holder or sponsor.
+  - **Status `5–10` (Edge Cost `1`):** May swap only simple `Shoddy, Used` local items; replacing lost class-floor gear requires downtime scavenging or a black-market broker.
+  - **Status `15–25` (Edge Cost `2`):** May swap basic `Used` work gear within your home ward; higher-tier swaps require downtime effort or a sponsor.
+  - *(Being employed as a higher-Status PC's **Servant (`Status 30` gear floor)** or **Retainer (`Status 40` gear floor)**—or serving as a **Military Recruit** assigned with higher-rank military members—immediately waives these restrictions and grants full patron/unit armory access.)*
 - **Slot-Free Low-Status Mundane Gear (`Item Status ≤ Your Status − 20`):** Any **unmodified, non-NeitherTeck, non-enhanced** item whose Status requirement is **20 or more points lower than your Status** does **not** require a gear slot, so long as you can reasonably wear or travel with it.
-- **The 3 Base Slots (Plus Class `Other` Where Listed):**
-  - **Base Defence (`1` Item Only):** A **single** defensive item—`1` Armor suit, **or** `1` Shield, **or** `1` Reactive Defense Device. If a character wants **both** Armor and a Shield (or Armor and a Reactive Defense Device), the second item must occupy their **`Other`** slot *(still following the Third-Item rule: never equip both a Shield and a Reactive Defense Device at the same time)*.
-  - **Offence (`1` Slot):** Primary Weapon *(melee, ranged, or unarmed handwraps/knuckles)*.
-  - **Other (`1` Slot):** A single utility item, worn/held apparatus, kit, protective rig, **or** a secondary combat item (such as a Shield when Base Defence holds Armor).
-  - **Class `Other` *(Final Column, When Listed)*:** Class-specific extra slot or playability provision defined on your Core Class table (blank `—` for most classes).
+- **Core Equipment Slots:**
+  - **Weapon Slot(s):** Primary Weapon *(melee, ranged, or unarmed handwraps/knuckles)*; martial classes may carry a secondary backup weapon as noted on their class sheet.
+  - **Armor Slot:** `1` worn armor suit.
+  - **Defensive Slot (`1` Item Only — Third-Item Rule):** `1` Shield **or** `1` Reactive Defense Device—**never** equip both at the same time.
+  - **Clockwork / Other Slot:** Utility apparatus, passive/active tactical rig, or specialist kit.
 
 ### C. Starting Social Resource Table
 
-Choose your starting Social Class entry from **Status Options by Edge Cost** (`12 Edge Points` budget; *Social Class & Corruption Rules* §1) to determine your starting **Status** (`0–90`). Look up that **Status** row below (if your in-play Status sits between 5s, round down to the nearest 5 for Quality, Consumables, Retainers, and Servants). **Share** is the free monthly spending gold provided by your Status—and **scales with every single Status point** using the parenthetical **`+/pt`** rate (e.g., Status `20` = `10 gp`, Status `21` = `11 gp`, Status `25` = `15 gp`, Status `30` = `20 gp`), so players feel an immediate, tangible shift whenever their group's Status rises or falls. **Defence**, **Offence**, and **Other** list your starting **Base Quality**.
+Choose your starting Social Class entry from **Status Options by Edge Cost** (`12 Edge Points` budget; *Social Class & Corruption Rules* §1) to determine your starting **Status** (`0–90`). Look up that **Status** row below (if your in-play Status sits between 5s, round down to the nearest 5 for Consumables, Retainers, and Servants). **Share** is the free monthly spending gold provided by your Status—and **scales with every single Status point** using the parenthetical **`+/pt`** rate (e.g., Status `20` = `10 gp`, Status `21` = `11 gp`, Status `25` = `15 gp`, Status `30` = `20 gp`), so players feel an immediate, tangible shift whenever their group's Status rises or falls.
 
-> **Servants & Retainers Quality Replacement `()`:** For Status `60–90`, the number in parentheses—`3(2)` or `4(3)`—is a **replacement Base Quality used by Servants and Retainers** serving that patron or house when calculating their gear quality (one tier below their employer's personal access).
-
-| Status | Edge Cost | Share *(+/pt)* | Defence (Quality) | Offence (Quality) | Other (Quality) | Consumables | Retainers | Servants |
-| ---: | ---: | ---: | :---: | :---: | :---: | ---: | ---: | ---: |
-| **0** | 0 | 2 gp *(flat)* | 0 | 0 | 0 | 0 | 0 | 0 |
-| **5** | 1 | 3 gp *(+4 W/pt)* | 0 | 0 | 0 | 0 | 0 | 0 |
-| **10** | 1 | 5 gp *(+5 W/pt)* | 0 | 0 | 0 | 0 | 0 | 0 |
-| **15** | 2 | 7 gp 5 W *(+5 W/pt)* | 0 | 0 | 0 | 1 | 0 | 0 |
-| **20** | 2 | 10 gp *(+1 gp/pt)* | 1 | 1 | 1 | 1 | 0 | 0 |
-| **25** | 2 | 15 gp *(+1 gp/pt)* | 1 | 1 | 1 | 1 | 0 | 0 |
-| **30** | 3 | 20 gp *(+2 gp/pt)* | 1 | 1 | 1 | 1 | 0 | 0 |
-| **35** | 4 | 30 gp *(+2 gp/pt)* | 1 | 1 | 1 | 2 | 0 | 0 |
-| **40** | 4 | 40 gp *(+2 gp/pt)* | 2 | 2 | 2 | 2 | 0 | 0 |
-| **45** | 5 | 50 gp *(+2 gp/pt)* | 2 | 2 | 2 | 2 | 0 | 0 |
-| **50** | 5 | 60 gp *(+3 gp/pt)* | 2 | 2 | 2 | 2 | 0 | 0 |
-| **55** | 6 | 75 gp *(+3 gp/pt)* | 2 | 2 | 2 | 2 | 0 | 1 |
-| **60** | 6 | 90 gp *(+3 gp/pt)* | 3(2) | 3(2) | 3(2) | 2 | 1 | 1 |
-| **65** | 7 | 105 gp *(+3 gp/pt)* | 3(2) | 3(2) | 3(2) | 3 | 1 | 1 |
-| **70** | 7 | 120 gp *(+4 gp/pt)* | 3(2) | 3(2) | 3(2) | 3 | 2 | 2 |
-| **75** | 8 | 140 gp *(+4 gp/pt)* | 3(2) | 3(2) | 3(2) | 3 | 2 | 2 |
-| **80** | 8 | 160 gp *(+4 gp/pt)* | 4(3) | 4(3) | 4(3) | 3 | 2 | 3 |
-| **85** | 9 | 180 gp *(+4 gp/pt)* | 4(3) | 4(3) | 4(3) | 4 | 3 | 3 |
-| **90** | 9 | 200 gp *(+5 gp/pt)* | 4(3) | 4(3) | 4(3) | 4 | 3 | 4 |
+| Status | Edge Cost | Share *(+/pt)* | Consumables | Retainers | Servants |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| **0** | 0 | 2 gp *(flat)* | 0 | 0 | 0 |
+| **5** | 1 | 3 gp *(+4 W/pt)* | 0 | 0 | 0 |
+| **10** | 1 | 5 gp *(+5 W/pt)* | 0 | 0 | 0 |
+| **15** | 2 | 7 gp 5 W *(+5 W/pt)* | 1 | 0 | 0 |
+| **20** | 2 | 10 gp *(+1 gp/pt)* | 1 | 0 | 0 |
+| **25** | 2 | 15 gp *(+1 gp/pt)* | 1 | 0 | 0 |
+| **30** | 3 | 20 gp *(+2 gp/pt)* | 1 | 0 | 0 |
+| **35** | 4 | 30 gp *(+2 gp/pt)* | 2 | 0 | 0 |
+| **40** | 4 | 40 gp *(+2 gp/pt)* | 2 | 0 | 0 |
+| **45** | 5 | 50 gp *(+2 gp/pt)* | 2 | 0 | 0 |
+| **50** | 5 | 60 gp *(+3 gp/pt)* | 2 | 0 | 0 |
+| **55** | 6 | 75 gp *(+3 gp/pt)* | 2 | 0 | 1 |
+| **60** | 6 | 90 gp *(+3 gp/pt)* | 2 | 1 | 1 |
+| **65** | 7 | 105 gp *(+3 gp/pt)* | 3 | 1 | 1 |
+| **70** | 7 | 120 gp *(+4 gp/pt)* | 3 | 2 | 2 |
+| **75** | 8 | 140 gp *(+4 gp/pt)* | 3 | 2 | 2 |
+| **80** | 8 | 160 gp *(+4 gp/pt)* | 3 | 2 | 3 |
+| **85** | 9 | 180 gp *(+4 gp/pt)* | 4 | 3 | 3 |
+| **90** | 9 | 200 gp *(+5 gp/pt)* | 4 | 3 | 4 |
 
 ### D. Livery, Badges, Signet Rings & Recognition
 
@@ -207,14 +199,19 @@ At **Status `30`**, equipment becomes **normal with no negative tags**. From Sta
 
 When an item must be purchased outright, **Status `40` is the `1.0×` base price level for all gear**—including high-Status items (such as Rapiers) that are not normally available for purchase in the Spire until a higher Status.
 
-- **Formula:** $\text{Purchase Price} = \text{Base Price (Status 40)} \times 1.5^{(\text{Status} - 40) / 5}$
-  - Every **`+5` Status levels** above `40` multiplies purchase cost by **`1.5×`** (and every `–5` Status levels below `40` divides by `1.5`, down to **Pins-only pricing** at Status `1–9` and loaned-only at Status `0`).
-  - This cost increase is **clearly visible in the materials, finish, and craftsmanship** of the item (matching the Status `30–100` visual tiers above).
-  - *Example (`15 gp` Longsword):* Costs **`15 gp`** at Status `40`, **`22.5 gp`** at Status `45`, **`113.9 gp`** at Status `65`, and at least **`1,946.20 gp`** (`1,946.195 gp`) at **Status `100`** (a royal blade adorned with gems, precious metals, and supreme masterwork craftsmanship).
+- **Formula (Applied Both Upward and Downward):** $\text{Purchase Price} = \text{Base Price (Status 40)} \times 1.5^{(\text{Status} - 40) / 5}$
+  - Every **`+5` Status levels** above `40` multiplies purchase cost by **`1.5×`**, and every **`–5` Status levels** below `40` divides by **`1.5`**—so prices **naturally shrink down to Slivers and Pins (or less)** at Status `1–9` (`~0.058×` at Status `5`: e.g., a `1 gp` base item drops to ~`6 Slivers` and a `1 sp` base item drops to ~`6 Pins`).
+  - This cost curve is **clearly visible in the materials, finish, and craftsmanship** of the item (matching the Status `0–100` tiers above).
+  - *Example (`15 gp` Longsword):* Costs **`~8.8 sp`** (`0.88 gp`, `Shoddy, Used, Fragile` scrap equivalent) at Status `5`, **`6.67 gp`** at Status `30`, **`15 gp`** at Status `40`, **`22.5 gp`** at Status `45`, **`113.91 gp`** at Status `65`, and at least **`1,946.20 gp`** (`1,946.195 gp`) at **Status `100`** (a royal blade adorned with gems, precious metals, and supreme masterwork craftsmanship).
 
 | Status | Multiplier | Example (`15 gp` Base) | Visual & Material Justification |
 | :---: | :---: | :---: | --- |
-| **30** | `0.44×` | `6.67 gp` | Lower-quality looks, fully functional |
+| **5** | `0.058×` | `8.8 sp` *(small items in Pins)* | `Shoddy, Used, Fragile` — improvised or battered scrap *(simple items only)* |
+| **10** | `0.088×` | `1.32 gp` | `Shoddy, Used` — crude, repeatedly patched tools |
+| **15** | `0.132×` | `1.98 gp` | `Shoddy, Used` — rough working-poor gear |
+| **20** | `0.198×` | `2.96 gp` | `Used` — worn but functional trade items |
+| **25** | `0.296×` | `4.44 gp` | `Used` — heavily broken-in journeyman gear |
+| **30** | `0.44×` | `6.67 gp` | Lower-quality looks, fully functional *(normal untagged gear begins)* |
 | **35** | `0.67×` | `10.00 gp` | Plain utilitarian finish |
 | **40** | **`1.00×`** | **`15.00 gp`** | **Standard baseline for all gear** |
 | **45** | `1.50×` | `22.50 gp` | Above-average standard finish |
@@ -238,56 +235,36 @@ When an item must be purchased outright, **Status `40` is the `1.0×` base price
 - **Group Identity at Equal Status:** When multiple groups share the same Status tier (for example, Military Officers, Guildmasters, Academic Instructors, and Standard Merchants), the **cut, type, and style of clothing and gear** announce exactly which group and profession a person belongs to.
 - **Legal Freedom, Scrutiny & Formal Wear Exception:** Dressing **higher or lower** than your actual social class is **not illegal**. However, because costs escalate so steeply (`×1.5` per `+5` Status), a person known to be **Status `40`** sporting **Status `65` gear** (`~7.6×` base cost) will draw heavy attention—including **increased scrutiny and questioning from Spire law enforcement**. By contrast, **no one thinks twice** about someone keeping a set of outfits for **formal events or a fine night out** that sits **a bit higher than their actual Status**.
 
-#### 4. Equipment Quality Scale (`1` to `10`)
-
-Your **Starting Social** sets a base Quality of **`floor(Status / 20)`** (`0` to `4`). As your character levels from `1` to `10`, your **Core Class** adds up to **`+6` Quality** in primary categories (`4 + 6 = 10`), explaining how experienced PCs gain access to heavier, finer, and more specialized equipment over their career.
-
-| Quality | Setting Benchmark | **Defence** (Armor, Shields & Suits) | **Offence** (Weapons & Mods) | **Other** (Tools, Kits & Apparatuses) |
-| :---: | --- | --- | --- | --- |
-| **1** | Peasant Levy / Outcast | Padded & basic Leather; scrap buckler | Simple arms, **Spears**, **Shortswords**, **Shortbows** | Basic scavenged survival essentials |
-| **2** | Militia / Labor | Studded leather, hide, wooden shields | **Broadswords / Arming Swords**, **Longbows**, picks, axes, truncheons | Basic work kits, standard lantern, crude breather mask |
-| **3** | Professional / Guild | **Chain Shirt / Chain Mail**, basic steel shields | Halberds, Greatswords, Rapiers, **Hand & Standard Crossbows** | Commercial tools, climbing/disguise kits, `1–2 gp` gadgets |
-| **4** | Guard / Specialist | **Splint Mail**, Constable/Riot shields, **Resist 1** suits | **Heavy Crossbows (Arbalest)**, Combat Crossbows, Compound Greatbows | Calibrated respirators, Guild/surgical/forensic kits, Tier 1 apparatuses |
-| **5** | Officer / Mid-Heavy | **Steel Breastplate**, Heavy Hazmat, **Tier 1 Powered Rigs**, **Tier 1 Reactive Defense** | Officer custom martial arms & siege arbalests | Mid-tier Clockwork/Collegium apparatuses, standard Reaction Manifolds |
-| **6** | Status / Plate & Guns Entry | **Half Plate**, Tailored Armored Frock Coat, **Resist 2** Suits, Baffled Silent-Joints | **Base Neither Cartridge Guns** *(Arc Pistol/Rifle)*, Articulated Chassis *(Gun classes use 4th slot)* | Collegium arrays, advanced surgical/engineering rigs, `3–4 gp` gadgets |
-| **7** | Noble / High Armory | **Full Plate Harness**, **Tier 2 Reactive Defense**, masterwork concealed weave | **Heavy Neither Guns** *(Arquebus, Force Breaker)*, **Masterwork Fair Steel Rapiers**, Elemental Mods | High-society/estate apparatuses, premium cleanroom sera & auto-injectors |
-| **8** | Wall Merchant / Elite | **Tier 2 Powered Exosuits** (*Iron Titan / Reflex Weave*), **Mitheral / Gildrod** shields | **Rotary & Multi-Channel Neither Guns**, elite cartel/military ordnance | Apex retail apparatuses, chromatic stealth mantles, master diagnostic gear |
-| **9** | Great House / Masterwork | **Custom Mitheral Plate & Apex Shields**, bespoke armored formalwear | **Custom Great House Rapiers** & bespoke Wall Merchant arms | Top-tier cleanroom kits, royal-patent tools, Aither tonics |
-| **10** | Crown / Apex Retail | **Unrestricted Spire Retail** (best catalog armor/suits on that Item List) | **Unrestricted Spire Retail** (Elven Aither imports, Great Spire Arc Cannon) | **Unrestricted Spire Retail** (any catalog item on that Item List) |
-
-*Note on Level 1 & Status Contrast:* A Status `0–10` Soldier (`0 + 1 / +1 = 1 / 1`) starts in basic Leather with a Spear, Shortsword, or Shortbow, climbing into Broadswords, Chain Mail, Splint Mail, and Breastplate as they level—while gaining `+1`, `+1 Striking`, and `+1 Armor` enhancements on whatever gear type they hold via **Item Level**. High-Status characters (`Status 60–90`) and their Retainers unlock **Half Plate, Full Plate, and Neither Guns** early via Status Quality.
-
 ### F. Group Writs, External Decrees, Honors, Positions & Punishments
 
-Because your **Social + Class** line handles normal `Level` to `Level - 2` swappable gear, **Writs and Decrees** are **less common, high-impact grants** reserved for resources beyond your normal curve:
+Because your **Status OR Class** access and **Universal By-Slot Upgrade Track** handle normal level-appropriate gear, **Writs and Decrees** are **less common, high-impact grants** reserved for resources beyond your normal curve:
 
 1. **Group Writs *(Internal Sponsoring Group Grant)*:**
    - Issued by your own sponsoring **House, Guild, Regiment, Collegium, or Syndicate**. Your group can **add to, subtract from, or completely revoke** any Writ-granted or baseline resources whenever they feel justified.
    - Grants **one** of the following:
-     1. **Over-Level Item:** `1` item up to **`+2` Item** above that slot's `Item` limit (max `Item 10`),
-     2. **Over-Quality Item:** `1` item up to **`+3` Quality** above that slot's `Quality` limit (max `Quality 10`), or
-     3. **Extra Permanent Slot:** An additional permanent swappable slot at your current `Item / Quality` rating.
+     1. **Over-Level Item:** `1` item up to **`+2` Item Level** above your Character Level (max `Level 10`),
+     2. **Over-Status Item:** `1` item bypassing `Min Status` by up to **`+20` Status** above your current Status (or granting a non-class base item up to Status `65`), or
+     3. **Extra Attachment / Gear Slot:** `+1` additional Attachment slot on a chosen item (or `+1` permanent extra equipment slot).
 2. **Decrees *(External Group Grants)* & Royal Decrees:**
    - **External Decrees:** Any resources granted to a person by an **external group** (not their own sponsoring group). The granting external group can remove the Decree at any time when they feel justified.
    - **Hierarchy, Abatement & Appeals:** If the granting group is **higher status** than your own sponsoring group, your group **cannot remove it** without permission from the granting group—though your group can **appeal** to the higher-status group explaining why the resource should be removed. Conversely, if **your sponsoring group has higher status** than the granting group, your group can **remove any Decree at will or hold it in abatement for any amount of time**. Removing or blocking a Decree can create political friction in how the two groups interact.
-   - **Royal Decree (*"In the King's Name"*):** The rarest, apex external Decree, granted directly by the **Crown** or a royal bailiff. Grants **either** an **Item 11–12 Relic / Bespoke Masterwork** (outside the 10 Spire retail lists) **or** a **slot-free Quality `10` item** exempt from normal slot limits and social-grade restrictions. Outranks all House, Guild, and Faction authority.
+   - **Royal Decree (*"In the King's Name"*):** The rarest, apex external Decree, granted directly by the **Crown** or a royal bailiff. Grants **either** a **Level 11–12 Relic / Bespoke Masterwork** (outside the standard Level `1–10` retail catalog) **or** a **slot-free Status `65+` / Masterwork item** exempt from normal Status, slot, and civil-carry restrictions. Outranks all House, Guild, and Faction authority.
 3. **The Three Warrant Tiers (Applies to Both Writs and Decrees):**
    Both Group Writs and Decrees follow three durability tiers governing **what items qualify** and **what happens if the item is lost or destroyed**:
 
 | Warrant Tier | Eligible Equipment | If Lost, Stolen, or Destroyed |
 | --- | --- | --- |
 | **1) Lesser** *(Lesser Writ / Lesser Decree)* | **Single Specific Item** (e.g., salvaged battlefield prize, contraband prototype, or personal heirloom). | **No Replacement Supplied.** Applies strictly to that one physical item; if lost or destroyed, the warrant expires permanently. |
-| **2) Standard** *(Writ / Decree)* | **Normal Level-Appropriate Gear Only** (standard guild/armory catalog items up to Character Level; never unique or overpowered items). | **Automatically Replaced.** Repaired or replaced with an identical item during Downtime at zero cost. |
+| **2) Standard** *(Writ / Decree)* | **Normal Level-Appropriate Gear Only** (standard `MasterEquipmentList.md` items up to Character Level; never unique or overpowered items). | **Automatically Replaced.** Repaired or replaced with an identical item during Downtime at zero cost. |
 | **3) Greater** *(Greater Writ / Greater Decree)* | **Unique or Overpowered Items** (Era 1 relics, bespoke experimental prototypes, or above-curve gear); **records an explicit `gp` Value**. | **Converts to Standard Warrant (`≤ Listed gp`).** The unique item itself cannot be duplicated, *but* the player converts the warrant into a **Standard Writ or Standard Decree** for any normal catalog item costing **that listed `gp` value or less**. |
 
-1. **Group Honors, Positions & Punishments *(Dynamic Resource Modifiers)*:**
-   Beyond individual item Writs and Decrees, a character's House, Guild, Regiment, Collegium, Syndicate, or the Crown can grant or impose institutional adjustments that **directly modify any part of your combined Class + Social benefits** (`Share`, `Defence`, `Offence`, `Other`, `Consumables`, class `Other` entries, or institutional privileges):
-   - **Group Honors *(Earned Distinctions & Citations)*:** Formal commendations for notable service (e.g., *Regimental Citation*, *Guild Master's Mark*, *House Champion*, *Collegium Fellow*). Grant lasting bonuses to your Class + Social line—such as **`+1` Quality** in a chosen slot, **`+1` Consumables**, or a permanent **`Share`** stipend boost—alongside institutional prestige.
-   - **Positions *(Active Offices & Appointments)*:** Formal posts within an organization (e.g., *Armory Quartermaster*, *Expedition Factor*, *House Guard Captain*, *Ward Inspector*, *Junior Magistrate*). Modify any Class + Social benefits relevant to the job—such as higher **`Item`** or **`Quality`** in specific slots, added **`Share`**, extra **`Consumables`**, or a role-specific temporary slot—**for as long as you hold the position and meet its obligations**. Resigning, retiring, or being removed ends the Position's modifiers.
-   - **Punishments *(Censure, Probation & Garnishment)*:** Institutional sanctions for misconduct, failure, scandal, or unpaid obligations short of full expulsion or a Social Fall (e.g., *Stipend Garnishment*, *Armory Restriction*, *Probationary Rank*, *Suspended Privileges*). Impose penalties on any Class + Social benefits—such as **`–1` to `–2` Item or Quality** in affected slots, reduced or frozen **`Share`**, reduced **`Consumables`**, or suspended access to a class `Other` slot or `Group Writ`—until the sentence, debt, or redemption requirement is fulfilled.
-   *(Standard Spire retail caps—`Item 10` and `Quality 10`—still apply to Honors and Positions unless explicitly backed by a Royal Decree; final slot values never drop below `Item 1` / `Quality 1` or `0 gp` `Share` under Punishments.)*
+4. **Group Honors, Positions & Punishments *(Dynamic Resource Modifiers)*:**
+   Beyond individual item Writs and Decrees, a character's House, Guild, Regiment, Collegium, Syndicate, or the Crown can grant or impose institutional adjustments that **directly modify your Class + Social benefits** (`Share`, `Consumables`, `Min Status` gear access, or Attachment access):
+   - **Group Honors *(Earned Distinctions & Citations)*:** Formal commendations for notable service (e.g., *Regimental Citation*, *Guild Master's Mark*, *House Champion*, *Collegium Fellow*). Grant lasting bonuses—such as **`+5` to `+10` effective Status** for gear access, **`+1` Consumables**, or a permanent **`Share`** stipend boost—alongside institutional prestige.
+   - **Positions *(Active Offices & Appointments)*:** Formal posts within an organization (e.g., *Armory Quartermaster*, *Expedition Factor*, *House Guard Captain*, *Ward Inspector*, *Junior Magistrate*). Grant job-relevant access—such as **`+1` Item Level** or **`+10` Status** for role gear, added **`Share`**, extra **`Consumables`**, or a role-specific temporary item/attachment—**for as long as you hold the position and meet its obligations**. Resigning, retiring, or being removed ends the Position's modifiers.
+   - **Punishments *(Censure, Probation & Garnishment)*:** Institutional sanctions for misconduct, failure, scandal, or unpaid obligations short of full expulsion or a Social Fall (e.g., *Stipend Garnishment*, *Armory Restriction*, *Probationary Rank*, *Suspended Privileges*). Impose penalties—such as **restricting gear access down to your Class Floor**, reducing or freezing **`Share`** (floor `0 gp`), reducing **`Consumables`**, or suspending a `Group Writ` or Attachment privilege—until the sentence, debt, or redemption requirement is fulfilled. *(Punishments never drop a PC below their **Class Equipment Access by Level** floor.)*
 
-2. **Temporary Mission Issue *(Organizational Loaners)* & Storyteller Advancements:**
+5. **Temporary Mission Issue *(Organizational Loaners)* & Storyteller Advancements:**
    - **Organizational Loaners:** For specialized assignments, your organization may temporarily issue mission-specific hardware from its armory/library (e.g., deep-zone hazmat rigs, demolition charges, survey arrays). Loaned mission gear belongs strictly to the organization and is returned immediately when the assignment concludes.
    - **Rising in Social Class *(Decree Gate + Escrow Rule)*:** To prevent players from taking a low starting Social Class to hoard character-creation Edge Points and then climbing into high society for free, permanently advancing into a **previously unearned Social Class** requires **both concrete in-story justification** (marriage, qualifying commercial/estate assets, senior promotion, or royal patent) **AND sacrificing earned equipment warrants for every tier crossed** *(reclaiming a dormant rank already paid for at character creation remains exempt)*:
 
@@ -302,26 +279,16 @@ Because your **Social + Class** line handles normal `Level` to `Level - 2` swapp
 ### G. Retainers & Servants (Institutional Support & The Part-Time PC Option)
 
 - **Zero Cost & Outside Equipment Slots:** Retainers and Servants are funded directly by your sponsoring house, firm, or syndicate and never consume your `Share` or Equipment Slots.
-- **Counts & Additive Influence Stacking:** Starting Social Status grants **Servants** (`+1` per 5 Status from `55–90`: `1–8` Servants) and **Retainers** (`+1` per 10 Status from `60–90`: `1–4` Retainers). Influence classes (**Noble**, **Merchant**, **Grey Marketeer**) gain **`+1 / +2 / +3` bonus Retainers at Levels `1 / 5 / 10`** **on top of** Social Status retainers.
-- **Full Mechanics:** Level formulas (`ceil(Lv/3)` Core Retainer, `max(1, Lv-2)` NPC Retainer, `ceil(Lv/2)` Servant), `[Civilized]` HP math, pre-story assignment / 1-week trade-out, GM control (no passive damage soaking), mutual-consent upward-only PC assignment, and active-guarding `1d6` non-rapier weapon carry rights are all detailed in *Retainers & Hirelings Rules* (§1–2).
+- **Counts & Additive Influence Stacking:** Starting Social Status (`55–90`) grants **Servants (`1–4`)** and **Retainers (`1–3`)** as listed in §2.C. Influence classes (**Noble**, **Merchant**, **Grey Marketeer**) gain **`+1` (Lv 1–6) / `+2` (Lv 7–10) bonus Retainers** **on top of** Social Status retainers.
+- **Gear & Appearance Floors (`Servants = Status 30`, `Retainers = Status 40`):** While Reflected Social Status for social deference remains `Employer − 30` (floor `16`) for Servants and `Master − 20` for Retainers, **house-liveried Servants have a Gear & Appearance Floor of `Status 30`** (clean, untagged gear/livery) and **house-liveried Retainers have a Gear & Appearance Floor of `Status 40`** (standard-level appearance/gear), ensuring house staff never violate the mandatory Spire appearance standard.
+- **Full Mechanics:** Unified level formula (`max(1, PC Level - 2)`), `[Tough]` (`1/2` PWL) vs. `[Civilized]` (full non-combat PWL, `1/2` combat PWL, Untrained `-2`), pre-story assignment / 1-week trade-out, GM control (no passive damage soaking), mutual-consent upward-only PC assignment, and active-guarding `1d6` non-rapier weapon carry rights are all detailed in *Retainers & Hirelings Rules* (§1–5).
 
-### H. Equipment Lists (`Item 1–10`)
+### H. Master Equipment & Attachment References
 
-Each **Item (`1`–`10`)** corresponds to one dedicated Equipment List file below (aligned to Pathfinder Item Levels `1–10`, organized by **Offensive**, **Defensive**, **Other** [usable for a 2nd Offensive or 2nd Defensive item], and **Consumables**, sorted by **Quality `1 → 10`**). A character may freely swap in any item from **their slot's Item List (or any lower Item List)** up to their slot's **Quality (`1`–`10`)**.
-
-| Item List | Printable File | Pathfinder / Clockwork Benchmark |
-| :---: | --- | --- |
-| **List 1** | [ItemList_01.md](../04_EquipmentAndTech/EquipmentLists/ItemList_01.md) | **Lv 1** — Mundane & Level 1 Gear *(Starter List)* |
-| **List 2** | [ItemList_02.md](../04_EquipmentAndTech/EquipmentLists/ItemList_02.md) | **Lv 2** — `+1 Niracrest` Weapons & Early Tools |
-| **List 3** | [ItemList_03.md](../04_EquipmentAndTech/EquipmentLists/ItemList_03.md) | **Lv 3** — Resist 1 Suits, Tier 1 Reactive & Pneumatic Reels |
-| **List 4** | [ItemList_04.md](../04_EquipmentAndTech/EquipmentLists/ItemList_04.md) | **Lv 4** — `+1 Striking` Weapons & Tier 1 Powered Rigs |
-| **List 5** | [ItemList_05.md](../04_EquipmentAndTech/EquipmentLists/ItemList_05.md) | **Lv 5** — `+1` Armor, Silent-Joints & Mid Apparatuses |
-| **List 6** | [ItemList_06.md](../04_EquipmentAndTech/EquipmentLists/ItemList_06.md) | **Lv 6** — Articulated Chassis & Advanced Guild Kits |
-| **List 7** | [ItemList_07.md](../04_EquipmentAndTech/EquipmentLists/ItemList_07.md) | **Lv 7** — Resist 2 Suits & Tier 2 Reactive Defense |
-| **List 8** | [ItemList_08.md](../04_EquipmentAndTech/EquipmentLists/ItemList_08.md) | **Lv 8** — `+1 Resilient` Armor & Elemental Clockwork Mods |
-| **List 9** | [ItemList_09.md](../04_EquipmentAndTech/EquipmentLists/ItemList_09.md) | **Lv 9** — Tier 2 Powered Exosuits & Radiant Heavy Arms |
-| **List 10** | [ItemList_10.md](../04_EquipmentAndTech/EquipmentLists/ItemList_10.md) | **Lv 10** — `+2 Striking Mitheral` *(Spire Retail Cap)* |
-| **Generic** | [Generic_ExpeditionPriceList.md](../04_EquipmentAndTech/EquipmentLists/Generic_ExpeditionPriceList.md) | **Expedition Gold Price List** *(Group-owned purchases; all items & remaining coin return to group)* |
+All base gear, level-gated rare-material upgrades, class attachments, and expedition prices live in three consolidated reference files:
+- **[MasterEquipmentList.md](../04_EquipmentAndTech/MasterEquipmentList.md):** The **5 Master Store Lists** (*Weapons*, *Armor*, *Defensive Items*, *Clockwork Items*, *Normal Items*) + **Universal By-Slot Upgrade Track (Levels 1–10)**.
+- **[MasterAttachmentsList.md](../04_EquipmentAndTech/MasterAttachmentsList.md):** Consolidated **Weapon**, **Armor**, **Defensive**, and **Clockwork/Specialty** attachment menus by Level and Class Category.
+- **[Generic_ExpeditionPriceList.md](../04_EquipmentAndTech/EquipmentLists/Generic_ExpeditionPriceList.md):** Expedition purchase reference *(group-owned purchases; all items & remaining coin return to group)*.
 
 ---
 

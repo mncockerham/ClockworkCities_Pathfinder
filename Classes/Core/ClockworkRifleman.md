@@ -46,7 +46,7 @@
 | 1 | Hit Points | `[Guns & Gears p.106]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Guns & Gears p.106]` | **Unchanged** | Dexterity. |
 | 1 | Initial Proficiencies | `[Guns & Gears p.106]` | **Unchanged** | Perception: Master.<br>Fortitude: Expert, Reflex: Expert, Will: Trained.<br>Skills: Trained in Acrobatics or Athletics, plus 3 + Int mod.<br>Attacks: Master in simple firearms, martial firearms, and crossbows; Trained in advanced firearms and crossbows; Trained in simple/martial weapons and unarmed attacks.<br>Defenses: Trained in light armor, medium armor, and unarmored defense.<br>Class DC: Trained in Clockwork Rifleman class DC. |
-| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* `Defence`/`Offence` (`L-1`), `Other` (`L-2`), plus a dedicated **Ranged Firearm Slot** in the final `Other` column (`L`, starting at `+4` Quality so Riflemen stay viable with cartridge arms). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
+| **1** | **Class Resource Access (`Status OR Class`)** | `[ResourcesAndWealth.md §2]` | **New** | Add your Core Class `Share` & `Consumables` row below to your Starting Social row, and choose gear from `MasterEquipmentList.md` unlocked by **either** your **Status** or your **Class Equipment Access by Level** table (`Character Level ≥ Item Level`). |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Military** (*Arms Bunker Quartermasters & Ordnance Depots*, *Crown Army Regiments & Garrison Infantry*, *Royal Sky Navy*) or **Trade Guilds & Commercial Houses** (*Gunsmiths, Armorers & Ballistic Guilds*, *Neither-Tech & Cartridge Factors*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Military**, **Trade Guilds & Commercial Houses**, **Law Enforcement** (*Private House Guards & Licensed Bodyguards*, *The King's Guard*, *Customs & Checkpoints*), **Nobility & High Society** (*Foreign Embassies & Sky-Dock Enclaves*), or **Criminal Underworld** (*Smugglers, Blockade Runners & Illicit Air-Drops*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific gunsmith guild/sharpshooter regiment), **3) Specific Place** (`+2`, single Arms Bunker/wall bastion), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **3 Social Advancements** across Levels 1–10 (+ Capstone) (**every 3 levels: `3, 6, 9`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 4+, **Master** at Lv 8+; capped at **Master**). May swap up to **1** entry per level-up. |
 | 1 | Singular Expertise | `[Guns & Gears p.107]` | **Unchanged** | Gain a +1 circumstance bonus to damage with firearms and crossbows (increases to +2 with weapon specialization, +3 with greater). |
 | 1 | Singular Neither Efficiency | — | **New** | You possess exceptional marksmanship and mastery over capacitive triggers and energy coils. Whenever you activate and fire any NeitherTeck ranged weapon (cartridge or radiant), the Activation Point (AP) cost is reduced by **–1 AP** (minimum 1 AP). This discount increases to **–2 AP at 6th level** and **–3 AP at 10th level** (always to a minimum of 1 AP). |
@@ -63,21 +63,21 @@
 | Capstone *(was 13)* | Weapon Legend | `[Guns & Gears p.109]` | **Unchanged** | Proficiency with simple and martial firearms and crossbows increases to Legendary; advanced firearms increase to Master. |
 
 
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* `Defence`/`Offence` (`L-1`), `Other` (`L-2`), plus a dedicated **Ranged Firearm Slot** in the final `Other` column (`L`, starting at `+4` Quality so Riflemen stay viable with cartridge arms). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
+### Share & Consumables Progression
+*Add your Core Class `Share` and `Consumables` bonus below to your Starting Social row (`ResourcesAndWealth.md §2.C`).*
 
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 1 / +5 |
-| 2 | +0 gp | 1 / +1 | 1 / +1 | 1 / +0 | +0 | 2 / +5 |
-| 3 | +0 gp | 2 / +1 | 2 / +1 | 1 / +0 | +0 | 3 / +5 |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 2 / +1 | +0 | 4 / +5 |
-| 5 | +5 gp | 4 / +2 | 4 / +2 | 3 / +1 | +0 | 5 / +6 |
-| 6 | +5 gp | 5 / +2 | 5 / +2 | 4 / +1 | +0 | 6 / +6 |
-| 7 | +10 gp | 6 / +3 | 6 / +3 | 5 / +2 | +0 | 7 / +5 |
-| 8 | +10 gp | 7 / +3 | 7 / +3 | 6 / +2 | +0 | 8 / +5 |
-| 9 | +10 gp | 8 / +4 | 8 / +4 | 7 / +2 | +0 | 9 / +6 |
-| 10 | +15 gp | 9 / +4 | 9 / +4 | 8 / +3 | +0 | 10 / +6 |
+| Level | Share | Consumables |
+|---:|---:|---:|
+| 1 | +0 gp | +0 |
+| 2 | +0 gp | +0 |
+| 3 | +0 gp | +0 |
+| 4 | +5 gp | +0 |
+| 5 | +5 gp | +0 |
+| 6 | +5 gp | +0 |
+| 7 | +10 gp | +0 |
+| 8 | +10 gp | +0 |
+| 9 | +10 gp | +0 |
+| 10 | +15 gp | +0 |
 
 ### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
 *Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Clockwork Rifleman's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*

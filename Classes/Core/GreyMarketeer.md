@@ -74,7 +74,7 @@ Grey Marketeers operate under strict customary price floors (**80%** of official
 | 1 | Initial Proficiencies | `[Player Core p.94]` | **Modified** | Perception: Expert.<br>Fortitude: Trained, Reflex: Expert, Will: Trained.<br>Skills: Trained in Deception, Thievery, one Underworld Lore (Smuggling, Warrens Factions, Contraband, or Counterfeiting), plus **6 + Int modifier** additional skills.<br>Attacks: Trained in simple weapons, martial weapons, daggers, hand crossbows, and pocket Neither weapons.<br>Defenses: **Trained in light armor, medium armor, and unarmored defense** (improves to Expert via Capstone Mastery: Veteran Defensive Polish).<br>Class DC: Trained in Grey Marketeer class DC. |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Focused + Open Split (Trained):**<br>• **Focused Slots *(Class-Aligned Spheres Only, Fixed by Level)*:** **Lv 1–2:** `5` \| **Lv 3–4:** `6` \| **Lv 5:** `7` \| **Lv 6–7:** `8` \| **Lv 8–9:** `9` \| **Lv 10:** `10`. Choose from **Criminal Underworld** (*Ward 13 Vice Syndicates, Warrens Rookeries, Smugglers, Bootleg Tech, Fences/Fronts*) and **Labor Organizations** (*Dockers, Stevedores, Spire Transit Riggers, Miners & Sump Crews*).<br>• **Open Slots *(Any Broad Social Sphere)*:** **`CHA + 1`** at Levels 1–5 (min `1`), increasing to **`CHA + 2`** at Levels 6–10 (min `2`).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`), **2) Singular Sub-Group** (`+1`), **3) Specific Place** (`+2`), or **4) Specific Person** (`+3` & auto-Phase 1 intel).<br>• **Tier 1 Social Advancement Track (Proficiency Upgrades Only):** Gain **7 Social Advancements** across Levels 1–10 (**levels `2, 3, 4, 6, 7, 8, 10`**, plus Capstone Mastery). Spend each to **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 2+, **Master** at Lv 5+, **Legendary** at Lv 9+; uncapped Legendary entries). May swap up to **4** entries per level-up (retaining full proficiency rank when swapping within **Focused** spheres). |
 | 1 | Accelerated Skills | `[Player Core p.170]` | **New (from Rogue)** | Gain an additional skill increase and skill feat at 2nd level and **every level thereafter** (skill increase and skill feat every level up to Level 10). |
-| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
+| **1** | **Class Resource Access (`Status OR Class`)** | `[ResourcesAndWealth.md §2]` | **New** | Add your Core Class `Share` & `Consumables` row below to your Starting Social row, and choose gear from `MasterEquipmentList.md` unlocked by **either** your **Status** or your **Class Equipment Access by Level** table (`Character Level ≥ Item Level`). |
 | 1 | Syndicate Enterprise | `[Player Core p.97]` | **Replaced (Muse)** | Your primary criminal operation and network:<br>• **Cartridge & Converter Smuggler:** Trafficks in charged Neither weapon cells and bootleg low-power converters (Thievery/Engineering Lore).<br>• **Warrens Fence:** Moves high-value stolen goods, salvaged jewelry, and noble family heirlooms (Appraisal/Deception).<br>• **Extortion Syndicate:** Controls protection rackets, dock muscle, and illegal gambling pits (Intimidation/Streetwise).<br>• **Doc & Chute Fixer:** Controls secret passages, toll bribes, and unrecorded vertical lift shafts (Stealth/Warrens Lore). |
 | 1 | Underworld Directives | `[Player Core p.98]` | **Replaced (Compositions)** | Street commands, cutthroat cues, and criminal dirty-fighting signals:<br>• ***Cutthroat Incentive*** (1 Action; replaces *Courageous Anthem*): You call out an enemy's exposed blindspot or promise a bounty cut. Allies within 60 feet gain a +1 status bonus to attack rolls, damage rolls, and checks to Feint or Create a Diversion for 1 round.<br>• ***Scatter & Cover*** (1 Action; replaces *Rallying Anthem*): You hiss a street-alarm cue; allies within 60 feet gain a +1 status bonus to AC and a +10 ft circumstance bonus to Speeds when moving toward cover. |
 | 1 | Jitter Shunt (Bootleg Arc Deflector) | — | **New** | You carry a jury-rigged capacitor shunt on your belt tapping ungrounded electrical bleed. When an incoming attack hits or critically hits you, you can spend **2 AP** as a **Reaction** to emit an erratic deflection flare, gaining a **+3 circumstance bonus to AC** against the triggering strike. |
@@ -88,21 +88,21 @@ Grey Marketeers operate under strict customary price floors (**80%** of official
 | Capstone | Warrens Don | `[Player Core p.101]` | **New** | You are undisputed kingpin of the lower circles. Gate guards openly take your bribes, criminal gangs treat your word as law, and your Underworld Directives increase their status bonuses to +2. |
 
 
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Other` (`L`), high `Share` & `Consumables`, `Offence` (`L-1`), `Defence` (`L-2`). Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
+### Share & Consumables Progression
+*Add your Core Class `Share` and `Consumables` bonus below to your Starting Social row (`ResourcesAndWealth.md §2.C`).*
 
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +10 gp | 1 / +0 | 1 / +1 | 1 / +1 | +1 | — |
-| 2 | +15 gp | 1 / +0 | 1 / +1 | 2 / +1 | +2 | — |
-| 3 | +25 gp | 1 / +0 | 2 / +1 | 3 / +2 | +3 | — |
-| 4 | +35 gp | 2 / +1 | 3 / +2 | 4 / +2 | +4 | — |
-| 5 | +45 gp | 3 / +1 | 4 / +2 | 5 / +3 | +5 | — |
-| 6 | +55 gp | 4 / +1 | 5 / +2 | 6 / +3 | +6 | — |
-| 7 | +65 gp | 5 / +2 | 6 / +3 | 7 / +4 | +7 | — |
-| 8 | +75 gp | 6 / +2 | 7 / +3 | 8 / +5 | +8 | — |
-| 9 | +85 gp | 7 / +2 | 8 / +4 | 9 / +5 | +9 | — |
-| 10 | +100 gp | 8 / +3 | 9 / +4 | 10 / +6 | +10 | — |
+| Level | Share | Consumables |
+|---:|---:|---:|
+| 1 | +10 gp | +1 |
+| 2 | +15 gp | +2 |
+| 3 | +25 gp | +3 |
+| 4 | +35 gp | +4 |
+| 5 | +45 gp | +5 |
+| 6 | +55 gp | +6 |
+| 7 | +65 gp | +7 |
+| 8 | +75 gp | +8 |
+| 9 | +85 gp | +9 |
+| 10 | +100 gp | +10 |
 
 ### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
 *Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Grey Marketeer's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*

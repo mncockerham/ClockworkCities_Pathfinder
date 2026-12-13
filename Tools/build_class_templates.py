@@ -1222,30 +1222,30 @@ def build_generic_feats_and_edges(out_dir: Path, pal: Dict[str, Any]) -> Path:
         pal,
     )
 
-    add_section_bar(doc, "1. Starting Social Resource Table (Cost 0–9 / Status 0–90 — Add Your Core Class Row!)", pal, space_before=2.5)
+    add_section_bar(doc, "1. Starting Social Resource Table (Status 0–90 / Edge Cost 0–9 — Add Core Class Share & Consumables!)", pal, space_before=2.5)
     _, res_rows = extract_first_table_after(res_text, r"^###\s+C\.\s+Starting Social Resource Table")
     fmt_res = []
     for r in res_rows:
-        if len(r) >= 9:
-            fmt_res.append([clean_md(c) for c in r[:9]])
+        if len(r) >= 6:
+            fmt_res.append([clean_md(c) for c in r[:6]])
     add_compact_table(
         doc,
-        ["Status", "Edge", "Share (+/pt)", "Defence (Q)", "Offence (Q)", "Other (Q)", "Consumables", "Retainers", "Servants"],
+        ["Status", "Edge Cost", "Share (+/pt)", "Consumables", "Retainers", "Servants"],
         fmt_res,
-        [0.54, 0.46, 1.15, 0.90, 0.90, 0.85, 0.96, 0.97, 0.97],
+        [0.85, 0.85, 2.00, 1.35, 1.32, 1.33],
         pal,
         font_pt=6.8,
         pad_v=12,
         bold_cols=(0, 1),
-        center_cols=(0, 1, 3, 4, 5, 6, 7, 8),
+        center_cols=(0, 1, 3, 4, 5),
     )
 
     add_section_bar(doc, "2. Joining at Higher Level (Lv 2–10), Equipment Access & Sheet Transfer Formulas", pal, space_before=3.0)
     hl_rows = [
         ["Transfer Math (PWL)", "Proficiency Without Level = -2(U) / +2(T) / +4(E) / +6(M) / +8(L) [No Level added]  |  AC = 10 + DEX(cap) + Armor + Prof  |  Wound Step = floor(HP/4) (3/3 if HP≤16)."],
-        ["Equipment Access", "See EquipmentList.docx: pick any base item unlocked by Status OR Class Level (provided Character Lv >= Item Lv). Status 0 = loaned only; 1–9 = Shoddy/Used/Fragile (Pins); 10–19 = Shoddy/Used; 20–29 = Used; 30–65 = progressive unlocks (all base gear by 65)."],
-        ["Upgrades & Pricing", "Universal By-Slot Track (EquipmentList.docx): Lv 2 +1 Wpn/1 Mod, Lv 4 +1 Striking, Lv 5 +1 Armor, Lv 6 2 Wpn Mods, Lv 8 +1 Resilient / +1d6 Mod, Lv 10 +2 Mitheral. Outright purchase = Status 40 Base x 1.5^((Status-40)/5); mandatory for everyday Spire wear."],
-        ["Retainers & Servants", "All NPC Retainers & Servants scale at max(1, PC Lv - 2). [Tough] uses 1/2 PWL; [Civilized] Servants keep full PWL for non-combat skills, 1/2 PWL for combat skills (Untrained stays -2)."],
+        ["Equipment Access", "See EquipmentList.docx: pick any base item unlocked by Status OR Class Level (provided Character Lv >= Item Lv). Status 0 = loaned only; 1–9 = Shoddy/Used/Fragile; 10–19 = Shoddy/Used; 20–29 = Used; 30–65 = progressive unlocks (all base gear by 65)."],
+        ["Upgrades & Pricing", "Universal By-Slot Track (EquipmentList.docx): Lv 2 +1 Wpn/1 Mod, Lv 4 +1 Striking, Lv 5 +1 Armor, Lv 6 2 Wpn Mods, Lv 8 +1 Resilient / +1d6 Mod, Lv 10 +2 Mitheral. Outright purchase = Status 40 Base x 1.5^((Status-40)/5) both upward and downward (down to Pins at 1–9)."],
+        ["Retainers & Servants", "All NPC Retainers & Servants scale at max(1, PC Lv - 2). Gear/Appearance Floors: Servants = Status 30, Retainers = Status 40. [Tough] = 1/2 PWL; [Civilized] = full non-combat PWL, 1/2 combat PWL (Untrained -2)."],
     ]
     add_compact_table(doc, ["Guide", "Rule"], hl_rows, [1.25, 6.45], pal, font_pt=6.7, pad_v=11, bold_cols=(0,))
 

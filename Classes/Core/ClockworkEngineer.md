@@ -44,7 +44,7 @@
 |---|---|---|---|---|
 | 1 | Hit Points | `[G&G p.15]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Initial Proficiencies | `[G&G p.15]` | **Modified** | Perception: Trained.<br>Fortitude: Expert, Reflex: Trained, Will: Expert.<br>Skills: Trained in Crafting, plus 3 + Int mod.<br>Attacks: Trained in simple, martial, and unarmed.<br>Defenses: Trained in light and medium armor.<br>Class DC: Trained in Inventor class DC. |
-| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Other` (`L`), balanced `Defence`/`Offence` (`L-1`), solid `Consumables`. See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
+| **1** | **Class Resource Access (`Status OR Class`)** | `[ResourcesAndWealth.md §2]` | **New** | Add your Core Class `Share` & `Consumables` row below to your Starting Social row, and choose gear from `MasterEquipmentList.md` unlocked by **either** your **Status** or your **Class Equipment Access by Level** table (`Character Level ≥ Item Level`). |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 2 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Trade Guilds & Commercial Houses** (*Clockmakers, Machinists & Inventors*, *Blacksmiths & Metalworkers*) or **Bureaucracy & University Connections** (*University Collegium & Natural Philosophy*).<br>• **Selectable Starting Broad Groups:** Choose your `2 + CHA Mod` entries from **Trade Guilds & Commercial Houses**, **Bureaucracy & University Connections**, **Military** (*Arms Bunker Quartermasters & Ordnance Depots*), **Labor Organizations** (*Spire Lift & Dynamo Crews*, *Subterranean Miners*), or **Criminal Underworld** (*Bootleg Tech & Underground Tinkerers*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`), **2) Singular Sub-Group** (`+1`), **3) Specific Place** (`+2`), or **4) Specific Person** (`+3` & auto-Phase 1 intel).<br>• **Tier 3 Social Advancement Track (Separate from Skill Increases):** Gain **4 Social Advancements** across Levels 1–10 (**at Levels `3, 5, 8, 10`**, plus Capstone Mastery) to add a new Broad Social Skill (Trained) or deepen proficiency (**Expert** Lv 4+, **Master** Lv 7+, **Legendary** Lv 10+; max 1 Legendary). May swap up to **2** entries per level-up. |
 | 1 | Clockwork Innovation | [G&G p.15] | **Modified** | Choose **Armor Innovation** (powered harness/suit), **Weapon Innovation** (mechanical/radiant enhanced weapon), **Combat Backpack Innovation** (pre-mounted, shoulder-swiveling clockwork turret & deflector harness), or **Clockwork Steed Innovation** (a personal Mark I/II/III **Clockwork Horse**; see `[mounts.md §8]`). Autonomous humanoid/free-roaming Construct companions remain **Removed**. |
 | 3, 6, 9, Capstone | Clockwork Mount Synchronization & Squadron Maintenance | `[mounts.md §8]` | **New** | **Progressive –4 AP Maintenance Discount (Levels `3, 6, 9`, & Capstone — 15 AP Max Mount Cap):** You reduce the Daily Maintenance AP threshold of any **Clockwork Horse** (`4 AP` Mark I, `6 AP` Mark II, `8 AP` Mark III, plus `+1/+2 AP` Modular Components, up to the **15 AP maximum total mount value**) by **–1 AP at 3rd level**, **–2 AP at 6th level**, **–3 AP at 9th level**, and **–4 AP via Capstone Mastery** (minimum 0 AP).<br>**Squadron Maintenance (+1 Extra Mount per 3 Levels):** In addition to maintaining your own Clockwork Horse, you can maintain **1 additional Clockwork Horse for an ally (using your current discount and your Base AP Capacity) for every 3 Clockwork Engineer levels you possess** (+1 mount at Lv 3, +2 at Lv 6, +3 at Lv 9, and +4 via Capstone Mastery). Allies riding a Clockwork Horse you maintain require **0 AP** to ride and Command it for 24 hours.<br>**Clockwork Creature Repair (Shop vs. Field):** In an **equipped workshop**, you can roll a **DC 15 Crafting check** (1 hour) to heal a Clockwork Creature by **the amount your roll exceeds 15** ($\text{Roll} - 15$). **Field repairs** take **1 hour**, require a **DC 20 Crafting check**, and heal $\text{Roll} - 20$ up to a **maximum of 10 HP per hour**. |
@@ -54,21 +54,21 @@
 | 3, 7 | **Kinetic / Thermal Buffer** | — | **New** | **No Action (`INT` Mod Times/Day; Toolkit Required; Legal in Civil Spires):** While carrying your **repair toolkit**, up to **`INT modifier` times per day**, you can vent a pressure-bleed or grounding buffer at **no action cost** (`[free-action]`) to reduce the damage of 1 incoming attack against **yourself or any ally within 20 feet** by **`INT modifier`** (increasing to **`2 × INT modifier` at 7th level**). Once used, it cannot be used again until the start of your next turn. Purely defensive maintenance gear—does **not** violate Civil Spire Law. |
 
 
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Other` (`L`), balanced `Defence`/`Offence` (`L-1`), solid `Consumables`. Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
+### Share & Consumables Progression
+*Add your Core Class `Share` and `Consumables` bonus below to your Starting Social row (`ResourcesAndWealth.md §2.C`).*
 
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +1 | — |
-| 2 | +0 gp | 1 / +1 | 1 / +1 | 2 / +1 | +1 | — |
-| 3 | +5 gp | 2 / +1 | 2 / +1 | 3 / +2 | +2 | — |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +2 | — |
-| 5 | +5 gp | 4 / +2 | 4 / +2 | 5 / +3 | +3 | — |
-| 6 | +10 gp | 5 / +2 | 5 / +2 | 6 / +3 | +3 | — |
-| 7 | +10 gp | 6 / +3 | 6 / +3 | 7 / +4 | +4 | — |
-| 8 | +15 gp | 7 / +3 | 7 / +3 | 8 / +5 | +5 | — |
-| 9 | +15 gp | 8 / +4 | 8 / +4 | 9 / +5 | +6 | — |
-| 10 | +20 gp | 9 / +4 | 9 / +4 | 10 / +6 | +7 | — |
+| Level | Share | Consumables |
+|---:|---:|---:|
+| 1 | +0 gp | +1 |
+| 2 | +0 gp | +1 |
+| 3 | +5 gp | +2 |
+| 4 | +5 gp | +2 |
+| 5 | +5 gp | +3 |
+| 6 | +10 gp | +3 |
+| 7 | +10 gp | +4 |
+| 8 | +15 gp | +5 |
+| 9 | +15 gp | +6 |
+| 10 | +20 gp | +7 |
 
 ### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
 *Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Clockwork Engineer's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*

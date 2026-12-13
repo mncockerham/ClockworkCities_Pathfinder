@@ -1,8 +1,11 @@
-# Social Class Equipment: Warrens, Slums & Outcasts (Status ≤ 0; Penal/Indentured 1–10)
+# Social Class Equipment: Warrens, Slums & Outcasts (Status 0 Loaned; Status 1–9 Simple/Pins)
 
-- **Social Standing:** Fungal farmers, indentured debtors, Warrens dwellers, day scavengers, and syndicate toughs.
-- **Backing / Source of Supply:** Informal patronage from local Warrens bosses (e.g., Johnny Ralen, Amanda Coren), black market fences, pawnshops, or scavenged scrap. Gear is frequently battered, secondhand, or improvised.
-- **Reference Catalog:** *Equipment Catalog* & *Ranged Weapons*
+- **Social Standing:** Bonded servants (`Status 0`), indentured debtors, Warrens dwellers, day scavengers, and syndicate toughs (`Status 1–9`).
+- **Ownership & Condition Tags (`ResourcesAndWealth.md §2.E`):**
+  - **Status `0`:** Owns **nothing** beyond the rags worn; any tool or weapon carried is **loaned** by a bond-holder, Warrens boss, or sponsor.
+  - **Status `1–9`:** Restricted to **simple items** (`Shoddy`, `Used`, `Fragile` — `–2` item penalty, 10% break chance per fight or day's use). Under the bi-directional `×1.5` cost curve (`~0.058×` at Status `5`), everyday items naturally price in **Pins (`10 P = 1 Sl`) or Slivers**.
+- **Backing / Source of Supply:** Informal patronage from local Warrens bosses (e.g., Johnny Ralen, Amanda Coren), black market fences, pawnshops, or scavenged scrap.
+- **Reference Catalog:** *Master Equipment List* (`MasterEquipmentList.md`) & *Ranged Weapons*
 
 ---
 

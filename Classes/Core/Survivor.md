@@ -44,7 +44,7 @@
 | 1 | Hit Points | `[Player Core p.168]` | **Unchanged** | 8 + Constitution modifier per level. |
 | 1 | Key Attribute | `[Player Core p.168]` | **Unchanged** | Dexterity or determined by your Racket. |
 | 1 | Initial Proficiencies | `[Player Core p.168]` | **Modified** | Perception: Expert.<br>Fortitude: Trained, Reflex: Expert, Will: Expert.<br>Skills: Trained in **Stealth**, **Thievery**, and **Deception**, plus racket skill, plus 7 + Int mod.<br>Attacks: Trained in simple and martial weapons, and unarmed attacks.<br>Defenses: Trained in light armor and unarmored defense.<br>Class DC: Trained in Survivor (Rogue) class DC. |
-| **1** | **Class Resource Access (`Item / Quality`)** | `[ResourcesAndWealth.md §2]` | **New** | *Role Focus:* Full `Other` (`L`), strong `Defence`/`Offence` (`L-1`), solid `Share` & `Consumables`. See the **Resource Progression** table below; add your **Starting Social Base Quality** to each slot's `+Quality` (`min 1`, `max 10`). |
+| **1** | **Class Resource Access (`Status OR Class`)** | `[ResourcesAndWealth.md §2]` | **New** | Add your Core Class `Share` & `Consumables` row below to your Starting Social row, and choose gear from `MasterEquipmentList.md` unlocked by **either** your **Status** or your **Class Equipment Access by Level** table (`Character Level ≥ Item Level`). |
 | 1 | Starting Social Skills (`Understanding`) & Social Advancement | `[Skills.md]` | **New** | **Total Starting Pool (Trained):** `2 Automatic + 1 Class Base + CHA Modifier` (min 1 selectable).<br>• **2 Automatic Broad Entries:** Choose 2 from **Criminal Underworld** (*Warrens Rookeries, Street Gangs & Footpads*, *Fences, Pawnshops & Legitimate Fronts*, or *Smugglers & Blockade Runners*) or **Labor Organizations** (*Subterranean Miners, Sappers & Sump Crews*, *Domestic Servants & Belowstairs Staff*).<br>• **Selectable Starting Broad Groups:** Choose your `1 + CHA Mod` entries from **Criminal Underworld**, **Labor Organizations**, **Law Enforcement** (*Ward Constabulary & Precinct Watch*, *Customs, Gate & Transit Checkpoints*), or **Trade Guilds & Commercial Houses** (*Merchant Houses*, *Bootleg Tech & Scrap Factors*).<br>• **Narrow Aspect Choice (Scope vs. Impact):** For each Broad Skill chosen, select its specificity tier: **1) Broad Only** (`+0`, widest reach across the Spire), **2) Singular Sub-Group** (`+1`, specific gang/sump crew/fence ring), **3) Specific Place** (`+2`, single ward slum/rookery/gate), or **4) Specific Person** (`+3` & auto-Phase 1 intel on one named individual).<br>• **Tier 4 Social Advancement Track (Separate from Skill Increases):** Gain **3 Social Advancements** across Levels 1–10 (+ Capstone) (**every 3 levels: `3, 6, 9`**). Spend each to **add a new Broad Social Skill (Trained)** OR **deepen an existing entry's Proficiency Tier** (**Expert** at Lv 4+, **Master** at Lv 8+; capped at **Master**). May swap up to **1** entry per level-up. |
 | 1 | Urban Infiltration Mastery | New | **New** | You gain a +1 circumstance bonus to Stealth checks to Hide and Sneak, Thievery checks to Pick a Lock, and Deception checks to Lie or Impersonate when within a Spire, town, or civilized settlement. |
 | 1 | Rogue's Racket | `[Player Core p.169]` | **Modified** | Street-survival methods: **Ruffian** (Warrens enforcer / muscle), **Scoundrel** (slum con-artist / runner), **Thief** (pickpocket / sneak-thief), or **Mastermind** (underworld fixer / alley schemer). |
@@ -65,21 +65,21 @@
 | Capstone *(was 13)* | Master Tricks | `[Player Core p.172]` | **Unchanged** | Simple, martial, and unarmed attacks increase to Master. |
 
 
-### Resource Progression (`Share` & `Item / Quality`)
-*Role Focus:* Full `Other` (`L`), strong `Defence`/`Offence` (`L-1`), solid `Share` & `Consumables`. Add your **Starting Social Base Quality** (`floor(Status / 20)`) to each slot's `+Quality` (`min 1`, `max 10`).
+### Share & Consumables Progression
+*Add your Core Class `Share` and `Consumables` bonus below to your Starting Social row (`ResourcesAndWealth.md §2.C`).*
 
-| Level | Share | Defence | Offence | Other | Consumables | Other |
-|---:|---:|:---:|:---:|:---:|---:|:---:|
-| 1 | +0 gp | 1 / +1 | 1 / +1 | 1 / +1 | +0 | — |
-| 2 | +5 gp | 1 / +1 | 1 / +1 | 2 / +1 | +0 | — |
-| 3 | +5 gp | 2 / +1 | 2 / +2 | 3 / +2 | +0 | — |
-| 4 | +5 gp | 3 / +2 | 3 / +2 | 4 / +2 | +0 | — |
-| 5 | +10 gp | 4 / +2 | 4 / +3 | 5 / +3 | +0 | — |
-| 6 | +10 gp | 5 / +2 | 5 / +3 | 6 / +3 | +0 | — |
-| 7 | +15 gp | 6 / +3 | 6 / +4 | 7 / +4 | +0 | — |
-| 8 | +15 gp | 7 / +3 | 7 / +4 | 8 / +4 | +0 | — |
-| 9 | +20 gp | 8 / +4 | 8 / +5 | 9 / +5 | +0 | — |
-| 10 | +25 gp | 9 / +4 | 9 / +5 | 10 / +5 | +0 | — |
+| Level | Share | Consumables |
+|---:|---:|---:|
+| 1 | +0 gp | +0 |
+| 2 | +5 gp | +0 |
+| 3 | +5 gp | +0 |
+| 4 | +5 gp | +0 |
+| 5 | +10 gp | +0 |
+| 6 | +10 gp | +0 |
+| 7 | +15 gp | +0 |
+| 8 | +15 gp | +0 |
+| 9 | +20 gp | +0 |
+| 10 | +25 gp | +0 |
 
 ### Class Equipment Access by Level *(Status OR Class — See `MasterEquipmentList.md`)*
 *Players may choose any base item unlocked by **either** their **Status** or the table below (provided **Character Level ≥ Item Level**). Acts as the Survivor's **Class Floor** if Status is lost; rare-material tiers and mod-slot counts follow the Universal By-Slot Track in `MasterEquipmentList.md`.*
